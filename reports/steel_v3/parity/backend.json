@@ -1,0 +1,133 @@
+{
+  "files": {
+    "reports/steel_v3/parity/train_lock.json": "bdeceedf3d871f839f81f4e4f6977769c9a6d84b2b526fe1e4dda1a654ac45df",
+    "runs/contour_nested_candidates/neu/student0_on0/original.npz": "1a76ed4dbb39f523068d8dacee6db56faf518e4f40e154feb08fa21c2d615fbd",
+    "runs/nested_neu_student0/weights/last.pt": "3c7378310c16b9bc2ba4b467714fcfabdd0d74959048d5b9db0a2209d24d89d3",
+    "runs/steel3_parity_neu.err": "ebf525719dbeb7c403c66ee20a95e4e45fd65e6a3a229657cc8c164739489ac8",
+    "runs/steel3_parity_neu.log": "e9fd4877d4b0b7b9d576ff76955501f82dee93453dc7b50268b6575d6a5823cc",
+    "scripts/steel_v3/precision_probe.py": "613eb742e154f33fd1d8f5f1224991879b22f82d53e15513f2b8338c1ec833e6"
+  },
+  "frames": [
+    "crazing_101.jpg",
+    "crazing_106.jpg",
+    "crazing_11.jpg",
+    "crazing_110.jpg",
+    "crazing_111.jpg",
+    "crazing_113.jpg",
+    "crazing_117.jpg",
+    "crazing_118.jpg"
+  ],
+  "original_defaults": {
+    "benchmark": false,
+    "deterministic": false,
+    "tf32_cudnn": true,
+    "tf32_matmul": false
+  },
+  "replay": [
+    {
+      "equal": 8,
+      "expected": [
+        259.08685302734375,
+        388.3935546875,
+        648.6077270507812,
+        621.4803466796875,
+        0.739933967590332,
+        0.0
+      ],
+      "first": [
+        259.08685302734375,
+        388.3935546875,
+        648.6077270507812,
+        621.4803466796875,
+        0.739933967590332,
+        0.0
+      ],
+      "flags": {
+        "benchmark": false,
+        "deterministic": false,
+        "tf32_cudnn": true,
+        "tf32_matmul": false
+      },
+      "n": 8
+    },
+    {
+      "equal": 0,
+      "expected": [
+        259.08685302734375,
+        388.3935546875,
+        648.6077270507812,
+        621.4803466796875,
+        0.739933967590332,
+        0.0
+      ],
+      "first": [
+        259.07489013671875,
+        388.38922119140625,
+        648.6053466796875,
+        621.4832153320312,
+        0.7401185035705566,
+        0.0
+      ],
+      "flags": {
+        "benchmark": false,
+        "deterministic": true,
+        "tf32_cudnn": false,
+        "tf32_matmul": false
+      },
+      "n": 8
+    },
+    {
+      "equal": 8,
+      "expected": [
+        259.08685302734375,
+        388.3935546875,
+        648.6077270507812,
+        621.4803466796875,
+        0.739933967590332,
+        0.0
+      ],
+      "first": [
+        259.08685302734375,
+        388.3935546875,
+        648.6077270507812,
+        621.4803466796875,
+        0.739933967590332,
+        0.0
+      ],
+      "flags": {
+        "benchmark": false,
+        "deterministic": true,
+        "tf32_cudnn": true,
+        "tf32_matmul": false
+      },
+      "n": 8
+    },
+    {
+      "equal": 0,
+      "expected": [
+        259.08685302734375,
+        388.3935546875,
+        648.6077270507812,
+        621.4803466796875,
+        0.739933967590332,
+        0.0
+      ],
+      "first": [
+        259.07489013671875,
+        388.38922119140625,
+        648.6053466796875,
+        621.4832153320312,
+        0.7401185035705566,
+        0.0
+      ],
+      "flags": {
+        "benchmark": false,
+        "deterministic": false,
+        "tf32_cudnn": false,
+        "tf32_matmul": false
+      },
+      "n": 8
+    }
+  ],
+  "training_only": true
+}

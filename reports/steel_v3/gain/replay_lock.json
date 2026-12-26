@@ -1,0 +1,77 @@
+{
+  "batch": 8,
+  "cost": {
+    "base": [
+      2591010,
+      6504960000
+    ],
+    "charged_constants": 4952,
+    "compact": [
+      1863714,
+      4788992000
+    ],
+    "extra": [
+      54719,
+      17926696
+    ],
+    "new_trainable": 49767,
+    "operator_counts": {
+      "abs": 239040,
+      "add": 192004,
+      "addmm": 12712832,
+      "amax": 50528,
+      "amin": 256,
+      "bitwise_not": 128,
+      "clamp": 384,
+      "clamp_min": 2752,
+      "div": 9920,
+      "exp": 64,
+      "grid_sampler_2d": 1931264,
+      "gt": 192,
+      "log": 320,
+      "maximum": 120960,
+      "mean": 476032,
+      "minimum": 120960,
+      "mm": 650496,
+      "mul": 362432,
+      "pow": 138880,
+      "relu": 7744,
+      "rsqrt": 2944,
+      "sigmoid": 5632,
+      "silu": 122880,
+      "sqrt": 5312,
+      "sub": 368068,
+      "sum": 7744,
+      "tanh": 6400,
+      "topk": 268800,
+      "where": 121728
+    },
+    "reduction": [
+      25.95810128096765,
+      26.103793167060207
+    ],
+    "total": [
+      1918433,
+      4806918696
+    ]
+  },
+  "created": "2026-12-24T23:40:27+08:00",
+  "development_only": true,
+  "files": {
+    "models/steel_v3/gain.py": "e7fbb575e2400022c2d2550c5b0798ecd71d93009e7f62de8a1651cf32fdb2bc",
+    "reports/steel_v3/gain/train_lock.json": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e",
+    "reports/steel_v3/parity/backend.json": "43106c70b30e12f627e17189b86a8a236f1c18bbcedd9da59123d2508546497c",
+    "scripts/steel_v3/gain_fit.py": "7c1c18f332611dec25ceec77a5d3dbe719560a5e1ae7c9916e794f7a6a53a814",
+    "scripts/steel_v3/gain_formal.py": "102b47794453cc86eee5c77d7f2e1322ee504ba4460938890023d4ce9f1dfbcf",
+    "scripts/steel_v3/gain_replay.py": "94dd0822a03351ff76ecd3aad5bead313efd7c531beb5f9a12f2d02303a8b38b",
+    "scripts/steel_v3/precision_probe.py": "613eb742e154f33fd1d8f5f1224991879b22f82d53e15513f2b8338c1ec833e6"
+  },
+  "flags": {
+    "benchmark": false,
+    "cudnn": true,
+    "deterministic": true,
+    "matmul": false
+  },
+  "precision": "FP32",
+  "train": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e"
+}

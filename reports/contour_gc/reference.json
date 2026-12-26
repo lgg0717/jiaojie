@@ -1,0 +1,427 @@
+{
+  "draws": 5000,
+  "inputs": {
+    "configs/contour/study.yaml": "724de02dacd991036850094825920dd49cd0ee4a2612f290991433d05252b8b5",
+    "configs/gc10.yaml": "af4f391c306b752b15d11c7abbb2354207e9efe2fd85546e0a1da05bbbf3e1b2",
+    "evidence/baseline.json": "617ab22ae79f5a1e1d5018f01187c85f76d863332559787872e6faa783671388",
+    "reports/contour/decision.json": "d111eff1bf1300f459c908afa29f1c52a13127207cb5b21cd269dd8bbe17938b",
+    "reports/contour/study_lock.json": "fee8b6d61bf90e90830b29b19f91367f5fb9ab6cafae607b7129f3b0fcfba787",
+    "reports/contour_gc/跨库预设.md": "45386878506a4ae1010ad195886f14ad660b952acdd60422a825ec82e4acb64d",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/contour_gc/protocol.py": "b90a96e827ed7fa861655d00333edf3968e7fe6428c23f47f56dfb7fa9186c84",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/sensitivity/joint.py": "98be78b728e78dcb961320b6589b266414a63fa57648a17d394e47326dadd7e0",
+    "scripts/support.py": "d321767621e048f6a7e1de64009e1c161591b650737397b82446269198ad51b4"
+  },
+  "minimum": {
+    "all": 33.319453007658865,
+    "slender": 27.463830645855836
+  },
+  "results": {
+    "best": {
+      "curves": "0443be5b4c5f95f918610d95aece43049d9f71289a3f9888e6ca8851848bcd9a",
+      "records": [
+        {
+          "absent": {
+            "all": {
+              "crease": 1,
+              "crescent_gap": 0,
+              "inclusion": 0,
+              "oil_spot": 0,
+              "punching_hole": 0,
+              "rolled_pit": 653,
+              "silk_spot": 0,
+              "waist_folding": 19,
+              "water_spot": 0,
+              "welding_line": 0
+            },
+            "slender": {
+              "crease": 86,
+              "crescent_gap": 1850,
+              "inclusion": 654,
+              "oil_spot": 82,
+              "silk_spot": 251,
+              "waist_folding": 1804,
+              "water_spot": 245,
+              "welding_line": 0
+            }
+          },
+          "all": 32.99799028648079,
+          "dataset": "gc10",
+          "frames": 230,
+          "metrics": "9f64e7fa1aafaa070667b84b8cc6194901137ff60aaf9b9e2f5d570430ab7a26",
+          "name": "gc10_r0_s42",
+          "native_ap_error": 0.0,
+          "pred_count": 6038,
+          "predictions": "026778bf98c17b7e0235d7f4f874251517cc1bf45d0741e1f1a0c096312f06e6",
+          "role": "best",
+          "seed": 42,
+          "shapes": [
+            [
+              352,
+              672
+            ]
+          ],
+          "slender": 24.918324493130967,
+          "sources": 127,
+          "weight": "6eb574125724144b4a02fdb7b9874116b969af906ef192855e7e14dd667be9b9"
+        },
+        {
+          "absent": {
+            "all": {
+              "crease": 1,
+              "crescent_gap": 0,
+              "inclusion": 0,
+              "oil_spot": 0,
+              "punching_hole": 0,
+              "rolled_pit": 653,
+              "silk_spot": 0,
+              "waist_folding": 19,
+              "water_spot": 0,
+              "welding_line": 0
+            },
+            "slender": {
+              "crease": 86,
+              "crescent_gap": 1850,
+              "inclusion": 654,
+              "oil_spot": 82,
+              "silk_spot": 251,
+              "waist_folding": 1804,
+              "water_spot": 245,
+              "welding_line": 0
+            }
+          },
+          "all": 33.49083751522338,
+          "dataset": "gc10",
+          "frames": 230,
+          "metrics": "e5da98a554c160404859a6a6597eb74e5ab137a934f65b1d814d8729c401b562",
+          "name": "gc10_r0_s43",
+          "native_ap_error": 0.0,
+          "pred_count": 5956,
+          "predictions": "2481f1abaf3708873807df6e9aa4c5953fec62781db157b1436eea51eb149fb9",
+          "role": "best",
+          "seed": 43,
+          "shapes": [
+            [
+              352,
+              672
+            ]
+          ],
+          "slender": 27.575693766928733,
+          "sources": 127,
+          "weight": "ac46812593e26d9befb31183e4728e440855adeda921b9d92679b83d46de6bcb"
+        },
+        {
+          "absent": {
+            "all": {
+              "crease": 1,
+              "crescent_gap": 0,
+              "inclusion": 0,
+              "oil_spot": 0,
+              "punching_hole": 0,
+              "rolled_pit": 653,
+              "silk_spot": 0,
+              "waist_folding": 19,
+              "water_spot": 0,
+              "welding_line": 0
+            },
+            "slender": {
+              "crease": 86,
+              "crescent_gap": 1850,
+              "inclusion": 654,
+              "oil_spot": 82,
+              "silk_spot": 251,
+              "waist_folding": 1804,
+              "water_spot": 245,
+              "welding_line": 0
+            }
+          },
+          "all": 33.469531221272426,
+          "dataset": "gc10",
+          "frames": 230,
+          "metrics": "cef6100ac4769c65539875545101a507fb504b3d0913dbd9b2e127e66ac10211",
+          "name": "gc10_r0_s44",
+          "native_ap_error": 0.0,
+          "pred_count": 5085,
+          "predictions": "8705d8d35fb1b3bec920a5d7142f4e623fbf876e7f759bca2c042a2261f065fc",
+          "role": "best",
+          "seed": 44,
+          "shapes": [
+            [
+              352,
+              672
+            ]
+          ],
+          "slender": 25.853595863639583,
+          "sources": 127,
+          "weight": "ab10271fdd90380db43077c7ab9cb4c3006c57ee92bebde386763ad5a36d353a"
+        }
+      ],
+      "statistics": {
+        "all": {
+          "drop_one": [
+            33.480184368247905,
+            33.23376075387661,
+            33.24441390085209
+          ],
+          "joint95": [
+            30.36422746302466,
+            40.37026849284535
+          ],
+          "mean": 33.319453007658865,
+          "scores": [
+            32.99799028648079,
+            33.49083751522338,
+            33.469531221272426
+          ],
+          "sd": 0.2785986366996267,
+          "seed95": [
+            32.99799028648079,
+            33.49083751522338
+          ],
+          "source95": [
+            30.43489166136681,
+            40.28492158936294
+          ],
+          "valid_draws": 5000,
+          "value": 33.319453007658865
+        },
+        "slender": {
+          "drop_one": [
+            26.71464481528416,
+            25.385960178385275,
+            26.247009130029852
+          ],
+          "joint95": [
+            20.834769683976376,
+            34.483805700190395
+          ],
+          "mean": 26.115871374566428,
+          "scores": [
+            24.918324493130967,
+            27.575693766928733,
+            25.853595863639583
+          ],
+          "sd": 1.347959271289407,
+          "seed95": [
+            24.918324493130967,
+            27.575693766928733
+          ],
+          "source95": [
+            20.98067701681863,
+            34.15187718893375
+          ],
+          "valid_draws": 5000,
+          "value": 26.115871374566428
+        }
+      }
+    },
+    "last": {
+      "curves": "52a1dabfd70e547a002a2815b1c6eeccf0debfe996e7d04b27919de7bcf9c6fc",
+      "records": [
+        {
+          "absent": {
+            "all": {
+              "crease": 1,
+              "crescent_gap": 0,
+              "inclusion": 0,
+              "oil_spot": 0,
+              "punching_hole": 0,
+              "rolled_pit": 653,
+              "silk_spot": 0,
+              "waist_folding": 19,
+              "water_spot": 0,
+              "welding_line": 0
+            },
+            "slender": {
+              "crease": 86,
+              "crescent_gap": 1850,
+              "inclusion": 654,
+              "oil_spot": 82,
+              "silk_spot": 251,
+              "waist_folding": 1804,
+              "water_spot": 245,
+              "welding_line": 0
+            }
+          },
+          "all": 31.41359661810266,
+          "dataset": "gc10",
+          "frames": 230,
+          "metrics": "ac60d48b1d470d3eebfe5efa4fa9a22d78ff7ab5b46af706855f26f56e74b15f",
+          "name": "gc10_r0_s42",
+          "native_ap_error": 0.0,
+          "pred_count": 4744,
+          "predictions": "28e20f0c3d5c0ddbf7c6fb869331ae12d1e11710e82eb2c2787bb69cd7455b42",
+          "role": "last",
+          "seed": 42,
+          "shapes": [
+            [
+              352,
+              672
+            ]
+          ],
+          "slender": 25.084422826993315,
+          "sources": 127,
+          "weight": "87372f88823c9747ec92349f3de4af3b74c2c2894ce416ad63f6a963c9528f9b"
+        },
+        {
+          "absent": {
+            "all": {
+              "crease": 1,
+              "crescent_gap": 0,
+              "inclusion": 0,
+              "oil_spot": 0,
+              "punching_hole": 0,
+              "rolled_pit": 653,
+              "silk_spot": 0,
+              "waist_folding": 19,
+              "water_spot": 0,
+              "welding_line": 0
+            },
+            "slender": {
+              "crease": 86,
+              "crescent_gap": 1850,
+              "inclusion": 654,
+              "oil_spot": 82,
+              "silk_spot": 251,
+              "waist_folding": 1804,
+              "water_spot": 245,
+              "welding_line": 0
+            }
+          },
+          "all": 32.79467414515885,
+          "dataset": "gc10",
+          "frames": 230,
+          "metrics": "003d446167c10ccf451c0f443e449cc18efc56b12f1f2ceae1ed1d4ed115f238",
+          "name": "gc10_r0_s43",
+          "native_ap_error": 0.0,
+          "pred_count": 5039,
+          "predictions": "a4a0b4397ff77f6884c8ffe1dc95a4a53a72636a900e5f3a82855867fff3bcd2",
+          "role": "last",
+          "seed": 43,
+          "shapes": [
+            [
+              352,
+              672
+            ]
+          ],
+          "slender": 26.900931682691258,
+          "sources": 127,
+          "weight": "1d8c90c93c634565274ed98bb17bd142e655019c4afbabd3dc09ac5bb7a7455a"
+        },
+        {
+          "absent": {
+            "all": {
+              "crease": 1,
+              "crescent_gap": 0,
+              "inclusion": 0,
+              "oil_spot": 0,
+              "punching_hole": 0,
+              "rolled_pit": 653,
+              "silk_spot": 0,
+              "waist_folding": 19,
+              "water_spot": 0,
+              "welding_line": 0
+            },
+            "slender": {
+              "crease": 86,
+              "crescent_gap": 1850,
+              "inclusion": 654,
+              "oil_spot": 82,
+              "silk_spot": 251,
+              "waist_folding": 1804,
+              "water_spot": 245,
+              "welding_line": 0
+            }
+          },
+          "all": 32.60209279139675,
+          "dataset": "gc10",
+          "frames": 230,
+          "metrics": "2f32c499849ca2e4621384bd7e3c8a060ec4ff7e92993551d0312e90b6547da5",
+          "name": "gc10_r0_s44",
+          "native_ap_error": 0.0,
+          "pred_count": 4652,
+          "predictions": "237ab2c7b466f8994408b0af6099e3a7d3008fa5c98650c82dcab31de0ed3c2c",
+          "role": "last",
+          "seed": 44,
+          "shapes": [
+            [
+              352,
+              672
+            ]
+          ],
+          "slender": 27.278034360976505,
+          "sources": 127,
+          "weight": "916c2c5b6521484fb1187a85e8ec10f0cc3dd157857c0726eb01f6008d13fbcf"
+        }
+      ],
+      "statistics": {
+        "all": {
+          "drop_one": [
+            32.6983834682778,
+            32.0078447047497,
+            32.104135381630755
+          ],
+          "joint95": [
+            29.682551424839215,
+            39.946610012321834
+          ],
+          "mean": 32.27012118488609,
+          "scores": [
+            31.41359661810266,
+            32.79467414515885,
+            32.60209279139675
+          ],
+          "sd": 0.7479957517137812,
+          "seed95": [
+            31.41359661810266,
+            32.79467414515885
+          ],
+          "source95": [
+            29.82237655364543,
+            39.799892896589114
+          ],
+          "valid_draws": 5000,
+          "value": 32.27012118488609
+        },
+        "slender": {
+          "drop_one": [
+            27.089483021833882,
+            26.181228593984912,
+            25.992677254842285
+          ],
+          "joint95": [
+            21.240588235980663,
+            35.20430701917259
+          ],
+          "mean": 26.421129623553693,
+          "scores": [
+            25.084422826993315,
+            26.900931682691258,
+            27.278034360976505
+          ],
+          "sd": 1.1728769766989664,
+          "seed95": [
+            25.084422826993315,
+            27.278034360976505
+          ],
+          "source95": [
+            21.465207621168698,
+            34.87457812025117
+          ],
+          "valid_draws": 5000,
+          "value": 26.421129623553693
+        }
+      }
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "splits": {
+    "train": "213760ae09329688db8d3074e6de9e676a7d0b659f65e5558e6cea297d07175d",
+    "valid": "54c7922e983295fb9d5f0a1373bed007435976adacee6ef4d74ed890e865a5bc"
+  }
+}

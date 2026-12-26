@@ -1,0 +1,88 @@
+{
+  "checks": {
+    "blind": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828378992
+      ]
+    },
+    "candidate": {
+      "predictions": 2076,
+      "total": [
+        1874680,
+        4794394800
+      ]
+    },
+    "clip": {
+      "predictions": 2076,
+      "total": [
+        1863714,
+        4793562240
+      ]
+    },
+    "long": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828441392
+      ]
+    },
+    "main": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828441392
+      ]
+    },
+    "move": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828441392
+      ]
+    },
+    "off": {
+      "predictions": 2076,
+      "total": [
+        1863714,
+        4788992000
+      ]
+    },
+    "quality": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828441392
+      ]
+    },
+    "short": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828441392
+      ]
+    },
+    "transposed": {
+      "predictions": 2076,
+      "total": [
+        1881749,
+        4828378992
+      ]
+    },
+    "vote": {
+      "predictions": 2076,
+      "total": [
+        1863714,
+        4793562240
+      ]
+    }
+  },
+  "config": "724de02dacd991036850094825920dd49cd0ee4a2612f290991433d05252b8b5",
+  "fold": 0,
+  "frames": 16,
+  "readout": "40e02a0b6c94a7ce802bf00c24b0d319ccdbe10296b7f3d0d37ee727e83f7f2e",
+  "train_only": true,
+  "weights": "7af154eba5bec45dd83ef3672b1b8c1e6332a6578afaeb41e437da5f597f57b4",
+  "when": "2026-12-23T01:11:25+08:00"
+}

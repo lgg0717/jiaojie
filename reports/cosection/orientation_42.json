@@ -1,0 +1,24 @@
+{
+  "decision": {
+    "gc10": {
+      "above_background": true,
+      "against_larger": true,
+      "against_mean": true,
+      "coverage": true,
+      "normal": true
+    },
+    "neu": {
+      "above_background": true,
+      "against_larger": true,
+      "against_mean": true,
+      "coverage": true,
+      "normal": true
+    }
+  },
+  "files": {
+    "gc10_42.npz": "f452f993f65a97fd2e8bfb699f1d307bca1ee52fe97677956a662edc5e1f7e8d",
+    "neu_42.npz": "2010e42ddda337014a9e3545321c4345812f3886ab8b42b786a8f1ed21afd472"
+  },
+  "lock": "fea906566b2598617a33361ea9c31d2bccaf65f0b8c99a56e707df6e542452e6",
+  "proceed": true
+}

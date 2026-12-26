@@ -1,0 +1,153 @@
+{
+  "all": [
+    32.99799028648079,
+    33.49083751522338,
+    33.46953122127242
+  ],
+  "arms": [
+    "full",
+    "absolute",
+    "direct",
+    "blind",
+    "exchange",
+    "position",
+    "score",
+    "no_cost",
+    "no_quality",
+    "additive",
+    "no_guard",
+    "clip",
+    "aspect"
+  ],
+  "comparison": [
+    "r0",
+    "student",
+    "unified"
+  ],
+  "cost": {
+    "base": [
+      2591790,
+      6509260800
+    ],
+    "charged_constants": 4952,
+    "compact": [
+      1864494,
+      4793292800
+    ],
+    "extra": [
+      54719,
+      17961576
+    ],
+    "new_trainable": 49767,
+    "operator_counts": {
+      "abs": 239040,
+      "add": 192260,
+      "addmm": 12712832,
+      "amax": 84128,
+      "amin": 256,
+      "bitwise_not": 128,
+      "clamp": 384,
+      "clamp_min": 2752,
+      "div": 10176,
+      "exp": 64,
+      "grid_sampler_2d": 1931264,
+      "gt": 192,
+      "log": 320,
+      "maximum": 120960,
+      "mean": 476032,
+      "minimum": 120960,
+      "mm": 650496,
+      "mul": 363200,
+      "pow": 138880,
+      "relu": 7744,
+      "rsqrt": 2944,
+      "sigmoid": 5632,
+      "silu": 122880,
+      "sqrt": 5312,
+      "sub": 368068,
+      "sum": 7744,
+      "tanh": 6400,
+      "topk": 268800,
+      "where": 121728
+    },
+    "reduction": [
+      25.95028918237975,
+      26.086010012073878
+    ],
+    "total": [
+      1919213,
+      4811254376
+    ]
+  },
+  "created": "2026-12-25T00:07:53+08:00",
+  "files": {
+    "configs/gc10.yaml": "af4f391c306b752b15d11c7abbb2354207e9efe2fd85546e0a1da05bbbf3e1b2",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/contour_gc/跨库预设.md": "45386878506a4ae1010ad195886f14ad660b952acdd60422a825ec82e4acb64d",
+    "reports/contour_nested/capture_lock.json": "5788302526dd981d1ca75541050d98a0ca7057206b5e62872189b6e5071c2ca4",
+    "reports/contour_nested/membership.json": "ffdab46818dc59a9129bc02b58b7074d8a14b7ec31f921ab7940dc83bd63470f",
+    "reports/steel_v3/gain/neu/formal.json": "b00971fa43c8042f93c8b6fabce77ac7db16a47e18801dd85101dbf2de57635e",
+    "reports/steel_v3/gain/train_lock.json": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e",
+    "runs/contour_nested_candidates/gc10/inner0_on1/original.npz": "032bfe60762e2d0f04b4f529a3e153fe83c63ca2eadd9c358a5f2114576ba092",
+    "runs/contour_nested_candidates/gc10/inner0_on1/receipt.json": "adaf8dfec1985bbcb1a6bb17eceef8c94d7af31473d1e766a401cf75ecc2aa15",
+    "runs/contour_nested_candidates/gc10/inner0_on2/original.npz": "80db8d86a01aab9684c25072f438265a28c8d012d97e73e7ce3bf8c4cf92aff7",
+    "runs/contour_nested_candidates/gc10/inner0_on2/receipt.json": "64054f62022f2bd45b476987b2a32b2ec8d5717ab5582b211fdf0e0e7850996b",
+    "runs/contour_nested_candidates/gc10/inner1_on0/original.npz": "96974231cb2ac4a9de8b789fed6311feb545525ecec4727efe19663c8a91dd3c",
+    "runs/contour_nested_candidates/gc10/inner1_on0/receipt.json": "c05edca2cdd04aa1befebbbe2de49e52f34af29dadd749e00d800bc5c3e01b7e",
+    "runs/contour_nested_candidates/gc10/inner1_on2/original.npz": "69b073eb401cc8c06ed445643b8fcc6d3e932de26022ff001f91bb68dcbbd8f0",
+    "runs/contour_nested_candidates/gc10/inner1_on2/receipt.json": "ff878b3c6466f070c614ec623505c864ba87a11e628e29e858b5099bc9f8b455",
+    "runs/contour_nested_candidates/gc10/inner2_on0/original.npz": "2c3ffb671916c86fc9efabe8f06aec3e973f7ebd02bddc06cd98ebc84cc94ed2",
+    "runs/contour_nested_candidates/gc10/inner2_on0/receipt.json": "f7cddce42fdf60f579acf7a54acdc6227b9c418ea7a30c26227c6a0ad4113ae1",
+    "runs/contour_nested_candidates/gc10/inner2_on1/original.npz": "6e27565405e5c5eb333dd500c45b2d46d106e9d97ac1fe9336e8402fe32cdf49",
+    "runs/contour_nested_candidates/gc10/inner2_on1/receipt.json": "08246e6149e04ca09e5178caed54b858b1f313e8efb9869d5d04151be316053f",
+    "runs/contour_nested_candidates/gc10/student0_on0/original.npz": "789f7fb56d483c41a4d0c1c771d5841216b8d0d794c9b5e28c44cf840c9fbd8a",
+    "runs/contour_nested_candidates/gc10/student0_on0/receipt.json": "a6727178fb2c24424316163fdbc20a4e0b39c3a0c7c54b6f979d7293431d79c1",
+    "runs/contour_nested_candidates/gc10/student1_on1/original.npz": "1ff926c1a48893bc8a554b34d1a821485e61ff1dd8e74c964847a1ee0232e32d",
+    "runs/contour_nested_candidates/gc10/student1_on1/receipt.json": "5baee0a751c05135e3c00d1ab1f807348c735e51533223f77a874120051416f6",
+    "runs/contour_nested_candidates/gc10/student2_on2/original.npz": "eac509ae054d65c9fbf8f42b8793357ddafe30070dbe213e4e25312abe7657e9",
+    "runs/contour_nested_candidates/gc10/student2_on2/receipt.json": "91d5da153a8c998ac84e2b262d27f5f67fc18bd5bca6722ab64a043b4911b79c",
+    "runs/gc10_r0_s42/validation/predictions.json.gz": "026778bf98c17b7e0235d7f4f874251517cc1bf45d0741e1f1a0c096312f06e6",
+    "runs/gc10_r0_s43/validation/predictions.json.gz": "2481f1abaf3708873807df6e9aa4c5953fec62781db157b1436eea51eb149fb9",
+    "runs/gc10_r0_s44/validation/predictions.json.gz": "8705d8d35fb1b3bec920a5d7142f4e623fbf876e7f759bca2c042a2261f065fc",
+    "runs/nested_gc10_inner0/membership.json": "19e335e366ab635426bde48efb426494c5a84328e58bd973aa2ae5530644fe0d",
+    "runs/nested_gc10_inner0/record.json": "6afa891d7dda8ead2bcac7cc2bac01ff80996fb32047633a0aa89b5a57422c2c",
+    "runs/nested_gc10_inner0/weights/last.pt": "73f1c4833e0aae5670ea685d56a07b6b27b3ff5a554d12bc63af155892200de6",
+    "runs/nested_gc10_inner1/membership.json": "3dba5b3b2c4447411e118ce027cf69cca6796c1eb48c7fad0b53c6c068c71cc0",
+    "runs/nested_gc10_inner1/record.json": "777ee20f1eca60199d879bb8f81f47a5e521e244ce01bcdb01014ac924fa69f3",
+    "runs/nested_gc10_inner1/weights/last.pt": "2917a5f91019ea1c9abdd11a6f5fcf933ac19a15e777844818cac58a9b5f285b",
+    "runs/nested_gc10_inner2/membership.json": "5a33281daf98544f5de78b0ad87657b631eff1078deae9860a33c220ca8e5072",
+    "runs/nested_gc10_inner2/record.json": "7885beb8963b109542ed1087258f0e92c9f5260f741f57e0789c12c67299cc79",
+    "runs/nested_gc10_inner2/weights/last.pt": "37025c45240db9720c271275a64cfaa7010b3320f796b172be3c06b82db31609",
+    "runs/nested_gc10_student0/membership.json": "efafe28d223d48c96020e37255cdb52cf656455917078c251661a1d12ed3e1e8",
+    "runs/nested_gc10_student0/record.json": "14b569b0e78982e208f97333f997da715a5f94bf3d3285f56fe07e19bd9c226c",
+    "runs/nested_gc10_student0/weights/last.pt": "c30f889b6a0853558f77f14abd3743cafff54775a40b96796545a1fed430356d",
+    "runs/nested_gc10_student1/membership.json": "4a7757c60b34a82e901bb8dccd1a0ce3e41dcb92405fde93b28e3f3554afc9d1",
+    "runs/nested_gc10_student1/record.json": "e4f5866a70b3af586ce79c44024906a36d5a14ef21d0b36f21daa97121433401",
+    "runs/nested_gc10_student1/weights/last.pt": "93d642aedbb0b7485a045ccca9120d81fc0316532c0d7089ef7ad61f657cbd95",
+    "runs/nested_gc10_student2/membership.json": "a73d485a0b14dfebbc00f09b2d73e1bb9512b44708a2788963a8f04cfcd0f76b",
+    "runs/nested_gc10_student2/record.json": "c3d302a2eca6ae3b3d823622361abcefb35fd1c1ea274191b3dad34dbd392f31",
+    "runs/nested_gc10_student2/weights/last.pt": "9fbf3acc0fbc5e660154b3899cf0ab42e425b220b426572660799d3849765ccc",
+    "scripts/contour_gc/candidates.py": "35fbb5c23df7a71f4d3ef2c66a82fe04db8e48d43d937732e13933abc248cd86",
+    "scripts/contour_gc/partition.py": "2d33b8d63e2bfc324b0c2668f9006c3ae3dd712796bcf75b151ee03d1d320d4e",
+    "scripts/steel_v3/gain_formal_native.py": "f29bd56c6d7bb0c29e6817f7a0533fa505757b7373b7931710de84dbb4f50710"
+  },
+  "margin": 1.3479592712894048,
+  "minimum_all": 33.319453007658865,
+  "minimum_slender": 27.463830645855833,
+  "nonweld": [
+    10.407325696223706,
+    11.410981414498181,
+    11.61211935149548
+  ],
+  "requirement_nonweld_greater_than": 11.143475487405789,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "slender": [
+    24.91832449313097,
+    27.575693766928733,
+    25.85359586363959
+  ]
+}

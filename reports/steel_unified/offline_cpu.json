@@ -1,0 +1,49 @@
+{
+  "archive": "23d0fdc75688bf378a1eb02a5cc3ff6d923d9fe4115d88a52ff1679706358990",
+  "isolated": true,
+  "self_test": [
+    {
+      "device": "cpu",
+      "ds": "neu",
+      "rows": 300,
+      "seed": 42,
+      "sha256": "279f0bcd4713777b36625d7b503c34d58f8352132491ed48cae1e885d90ae686"
+    },
+    {
+      "device": "cpu",
+      "ds": "neu",
+      "rows": 300,
+      "seed": 43,
+      "sha256": "3c0996cbdca1790a9a46082923b7af0789e72c230dc11afcf1a78bcfa0608e32"
+    },
+    {
+      "device": "cpu",
+      "ds": "neu",
+      "rows": 300,
+      "seed": 44,
+      "sha256": "87575947d890d16cc20846159f3c71bf9aa19b6dd7737577c6976463648cd82e"
+    },
+    {
+      "device": "cpu",
+      "ds": "gc10",
+      "rows": 10,
+      "seed": 42,
+      "sha256": "37688b4d8cfa2de233cab777d0ad855220b0dad78c7c8a77811fc8a435543a03"
+    },
+    {
+      "device": "cpu",
+      "ds": "gc10",
+      "rows": 5,
+      "seed": 43,
+      "sha256": "12dd3fc5077d078671029c1880d6a101e7ffbc962038d3907061725542aac5f0"
+    },
+    {
+      "device": "cpu",
+      "ds": "gc10",
+      "rows": 14,
+      "seed": 44,
+      "sha256": "228e9bddeb889fc95f66d14a98ba1f4f75fe5ab758bf2cef1800aefa3c401589"
+    }
+  ],
+  "synthetic": true
+}

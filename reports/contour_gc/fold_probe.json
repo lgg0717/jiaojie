@@ -1,0 +1,44 @@
+{
+  "augmentation_matches": 192,
+  "checks": [
+    {
+      "bf16": false,
+      "gradients": 255,
+      "loss": 15.584945678710938
+    },
+    {
+      "bf16": true,
+      "gradients": 255,
+      "loss": 15.3380126953125
+    }
+  ],
+  "files": {
+    ".venv/Lib/site-packages/ultralytics/data/augment.py": "8a2ed527f8059502657cff5ed5545a8a664ddf2b2b121a60736124d4aa475484",
+    ".venv/Lib/site-packages/ultralytics/data/base.py": "35d254f9be67afeb3fe6a7bf6743d59eb8b191967f18eea11a4d1267fab46be5",
+    ".venv/Lib/site-packages/ultralytics/data/dataset.py": "31041c96064ee78feb8485fff9e3df080f714d59abe606ed983f0aed399b6e3c",
+    ".venv/Lib/site-packages/ultralytics/engine/trainer.py": "c19e599197a076bc9ef1b200c83bbb0b348a7c50bfbeaf3f4ae73c74b5815a26",
+    ".venv/Lib/site-packages/ultralytics/models/yolo/detect/train.py": "584e9c89f73f4c4ff68e2870c9e0778d254d808c421746c7ad66163b143b36d6",
+    ".venv/Lib/site-packages/ultralytics/nn/modules/head.py": "667a5dc59e89d7a6f042fb94f50cf36456eae4b8e044a867dac9bfb41a5f62ad",
+    ".venv/Lib/site-packages/ultralytics/utils/loss.py": "81ed31723046120aa8c471ad0494d5bd7c33a0a547c9af6fc75e0a65fccac4dd",
+    "configs/gc10.yaml": "af4f391c306b752b15d11c7abbb2354207e9efe2fd85546e0a1da05bbbf3e1b2",
+    "configs/steel.yaml": "95430b752e780a7f2d9fb009bdc3cec1bec2e72c19072d2c04da2cccb986ce67",
+    "evidence/baseline.json": "617ab22ae79f5a1e1d5018f01187c85f76d863332559787872e6faa783671388",
+    "models/steel.py": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/contour_gc/reference.json": "a0f969df2c8fd91008598b0f140bb9af6510271928a29091366d876b0eacd2ac",
+    "reports/contour_gc/跨库预设.md": "45386878506a4ae1010ad195886f14ad660b952acdd60422a825ec82e4acb64d",
+    "runs/cache/gc10_train_640.json": "56cd28700e77d0cee8867e2ccafe25f621833929698c290aeafba2a8ca949bc0",
+    "runs/contour_gc_cache/train.gray": "42fc8c973a9457f267645a69c4917f2dea7528cd0daa335492aaacf595b66416",
+    "scripts/contour_gc/fold_train.py": "d21f637163415f7f6fcfa589af89f92caa255576470963559a65967c406d2294",
+    "scripts/contour_gc/partition.py": "2d33b8d63e2bfc324b0c2668f9006c3ae3dd712796bcf75b151ee03d1d320d4e",
+    "scripts/contour_gc/protocol.py": "b90a96e827ed7fa861655d00333edf3968e7fe6428c23f47f56dfb7fa9186c84",
+    "scripts/crossfit/folds.py": "3e9dec004ce3e25cfee142b3dea5539e1f17009c5cb27b2bd9bb6566c824df5e",
+    "scripts/crossfit/trial.py": "8eaa3aabcab296da55fe74a193e98b711737b7d1ce85307524f0a29e780010cf",
+    "scripts/status.py": "4af29e4d2fdc0d468ad4f0a4d024feac853336d06f0ab88455fc16a08b35fac3",
+    "scripts/support.py": "d321767621e048f6a7e1de64009e1c161591b650737397b82446269198ad51b4",
+    "scripts/train.py": "437f0fca686952e790c283152e11933101697b18e98c47951baa722da13764c1",
+    "weights/yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+  },
+  "path": "cf_gc10_probe_39908",
+  "record": "4df819938df5e7f3945a43c6e05e970426e7e992adeb4ec2c4f7ecfa3f30278f"
+}

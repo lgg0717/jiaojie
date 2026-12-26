@@ -1,0 +1,265 @@
+{
+  "advance": false,
+  "arm": "excess",
+  "budget": true,
+  "checks": {
+    "reports/complement/算力决策.md": "311d60617584c9612709c7b35fe79a5c38d352f4cd34020b2c96a1b881a53038",
+    "reports/exposure/study_lock.json": "28ff52659cf3c8b57804c0e918852d5cf5c70cf4e5fea89eeb3fdb73ea65cb24",
+    "runs/cp_neu_shared_s42/validation/metrics.json": "1e0f6c023c26b3da6a0bd7c881ff2ee94634996b0d0f4f1ca4885d65801bbf01",
+    "runs/cp_neu_shared_s43/validation/metrics.json": "ab2dd1ac58e5017ee561a26d45d39dd69f2c20deb1cc4763256f9cf43a48aab0",
+    "runs/cp_neu_shared_s44/validation/metrics.json": "bd2f12f2b534dcc3a2bbd8a4da423ad440542bf09aa5cc5610d4abd55bed584a",
+    "runs/neu_r0_s42/validation/metrics.json": "15b3338a48d61eacd0b72a4ae491b5f66d8617e240625990c5e88cd77f345226",
+    "runs/neu_r0_s43/validation/metrics.json": "9ae418210c0b8daabc3094e3609ce7e0714cb9ac289c0dfab2df35131855c725",
+    "runs/neu_r0_s44/validation/metrics.json": "67d9e2037f86018e393d27c6f84b5edbbaf7f4a9510fa712a22927ad60aadaaf",
+    "runs/tv_neu_isotropic_s42/validation/metrics.json": "254b7fa56a3fa87f07a2935d9c1de8bbc3ecc855cfa5affad59b09528149252a",
+    "runs/tv_neu_isotropic_s43/validation/metrics.json": "4ef3c1456571a1996740fd4bf90889abba2dec50e2cc154be60b330bf34f30d7",
+    "runs/tv_neu_isotropic_s44/validation/metrics.json": "7ef00ae75af6bf6b64ff7b4ae6dc6b7844a6c87d367f81805f489579c2b401bf",
+    "runs/tv_neu_joint_s42/validation/metrics.json": "376da25c010b654fe3c8c8e349f0b80598c09bfd0aac4c8b80ac7d37e83074f0",
+    "runs/tv_neu_joint_s43/validation/metrics.json": "1a9d30dc6224bbc82c380459b6a8aee78ec01557291acea34a5778f8eadef3e8",
+    "runs/tv_neu_joint_s44/validation/metrics.json": "953562096e96ab63ffe92b6e1f8bfa1ac8e6bdf71a39ee2574690e1e3dc89f1f",
+    "runs/xp_neu_excess_s42/exposure_audit.json": "c8efe76388e411ae0937998e1f0f7265cf6ea849831e4c92154cfb9dd43d9c9e",
+    "runs/xp_neu_excess_s42/validation/metrics.json": "d284c90222dcdaaa221662262bc5c831255f26b42ee6b013daceeeab2e58da68",
+    "runs/xp_neu_excess_s43/exposure_audit.json": "0c65d7008f0863f008d9ea671bcb4af20079f222045cc96f400f22554edfdcbb",
+    "runs/xp_neu_excess_s43/validation/metrics.json": "f22d1eed3a8565cb0bbd6ebdcffe22716c0f062fe180360ea31c8277be36dc5c",
+    "runs/xp_neu_excess_s44/exposure_audit.json": "ce08723fb4fe2f441754e51dde4ee37c41cbb5bacb3c40fe3eb3e7077d52b046",
+    "runs/xp_neu_excess_s44/validation/metrics.json": "18caa2409befb9859973028a8a92f5738d05f37692ff949187d7909addd741a2",
+    "scripts/exposure/progression.py": "49b64de6bd327bb5f06439df9374461398c0dee6c15bf3177f3150e9e397c19b"
+  },
+  "compare": true,
+  "dataset": "neu",
+  "effects": {
+    "R0": {
+      "average": [
+        0.9745187467786494,
+        0.5409178946078109
+      ],
+      "leave_one_out": [
+        [
+          1.1284785966650261,
+          0.5325864929424498
+        ],
+        [
+          0.7912159128571616,
+          0.5594488841971632
+        ],
+        [
+          1.0038617308137603,
+          0.5307183066838199
+        ]
+      ],
+      "min_thin": 0.7912159128571616,
+      "paired": [
+        [
+          0.6665990470058958,
+          0.5575806979385334
+        ],
+        [
+          1.3411244146216248,
+          0.5038559154291065
+        ],
+        [
+          0.9158327787084275,
+          0.561317070455793
+        ]
+      ]
+    },
+    "双编码": {
+      "average": [
+        0.8337478413712939,
+        0.44566262527434003
+      ],
+      "leave_one_out": [
+        [
+          1.4742935998869164,
+          0.7368147361138497
+        ],
+        [
+          0.8164222003602895,
+          0.2873998673656999
+        ],
+        [
+          0.21052772386667584,
+          0.3127732723434704
+        ]
+      ],
+      "min_thin": 0.21052772386667584,
+      "paired": [
+        [
+          -0.44734367565995115,
+          -0.13664159640467943
+        ],
+        [
+          0.8683991233933028,
+          0.7621881410916203
+        ],
+        [
+          2.08018807638053,
+          0.7114413311360792
+        ]
+      ]
+    },
+    "已提交": {
+      "average": [
+        0.8957270596422783,
+        0.4808330164299382
+      ],
+      "leave_one_out": [
+        [
+          1.8876729201173035,
+          0.6982343960973942
+        ],
+        [
+          0.6174740607903502,
+          0.34715104790839746
+        ],
+        [
+          0.1820341980191813,
+          0.39711360528402295
+        ]
+      ],
+      "min_thin": 0.1820341980191813,
+      "paired": [
+        [
+          -1.088164661307772,
+          0.04603025709502617
+        ],
+        [
+          1.4522330573461346,
+          0.7481969534730197
+        ],
+        [
+          2.3231127828884723,
+          0.6482718387217687
+        ]
+      ]
+    },
+    "普通迁移": {
+      "average": [
+        1.9336235378524833,
+        0.5993697671311699
+      ],
+      "leave_one_out": [
+        [
+          2.8011748239517544,
+          0.8719192728289009
+        ],
+        [
+          1.438355392656785,
+          0.45256648597139915
+        ],
+        [
+          1.5613403969489106,
+          0.4736235425932094
+        ]
+      ],
+      "min_thin": 1.438355392656785,
+      "paired": [
+        [
+          0.19852096565394106,
+          0.05427075573570761
+        ],
+        [
+          2.92415982824388,
+          0.8929763294507111
+        ],
+        [
+          2.6781898196596288,
+          0.8508622162070907
+        ]
+      ]
+    }
+  },
+  "means_and_cost": true,
+  "reference": "tv_neu_isotropic_s{}",
+  "registered": false,
+  "sets": {
+    "R0": [
+      "neu_r0_s42",
+      "neu_r0_s43",
+      "neu_r0_s44"
+    ],
+    "双编码": [
+      "cp_neu_shared_s42",
+      "cp_neu_shared_s43",
+      "cp_neu_shared_s44"
+    ],
+    "已提交": [
+      "tv_neu_joint_s42",
+      "tv_neu_joint_s43",
+      "tv_neu_joint_s44"
+    ],
+    "普通迁移": [
+      "tv_neu_isotropic_s42",
+      "tv_neu_isotropic_s43",
+      "tv_neu_isotropic_s44"
+    ],
+    "本次": [
+      "xp_neu_excess_s42",
+      "xp_neu_excess_s43",
+      "xp_neu_excess_s44"
+    ]
+  },
+  "stage": "exposure",
+  "values": {
+    "cp_neu_shared_s42": [
+      51.69205284397137,
+      51.25172403821405
+    ],
+    "cp_neu_shared_s43": [
+      51.32918840876668,
+      50.613933265229086
+    ],
+    "cp_neu_shared_s44": [
+      51.6156088467837,
+      50.22564828198532
+    ],
+    "neu_r0_s42": [
+      50.57811012130552,
+      50.55750174387084
+    ],
+    "neu_r0_s43": [
+      50.85646311753836,
+      50.8722654908916
+    ],
+    "neu_r0_s44": [
+      52.7799641444558,
+      50.37577254266561
+    ],
+    "tv_neu_isotropic_s42": [
+      51.046188202657476,
+      51.06081168607366
+    ],
+    "tv_neu_isotropic_s43": [
+      49.273427703916106,
+      50.483145076869995
+    ],
+    "tv_neu_isotropic_s44": [
+      51.0176071035046,
+      50.08622739691431
+    ],
+    "tv_neu_joint_s42": [
+      52.33287382961919,
+      51.069052184714344
+    ],
+    "tv_neu_joint_s43": [
+      50.74535447481385,
+      50.62792445284769
+    ],
+    "tv_neu_joint_s44": [
+      51.37268414027576,
+      50.28881777439963
+    ],
+    "xp_neu_excess_s42": [
+      51.24470916831142,
+      51.11508244180937
+    ],
+    "xp_neu_excess_s43": [
+      52.197587532159986,
+      51.376121406320706
+    ],
+    "xp_neu_excess_s44": [
+      53.69579692316423,
+      50.9370896131214
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>细长框逐例复核</title>
+<style>
+:root{color-scheme:light;--ink:#132d39;--muted:#536875;--accent:#006653;--line:#d4dfe1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f1f5f5;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{margin:auto;max-width:1570px;padding:24px clamp(14px,3vw,54px) 32px}h1{font-size:clamp(22px,2vw,32px);line-height:1.3;margin:4px 0}
+p{margin:3px 0}h2{margin:0;font-size:17px}small,.muted,footer{font-size:13px;color:var(--muted)}
+header,.row,.summary,nav,form,label,.key{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.row,header,.summary,nav{justify-content:space-between}
+.summary{margin:20px 0 16px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.summary button,form,article,section{border-radius:9px;background:white;border:1px solid var(--line)}
+button,select,input{accent-color:var(--accent);font:inherit}button,select{color:var(--ink);border-radius:6px;background:white;padding:6px 13px;border:1px solid #9fb5b9;cursor:pointer}
+button:hover,select:hover{border-color:var(--accent)}button:disabled,select:disabled{opacity:.5;cursor:default}
+.summary button{text-align:left;padding:9px 15px;font-size:14px}.summary button span{display:block;font-size:25px;line-height:1.25;font-variant-numeric:tabular-nums;font-weight:650}
+.summary button[aria-pressed=true]{background:#11554d;color:white;border-color:#11554d}
+.summary button[data-status=lost]:not([aria-pressed=true]) span{color:#a84022}
+form{padding:12px 16px;justify-content:flex-start;gap:10px 22px}label{gap:7px}form label,nav label{font-size:14px}
+nav{margin:14px 0 12px}nav select{max-width:min(60vw,520px);font:14px Consolas,monospace}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{overflow:hidden;padding:13px}article svg{background:#18272d;display:block;width:100%;height:auto;margin:12px 0;border-radius:4px}
+article .tag{font-size:13px;line-height:1.5;font-weight:600;background:#dff3eb;color:#056047;padding:3px 10px;border-radius:5px}
+article .tag.miss{background:#fbeadf;color:#933609}article .values{font:14px/1.5 Consolas,monospace}
+article .values strong{font-size:19px;font-weight:600}article .row{gap:7px}
+#none,section{padding:14px 18px}section{margin-top:14px}footer{margin-top:16px}
+.key{gap:24px;font-size:13px}.key i{display:inline-block;width:22px;height:12px;background:#274551;margin-right:6px;vertical-align:-1px}
+.key i::after{content:'';display:block;margin-top:5px;border-top:2px dashed #52ffed}
+.key .model::after{border-top:2px solid #ffcb41}
+#file{overflow-wrap:anywhere}#detail{font-feature-settings:"tnum";font-size:14px}
+@media(max-width:890px){#grid{grid-template-columns:1fr}.summary{grid-template-columns:repeat(3,1fr)}.summary button{padding:8px}.summary button span{font-size:20px}
+nav select{max-width:80vw}article{max-width:640px;width:100%;margin:auto}}
+@media print{body{background:white}main{padding:0}form,nav,.summary{display:none}#grid{grid-template-columns:repeat(3,1fr)}article{padding:6px}section,article{break-inside:avoid}}
+</style>
+<main>
+<header><div><small id="ds"></small><h1>细长框逐例复核</h1><p class="muted" id="note"></p></div>
+<div class="key"><span><i></i>细长标注</span><span><i class="model"></i>同类预测</span></div></header>
+<div id="stats" class="summary" aria-label="按命中变化筛选"></div>
+<form onsubmit="return false">
+<label>对照<select id="base"><option value="1">裸学生</option><option value="0">原版</option></select></label>
+<label>类别<select id="cls"><option value="all">全部类别</option><option value="minor">去主导类</option></select></label>
+<label>匹配 IoU<select id="iou"><option value="0">0.50</option><option selected value="1">0.75</option><option value="2">0.90</option><option value="3">0.95</option></select></label>
+<label>分值下限<select id="cut"><option>0.001</option><option>0.10</option><option selected>0.25</option><option>0.50</option></select></label>
+<label><input id="zoom" type="checkbox" checked>放大目标</label>
+<label><input id="show" type="checkbox" checked>显示标注</label>
+<button type="button" id="reset">重置</button>
+</form>
+<nav><div class="row"><button id="prev" type="button">← 上一框</button><button id="next" type="button">下一框 →</button><b id="pos"></b></div>
+<label>定位<select id="jump"></select></label></nav>
+<div id="none" hidden>当前条件下没有符合的标注。请切换筛选条件。</div>
+<div id="grid"></div>
+<section id="info"><div class="row"><strong id="file"></strong><span id="detail"></span></div>
+<p class="muted" id="desc"></p></section>
+<footer>
+<p>命中按细长组的同类一对一匹配计算，命中数以标注框为单位。浅色虚线为当前标注，实线为命中框或可供检查的同类候选。每幅图只突出一个候选。候选可能已匹配其他标注，因此重叠达到门槛也可能没有命中。</p>
+<p>选择分值只改变当前展示的命中状态，正式 AP 使用分值下限 0.001 的完整排序。IoU 在模型输入坐标内计算，图中按原图有效区域裁剪。单次开发验证图只用于核查个例，不代表多训练编号均值或独立测试。</p>
+</footer>
+</main>
+<script type="application/json" id="dataset">__PAYLOAD__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById('dataset').textContent),el=id=>document.getElementById(id);
+const svgNS='http://www.w3.org/2000/svg',labels=['原版 YOLO11n','轻量学生','轻量学生加标定'];
+const states={all:'全部标注',gain:'新增命中',lost:'失去命中',both:'都命中',neither:'都未命中'};
+let status='all',current=0,visible=[];
+el('ds').textContent=data.dataset.toUpperCase()+'  /  '+data.split+'  ·  s42  ·  全类最佳';
+el('note').textContent=data.photo.length+' 张图中的全部 '+data.cases.length+' 个细长框。变化按右侧完整方法相对所选对照统计。';
+for(const c of data.names){if(data.cases.some(f=>f.cls===c))el('cls').add(new Option(c,c))}
+for(const [id,name] of Object.entries(states)){
+ const item=document.createElement('button');item.dataset.status=id;item.type='button';
+ item.append(name,document.createElement('span'));item.onclick=()=>{status=id;update(true)};el('stats').append(item);
+}
+for(const label of labels){
+ const node=document.createElement('article');
+ node.innerHTML='<div class="row"><h2></h2><span class="tag"></span></div><svg role="img"></svg><div class="row values"><div>IoU <strong></strong></div><div>分值 <strong></strong></div></div><small></small>';
+ node.querySelector('h2').textContent=label;el('grid').appendChild(node);
+}
+function choose(a){
+ const t=Math.fround(+el('cut').value),j=+el('iou').value;
+ const hit=a.find(b=>b[4]>=t&&b[6][j]);
+ if(hit)return {hit:true,b:hit,note:'与当前细长标注匹配'};
+ const b=a.filter(x=>x[4]>=t).sort((u,v)=>v[5]-u[5])[0];
+ return {hit:false,b,note:b?'阈值内重叠最大的同类候选':(a.length?'同类分值均低于下限':'没有同类候选')};
+}
+function change(f){
+ const a=choose(f.pred[+el('base').value]).hit,b=choose(f.pred[2]).hit;
+ return a?(b?'both':'lost'):(b?'gain':'neither');
+}
+function update(first){
+ const prev=visible[current],cls=el('cls').value;
+ const list=data.cases.filter(f=>cls==='all'||(cls==='minor'?f.cls!==data.dominant:f.cls===cls));
+ const counts={all:list.length,gain:0,lost:0,both:0,neither:0};
+ for(const f of list)counts[change(f)]++;
+ for(const node of el('stats').children){
+  node.lastChild.textContent=counts[node.dataset.status];node.setAttribute('aria-pressed',node.dataset.status===status);
+ }
+ visible=list.filter(f=>status==='all'||status===change(f));
+ current=first?0:Math.max(0,visible.indexOf(prev));el('jump').replaceChildren();
+ for(const [i,f] of visible.entries())el('jump').add(new Option((i+1)+'  '+data.photo[f.image].name+'  #'+(f.index+1),i));
+ draw();
+}
+function part(svg,tag,attrs){
+ const e=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);svg.appendChild(e);return e;
+}
+function box(svg,b,color,dashed,width){
+ const attrs={x:b[0],y:b[1],width:Math.max(0,b[2]-b[0]),height:Math.max(0,b[3]-b[1]),fill:'none',stroke:color,'stroke-width':width,'vector-effect':'non-scaling-stroke'};
+ if(dashed)attrs['stroke-dasharray']='7 4';
+ part(svg,'rect',attrs);
+}
+function viewport(f,img){
+ const w=img.width,h=img.height,t=f.truth;
+ if(!el('zoom').checked)return [0,0,w,h];
+ const ratio=w/h,dy=Math.min(h,Math.max(h*.2,(t[3]-t[1])*1.55,(t[2]-t[0])*1.55/ratio)),dx=ratio*dy;
+ return [Math.max(0,Math.min(w-dx,(t[0]+t[2]-dx)/2)),Math.max(0,Math.min(h-dy,(t[1]+t[3]-dy)/2)),dx,dy];
+}
+function draw(){
+ const n=visible.length;
+ el('pos').textContent=n?(current+1)+' / '+n:'0 / 0';
+ el('prev').disabled=el('next').disabled=n<2;el('jump').disabled=!n;
+ el('grid').style.display=n?'grid':'none';el('info').hidden=!n;el('none').hidden=!!n;
+ if(!n)return;
+ el('jump').value=current;
+ const f=visible[current],im=data.photo[f.image],v=viewport(f,im);
+ for(const [k,node] of [...el('grid').children].entries()){
+  const {hit,b,note}=choose(f.pred[k]);
+  const tag=node.querySelector('.tag');tag.textContent=hit?'命中':'未命中';tag.classList.toggle('miss',!hit);
+  const svg=node.querySelector('svg');svg.replaceChildren();svg.setAttribute('viewBox',v.join(' '));
+  svg.setAttribute('aria-label',im.name+' '+labels[k]+' '+tag.textContent);
+  part(svg,'image',{href:'data:image/jpeg;base64,'+im.jpg,x:0,y:0,width:im.width,height:im.height});
+  if(b){box(svg,b,'#201805',false,3.5);box(svg,b,'#ffcc45',false,2)}
+  if(el('show').checked){box(svg,f.truth,'#062723',true,3.6);box(svg,f.truth,'#50ffeb',true,2.1)}
+  const vals=node.querySelectorAll('.values strong');
+  vals[0].textContent=b?b[5].toFixed(3):'—';vals[1].textContent=b?b[4].toFixed(3):'—';
+  node.querySelector('small').textContent=note;
+ }
+ el('file').textContent=im.name+'  ·  标注 '+(f.index+1)+'  ·  '+f.cls;
+ el('detail').textContent='长短比 '+f.ar.toFixed(2)+'  ·  '+f.orientation+'  ·  '+states[change(f)];
+ el('desc').textContent=f.cls==='welding_line'?'焊缝线是工艺标记，需与其余缺陷分开理解。':'原图 '+im.width+' × '+im.height+' 像素。三个面板使用相同画面范围。';
+}
+for(const id of ['cls','base','iou','cut'])el(id).onchange=()=>update(false);
+for(const id of ['zoom','show'])el(id).onchange=draw;
+el('jump').onchange=()=>{current=+el('jump').value;draw()};
+function step(d){if(visible.length){current=(current+d+visible.length)%visible.length;draw()}}
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);
+el('reset').onclick=()=>{document.querySelector('form').reset();status='all';update(true)};
+document.addEventListener('keydown',e=>{if(['SELECT','INPUT'].includes(e.target.tagName))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+update(true);
+</script>
+</html>

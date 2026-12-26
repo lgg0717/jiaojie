@@ -1,0 +1,273 @@
+{
+  "comparisons": 12,
+  "draws": "48261a5633db5e0a37f71a8dcd831170c2a629695712ed8a66824a41532a5dd1",
+  "files": {
+    "reports/steel_v3/independent/cluster/mirror_gain_s42.json": "462096e0e246457182eb007f530293429bb35da3529c6dc0cdaf634a25f5824f",
+    "reports/steel_v3/independent/cluster/mirror_gain_s43.json": "5743f330d2c3fb898fb4f961d51d274b8bddeaf047df46bd2684814729c09b1c",
+    "reports/steel_v3/independent/cluster/mirror_gain_s44.json": "384b98b44997cb336c155bdae47fe5c7554361ea01e9d21e385c85e923a5340c",
+    "reports/steel_v3/independent/cluster/mirror_r0_s42.json": "f2679830b3c24c03c49e0b3e78e69cbe7293c4ed84fa43f1ef4f206005959e91",
+    "reports/steel_v3/independent/cluster/mirror_r0_s43.json": "eaf50d6bc76e7e47e425598678dfcfeb94dbebf86d41f5da1ee7dd381aace43d",
+    "reports/steel_v3/independent/cluster/mirror_r0_s44.json": "4dcf679f06b98a70f221ab546bec7d0a49b4544e2397a5108a1916318c3e6598",
+    "reports/steel_v3/independent/cluster/mirror_student_s42.json": "9787aa67e11ae9cd5dcba227421e2b4ac2e69601ee7365b049125ae6369d84b8",
+    "reports/steel_v3/independent/cluster/mirror_student_s43.json": "a893857b6c0f6d2b8e1fd165128c2540daae30e344870287908088d9606d8ae4",
+    "reports/steel_v3/independent/cluster/mirror_student_s44.json": "3467c65d8141e19ed3d3c364e72655c006f5d3d490a046acd8f4ba3ca5931706",
+    "reports/steel_v3/independent/cluster/rle_gain_s42.json": "af53299ea47db6c245f099533db8aedd507a48a833a4591b7e3b17d304a1d1aa",
+    "reports/steel_v3/independent/cluster/rle_gain_s43.json": "3503632419bcd7ac55e5a7d333c2a22849b02c5e8dadc4f192d14a69fbecc6a9",
+    "reports/steel_v3/independent/cluster/rle_gain_s44.json": "9e042f8b28b03fcfa01d2589dc5092eaa9b3b3c252b1de45655b05887023e8c8",
+    "reports/steel_v3/independent/cluster/rle_r0_s42.json": "3a528a10a0297135fc272ee02e7aff1d7322f5adf4bc263ab4bd569aa9534b01",
+    "reports/steel_v3/independent/cluster/rle_r0_s43.json": "bfd3536abd5fe182c1294de24ec1f15021fa34197be23340deb7da2fbc2eacb2",
+    "reports/steel_v3/independent/cluster/rle_r0_s44.json": "3373d9212dc8d5862eba587f5ee7f1d90964fd6fadb618da5d127a8903c3fd11",
+    "reports/steel_v3/independent/cluster/rle_student_s42.json": "48c9fba32affceb6301990935f44af8eb4e7c4e78a397e2279a0fb81338c8528",
+    "reports/steel_v3/independent/cluster/rle_student_s43.json": "6441fcb06e6686d4e10973987535929fde74a150fbb5ef581fec8aa465db16bb",
+    "reports/steel_v3/independent/cluster/rle_student_s44.json": "4da273790c298ebdd6b7ef1d654185e2687f2062bd339d4bc11589a75310edd2",
+    "reports/steel_v3/independent/near.json": "6aaf6834271bee0f09b4f338f36e65fb6a780291627d2ee4426f9e6d2901e44c",
+    "reports/steel_v3/independent/summary.json": "bfbaf6a3560368cafb20ed3a119a416e1737adede81f46e485fc38f59b7d199a",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_gain_s42.npz": "ffa066284930a44f43164a8fb5320403dd1da285531f31e953d6a278bb997332",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_gain_s43.npz": "2ed0d5a6c0540498ab91eb90c665e7b21491fac9739391efe22ba95ae2f37258",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_gain_s44.npz": "696f885a8eb5b37376f3edb655baff7287d89288d76bf2f35542325d83ee97dd",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_r0_s42.npz": "d13889354aaab6628c098538f9f898cf52134262996a0f885f83056d61c155ab",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_r0_s43.npz": "1170cf3a088d42cc293e1817d9aebc505ef660981d1a78e698746e02b1c9df08",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_r0_s44.npz": "5ec3636fdbcd90deba108e00556f07d3a53aa22731a5e8df9c7cc2aa03008114",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_student_s42.npz": "8200a7459740a0b10ff1d7c0002abb7a50529c49b44d7e751ef6bf1f09cf7045",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_student_s43.npz": "6220070ad99429971e54ca487143bdf55dff4e5b722f1a035d092a70957aa31b",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/mirror_student_s44.npz": "02228160c78510eabb3b6b3723d2794b48546adeb5a91677b317271885141f4f",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_gain_s42.npz": "9420d7f61ceb7b5ff53c01e1d891bd9725780443448f6f9a70921f1165ae5389",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_gain_s43.npz": "859461fa8bc0677071b3c69624825c6aaf3dffea17c1e1a8d44772bc0d7c3efe",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_gain_s44.npz": "5201720642f8f966dd8330ae8a105d223bda57ecb96a51befc6f3463df78c7c5",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_r0_s42.npz": "f2c7dc61526c5d6443bb76d3bda59a5542186231363c715283412ab487f05bf9",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_r0_s43.npz": "8cb3de1fd6a7babed87d970171ae691934701e1ab96a37df5dd202dda7d117b6",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_r0_s44.npz": "db0e47879084678292be52e17f4eeca8db31d38232071e0d10d6363c45692fb6",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_student_s42.npz": "8ba3853f354600ac2847b1e3a8e504e903398a9349420b366facaf487fdee3c7",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_student_s43.npz": "e1666d42f743360624937f13d47d23dcfaf409020243f1ec6e1c3d97561aaaa0",
+    "runs/steel_v3/external/severstal_v1/audit/cluster/rle_student_s44.npz": "20643ef521ed39b1f3af148fe4466f02b91dbccc8a8d05fc43733e80f53aab5b",
+    "scripts/steel_v3/severstal_ap.cpp": "1448949d0fdaf7e193c812e59cd55df481c05df1ec36fd9a58bb860f849be1af",
+    "scripts/steel_v3/severstal_cluster.py": "85f93dbb5063c991079602ade0dea2c161643744571b45421514fd7ab04cf929",
+    "scripts/steel_v3/severstal_replay.py": "e5a81b3e8a4d788e257abeff5f90630a2a251b56ba27fdda06cbd52c8cd21488",
+    "scripts/steel_v3/severstal_summary.py": "47d1e386535227106342db3b823dda71a4fae904a44b28e0d92a6432a198a83d"
+  },
+  "grouped": {
+    "mirror": {
+      "D3-R0": {
+        "all": {
+          "difference": 0.22168680226260387,
+          "finding": "positive",
+          "image95": [
+            0.14641665900877956,
+            0.33748997632675026
+          ],
+          "joint95": [
+            0.004859391382280351,
+            0.5016304001664752
+          ],
+          "per_seed": [
+            0.039632007535610914,
+            0.12345054698130742,
+            0.5019778522708933
+          ]
+        },
+        "slender": {
+          "difference": 0.20492115873476724,
+          "finding": "uncertain",
+          "image95": [
+            0.17599849735858986,
+            0.2939387695202194
+          ],
+          "joint95": [
+            -0.052871894352090776,
+            0.5563641595600555
+          ],
+          "per_seed": [
+            -0.0396962172885959,
+            0.0703515337986522,
+            0.5841081596942455
+          ]
+        }
+      },
+      "D3-S": {
+        "all": {
+          "difference": 0.09768445603906566,
+          "finding": "uncertain",
+          "image95": [
+            0.07556736179156191,
+            0.2520610293287695
+          ],
+          "joint95": [
+            -0.07111550580910544,
+            0.45497552403854297
+          ],
+          "per_seed": [
+            0.13426472347697738,
+            -0.15314893955747522,
+            0.3119375841976948
+          ]
+        },
+        "slender": {
+          "difference": 0.1746790158104765,
+          "finding": "uncertain",
+          "image95": [
+            0.14443924059172433,
+            0.22674809574965737
+          ],
+          "joint95": [
+            -0.09891932887789853,
+            0.5234547537336098
+          ],
+          "per_seed": [
+            0.07437200157405022,
+            0.07962055842245586,
+            0.37004448743492346
+          ]
+        }
+      },
+      "S-R0": {
+        "all": {
+          "difference": 0.12400234622353823,
+          "finding": "uncertain",
+          "image95": [
+            -0.032078952106178796,
+            0.18337434111721396
+          ],
+          "joint95": [
+            -0.12892667818802386,
+            0.2470868688841402
+          ],
+          "per_seed": [
+            -0.09463271594136646,
+            0.27659948653878264,
+            0.19004026807319851
+          ]
+        },
+        "slender": {
+          "difference": 0.030242142924290737,
+          "finding": "uncertain",
+          "image95": [
+            0.021417485400858714,
+            0.07831772781366089
+          ],
+          "joint95": [
+            -0.13059865372436869,
+            0.20916391121280076
+          ],
+          "per_seed": [
+            -0.11406821886264612,
+            -0.009269024623803662,
+            0.214063672259322
+          ]
+        }
+      }
+    },
+    "rle": {
+      "D3-R0": {
+        "all": {
+          "difference": 0.22459556509013057,
+          "finding": "positive",
+          "image95": [
+            0.14956671562566481,
+            0.33895302553518475
+          ],
+          "joint95": [
+            0.0021115481505535063,
+            0.5119136381505196
+          ],
+          "per_seed": [
+            0.035799454393102614,
+            0.13186445268394742,
+            0.5061227881933417
+          ]
+        },
+        "slender": {
+          "difference": 0.2009967900225591,
+          "finding": "uncertain",
+          "image95": [
+            0.17327398814985528,
+            0.2898236054830923
+          ],
+          "joint95": [
+            -0.05461943639385028,
+            0.5465011171543647
+          ],
+          "per_seed": [
+            -0.04558746055384516,
+            0.07141997359460955,
+            0.5771578570269129
+          ]
+        }
+      },
+      "D3-S": {
+        "all": {
+          "difference": 0.09305519070423977,
+          "finding": "uncertain",
+          "image95": [
+            0.07127015902905501,
+            0.2465545054104284
+          ],
+          "joint95": [
+            -0.08072935954233981,
+            0.4549248303728606
+          ],
+          "per_seed": [
+            0.13107447594364063,
+            -0.15611200661946367,
+            0.30420310278854235
+          ]
+        },
+        "slender": {
+          "difference": 0.1713275049964964,
+          "finding": "uncertain",
+          "image95": [
+            0.14150718586574795,
+            0.2234646492798512
+          ],
+          "joint95": [
+            -0.10278018276904828,
+            0.5179104019377226
+          ],
+          "per_seed": [
+            0.07267689306934932,
+            0.07991585555114497,
+            0.36138976636899495
+          ]
+        }
+      },
+      "S-R0": {
+        "all": {
+          "difference": 0.1315403743858908,
+          "finding": "uncertain",
+          "image95": [
+            -0.024215016237909136,
+            0.1900247436051219
+          ],
+          "joint95": [
+            -0.12595141042254118,
+            0.26017484667973395
+          ],
+          "per_seed": [
+            -0.09527502155053802,
+            0.2879764593034111,
+            0.20191968540479932
+          ]
+        },
+        "slender": {
+          "difference": 0.02966928502606267,
+          "finding": "uncertain",
+          "image95": [
+            0.021117866033833168,
+            0.07779387616746723
+          ],
+          "joint95": [
+            -0.13238195574722864,
+            0.2101004451155925
+          ],
+          "per_seed": [
+            -0.11826435362319448,
+            -0.008495881956535417,
+            0.2157680906579179
+          ]
+        }
+      }
+    }
+  },
+  "replicates": 5000,
+  "same": 12,
+  "seed": 20261227
+}

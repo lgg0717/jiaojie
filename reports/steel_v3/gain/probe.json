@@ -1,0 +1,153 @@
+{
+  "budget": {
+    "base": [
+      2591010,
+      6504960000
+    ],
+    "charged_constants": 4952,
+    "compact": [
+      1863714,
+      4788992000
+    ],
+    "extra": [
+      54719,
+      17926696
+    ],
+    "new_trainable": 49767,
+    "operator_counts": {
+      "abs": 239040,
+      "add": 192004,
+      "addmm": 12712832,
+      "amax": 50528,
+      "amin": 256,
+      "bitwise_not": 128,
+      "clamp": 384,
+      "clamp_min": 2752,
+      "div": 9920,
+      "exp": 64,
+      "grid_sampler_2d": 1931264,
+      "gt": 192,
+      "log": 320,
+      "maximum": 120960,
+      "mean": 476032,
+      "minimum": 120960,
+      "mm": 650496,
+      "mul": 362432,
+      "pow": 138880,
+      "relu": 7744,
+      "rsqrt": 2944,
+      "sigmoid": 5632,
+      "silu": 122880,
+      "sqrt": 5312,
+      "sub": 368068,
+      "sum": 7744,
+      "tanh": 6400,
+      "topk": 268800,
+      "where": 121728
+    },
+    "reduction": [
+      25.95810128096765,
+      26.103793167060207
+    ],
+    "total": [
+      1918433,
+      4806918696
+    ]
+  },
+  "data": {
+    "actual_positive": 648,
+    "count": 1180,
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "files": {
+      "runs/contour_nested_candidates/neu/inner2_on1/original.npz": "f0b0e1c317c62bc37091b6a9f8a5543c5aabe8bde2060b3973748822b8fa397b",
+      "runs/contour_nested_candidates/neu/inner2_on1/receipt.json": "25d2fc35d1a9877d0d3447ee3a3232554a1d920277171d93f38a54c1ba346a9e"
+    },
+    "images": 16,
+    "parts": [
+      [
+        1180,
+        2,
+        346
+      ],
+      [
+        1180,
+        2,
+        346
+      ],
+      [
+        1180,
+        2,
+        21
+      ],
+      [
+        1180,
+        2,
+        21
+      ],
+      [
+        1180,
+        2,
+        21
+      ],
+      [
+        1180,
+        2
+      ],
+      [
+        1180,
+        3
+      ],
+      [
+        1180
+      ]
+    ],
+    "real": 1024,
+    "signature": "54b0e2003bae0342210a99fdf06865872d333495beff00b996c1aeebdc90d5bb",
+    "synthetic": 156
+  },
+  "files": {
+    "models/steel_v3/gain.py": "e7fbb575e2400022c2d2550c5b0798ecd71d93009e7f62de8a1651cf32fdb2bc",
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+    "scripts/steel_v3/gain_data.py": "60ac8d9dc1172607f1b8b87b4feec05b928d5004387ddcf34e4f4e28d561ffe4",
+    "scripts/steel_v3/gain_probe.py": "fef38b75e33d1626066aa0fec34d79319a41fd7f9cd7f834ff595cb80c44caba",
+    "scripts/steel_v3/ops.py": "3cbc6ada4cdf5d471ee9683ad25cf300716851b3bbfa2599a766730df87b9f35",
+    "scripts/steel_v3/pair_data.py": "c43ac9c1856bf644315bb3fd2443bb7108af2beb7cacd99ed87d2f9a1596d648"
+  },
+  "flags": {
+    "benchmark": false,
+    "cudnn": true,
+    "deterministic": true,
+    "matmul": false
+  },
+  "formula": {
+    "actions": 121,
+    "additive_max": 0.10809984559103308,
+    "denominator_min": 0.5999999999999999,
+    "max_abs": 1.5543122344752192e-15,
+    "mean_abs": 2.4997442344579396e-17,
+    "pairs": 8192
+  },
+  "gradient": {
+    "absolute": 1.6481983661651611,
+    "blind": 0.973818302154541,
+    "direct": 3.5213212966918945,
+    "exchange": 0.9560602903366089,
+    "gain": 0.9526184797286987
+  },
+  "no_update": true,
+  "only_training": true,
+  "synthetic": {
+    "cpu": {
+      "inactive_exact": true,
+      "inversion": 1.7881393432617188e-07,
+      "mirror": 7.62939453125e-05,
+      "transpose": 1.1920928955078125e-07
+    },
+    "cuda:0": {
+      "inactive_exact": true,
+      "inversion": 1.1920928955078125e-07,
+      "mirror": 6.103515625e-05,
+      "transpose": 1.7881393432617188e-07
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "budget": {
+    "base": [
+      2591010,
+      6504960000
+    ],
+    "charged_constants": 3605,
+    "compact": [
+      1863714,
+      4788992000
+    ],
+    "extra": [
+      64982,
+      38185848
+    ],
+    "new_trainable": 61377,
+    "operator_counts": {
+      "__or__": 5184,
+      "abs": 84224,
+      "add": 207635,
+      "amax": 50400,
+      "clamp": 896,
+      "clamp_max": 256,
+      "clamp_min": 10752,
+      "div": 92241,
+      "exp": 329,
+      "ge": 5184,
+      "grid_sampler": 1740800,
+      "le": 5184,
+      "linear": 31371520,
+      "log": 384,
+      "matmul": 2720000,
+      "maximum": 119168,
+      "mean": 165376,
+      "minimum": 119168,
+      "mul": 477396,
+      "neg": 256,
+      "reciprocal": 2,
+      "relu": 10624,
+      "rsqrt": 170752,
+      "silu": 163840,
+      "softmax": 51840,
+      "sqrt": 128,
+      "square": 54528,
+      "sub": 240021,
+      "sum": 48960,
+      "topk": 268800
+    },
+    "reduction": [
+      25.562000918560713,
+      25.79235155942542
+    ],
+    "total": [
+      1928696,
+      4827177848
+    ]
+  },
+  "files": {
+    "models/steel_v3/parity.py": "c1b729b15e5f445a1a1e0545501870bf5ff5807c3333d46759e00cd261e5d70f",
+    "models/steel_v3/sections.py": "16c4952b16e3d94089d03e48b76a9a0bbced5152c80096aaecf43abd52259522",
+    "scripts/steel_v3/ops.py": "3cbc6ada4cdf5d471ee9683ad25cf300716851b3bbfa2599a766730df87b9f35",
+    "scripts/steel_v3/pair_probe.py": "61d847ac761ea3789ffe86c10c472573a9ebbc500e2d073310b3e1229fec3b89"
+  },
+  "synthetic": {
+    "cpu": {
+      "inversion": 1.52587890625e-05,
+      "mirror": 6.103515625e-05,
+      "transpose": 1.52587890625e-05
+    },
+    "cuda:0": {
+      "inversion": 6.103515625e-05,
+      "mirror": 6.103515625e-05,
+      "transpose": 1.52587890625e-05
+    }
+  }
+}

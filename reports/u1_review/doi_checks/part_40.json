@@ -1,0 +1,146 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi%3A10.1109%2Ficsm64417.2025.11541411%2Cdoi%3A10.1109%2Firos58592.2024.10802847%2Cdoi%3A10.3390%2Frs18193389%2Cdoi%3A10.1016%2Fj.neunet.2021.03.024&rows=4",
+ "time": "2026-12-24T03:00:09.935079+00:00",
+ "raw_sha256": "693e281680625fe655bd9bda29c590b2e3dc9dbf0cee4762d33e16efc1657863",
+ "works": [
+  {
+   "doi": "10.1016/j.neunet.2021.03.024",
+   "title": "Detecting slender objects with uncertainty based on keypoint-displacement representation",
+   "kind": "journal-article",
+   "date": [
+    2021,
+    7
+   ],
+   "online": [],
+   "volume": "139",
+   "issue": null,
+   "page": "246-254",
+   "number": null,
+   "authors": [
+    [
+     "Zelong",
+     "Kong"
+    ],
+    [
+     "Nian",
+     "Zhang"
+    ],
+    [
+     "Xinping",
+     "Guan"
+    ],
+    [
+     "Xinyi",
+     "Le"
+    ]
+   ],
+   "journal": "Neural Networks"
+  },
+  {
+   "doi": "10.1109/icsm64417.2025.11541411",
+   "title": "Uncertainty-Aware Post-Detection Framework for Enhanced Fire and Smoke Detection in Compact Deep Learning Models",
+   "kind": "proceedings-article",
+   "date": [
+    2025,
+    12,
+    19
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "1-7",
+   "number": null,
+   "authors": [
+    [
+     "Aniruddha Srinivas",
+     "Joshi"
+    ],
+    [
+     "Godwyn James",
+     "William"
+    ],
+    [
+     "Shreyas Srinivas",
+     "Joshi"
+    ]
+   ],
+   "journal": "2025 International Conference on Smart Multimedia (ICSM)"
+  },
+  {
+   "doi": "10.3390/rs18193389",
+   "title": "IC-GAP: Inscribed-Circle-Based Geometric Adaptive Processor for Elongated Object Detection in Remote Sensing",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    10,
+    2
+   ],
+   "online": [
+    2026,
+    10,
+    2
+   ],
+   "volume": "18",
+   "issue": "19",
+   "page": "3389",
+   "number": null,
+   "authors": [
+    [
+     "Haozhe",
+     "Fu"
+    ],
+    [
+     "Haiyan",
+     "Jin"
+    ],
+    [
+     "Yue",
+     "Zhang"
+    ],
+    [
+     "Yuanlin",
+     "Zhang"
+    ],
+    [
+     "Bin",
+     "Wang"
+    ]
+   ],
+   "journal": "Remote Sensing"
+  },
+  {
+   "doi": "10.1109/iros58592.2024.10802847",
+   "title": "R2SNet: Scalable Domain Adaptation for Object Detection in Cloud–Based Robotic Ecosystems via Proposal Refinement",
+   "kind": "proceedings-article",
+   "date": [
+    2024,
+    10,
+    14
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "2676-2682",
+   "number": null,
+   "authors": [
+    [
+     "Michele",
+     "Antonazzi"
+    ],
+    [
+     "Matteo",
+     "Luperto"
+    ],
+    [
+     "N. Alberto",
+     "Borghese"
+    ],
+    [
+     "Nicola",
+     "Basilico"
+    ]
+   ],
+   "journal": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  }
+ ]
+}

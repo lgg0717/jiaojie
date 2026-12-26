@@ -1,0 +1,24 @@
+{
+  "chosen": "spatial_mixed",
+  "eligible": [
+    "fp32",
+    "nhwc",
+    "mixed",
+    "spatial_nhwc",
+    "spatial_mixed"
+  ],
+  "files": {
+    "reports/steel_unified/deploy/gc10/summary.json": "50cf2d36c046095f8e5147876892313ea0fcaf8037a6aa454249e7c1545fb937",
+    "reports/steel_unified/deploy/gc10/timing.json": "e13150b3bf3f4584d7d7569f6c30c36fa01bc449f3d7c661315583e68d4da699",
+    "reports/steel_unified/deploy/neu/summary.json": "72cfc41d52810380458b0f0f1d2c7a276b674a6501b1527eaf1d44eef962ffd6",
+    "reports/steel_unified/deploy/neu/timing.json": "701d6ab6e693c70d7c32c0e839f4639fb072ba7408a1dd3301fb63a30af7fe15"
+  },
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "mean_ms": {
+    "fp32": 4.1435249999999995,
+    "mixed": 4.857399999999999,
+    "nhwc": 5.446999999999999,
+    "spatial_mixed": 3.06635,
+    "spatial_nhwc": 3.6957999999999998
+  }
+}

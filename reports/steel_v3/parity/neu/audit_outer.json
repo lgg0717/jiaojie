@@ -1,0 +1,101 @@
+{
+  "dataset": "neu",
+  "files": {
+    "reports/steel_v3/parity/train_lock.json": "bdeceedf3d871f839f81f4e4f6977769c9a6d84b2b526fe1e4dda1a654ac45df",
+    "runs/steel_v3/parity/neu/hold0/s912/blind.json": "67bfd9e87bf53c363a59345ed4fa6ba24dc988b72a8e6a37e903e3f93713d81b",
+    "runs/steel_v3/parity/neu/hold0/s912/blind.npz": "a2e8323853193a632e6998cf17c741aba53313bb10668cfcb120f42ef42d9831",
+    "runs/steel_v3/parity/neu/hold0/s912/diagonal.json": "c17f6432b0104d5874819ad5c17ff534c6c98b13910d845f527caec23489a6aa",
+    "runs/steel_v3/parity/neu/hold0/s912/diagonal.npz": "52b0ff9a8802760ae3b07f449c80f1e542a1d325ff2d5b4cf48fd5b58e98e32f",
+    "runs/steel_v3/parity/neu/hold0/s912/exchange.json": "779a0cc3d47e39a6257c55ebb3de621815e721a76afb780858d3bc9b18d0bf89",
+    "runs/steel_v3/parity/neu/hold0/s912/exchange.npz": "daeab9cb7bd2f39c0af23c9a57518f996ad4d9cf1cdc89ca138c233f88b83bec",
+    "runs/steel_v3/parity/neu/hold0/s912/free.json": "b9aba3b9582e23ecba2d9b63f0075ef9b4cec4771a3cdd459b9a924159336544",
+    "runs/steel_v3/parity/neu/hold0/s912/free.npz": "ca48930f0947173cf7388bd5df231925f0bcf6e3a93195768e7eb009449a3178",
+    "runs/steel_v3/parity/neu/hold0/s912/means.json": "f8cb9411445a643def75842525841e66192f73d82de4ef89e2929ec48499a8dc",
+    "runs/steel_v3/parity/neu/hold0/s912/means.npz": "7e0439ee29f3cb8c65e0b18b324aebfa25f358a0467e8cebac6aa1b60edebd73",
+    "runs/steel_v3/parity/neu/hold0/s912/paired.json": "e1bf51e7fbb6e58f05877f96b6c5c1525986b8999135a09da4eaa6d6c6e73606",
+    "runs/steel_v3/parity/neu/hold0/s912/paired.npz": "4f43b3adf2a4da1388724c870890433161d31927d572f4fe15173c63732174fc",
+    "runs/steel_v3/parity/neu/hold0/s912/separate.json": "6d4ffc527667300ba9169cb54614d61c6e6c8b02e54efc0f52710574461fc31d",
+    "runs/steel_v3/parity/neu/hold0/s912/separate.npz": "19c9eaf38370cbfc67502363f1b8f8527508f859797a9267e42c40ef94ee4210",
+    "runs/steel_v3/parity/neu/hold1/s913/blind.json": "76054b79de9e8386da06b65ec050ed979ec5b101812131f83a2619bf717f6665",
+    "runs/steel_v3/parity/neu/hold1/s913/blind.npz": "d2caa46d36989e06cf4e381420bf9736f6f3ba40c1cb8f472e4d4b0c26c04f67",
+    "runs/steel_v3/parity/neu/hold1/s913/diagonal.json": "6897a4d02560bb557feb627a8bb79c20d6e51b43a55f61a316487b69a111ba3b",
+    "runs/steel_v3/parity/neu/hold1/s913/diagonal.npz": "6d0b41a5693d97c3831d57c601b84734e110b6c26152247eb5b9e62efb96768f",
+    "runs/steel_v3/parity/neu/hold1/s913/exchange.json": "9cc7d5d3ce4a01c4b650816cebdb7525cd6297392d27ac4db0274a7a9d901e42",
+    "runs/steel_v3/parity/neu/hold1/s913/exchange.npz": "044ec3ca3b36496ef7c15a36c74528db4a921511a34d74908e4e44dd659dd53e",
+    "runs/steel_v3/parity/neu/hold1/s913/free.json": "578ac44d0915774f19775f71a3f3b1e110de217f276c5af876cc6318a2c32028",
+    "runs/steel_v3/parity/neu/hold1/s913/free.npz": "e8a59bb6748c4aee606582e8ee1ffee3782e88ac4e03df81a146bfe2d3ebcf60",
+    "runs/steel_v3/parity/neu/hold1/s913/means.json": "d429173a4bf552d79fe5b78032ef599352e10a449043f9c51768091ff09c890e",
+    "runs/steel_v3/parity/neu/hold1/s913/means.npz": "141662c9615ab627a22e21fe726c37adfcd3f12801b662728d33d47d6268507c",
+    "runs/steel_v3/parity/neu/hold1/s913/paired.json": "1c337dd20e21f3d9bfd045c7182fe11c4828011e1cea737e46a1daae5b24e432",
+    "runs/steel_v3/parity/neu/hold1/s913/paired.npz": "f1cfcbb43c6dd72b9719dce0fc31ebfd42a01b7198107d2a0330d3bddcc53e61",
+    "runs/steel_v3/parity/neu/hold1/s913/separate.json": "5a6bf69877d9a1d7caf50ce60b5ff32d648dd1253cb08605b03c1aff8b3c42e0",
+    "runs/steel_v3/parity/neu/hold1/s913/separate.npz": "44a54da4ea94c1c050430b2fc3d2b90ff9e656afd462fdb7d32238c8cfb30f7d",
+    "runs/steel_v3/parity/neu/hold2/s914/blind.json": "80596ae0c7a83e02557f111cce7b7e9ab858b947a0af67b82e974a7627ad9769",
+    "runs/steel_v3/parity/neu/hold2/s914/blind.npz": "0f6a81eb3b790fc1f14b2a5f7ac787c7bbcb7ea03ae1879c293768a7fbb69609",
+    "runs/steel_v3/parity/neu/hold2/s914/diagonal.json": "3fb3f8e1aa37d98c7432d03f32ad652d88defe4ec58a56fcd37a8fc7e6068a10",
+    "runs/steel_v3/parity/neu/hold2/s914/diagonal.npz": "849ea684b999ce147b9babdbcc7bf17aec5c8fa386652b54690bfe2575e9d162",
+    "runs/steel_v3/parity/neu/hold2/s914/exchange.json": "7a29e796e4dab915f43489987802d095e36c06de4e9c90c29babb01fa749cf04",
+    "runs/steel_v3/parity/neu/hold2/s914/exchange.npz": "8dd43d5042e85b7b880cf123ece2aa4586ac5b0fad7bf7bc79d4d00f9445584d",
+    "runs/steel_v3/parity/neu/hold2/s914/free.json": "d4c7841adac7d8c39c7e31765f47ccea228aab8448c4716a708f2cbc4e9d9866",
+    "runs/steel_v3/parity/neu/hold2/s914/free.npz": "6ed628994717e905c54939b6a65f1980cba66c8937d3e1ec271ef666edba640b",
+    "runs/steel_v3/parity/neu/hold2/s914/means.json": "26ef9360b05187f9dd3ef30f3e049d10ca6849c40e0e4cab4ba9076abfd18336",
+    "runs/steel_v3/parity/neu/hold2/s914/means.npz": "4874b8960b7f2cb3e73c09e76ee2be15405098a95816c92caf524375c43eae92",
+    "runs/steel_v3/parity/neu/hold2/s914/paired.json": "60f32ad7907c0fb11c2a1f93567d74e5c3ae6f8191dee5c6ff93072c1c7573a0",
+    "runs/steel_v3/parity/neu/hold2/s914/paired.npz": "4933029a961a5e6cea1b22f49483d264a0460f89c06814f80d180558d77e0d3f",
+    "runs/steel_v3/parity/neu/hold2/s914/separate.json": "51b6787461a8ba83c8d5f21109e6ec95b346fa7992e67b490032fec69782b359",
+    "runs/steel_v3/parity/neu/hold2/s914/separate.npz": "47ef9b03c4f6a9199aa9bac272d481a05d053b104f88c33ef91723dbe604ab9b",
+    "scripts/steel_v3/pair_audit.py": "49fa05bf3447182121a3529e4a52d281951e13bf74155db48002785e71c1c705"
+  },
+  "heads": 21,
+  "lock": "bdeceedf3d871f839f81f4e4f6977769c9a6d84b2b526fe1e4dda1a654ac45df",
+  "primary_seconds": 138.2224246999249,
+  "source_records": [
+    {
+      "count": 30959,
+      "exclude": 0,
+      "files": {
+        "runs/contour_nested_candidates/neu/inner1_on2/original.npz": "845a319bfb2563415cf73e0efaecac0ef229823cf19eb4d92c8a44394562a109",
+        "runs/contour_nested_candidates/neu/inner1_on2/receipt.json": "40929c87aba0b2b55fcb885f02db60024b1d5dbf379636db884a39efe74ab8ab",
+        "runs/contour_nested_candidates/neu/inner2_on1/original.npz": "f0b0e1c317c62bc37091b6a9f8a5543c5aabe8bde2060b3973748822b8fa397b",
+        "runs/contour_nested_candidates/neu/inner2_on1/receipt.json": "25d2fc35d1a9877d0d3447ee3a3232554a1d920277171d93f38a54c1ba346a9e"
+      },
+      "images": 864,
+      "real": 18761,
+      "signature": "395cdaae26c4514dcca3265537b6dec158c5cfca871662ad1f41f8b92f524e13",
+      "steps_per_head": 3872,
+      "synthetic": 12198
+    },
+    {
+      "count": 30548,
+      "exclude": 1,
+      "files": {
+        "runs/contour_nested_candidates/neu/inner0_on2/original.npz": "d9beafce10922836f032475479b4a4375a807813f7ab56973353709847af7d3e",
+        "runs/contour_nested_candidates/neu/inner0_on2/receipt.json": "1d8ea16f473d0d81515478bfaf39eb6ae8c91c94c0a622623af4cdcb775b3f2b",
+        "runs/contour_nested_candidates/neu/inner2_on0/original.npz": "a90df6e529bc0ea8f2b90752bc056b2844435a2b75fcb2f771f56d1dc766ee72",
+        "runs/contour_nested_candidates/neu/inner2_on0/receipt.json": "c1debbeafe264d23af3ba2a280110d06ac89ae206960af4e3bf940a62ff63b18"
+      },
+      "images": 864,
+      "real": 18476,
+      "signature": "14e8c5920057e99a12ace4cce3e1c21414d3bf82ff6c972d03722fa197b34a59",
+      "steps_per_head": 3840,
+      "synthetic": 12072
+    },
+    {
+      "count": 30734,
+      "exclude": 2,
+      "files": {
+        "runs/contour_nested_candidates/neu/inner0_on1/original.npz": "2af431eefb4c8f0b1e74b9ae36cc32d1e89ce65f94da4cbc9da280337433d731",
+        "runs/contour_nested_candidates/neu/inner0_on1/receipt.json": "ef742841509db488d51772956d91ea67613afe63271550af1b84fbe15e03efcd",
+        "runs/contour_nested_candidates/neu/inner1_on0/original.npz": "6711ddec52de621fe8059d015de1531a020853b802ae6310810701b9e817ec99",
+        "runs/contour_nested_candidates/neu/inner1_on0/receipt.json": "7d501d4b475168f62324f8ec5e53dc3fce53b849822bd9ee7a8e9d69deb58f92"
+      },
+      "images": 864,
+      "real": 18788,
+      "signature": "2460fd9e3e48f3c4d96241a66949656fafd6b75cf751807e50d2e64548243b0e",
+      "steps_per_head": 3872,
+      "synthetic": 11946
+    }
+  ],
+  "stage": "outer",
+  "total_seconds": 971.8730775000295
+}

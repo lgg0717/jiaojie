@@ -1,0 +1,782 @@
+{
+  "arm": "main",
+  "artifact": {
+    "42": "523429846bf6505590dc1c7d8a8c363f9e6db083a800773d974ba58d2f61bd02",
+    "43": "208fdab7c1172d759ed17cfc6e3e68d2c4143e8e1073342b4c51425283963586",
+    "44": "2739a951ee59333414029eacabe8c80fb18acfd9c42b9653f0e43f9b4abb2f92"
+  },
+  "budget": "ef9dce54bede93a0e4e4e23d7bfed9f7716fdebaf516f483b509ccce9a0e16f8",
+  "curves": {
+    "best": "a37764b96186cfd6266630b6fc40fccad58d7a849490cde413e3445b75fd81bc",
+    "last": "59b9cbec76019d4ad472e8b047dbafff2efebc5087360f7f8d24852907d3622d"
+  },
+  "dataset": "gc10",
+  "model": "r0",
+  "records": [
+    {
+      "all": 34.75927269606582,
+      "deployment": "03ef5c1d6f711f205cdd0a9c212f86bef0b7fe0be32572df45120f8107650de5",
+      "detector": "6eb574125724144b4a02fdb7b9874116b969af906ef192855e7e14dd667be9b9",
+      "epoch": 69,
+      "files": {
+        "metrics.json": "116ee5f4fc66ba468fd47972efaf00b6a3ac67baf3e72f3879812fe8460a622b",
+        "predictions.json.gz": "5e35d0081487168b3edfe7a473fe8d2f0f1de7f3c345107944613474de104243"
+      },
+      "matched": {
+        "candidate": {
+          "coverage": {
+            "mean": 0.9730936662422778,
+            "median": 0.9795906247840805
+          },
+          "gt": 53,
+          "iou": {
+            "mean": 0.7419425890130816,
+            "median": 0.7827305197715759
+          },
+          "long_center": {
+            "mean": 0.01744146427758969,
+            "median": 0.01220443212558233
+          },
+          "long_length": {
+            "mean": 0.046774578156860556,
+            "median": 0.024309835972992223
+          },
+          "matched": 53,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.09204404128184435,
+            "median": 0.0699800960238012
+          },
+          "short_length": {
+            "mean": 0.2523271005786365,
+            "median": 0.15266862637964448
+          }
+        },
+        "gained": 0,
+        "lost": 2,
+        "reference": {
+          "coverage": {
+            "mean": 0.8766146298205372,
+            "median": 0.96278078444112
+          },
+          "gt": 53,
+          "iou": {
+            "mean": 0.6690671286492977,
+            "median": 0.6569191813468933
+          },
+          "long_center": {
+            "mean": 0.01862019869581265,
+            "median": 0.013980352920373133
+          },
+          "long_length": {
+            "mean": 0.1405540333126108,
+            "median": 0.1228522297629091
+          },
+          "matched": 53,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.09349644119228934,
+            "median": 0.08380998661446602
+          },
+          "short_length": {
+            "mean": 0.2566881618332086,
+            "median": 0.14138870840337991
+          }
+        }
+      },
+      "missing": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "name": "contour_gc10_r0_main_s42",
+      "native_ap_error": 0.0,
+      "role": "best",
+      "seed": 42,
+      "slender": 36.41528051901704
+    },
+    {
+      "all": 33.722064245849324,
+      "deployment": "e2fa99510b851ea2efc434beac4291c62b1f123d9d211d5371a77daea5d9bef2",
+      "detector": "87372f88823c9747ec92349f3de4af3b74c2c2894ce416ad63f6a963c9528f9b",
+      "epoch": 100,
+      "files": {
+        "metrics.json": "d23c628bfb028711617141cd2c67f4c9ec76b90d1efebe9d339779a729c6a1cb",
+        "predictions.json.gz": "c59bff12542984c9eddd2d26c90ca4d9a8658aa9e8de67750150bfd3421a51ca"
+      },
+      "matched": {
+        "candidate": {
+          "coverage": {
+            "mean": 0.9699590905748161,
+            "median": 0.9793412770581951
+          },
+          "gt": 53,
+          "iou": {
+            "mean": 0.7549720817017105,
+            "median": 0.8014035820960999
+          },
+          "long_center": {
+            "mean": 0.01766817029251408,
+            "median": 0.013051984519549965
+          },
+          "long_length": {
+            "mean": 0.04947529375355201,
+            "median": 0.02245266960315003
+          },
+          "matched": 53,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08647690567999307,
+            "median": 0.06372855590245975
+          },
+          "short_length": {
+            "mean": 0.2365892321083023,
+            "median": 0.12371611470335546
+          }
+        },
+        "gained": 0,
+        "lost": 1,
+        "reference": {
+          "coverage": {
+            "mean": 0.8744781191323917,
+            "median": 0.958952933524663
+          },
+          "gt": 53,
+          "iou": {
+            "mean": 0.6845758495465765,
+            "median": 0.6735571026802063
+          },
+          "long_center": {
+            "mean": 0.019754695589963556,
+            "median": 0.014027601298629096
+          },
+          "long_length": {
+            "mean": 0.1412087096228553,
+            "median": 0.13800616903040108
+          },
+          "matched": 53,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08459025825868463,
+            "median": 0.06118743212706973
+          },
+          "short_length": {
+            "mean": 0.2468886820694838,
+            "median": 0.11367026880683176
+          }
+        }
+      },
+      "missing": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "name": "contour_gc10_r0_main_s42",
+      "native_ap_error": 0.0,
+      "role": "last",
+      "seed": 42,
+      "slender": 37.74088314891673
+    },
+    {
+      "all": 35.58573881030221,
+      "deployment": "ea1fef6d3eaa5dfb54fba0e217e19c4c6657c70c3883776b8724dfe50b41729a",
+      "detector": "ac46812593e26d9befb31183e4728e440855adeda921b9d92679b83d46de6bcb",
+      "epoch": 72,
+      "files": {
+        "metrics.json": "bf3e710f8015d1d205d1d497a4aa4d7c8931d49a7614ce5f368643637d41c9f7",
+        "predictions.json.gz": "855b54f8050773a782d5eb83b07a768c776f4100fc753b464262263caad10096"
+      },
+      "matched": {
+        "candidate": {
+          "coverage": {
+            "mean": 0.9671027610180011,
+            "median": 0.977511423565636
+          },
+          "gt": 51,
+          "iou": {
+            "mean": 0.7635870599279216,
+            "median": 0.8009904623031616
+          },
+          "long_center": {
+            "mean": 0.016636738654019174,
+            "median": 0.011979520915847709
+          },
+          "long_length": {
+            "mean": 0.04341128022297109,
+            "median": 0.023162398462436284
+          },
+          "matched": 51,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08196206679923912,
+            "median": 0.06005313759014413
+          },
+          "short_length": {
+            "mean": 0.20559882459948517,
+            "median": 0.1253113464158261
+          }
+        },
+        "gained": 0,
+        "lost": 1,
+        "reference": {
+          "coverage": {
+            "mean": 0.8682615078694744,
+            "median": 0.8222553934119812
+          },
+          "gt": 51,
+          "iou": {
+            "mean": 0.6837002389571246,
+            "median": 0.6726232171058655
+          },
+          "long_center": {
+            "mean": 0.01866443284574288,
+            "median": 0.014030904376744254
+          },
+          "long_length": {
+            "mean": 0.1460588446126072,
+            "median": 0.1777446065880188
+          },
+          "matched": 51,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08033854495313641,
+            "median": 0.06463699487160351
+          },
+          "short_length": {
+            "mean": 0.22921695022929792,
+            "median": 0.14290742173078397
+          }
+        }
+      },
+      "missing": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "name": "contour_gc10_r0_main_s43",
+      "native_ap_error": 0.0,
+      "role": "best",
+      "seed": 43,
+      "slender": 39.535521361133206
+    },
+    {
+      "all": 34.72184432243775,
+      "deployment": "466d4c297e98228ce92598d72f013d318cc0d57342d2b9845700c4a965cab895",
+      "detector": "1d8c90c93c634565274ed98bb17bd142e655019c4afbabd3dc09ac5bb7a7455a",
+      "epoch": 100,
+      "files": {
+        "metrics.json": "76f8ee2c2d4dfacf829112b993e6b9f446dbc5b3e6adec434de0c415797f2b01",
+        "predictions.json.gz": "8791113cb634bea61caea41278b576c0e656661435ccfc9a2154ed2eb7a35399"
+      },
+      "matched": {
+        "candidate": {
+          "coverage": {
+            "mean": 0.9664427989712414,
+            "median": 0.980494651082402
+          },
+          "gt": 52,
+          "iou": {
+            "mean": 0.769542878636947,
+            "median": 0.7941887378692627
+          },
+          "long_center": {
+            "mean": 0.016878224170350706,
+            "median": 0.010170482029631746
+          },
+          "long_length": {
+            "mean": 0.051256987053704635,
+            "median": 0.02739034544404115
+          },
+          "matched": 52,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08165155409901703,
+            "median": 0.06679775566915785
+          },
+          "short_length": {
+            "mean": 0.1957487072663329,
+            "median": 0.11014053549950983
+          }
+        },
+        "gained": 2,
+        "lost": 0,
+        "reference": {
+          "coverage": {
+            "mean": 0.8779066473352588,
+            "median": 0.9250831867163658
+          },
+          "gt": 52,
+          "iou": {
+            "mean": 0.7041033007777654,
+            "median": 0.682662695646286
+          },
+          "long_center": {
+            "mean": 0.021224127164890916,
+            "median": 0.011451009052391884
+          },
+          "long_length": {
+            "mean": 0.13902954828305172,
+            "median": 0.12490106561891366
+          },
+          "matched": 52,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08454926034559479,
+            "median": 0.06704439767363829
+          },
+          "short_length": {
+            "mean": 0.20222679546060154,
+            "median": 0.11631090679119624
+          }
+        }
+      },
+      "missing": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "name": "contour_gc10_r0_main_s43",
+      "native_ap_error": 0.0,
+      "role": "last",
+      "seed": 43,
+      "slender": 37.78192721308983
+    },
+    {
+      "all": 35.49731744386539,
+      "deployment": "a551f88cc379f275fbc420c37c6cce7bb845b80292691d44674344098dd071ca",
+      "detector": "ab10271fdd90380db43077c7ab9cb4c3006c57ee92bebde386763ad5a36d353a",
+      "epoch": 85,
+      "files": {
+        "metrics.json": "1eb6044995c18ad01f068c70f5f6bc000ae7c121e0ea9c71f8163c68815a1be4",
+        "predictions.json.gz": "532808c018a659ede63d2faedd7f2497cd2b938b98db66d9657bbc6316cf756f"
+      },
+      "matched": {
+        "candidate": {
+          "coverage": {
+            "mean": 0.9653536024006002,
+            "median": 0.980143774399365
+          },
+          "gt": 51,
+          "iou": {
+            "mean": 0.7637563347816467,
+            "median": 0.8148693442344666
+          },
+          "long_center": {
+            "mean": 0.019008406012463102,
+            "median": 0.01041774696415634
+          },
+          "long_length": {
+            "mean": 0.04506827952032376,
+            "median": 0.020978545254726498
+          },
+          "matched": 51,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08131868868857142,
+            "median": 0.05709657077227997
+          },
+          "short_length": {
+            "mean": 0.22498723288218792,
+            "median": 0.11500534489239733
+          }
+        },
+        "gained": 1,
+        "lost": 1,
+        "reference": {
+          "coverage": {
+            "mean": 0.8670584517869074,
+            "median": 0.8524551244124104
+          },
+          "gt": 51,
+          "iou": {
+            "mean": 0.688431862522574,
+            "median": 0.6830837726593018
+          },
+          "long_center": {
+            "mean": 0.019921741212113642,
+            "median": 0.0130051752934861
+          },
+          "long_length": {
+            "mean": 0.14539287898650965,
+            "median": 0.1475448755875895
+          },
+          "matched": 51,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08230423003923108,
+            "median": 0.05557510026435615
+          },
+          "short_length": {
+            "mean": 0.23285875107008522,
+            "median": 0.10209625505121699
+          }
+        }
+      },
+      "missing": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "name": "contour_gc10_r0_main_s44",
+      "native_ap_error": 0.0,
+      "role": "best",
+      "seed": 44,
+      "slender": 36.923065025450605
+    },
+    {
+      "all": 35.97833008085411,
+      "deployment": "55e86f418ab7d4abe3f3ed8255c6852137cafe09da4b2a223f52e490903d70f9",
+      "detector": "916c2c5b6521484fb1187a85e8ec10f0cc3dd157857c0726eb01f6008d13fbcf",
+      "epoch": 100,
+      "files": {
+        "metrics.json": "5e413cbfd93ac00506e220c014fed56155240b04966ef3d0c5d25da0b85a9e1b",
+        "predictions.json.gz": "09b1859e2736ee635dd39d88f96aa17f84f1ad74a3e38c71c383512e4d20723e"
+      },
+      "matched": {
+        "candidate": {
+          "coverage": {
+            "mean": 0.9640892669991711,
+            "median": 0.9794402449152272
+          },
+          "gt": 51,
+          "iou": {
+            "mean": 0.764695958179586,
+            "median": 0.8063935041427612
+          },
+          "long_center": {
+            "mean": 0.02067246037731349,
+            "median": 0.012280789639788256
+          },
+          "long_length": {
+            "mean": 0.04636412427708681,
+            "median": 0.022514361593616024
+          },
+          "matched": 51,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08021725900935206,
+            "median": 0.06409660372153692
+          },
+          "short_length": {
+            "mean": 0.23200569097480425,
+            "median": 0.11920044895969736
+          }
+        },
+        "gained": 1,
+        "lost": 2,
+        "reference": {
+          "coverage": {
+            "mean": 0.8670210137406477,
+            "median": 0.8797787320973609
+          },
+          "gt": 51,
+          "iou": {
+            "mean": 0.6942750758984509,
+            "median": 0.6916027069091797
+          },
+          "long_center": {
+            "mean": 0.02191870147401195,
+            "median": 0.014015250658720243
+          },
+          "long_length": {
+            "mean": 0.14624069344024218,
+            "median": 0.12022126790263915
+          },
+          "matched": 51,
+          "missed": 0,
+          "short_center": {
+            "mean": 0.08089060313656446,
+            "median": 0.0586921548792824
+          },
+          "short_length": {
+            "mean": 0.23672337215570394,
+            "median": 0.11763890014185605
+          }
+        }
+      },
+      "missing": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "name": "contour_gc10_r0_main_s44",
+      "native_ap_error": 0.0,
+      "role": "last",
+      "seed": 44,
+      "slender": 39.26605896722186
+    }
+  ],
+  "replicates": 5000,
+  "results": {
+    "best": {
+      "all": {
+        "baseline_drop_one": [
+          1.8005919484965673,
+          2.0470155628678626,
+          2.036362415892384
+        ],
+        "baseline_mean": 33.319453007658865,
+        "baseline_sd": 0.2785986366996267,
+        "drop_one": [
+          2.222075119424936,
+          1.8088420623067378,
+          1.8530527455251473
+        ],
+        "joint95": [
+          0.4812999412963581,
+          3.640919416178186
+        ],
+        "mean": 35.28077631674447,
+        "scores": [
+          34.75927269606582,
+          35.58573881030221,
+          35.49731744386539
+        ],
+        "sd": 0.45379412104647954,
+        "seed95": [
+          1.4469217863906039,
+          2.4010944234119336
+        ],
+        "source95": [
+          0.8874173856808694,
+          3.073109541363458
+        ],
+        "valid_draws": 5000,
+        "value": 1.961323309085607
+      },
+      "slender": {
+        "baseline_drop_one": [
+          10.909977486582783,
+          12.238662123481667,
+          11.37761317183709
+        ],
+        "baseline_mean": 26.115871374566428,
+        "baseline_sd": 1.347959271289407,
+        "drop_one": [
+          12.113421818725481,
+          10.553301397667394,
+          11.85952956550869
+        ],
+        "joint95": [
+          6.281780119482263,
+          16.736046667390774
+        ],
+        "mean": 37.62462230186694,
+        "scores": [
+          36.41528051901704,
+          39.535521361133206,
+          36.923065025450605
+        ],
+        "sd": 1.6742498879414605,
+        "seed95": [
+          9.58288088866254,
+          13.4346209659385
+        ],
+        "source95": [
+          7.074318265676577,
+          15.74700478854601
+        ],
+        "valid_draws": 5000,
+        "value": 11.508750927300515
+      }
+    },
+    "last": {
+      "all": {
+        "baseline_drop_one": [
+          2.1090294147692603,
+          2.7995681782973563,
+          2.703277501416302
+        ],
+        "baseline_mean": 32.27012118488609,
+        "baseline_sd": 0.7479957517137812,
+        "drop_one": [
+          3.0799660167598404,
+          2.5800759784656293,
+          1.951833099257449
+        ],
+        "joint95": [
+          0.9050238958707691,
+          4.285681488686036
+        ],
+        "mean": 34.80741288304706,
+        "scores": [
+          33.722064245849324,
+          34.72184432243775,
+          35.97833008085411
+        ],
+        "sd": 1.1305641792821934,
+        "seed95": [
+          1.3248439108073171,
+          3.7497394855146347
+        ],
+        "source95": [
+          1.6813524214819293,
+          3.608766833918212
+        ],
+        "valid_draws": 5000,
+        "value": 2.5372916981609706
+      },
+      "slender": {
+        "baseline_drop_one": [
+          11.17347342124226,
+          12.08172784909123,
+          12.270279188233857
+        ],
+        "baseline_mean": 26.421129623553693,
+        "baseline_sd": 1.1728769766989664,
+        "drop_one": [
+          12.102863466602148,
+          12.082341434515602,
+          11.34027555744959
+        ],
+        "joint95": [
+          7.054963849200632,
+          16.688520316306953
+        ],
+        "mean": 38.26295644307614,
+        "scores": [
+          37.74088314891673,
+          37.78192721308983,
+          39.26605896722186
+        ],
+        "sd": 0.8689546359054636,
+        "seed95": [
+          10.602231035426339,
+          13.178533616082827
+        ],
+        "source95": [
+          7.65907586013686,
+          16.12178835549859
+        ],
+        "valid_draws": 5000,
+        "value": 11.84182681952245
+      }
+    }
+  },
+  "roles": [
+    "best",
+    "last"
+  ],
+  "secondary": "825b3381e5edfc8c6d4b5352a9b825c34cc136fbba3f08bae2e5595eab441b60",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "status": "reference_control",
+  "study": "77fba11ba68585c1e60c1847ce40d7f3a41bf6cefd5beaaf0fdec16ded8ae4be"
+}

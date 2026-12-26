@@ -1,0 +1,4743 @@
+{
+  "control": {
+    "cases": 165,
+    "minimum": 0.9999999999999997
+  },
+  "extremes": [
+    {
+      "by": "灰度",
+      "dataset": "gc10",
+      "intensity": 0.9822977781295776,
+      "query": "runs/steel_v3/external/severstal_v1/images/8aaebf6ec.jpg",
+      "reference": "data/gc10/images/train/img_04_436163100_00055.jpg",
+      "residual": 0.47405573602172457,
+      "view": "0"
+    },
+    {
+      "by": "细节",
+      "dataset": "gc10",
+      "intensity": 0.951775312423706,
+      "query": "runs/steel_v3/external/severstal_v1/images/ceab96202.jpg",
+      "reference": "data/gc10/images/train/img_04_425506300_00019.jpg",
+      "residual": 0.770778609790845,
+      "view": "0"
+    },
+    {
+      "by": "灰度",
+      "dataset": "gc10",
+      "intensity": 0.976055383682251,
+      "query": "runs/steel_v3/external/severstal_v1/images/eabd4acaa.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00427.jpg",
+      "residual": 0.12305511770027541,
+      "view": "1088"
+    },
+    {
+      "by": "细节",
+      "dataset": "gc10",
+      "intensity": 0.9559107422828674,
+      "query": "runs/steel_v3/external/severstal_v1/images/2247fd7f0.jpg",
+      "reference": "data/gc10/images/train/img_04_4402541000_00001.jpg",
+      "residual": 0.817002910489798,
+      "view": "1088"
+    },
+    {
+      "by": "灰度",
+      "dataset": "gc10",
+      "intensity": 0.9771661758422852,
+      "query": "runs/steel_v3/external/severstal_v1/images/12471d0d5.jpg",
+      "reference": "data/gc10/images/train/img_01_4402117100_00006.jpg",
+      "residual": 0.48906134552603975,
+      "view": "384"
+    },
+    {
+      "by": "细节",
+      "dataset": "gc10",
+      "intensity": 0.9588606357574463,
+      "query": "runs/steel_v3/external/severstal_v1/images/9b40d78e0.jpg",
+      "reference": "data/gc10/images/train/img_04_424798500_00304.jpg",
+      "residual": 0.9146812086975854,
+      "view": "384"
+    },
+    {
+      "by": "灰度",
+      "dataset": "gc10",
+      "intensity": 0.9875019788742065,
+      "query": "runs/steel_v3/external/severstal_v1/images/9253b216e.jpg",
+      "reference": "data/gc10/images/train/img_04_425392100_00022.jpg",
+      "residual": 0.39372480503151364,
+      "view": "768"
+    },
+    {
+      "by": "细节",
+      "dataset": "gc10",
+      "intensity": 0.9663761258125305,
+      "query": "runs/steel_v3/external/severstal_v1/images/28bcb3a6e.jpg",
+      "reference": "data/gc10/images/train/img_05_4405228100_00452.jpg",
+      "residual": 0.6837252908879388,
+      "view": "768"
+    },
+    {
+      "by": "灰度",
+      "dataset": "gc10",
+      "intensity": 0.9838346242904663,
+      "query": "runs/steel_v3/external/severstal_v1/images/07c8c77a3.jpg",
+      "reference": "data/gc10/images/train/img_01_4402117100_00006.jpg",
+      "residual": 0.7609518943434265,
+      "view": "full"
+    },
+    {
+      "by": "细节",
+      "dataset": "gc10",
+      "intensity": 0.9641260504722595,
+      "query": "runs/steel_v3/external/severstal_v1/images/2f6858a91.jpg",
+      "reference": "data/gc10/images/train/img_04_4406645900_00857.jpg",
+      "residual": 0.905369364192734,
+      "view": "full"
+    },
+    {
+      "by": "灰度",
+      "dataset": "neu",
+      "intensity": 0.9813524484634399,
+      "query": "runs/steel_v3/external/severstal_v1/images/dc702eb04.jpg",
+      "reference": "data/neu/images/val/inclusion_228.jpg",
+      "residual": 0.035636389830313586,
+      "view": "0"
+    },
+    {
+      "by": "细节",
+      "dataset": "neu",
+      "intensity": 0.961228609085083,
+      "query": "runs/steel_v3/external/severstal_v1/images/e96249f5a.jpg",
+      "reference": "data/neu/images/val/inclusion_228.jpg",
+      "residual": 0.05497204378797567,
+      "view": "0"
+    },
+    {
+      "by": "灰度",
+      "dataset": "neu",
+      "intensity": 0.9845605492591858,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b902c994.jpg",
+      "reference": "data/neu/images/train/inclusion_252.jpg",
+      "residual": 0.03812757453406607,
+      "view": "1088"
+    },
+    {
+      "by": "细节",
+      "dataset": "neu",
+      "intensity": 0.9510376453399658,
+      "query": "runs/steel_v3/external/severstal_v1/images/ab710a287.jpg",
+      "reference": "data/neu/images/train/inclusion_232.jpg",
+      "residual": 0.08887936983628525,
+      "view": "1088"
+    },
+    {
+      "by": "灰度",
+      "dataset": "neu",
+      "intensity": 0.9862749576568604,
+      "query": "runs/steel_v3/external/severstal_v1/images/d37fb426f.jpg",
+      "reference": "data/neu/images/val/inclusion_228.jpg",
+      "residual": 0.006192143520949168,
+      "view": "384"
+    },
+    {
+      "by": "细节",
+      "dataset": "neu",
+      "intensity": 0.9593344926834106,
+      "query": "runs/steel_v3/external/severstal_v1/images/4a52380d8.jpg",
+      "reference": "data/neu/images/val/inclusion_228.jpg",
+      "residual": 0.08454148972429024,
+      "view": "384"
+    },
+    {
+      "by": "灰度",
+      "dataset": "neu",
+      "intensity": 0.9846922159194946,
+      "query": "runs/steel_v3/external/severstal_v1/images/1664d4b17.jpg",
+      "reference": "data/neu/images/train/inclusion_252.jpg",
+      "residual": 0.016498143764023133,
+      "view": "768"
+    },
+    {
+      "by": "细节",
+      "dataset": "neu",
+      "intensity": 0.9717246890068054,
+      "query": "runs/steel_v3/external/severstal_v1/images/2d26b9dda.jpg",
+      "reference": "data/neu/images/train/inclusion_252.jpg",
+      "residual": 0.11105904695921673,
+      "view": "768"
+    },
+    {
+      "by": "灰度",
+      "dataset": "neu",
+      "intensity": 0.9623600244522095,
+      "query": "runs/steel_v3/external/severstal_v1/images/ed54a41e1.jpg",
+      "reference": "data/neu/images/train/pitted_surface_9.jpg",
+      "residual": 0.02149486684901875,
+      "view": "full"
+    },
+    {
+      "by": "细节",
+      "dataset": "neu",
+      "intensity": 0.9528643488883972,
+      "query": "runs/steel_v3/external/severstal_v1/images/200e555b4.jpg",
+      "reference": "data/neu/images/val/inclusion_228.jpg",
+      "residual": 0.023778602188214107,
+      "view": "full"
+    },
+    {
+      "by": "灰度",
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/24fce7ae0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/edf12f5f1.jpg",
+      "residual": 0.9999999960497845,
+      "view": "full"
+    },
+    {
+      "by": "细节",
+      "dataset": "within",
+      "intensity": 0.9999997615814209,
+      "query": "runs/steel_v3/external/severstal_v1/images/dc0c6c0de.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4d9efbaa.jpg",
+      "residual": 0.9999999997690772,
+      "view": "full"
+    }
+  ],
+  "files": {
+    "reports/steel_v3/independent/overlap.json": "e5493ee55162aa934e06649af1fe21f8fb773a7e53c141256ba8813039a60e88",
+    "reports/steel_v3/independent/高相关图对复核约定.md": "58f06a3b8d397ecd70beb72c8ceeac884d8fcdb67633f4f069ae772878ab4bfe",
+    "scripts/steel_v3/severstal_overlap.py": "3e3ff1c39eecaa0e547f19cc57683911fd7855548d5acd38ee5424fc7072fc4f",
+    "scripts/steel_v3/severstal_texture.py": "b0e736caf7a7bb5b879fb488f3c9d38b20c3b1443e09be3e525a68e80346eec8"
+  },
+  "followup": [
+    {
+      "dataset": "gc10",
+      "intensity": 0.9559107422828674,
+      "query": "runs/steel_v3/external/severstal_v1/images/2247fd7f0.jpg",
+      "reference": "data/gc10/images/train/img_04_4402541000_00001.jpg",
+      "residual": 0.817002910489798,
+      "view": "1088"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9588606357574463,
+      "query": "runs/steel_v3/external/severstal_v1/images/9b40d78e0.jpg",
+      "reference": "data/gc10/images/train/img_04_424798500_00304.jpg",
+      "residual": 0.9146812086975854,
+      "view": "384"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9636273384094238,
+      "query": "runs/steel_v3/external/severstal_v1/images/0bb39cafa.jpg",
+      "reference": "data/gc10/images/train/img_01_4402117100_00006.jpg",
+      "residual": 0.802351223715811,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9519265294075012,
+      "query": "runs/steel_v3/external/severstal_v1/images/1699951da.jpg",
+      "reference": "data/gc10/images/valid/img_05_425503200_00065.jpg",
+      "residual": 0.8109211056153948,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9531850814819336,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00307.jpg",
+      "residual": 0.8324744878109548,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.950133204460144,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00637.jpg",
+      "residual": 0.8274274039645706,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9516838788986206,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00461.jpg",
+      "residual": 0.8062849799311407,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.953934907913208,
+      "query": "runs/steel_v3/external/severstal_v1/images/2f6858a91.jpg",
+      "reference": "data/gc10/images/train/img_04_4406645900_00767.jpg",
+      "residual": 0.8163021309290805,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9641260504722595,
+      "query": "runs/steel_v3/external/severstal_v1/images/2f6858a91.jpg",
+      "reference": "data/gc10/images/train/img_04_4406645900_00857.jpg",
+      "residual": 0.905369364192734,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9663033485412598,
+      "query": "runs/steel_v3/external/severstal_v1/images/31262e8f9.jpg",
+      "reference": "data/gc10/images/train/img_05_4402542900_01917.jpg",
+      "residual": 0.8109851100253366,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9593323469161987,
+      "query": "runs/steel_v3/external/severstal_v1/images/359e3fb7c.jpg",
+      "reference": "data/gc10/images/valid/img_01_3437011300_00918.jpg",
+      "residual": 0.8132160809651656,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9517632722854614,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00215.jpg",
+      "residual": 0.8011936235704893,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9523523449897766,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "data/gc10/images/valid/img_01_4406743300_00186.jpg",
+      "residual": 0.8214989158508967,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.955485999584198,
+      "query": "runs/steel_v3/external/severstal_v1/images/5c55d1bbf.jpg",
+      "reference": "data/gc10/images/train/img_04_424714400_00324.jpg",
+      "residual": 0.8844886573407529,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9503660202026367,
+      "query": "runs/steel_v3/external/severstal_v1/images/5c55d1bbf.jpg",
+      "reference": "data/gc10/images/valid/img_04_424714400_00325.jpg",
+      "residual": 0.8206384668127467,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9522825479507446,
+      "query": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00447.jpg",
+      "residual": 0.8405704993429777,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9641755223274231,
+      "query": "runs/steel_v3/external/severstal_v1/images/5e88c8a04.jpg",
+      "reference": "data/gc10/images/train/img_08_436164700_01537.jpg",
+      "residual": 0.8043302463804858,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9600109457969666,
+      "query": "runs/steel_v3/external/severstal_v1/images/5fd74daee.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00935.jpg",
+      "residual": 0.8004361775385246,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9680762887001038,
+      "query": "runs/steel_v3/external/severstal_v1/images/669dbcc19.jpg",
+      "reference": "data/gc10/images/train/img_08_427199900_01134.jpg",
+      "residual": 0.8636168991845334,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9606325626373291,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00416.jpg",
+      "residual": 0.8001472197208911,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9562163352966309,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00447.jpg",
+      "residual": 0.8032124228358313,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9565631151199341,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00448.jpg",
+      "residual": 0.8114823394357067,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9577616453170776,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "data/gc10/images/valid/img_05_4406743300_00424.jpg",
+      "residual": 0.8133994266424045,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9544683694839478,
+      "query": "runs/steel_v3/external/severstal_v1/images/73cdb1d89.jpg",
+      "reference": "data/gc10/images/train/img_08_4403744200_01172.jpg",
+      "residual": 0.8051511287176125,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9520884156227112,
+      "query": "runs/steel_v3/external/severstal_v1/images/73cdb1d89.jpg",
+      "reference": "data/gc10/images/valid/img_08_4403744200_01181.jpg",
+      "residual": 0.8102959077969771,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9649338722229004,
+      "query": "runs/steel_v3/external/severstal_v1/images/7ee4ba925.jpg",
+      "reference": "data/gc10/images/train/img_08_4405230600_00994.jpg",
+      "residual": 0.8248927852240376,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9519045352935791,
+      "query": "runs/steel_v3/external/severstal_v1/images/9c4ed4726.jpg",
+      "reference": "data/gc10/images/train/img_01_425392100_00886.jpg",
+      "residual": 0.8042225050640429,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9533174633979797,
+      "query": "runs/steel_v3/external/severstal_v1/images/9c4ed4726.jpg",
+      "reference": "data/gc10/images/train/img_01_425392500_00788.jpg",
+      "residual": 0.8076956162302579,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9503828883171082,
+      "query": "runs/steel_v3/external/severstal_v1/images/9c4ed4726.jpg",
+      "reference": "data/gc10/images/valid/img_01_425392300_00404.jpg",
+      "residual": 0.815521847878548,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.976330041885376,
+      "query": "runs/steel_v3/external/severstal_v1/images/ad6aed3f4.jpg",
+      "reference": "data/gc10/images/train/img_01_4402117100_00006.jpg",
+      "residual": 0.8236024137967345,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9566857814788818,
+      "query": "runs/steel_v3/external/severstal_v1/images/c2bc67c36.jpg",
+      "reference": "data/gc10/images/train/img_01_4402540800_01483.jpg",
+      "residual": 0.8134835926732927,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9516138434410095,
+      "query": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00197.jpg",
+      "residual": 0.8209597754929772,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9565494656562805,
+      "query": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00215.jpg",
+      "residual": 0.8418479262650566,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9558043479919434,
+      "query": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00225.jpg",
+      "residual": 0.8263600389540482,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9558514356613159,
+      "query": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00637.jpg",
+      "residual": 0.8744797056906354,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9531259536743164,
+      "query": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "reference": "data/gc10/images/valid/img_01_4406743300_00186.jpg",
+      "residual": 0.8770902626673248,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9542540311813354,
+      "query": "runs/steel_v3/external/severstal_v1/images/e857c7372.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00427.jpg",
+      "residual": 0.8021302000436359,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9531735181808472,
+      "query": "runs/steel_v3/external/severstal_v1/images/e857c7372.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00436.jpg",
+      "residual": 0.8208799652097134,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9503031373023987,
+      "query": "runs/steel_v3/external/severstal_v1/images/e857c7372.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00447.jpg",
+      "residual": 0.8034078224766439,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9518300294876099,
+      "query": "runs/steel_v3/external/severstal_v1/images/e857c7372.jpg",
+      "reference": "data/gc10/images/train/img_05_4406743300_00448.jpg",
+      "residual": 0.8219869401909488,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9541455507278442,
+      "query": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "reference": "data/gc10/images/train/img_01_4406743300_00215.jpg",
+      "residual": 0.8701888470982022,
+      "view": "full"
+    },
+    {
+      "dataset": "gc10",
+      "intensity": 0.9504703283309937,
+      "query": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "reference": "data/gc10/images/valid/img_01_4406743300_00186.jpg",
+      "residual": 0.8839252461454549,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9956051707267761,
+      "query": "runs/steel_v3/external/severstal_v1/images/008ef3d74.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "residual": 0.8145787990886433,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9935773611068726,
+      "query": "runs/steel_v3/external/severstal_v1/images/008ef3d74.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "residual": 0.8211711287535672,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934292435646057,
+      "query": "runs/steel_v3/external/severstal_v1/images/008ef3d74.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ff6e35e0a.jpg",
+      "residual": 0.8092840722111161,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9831662178039551,
+      "query": "runs/steel_v3/external/severstal_v1/images/00c88fed0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/0405e7c54.jpg",
+      "residual": 0.9591955744206098,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9733442068099976,
+      "query": "runs/steel_v3/external/severstal_v1/images/00c88fed0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9dc65bc1e.jpg",
+      "residual": 0.8624671645820521,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9922950267791748,
+      "query": "runs/steel_v3/external/severstal_v1/images/00c88fed0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fe689cf0a.jpg",
+      "residual": 0.970842472544772,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9598260521888733,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "residual": 0.8822614235569539,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9851375818252563,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "residual": 0.8447701833775385,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9875961542129517,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "residual": 0.8654660158231499,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9860987663269043,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.850649044697942,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9940091967582703,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "residual": 0.8408586387254611,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9830708503723145,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.8025665882038925,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9770652651786804,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "residual": 0.8246655932250762,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9768598079681396,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a72d931f0.jpg",
+      "residual": 0.80293324138529,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9806605577468872,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/aac54b46c.jpg",
+      "residual": 0.8111781173157094,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934215545654297,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.825155947030334,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9663665294647217,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8850554487190764,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9919173717498779,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8512852462404776,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9828855991363525,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5b37beb7.jpg",
+      "residual": 0.8284732397597037,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9864146113395691,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5e8af85b.jpg",
+      "residual": 0.8315601966554159,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9921761751174927,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8008253204166402,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9886125326156616,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8219109605793165,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9897851943969727,
+      "query": "runs/steel_v3/external/severstal_v1/images/0167a740e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f03379160.jpg",
+      "residual": 0.8082053265677498,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9758540391921997,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "residual": 0.8484287858495314,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9708915948867798,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "residual": 0.8193403208649059,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9801278710365295,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "residual": 0.8783439354947554,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9827303886413574,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.8292849100603877,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9599429368972778,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "residual": 0.8480153885099981,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9834555387496948,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "residual": 0.826537984880473,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9660326242446899,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8382171761139287,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9866123199462891,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.9062693240282942,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9708380699157715,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8438103227560327,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9609043598175049,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8439465397658024,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.970588207244873,
+      "query": "runs/steel_v3/external/severstal_v1/images/03da79fda.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8101523418817772,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9839337468147278,
+      "query": "runs/steel_v3/external/severstal_v1/images/0405e7c54.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9dc65bc1e.jpg",
+      "residual": 0.9198981458859756,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9875654578208923,
+      "query": "runs/steel_v3/external/severstal_v1/images/0405e7c54.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fe689cf0a.jpg",
+      "residual": 0.9602408354532972,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999996423721313,
+      "query": "runs/steel_v3/external/severstal_v1/images/048d14d3f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7c8a469a4.jpg",
+      "residual": 0.9999999984909506,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9957630634307861,
+      "query": "runs/steel_v3/external/severstal_v1/images/068c6c4a9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/30a6a340c.jpg",
+      "residual": 0.8698576531530517,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9962410926818848,
+      "query": "runs/steel_v3/external/severstal_v1/images/068c6c4a9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fed07ccf3.jpg",
+      "residual": 0.8468694690801302,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.990882396697998,
+      "query": "runs/steel_v3/external/severstal_v1/images/077f0256d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/0b4c8e681.jpg",
+      "residual": 0.8132056363661186,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9936940670013428,
+      "query": "runs/steel_v3/external/severstal_v1/images/08193cfc8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd5b14850.jpg",
+      "residual": 0.800375086113978,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9976258873939514,
+      "query": "runs/steel_v3/external/severstal_v1/images/08a8ed239.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/2122b99c0.jpg",
+      "residual": 0.8744974181957426,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9819176197052002,
+      "query": "runs/steel_v3/external/severstal_v1/images/08a8ed239.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/21f89256c.jpg",
+      "residual": 0.8030798053942731,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.96097731590271,
+      "query": "runs/steel_v3/external/severstal_v1/images/08a8ed239.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/2dc3dd0a6.jpg",
+      "residual": 0.8269101059931001,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869716763496399,
+      "query": "runs/steel_v3/external/severstal_v1/images/08a8ed239.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/416b3a2a5.jpg",
+      "residual": 0.8323451697930707,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994615375995636,
+      "query": "runs/steel_v3/external/severstal_v1/images/08a8ed239.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/87a5ac2f8.jpg",
+      "residual": 0.8994751579719735,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9893299341201782,
+      "query": "runs/steel_v3/external/severstal_v1/images/08de8621d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/179f00d93.jpg",
+      "residual": 0.8595726303745858,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9886883497238159,
+      "query": "runs/steel_v3/external/severstal_v1/images/08de8621d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac0682b30.jpg",
+      "residual": 0.8336215525268261,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9899499416351318,
+      "query": "runs/steel_v3/external/severstal_v1/images/08de8621d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d81eb8a93.jpg",
+      "residual": 0.8584662545130449,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9880648255348206,
+      "query": "runs/steel_v3/external/severstal_v1/images/08de8621d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e5ea04944.jpg",
+      "residual": 0.8381454669153443,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999995231628418,
+      "query": "runs/steel_v3/external/severstal_v1/images/0aafd7471.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/461f83c57.jpg",
+      "residual": 0.9999999972502512,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9709354639053345,
+      "query": "runs/steel_v3/external/severstal_v1/images/0b1e5a7a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8ed6b8054.jpg",
+      "residual": 0.8501502356535898,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9589401483535767,
+      "query": "runs/steel_v3/external/severstal_v1/images/0b1e5a7a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/aec250881.jpg",
+      "residual": 0.8246348228519172,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9595034122467041,
+      "query": "runs/steel_v3/external/severstal_v1/images/0b1e5a7a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d26ead1d8.jpg",
+      "residual": 0.8259420659094087,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9886565804481506,
+      "query": "runs/steel_v3/external/severstal_v1/images/0b4c8e681.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/54738099a.jpg",
+      "residual": 0.8920524132981689,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9935259819030762,
+      "query": "runs/steel_v3/external/severstal_v1/images/0b4c8e681.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fbc97ac61.jpg",
+      "residual": 0.9086638233801803,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9915875196456909,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "residual": 0.8584795431977094,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9915294647216797,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.8568852186636636,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9840695858001709,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "residual": 0.8091751981990913,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9756622314453125,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/607105dac.jpg",
+      "residual": 0.806820850983377,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9571905136108398,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.8374472344868734,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9904229044914246,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8cd9ca854.jpg",
+      "residual": 0.812976145375905,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9944162964820862,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "residual": 0.8252614039215567,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.950007438659668,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/aac54b46c.jpg",
+      "residual": 0.800396534135292,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9867132902145386,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8368980006473328,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9789297580718994,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8601426009176686,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9930116534233093,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8134181912788964,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9721384048461914,
+      "query": "runs/steel_v3/external/severstal_v1/images/0e7a45695.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5b37beb7.jpg",
+      "residual": 0.8048677860495261,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9970107078552246,
+      "query": "runs/steel_v3/external/severstal_v1/images/0f9a12222.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a886bfcfc.jpg",
+      "residual": 0.8223079893988644,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9670858383178711,
+      "query": "runs/steel_v3/external/severstal_v1/images/1017c52e8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab710a287.jpg",
+      "residual": 0.817809842460454,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.993628203868866,
+      "query": "runs/steel_v3/external/severstal_v1/images/1017c52e8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "residual": 0.8261589922426071,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9806767702102661,
+      "query": "runs/steel_v3/external/severstal_v1/images/1017c52e8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c0e34b64b.jpg",
+      "residual": 0.831692833921718,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9829221367835999,
+      "query": "runs/steel_v3/external/severstal_v1/images/10d9f85be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/2f6c4d0e7.jpg",
+      "residual": 0.8367151143718561,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9880725145339966,
+      "query": "runs/steel_v3/external/severstal_v1/images/10d9f85be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/420ba281d.jpg",
+      "residual": 0.8007933975436007,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.986298680305481,
+      "query": "runs/steel_v3/external/severstal_v1/images/10d9f85be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9844183a4.jpg",
+      "residual": 0.8218507114609752,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9728158116340637,
+      "query": "runs/steel_v3/external/severstal_v1/images/112942aed.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "residual": 0.8256757159814921,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9708768129348755,
+      "query": "runs/steel_v3/external/severstal_v1/images/112942aed.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "residual": 0.8535340287370141,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9654556512832642,
+      "query": "runs/steel_v3/external/severstal_v1/images/112942aed.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9efc6682e.jpg",
+      "residual": 0.8243812904582999,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9721267819404602,
+      "query": "runs/steel_v3/external/severstal_v1/images/112942aed.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c15d5b333.jpg",
+      "residual": 0.8184136530516152,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9579881429672241,
+      "query": "runs/steel_v3/external/severstal_v1/images/112942aed.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ec8c34113.jpg",
+      "residual": 0.8496458738430226,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9981498122215271,
+      "query": "runs/steel_v3/external/severstal_v1/images/12471d0d5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3ace653be.jpg",
+      "residual": 0.9133358942232611,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9724521040916443,
+      "query": "runs/steel_v3/external/severstal_v1/images/12471d0d5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5fd74daee.jpg",
+      "residual": 0.8450901634724319,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9852899312973022,
+      "query": "runs/steel_v3/external/severstal_v1/images/12471d0d5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a316898ca.jpg",
+      "residual": 0.8135829242761958,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994256854057312,
+      "query": "runs/steel_v3/external/severstal_v1/images/13169e4cf.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f47f238a3.jpg",
+      "residual": 0.8221997341027243,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9891442060470581,
+      "query": "runs/steel_v3/external/severstal_v1/images/135a4b191.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a75ec2a42.jpg",
+      "residual": 0.8359780575859717,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9850258827209473,
+      "query": "runs/steel_v3/external/severstal_v1/images/13ca110ae.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ed2d06ff7.jpg",
+      "residual": 0.8243434716948452,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934839606285095,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "residual": 0.810555550608065,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994520902633667,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "residual": 0.84017471903336,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9951726198196411,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/78c25510b.jpg",
+      "residual": 0.8546716847280853,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9947918653488159,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7a7aea2c1.jpg",
+      "residual": 0.817263004817647,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9929913282394409,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "residual": 0.8205012978216195,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9939061403274536,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c15d5b333.jpg",
+      "residual": 0.8314973025284567,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.991594672203064,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/caf49d870.jpg",
+      "residual": 0.8042043616683088,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9915953278541565,
+      "query": "runs/steel_v3/external/severstal_v1/images/1561eb657.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ef5c1b08e.jpg",
+      "residual": 0.804202965633143,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9795421361923218,
+      "query": "runs/steel_v3/external/severstal_v1/images/156a74a49.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/20bb27a04.jpg",
+      "residual": 0.8867428542454273,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869239330291748,
+      "query": "runs/steel_v3/external/severstal_v1/images/156a74a49.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3088a6a0d.jpg",
+      "residual": 0.9231122658345166,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869237542152405,
+      "query": "runs/steel_v3/external/severstal_v1/images/156a74a49.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7f3181e44.jpg",
+      "residual": 0.923112272716117,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.989908754825592,
+      "query": "runs/steel_v3/external/severstal_v1/images/1699951da.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "residual": 0.8122599177512491,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9794666171073914,
+      "query": "runs/steel_v3/external/severstal_v1/images/1699951da.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "residual": 0.8041110496366827,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9795376062393188,
+      "query": "runs/steel_v3/external/severstal_v1/images/1699951da.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "residual": 0.8179377517912543,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9752204418182373,
+      "query": "runs/steel_v3/external/severstal_v1/images/1699951da.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c5f88471b.jpg",
+      "residual": 0.8127561094215394,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9890310764312744,
+      "query": "runs/steel_v3/external/severstal_v1/images/1699951da.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.839166805230585,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9930528402328491,
+      "query": "runs/steel_v3/external/severstal_v1/images/16b7dc417.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5ad48b934.jpg",
+      "residual": 0.8059840554126202,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9973108768463135,
+      "query": "runs/steel_v3/external/severstal_v1/images/16cf961d6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9f054c54f.jpg",
+      "residual": 0.864178649100543,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9781631231307983,
+      "query": "runs/steel_v3/external/severstal_v1/images/16cf961d6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "residual": 0.8201523948940777,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9771418571472168,
+      "query": "runs/steel_v3/external/severstal_v1/images/16cf961d6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8348937869579576,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9872845411300659,
+      "query": "runs/steel_v3/external/severstal_v1/images/179f00d93.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac0682b30.jpg",
+      "residual": 0.8343156229931036,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9875837564468384,
+      "query": "runs/steel_v3/external/severstal_v1/images/179f00d93.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ad6506c7b.jpg",
+      "residual": 0.8462305726099257,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9945645928382874,
+      "query": "runs/steel_v3/external/severstal_v1/images/18bacf0e3.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5ad48b934.jpg",
+      "residual": 0.8067144434483051,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9960035085678101,
+      "query": "runs/steel_v3/external/severstal_v1/images/18bacf0e3.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/abab01f92.jpg",
+      "residual": 0.8564431737096958,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.996067225933075,
+      "query": "runs/steel_v3/external/severstal_v1/images/18bacf0e3.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ff6e35e0a.jpg",
+      "residual": 0.8619914242265087,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9685062766075134,
+      "query": "runs/steel_v3/external/severstal_v1/images/1a70268d4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/732bd67ee.jpg",
+      "residual": 0.8252979029160931,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.968426525592804,
+      "query": "runs/steel_v3/external/severstal_v1/images/1a70268d4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7bb25cc94.jpg",
+      "residual": 0.829188172206835,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9870160818099976,
+      "query": "runs/steel_v3/external/severstal_v1/images/1a70268d4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d35fb7129.jpg",
+      "residual": 0.8069352856113212,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9620404243469238,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b213d816.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "residual": 0.8012453224381537,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9624507427215576,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b213d816.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "residual": 0.8282355414038526,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9644169807434082,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b213d816.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "residual": 0.8308751109662208,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9672859907150269,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b213d816.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8116588966216707,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9605547189712524,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b213d816.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8317204788712824,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9858928918838501,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b955ad28.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/43746d404.jpg",
+      "residual": 0.836199461190076,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9708317518234253,
+      "query": "runs/steel_v3/external/severstal_v1/images/1b955ad28.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6b7387486.jpg",
+      "residual": 0.802701550068331,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9955599904060364,
+      "query": "runs/steel_v3/external/severstal_v1/images/1bdb7f26f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c83b606d1.jpg",
+      "residual": 0.8530408048106056,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9971158504486084,
+      "query": "runs/steel_v3/external/severstal_v1/images/1d4a5181e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/376d2291e.jpg",
+      "residual": 0.8711679838677754,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994687020778656,
+      "query": "runs/steel_v3/external/severstal_v1/images/1d4a5181e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9c850bf6c.jpg",
+      "residual": 0.8122734357842966,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9636216163635254,
+      "query": "runs/steel_v3/external/severstal_v1/images/1ea40df0e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/43746d404.jpg",
+      "residual": 0.8246440096213805,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9632646441459656,
+      "query": "runs/steel_v3/external/severstal_v1/images/1eb697fe5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "residual": 0.815947432143872,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9946917295455933,
+      "query": "runs/steel_v3/external/severstal_v1/images/1eb697fe5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/653655d53.jpg",
+      "residual": 0.823723793942748,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9734339118003845,
+      "query": "runs/steel_v3/external/severstal_v1/images/1eb697fe5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8103590011625365,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9909906387329102,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "residual": 0.8324947952518784,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9780051112174988,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.8066550386430591,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9877753257751465,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.8016616774756065,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9954401254653931,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8c75dcd4a.jpg",
+      "residual": 0.8121553362303662,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9910902976989746,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/933a9dc8b.jpg",
+      "residual": 0.8021750796082566,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.990707516670227,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8124193234373887,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9969975352287292,
+      "query": "runs/steel_v3/external/severstal_v1/images/1fd098a38.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8481756117798709,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9951364398002625,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "residual": 0.8647706221831366,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9900404810905457,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "residual": 0.8398100892310283,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9873836040496826,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "residual": 0.8347993325476816,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.964762806892395,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/653655d53.jpg",
+      "residual": 0.8128103524297721,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9911007881164551,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "residual": 0.8426031486440262,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9931473731994629,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "residual": 0.8218515524846648,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9802650213241577,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "residual": 0.8281711777048257,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.978914201259613,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "residual": 0.8019120568827935,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9796677827835083,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8251096979837631,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9956151247024536,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.9044135634227901,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932591915130615,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8646814963120918,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869089126586914,
+      "query": "runs/steel_v3/external/severstal_v1/images/201f7cd69.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f03379160.jpg",
+      "residual": 0.8605413269239909,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9740845561027527,
+      "query": "runs/steel_v3/external/severstal_v1/images/20bb27a04.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3088a6a0d.jpg",
+      "residual": 0.8827374037490098,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9740862250328064,
+      "query": "runs/steel_v3/external/severstal_v1/images/20bb27a04.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7f3181e44.jpg",
+      "residual": 0.8827374078971311,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9735606908798218,
+      "query": "runs/steel_v3/external/severstal_v1/images/20bb27a04.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8ed6b8054.jpg",
+      "residual": 0.876375896950718,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9909859895706177,
+      "query": "runs/steel_v3/external/severstal_v1/images/2122b99c0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/87a5ac2f8.jpg",
+      "residual": 0.8039626794188759,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9828886389732361,
+      "query": "runs/steel_v3/external/severstal_v1/images/23c450c03.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3f36e2d85.jpg",
+      "residual": 0.8164820519837859,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9700990915298462,
+      "query": "runs/steel_v3/external/severstal_v1/images/23c450c03.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b8576af47.jpg",
+      "residual": 0.8893777077645574,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9915750026702881,
+      "query": "runs/steel_v3/external/severstal_v1/images/23e4a530a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7eb958c89.jpg",
+      "residual": 0.8776381958331344,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.992057740688324,
+      "query": "runs/steel_v3/external/severstal_v1/images/23e4a530a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56df9123.jpg",
+      "residual": 0.8609723645786225,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932621121406555,
+      "query": "runs/steel_v3/external/severstal_v1/images/23e4a530a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "residual": 0.8987319095651642,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932612180709839,
+      "query": "runs/steel_v3/external/severstal_v1/images/23e4a530a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "residual": 0.8987320075295162,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.988379716873169,
+      "query": "runs/steel_v3/external/severstal_v1/images/23e4a530a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.8585172990451001,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9950324892997742,
+      "query": "runs/steel_v3/external/severstal_v1/images/24e125a16.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fbdc2daae.jpg",
+      "residual": 0.8036951673922481,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/24fce7ae0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/edf12f5f1.jpg",
+      "residual": 0.9999999960497845,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9858132004737854,
+      "query": "runs/steel_v3/external/severstal_v1/images/251ed373d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a44dd8116.jpg",
+      "residual": 0.8943762756301944,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9933262467384338,
+      "query": "runs/steel_v3/external/severstal_v1/images/251ed373d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b98aee209.jpg",
+      "residual": 0.9220005881738162,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9914398193359375,
+      "query": "runs/steel_v3/external/severstal_v1/images/251ed373d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e86b2f3e2.jpg",
+      "residual": 0.8960049255676862,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9881205558776855,
+      "query": "runs/steel_v3/external/severstal_v1/images/2611b46f6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6bd87aed9.jpg",
+      "residual": 0.829509077712393,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9827263355255127,
+      "query": "runs/steel_v3/external/severstal_v1/images/2611b46f6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f81b617ec.jpg",
+      "residual": 0.8095050831834233,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9824065566062927,
+      "query": "runs/steel_v3/external/severstal_v1/images/27d95964a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/463108c67.jpg",
+      "residual": 0.801340109909113,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9884024262428284,
+      "query": "runs/steel_v3/external/severstal_v1/images/28bcb3a6e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/517f3ce34.jpg",
+      "residual": 0.8053987104855154,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9926526546478271,
+      "query": "runs/steel_v3/external/severstal_v1/images/2969217e8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8ac717af9.jpg",
+      "residual": 0.808484238097159,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9774079918861389,
+      "query": "runs/steel_v3/external/severstal_v1/images/2969217e8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9271c7e3d.jpg",
+      "residual": 0.8150215417527784,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9824745059013367,
+      "query": "runs/steel_v3/external/severstal_v1/images/29dcd28af.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8029466315994229,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9802995920181274,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "residual": 0.8366550250976358,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9711583256721497,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "residual": 0.821353372515229,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9722599983215332,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "residual": 0.8279251694857512,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9588282704353333,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "residual": 0.8512319234694932,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9880664348602295,
+      "query": "runs/steel_v3/external/severstal_v1/images/2c18ac76d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.8567959342767776,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9734687805175781,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.8205003434484239,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.980305552482605,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/461fb4927.jpg",
+      "residual": 0.8241294465295627,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9892765283584595,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.8127525393741706,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9918301701545715,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8c75dcd4a.jpg",
+      "residual": 0.8211023111801653,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9922299385070801,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/933a9dc8b.jpg",
+      "residual": 0.8575933643260273,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9923967719078064,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "residual": 0.8076175830762434,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9936820268630981,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8561855191422252,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9827373027801514,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d38a0784b.jpg",
+      "residual": 0.8035843997859174,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9690275192260742,
+      "query": "runs/steel_v3/external/severstal_v1/images/2cf9274ea.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d7eb453fe.jpg",
+      "residual": 0.8222035713907254,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9860861301422119,
+      "query": "runs/steel_v3/external/severstal_v1/images/2dc3dd0a6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/416b3a2a5.jpg",
+      "residual": 0.8520922926978517,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9741556644439697,
+      "query": "runs/steel_v3/external/severstal_v1/images/2dc3dd0a6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/87a5ac2f8.jpg",
+      "residual": 0.8530379813837652,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9890850782394409,
+      "query": "runs/steel_v3/external/severstal_v1/images/2dc3dd0a6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "residual": 0.8614701991439861,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9901641607284546,
+      "query": "runs/steel_v3/external/severstal_v1/images/2dc3dd0a6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.8212495351000764,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.964684784412384,
+      "query": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "residual": 0.8203741636405824,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9925053715705872,
+      "query": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "residual": 0.8385618354842224,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9697980880737305,
+      "query": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "residual": 0.8100278138879443,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.992670476436615,
+      "query": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "residual": 0.83587199649045,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869421720504761,
+      "query": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c5f88471b.jpg",
+      "residual": 0.8418593393296754,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9950115084648132,
+      "query": "runs/steel_v3/external/severstal_v1/images/2ec10042f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8323977250095345,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9629654884338379,
+      "query": "runs/steel_v3/external/severstal_v1/images/2f6858a91.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ceab96202.jpg",
+      "residual": 0.8749307807323585,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9841622114181519,
+      "query": "runs/steel_v3/external/severstal_v1/images/2f6c4d0e7.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/62a9535b1.jpg",
+      "residual": 0.8009786764523018,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9967050552368164,
+      "query": "runs/steel_v3/external/severstal_v1/images/2f6c4d0e7.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c7fb9db8c.jpg",
+      "residual": 0.8750217764195993,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999992847442627,
+      "query": "runs/steel_v3/external/severstal_v1/images/3088a6a0d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7f3181e44.jpg",
+      "residual": 0.9999999982954842,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9951839447021484,
+      "query": "runs/steel_v3/external/severstal_v1/images/30a6a340c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fed07ccf3.jpg",
+      "residual": 0.8211195456461718,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9977485537528992,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.8627209201344544,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9904153347015381,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "residual": 0.8520379887470785,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9654463529586792,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.8289382941957815,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.993485152721405,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "residual": 0.8630873124312455,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9926503300666809,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8578028649043326,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.979717493057251,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8922343266428037,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9943380951881409,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8375103507745105,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9844304323196411,
+      "query": "runs/steel_v3/external/severstal_v1/images/313b9ba80.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5b37beb7.jpg",
+      "residual": 0.8117005111164888,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9944651126861572,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "residual": 0.8384826639208647,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9924250841140747,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/78c25510b.jpg",
+      "residual": 0.8056503666642901,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934166073799133,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7a7aea2c1.jpg",
+      "residual": 0.8545492378395998,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9906817078590393,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "residual": 0.813189834208706,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9938462972640991,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/caf49d870.jpg",
+      "residual": 0.8098634977464059,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9938474893569946,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ef5c1b08e.jpg",
+      "residual": 0.8098633821682214,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994381308555603,
+      "query": "runs/steel_v3/external/severstal_v1/images/3684a95a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fa3a68a38.jpg",
+      "residual": 0.8515130647033405,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.99502032995224,
+      "query": "runs/steel_v3/external/severstal_v1/images/376d2291e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9c850bf6c.jpg",
+      "residual": 0.8243452053747458,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934663772583008,
+      "query": "runs/steel_v3/external/severstal_v1/images/376d2291e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d97933f5f.jpg",
+      "residual": 0.8020367770985748,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999980926513672,
+      "query": "runs/steel_v3/external/severstal_v1/images/38a1d7aab.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8866a93f6.jpg",
+      "residual": 0.9999999941544374,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994992733001709,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a0a9a167.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e9b77950e.jpg",
+      "residual": 0.8380225854093224,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9937930107116699,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "residual": 0.8198735704884511,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934597611427307,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "residual": 0.8091674940237766,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.990963339805603,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/854baa70c.jpg",
+      "residual": 0.8086389277274293,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9874476194381714,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "residual": 0.8746771671032061,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9746843576431274,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "residual": 0.8401526847063245,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994689404964447,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.8908105668398005,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9805887341499329,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a153274d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f62546cde.jpg",
+      "residual": 0.8210599321216696,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9773541688919067,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a4edbde9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "residual": 0.8015720853030924,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9717097878456116,
+      "query": "runs/steel_v3/external/severstal_v1/images/3a4edbde9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "residual": 0.8217828969555443,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.970671534538269,
+      "query": "runs/steel_v3/external/severstal_v1/images/3ace653be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5fd74daee.jpg",
+      "residual": 0.8406285512714209,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.985912024974823,
+      "query": "runs/steel_v3/external/severstal_v1/images/3ace653be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a316898ca.jpg",
+      "residual": 0.8187338591757339,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/3bd0fd84d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b719010ac.jpg",
+      "residual": 0.9999999989824724,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9701467752456665,
+      "query": "runs/steel_v3/external/severstal_v1/images/3c4ad030c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "residual": 0.8002520390816046,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9920903444290161,
+      "query": "runs/steel_v3/external/severstal_v1/images/3c4ad030c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.813883318613836,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999996423721313,
+      "query": "runs/steel_v3/external/severstal_v1/images/3de8f5d88.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a5aa4829b.jpg",
+      "residual": 0.9999999807488122,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9857771396636963,
+      "query": "runs/steel_v3/external/severstal_v1/images/3f36e2d85.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b8576af47.jpg",
+      "residual": 0.8087409645157447,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9931261539459229,
+      "query": "runs/steel_v3/external/severstal_v1/images/3fe32ff2f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/68cc04a14.jpg",
+      "residual": 0.9187766965788274,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9950405359268188,
+      "query": "runs/steel_v3/external/severstal_v1/images/416b3a2a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/87a5ac2f8.jpg",
+      "residual": 0.8704644834778617,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9747809171676636,
+      "query": "runs/steel_v3/external/severstal_v1/images/416b3a2a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "residual": 0.846945149027031,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9924856424331665,
+      "query": "runs/steel_v3/external/severstal_v1/images/416def597.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/420ba281d.jpg",
+      "residual": 0.836769770035567,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9809921383857727,
+      "query": "runs/steel_v3/external/severstal_v1/images/416def597.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "residual": 0.8318633682812336,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9841998219490051,
+      "query": "runs/steel_v3/external/severstal_v1/images/416def597.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "residual": 0.8051231219590016,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9897327423095703,
+      "query": "runs/steel_v3/external/severstal_v1/images/420ba281d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "residual": 0.8469149045203108,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9889583587646484,
+      "query": "runs/steel_v3/external/severstal_v1/images/420ba281d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "residual": 0.8182993654471483,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9873639941215515,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "residual": 0.8225073116034656,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9839951992034912,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/607105dac.jpg",
+      "residual": 0.8200153791750395,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9629386067390442,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "residual": 0.8639949951092494,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9741285443305969,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8c75dcd4a.jpg",
+      "residual": 0.8420569280923187,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9892135858535767,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8cd9ca854.jpg",
+      "residual": 0.8253490833130426,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9940990805625916,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "residual": 0.8173751963907703,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9902673959732056,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a72d931f0.jpg",
+      "residual": 0.8309835647616085,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9901081919670105,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.842060630182882,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9823815226554871,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8523035641568055,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9928069710731506,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8132465824337487,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9822525978088379,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5b37beb7.jpg",
+      "residual": 0.8312905810862237,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9924322962760925,
+      "query": "runs/steel_v3/external/severstal_v1/images/4216b133c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e857c7372.jpg",
+      "residual": 0.807120165425194,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9632017612457275,
+      "query": "runs/steel_v3/external/severstal_v1/images/43746d404.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6b7387486.jpg",
+      "residual": 0.8258799902524101,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9697638154029846,
+      "query": "runs/steel_v3/external/severstal_v1/images/461fb4927.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "residual": 0.8180526158176111,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.982293426990509,
+      "query": "runs/steel_v3/external/severstal_v1/images/461fb4927.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8114602323149689,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9881014823913574,
+      "query": "runs/steel_v3/external/severstal_v1/images/463fe382b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/aec250881.jpg",
+      "residual": 0.9370426910499126,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999998211860657,
+      "query": "runs/steel_v3/external/severstal_v1/images/488c35cf9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/845935465.jpg",
+      "residual": 0.9999999927537873,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9900702834129333,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "residual": 0.8226286595053229,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9859818816184998,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "residual": 0.8340867141678203,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9687396883964539,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8125527180259938,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9974521398544312,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8890072748217192,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9899987578392029,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8171873867114074,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9921088218688965,
+      "query": "runs/steel_v3/external/severstal_v1/images/4b5490a9f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f03379160.jpg",
+      "residual": 0.8218254932937052,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9678201675415039,
+      "query": "runs/steel_v3/external/severstal_v1/images/4c101a491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "residual": 0.8056826663593075,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9858479499816895,
+      "query": "runs/steel_v3/external/severstal_v1/images/4c101a491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9f054c54f.jpg",
+      "residual": 0.8164580005352392,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9714243412017822,
+      "query": "runs/steel_v3/external/severstal_v1/images/4c101a491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "residual": 0.8426265412929074,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9919871091842651,
+      "query": "runs/steel_v3/external/severstal_v1/images/4cd17e5b9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dc4c76517.jpg",
+      "residual": 0.8891093209707353,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9895603656768799,
+      "query": "runs/steel_v3/external/severstal_v1/images/4cd17e5b9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e89c99064.jpg",
+      "residual": 0.8408212402469564,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9864288568496704,
+      "query": "runs/steel_v3/external/severstal_v1/images/4cd17e5b9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/febd24f9a.jpg",
+      "residual": 0.8138612925060953,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9892444610595703,
+      "query": "runs/steel_v3/external/severstal_v1/images/4db535653.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7bb25cc94.jpg",
+      "residual": 0.8038219095197399,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9891550540924072,
+      "query": "runs/steel_v3/external/severstal_v1/images/51434f59b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8ebd4074a.jpg",
+      "residual": 0.8028278055256175,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9781284332275391,
+      "query": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "residual": 0.8118540419861143,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9967433214187622,
+      "query": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8333399192010142,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9619882702827454,
+      "query": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8518976179280593,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9941974878311157,
+      "query": "runs/steel_v3/external/severstal_v1/images/51d092947.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8433438039527402,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9618807435035706,
+      "query": "runs/steel_v3/external/severstal_v1/images/534991d20.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8024223685164964,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9946399927139282,
+      "query": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/78c25510b.jpg",
+      "residual": 0.835596242696064,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9947117567062378,
+      "query": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7a7aea2c1.jpg",
+      "residual": 0.8694275488028883,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932100772857666,
+      "query": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "residual": 0.8100612048765935,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9944620132446289,
+      "query": "runs/steel_v3/external/severstal_v1/images/534fa3ac4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c15d5b333.jpg",
+      "residual": 0.8402263508466887,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9859220385551453,
+      "query": "runs/steel_v3/external/severstal_v1/images/54738099a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fbc97ac61.jpg",
+      "residual": 0.8988648276136035,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9747720956802368,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "residual": 0.8936822848593253,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9811388254165649,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "residual": 0.8025245752797622,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9962217211723328,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "residual": 0.9337990310387365,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.963892936706543,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "residual": 0.8257925800654355,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9840086698532104,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8333974891557556,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9849104881286621,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8310798047044925,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9947594404220581,
+      "query": "runs/steel_v3/external/severstal_v1/images/54f7648a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33469843.jpg",
+      "residual": 0.8228629691793772,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9877042174339294,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "residual": 0.8582907653705364,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9801253080368042,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "residual": 0.8666307449523062,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9776796102523804,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9db16f031.jpg",
+      "residual": 0.8329512524999432,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9938521385192871,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "residual": 0.8393425631990458,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9942194223403931,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "residual": 0.8385062366834497,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9938396215438843,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.822689017902843,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9743585586547852,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33469843.jpg",
+      "residual": 0.8219919745092662,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9874470829963684,
+      "query": "runs/steel_v3/external/severstal_v1/images/57794735f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8617388035231088,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9858320951461792,
+      "query": "runs/steel_v3/external/severstal_v1/images/5a8203514.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8f5e37d0a.jpg",
+      "residual": 0.8104047287527397,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9861763119697571,
+      "query": "runs/steel_v3/external/severstal_v1/images/5a8203514.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ad6506c7b.jpg",
+      "residual": 0.8131749939770654,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9872950315475464,
+      "query": "runs/steel_v3/external/severstal_v1/images/5a8203514.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/be65d7bb7.jpg",
+      "residual": 0.8190927737234879,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9945076704025269,
+      "query": "runs/steel_v3/external/severstal_v1/images/5ad48b934.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/abab01f92.jpg",
+      "residual": 0.814266016036318,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999997019767761,
+      "query": "runs/steel_v3/external/severstal_v1/images/5b1c96f09.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e054a983d.jpg",
+      "residual": 0.9999999955416436,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.995570719242096,
+      "query": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "residual": 0.9176684432847645,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9911333322525024,
+      "query": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/854baa70c.jpg",
+      "residual": 0.8049975455194445,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9866106510162354,
+      "query": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "residual": 0.8588712010030226,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9894951581954956,
+      "query": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.81632707312873,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9795488119125366,
+      "query": "runs/steel_v3/external/severstal_v1/images/5d2fe9f45.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f62546cde.jpg",
+      "residual": 0.8080990081892387,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9896085262298584,
+      "query": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/854baa70c.jpg",
+      "residual": 0.8216206467911814,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9855780601501465,
+      "query": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "residual": 0.851687707282826,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9899771213531494,
+      "query": "runs/steel_v3/external/severstal_v1/images/5f0371b4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.8309467165900964,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9640446901321411,
+      "query": "runs/steel_v3/external/severstal_v1/images/5fd74daee.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a316898ca.jpg",
+      "residual": 0.8026486798206349,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9843664765357971,
+      "query": "runs/steel_v3/external/severstal_v1/images/607105dac.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a72d931f0.jpg",
+      "residual": 0.8161184310067342,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/618f0ff16.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ace59105f.jpg",
+      "residual": 0.9999999936296644,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9598812460899353,
+      "query": "runs/steel_v3/external/severstal_v1/images/62a9535b1.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c14eabf41.jpg",
+      "residual": 0.8114603197408345,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9839810729026794,
+      "query": "runs/steel_v3/external/severstal_v1/images/62a9535b1.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c7fb9db8c.jpg",
+      "residual": 0.8458524773698215,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9937184453010559,
+      "query": "runs/steel_v3/external/severstal_v1/images/62a9535b1.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5ff65cd6.jpg",
+      "residual": 0.8211502591551509,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9873535633087158,
+      "query": "runs/steel_v3/external/severstal_v1/images/62bf70fee.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6b8b5c4a5.jpg",
+      "residual": 0.8898768331169361,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9743229150772095,
+      "query": "runs/steel_v3/external/severstal_v1/images/653655d53.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8194189641312363,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9811056852340698,
+      "query": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "residual": 0.8253779387227196,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9911103248596191,
+      "query": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "residual": 0.8762208230616348,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9786688089370728,
+      "query": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "residual": 0.8583234812936642,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9654503464698792,
+      "query": "runs/steel_v3/external/severstal_v1/images/69205724f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8754990298002793,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9781137108802795,
+      "query": "runs/steel_v3/external/severstal_v1/images/6a9ff4b0c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ba0e69f45.jpg",
+      "residual": 0.8608365353312915,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.989987850189209,
+      "query": "runs/steel_v3/external/severstal_v1/images/6b8b5c4a5.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c199d741a.jpg",
+      "residual": 0.8874289527442548,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9830079674720764,
+      "query": "runs/steel_v3/external/severstal_v1/images/6bd87aed9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a9414f90f.jpg",
+      "residual": 0.802753009996423,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9861563444137573,
+      "query": "runs/steel_v3/external/severstal_v1/images/6bd87aed9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f81b617ec.jpg",
+      "residual": 0.823252825737965,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9836537837982178,
+      "query": "runs/steel_v3/external/severstal_v1/images/6c2bee41b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a13c52c08.jpg",
+      "residual": 0.8239581966841879,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9918254017829895,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8c75dcd4a.jpg",
+      "residual": 0.8207265737299752,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9739351272583008,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/8cd9ca854.jpg",
+      "residual": 0.8081283384361369,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9511928558349609,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a72d931f0.jpg",
+      "residual": 0.8378750341117508,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9794780015945435,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8058728938796582,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9509363770484924,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8208219116794018,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9804991483688354,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5b37beb7.jpg",
+      "residual": 0.8233895591950625,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9660784006118774,
+      "query": "runs/steel_v3/external/severstal_v1/images/6ce9ef450.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e857c7372.jpg",
+      "residual": 0.8141582829192264,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9925090074539185,
+      "query": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9db16f031.jpg",
+      "residual": 0.8780851736039097,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9979106783866882,
+      "query": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "residual": 0.9090841791805387,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9909636974334717,
+      "query": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c5f88471b.jpg",
+      "residual": 0.8592111935785008,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9926227331161499,
+      "query": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8689011252779305,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9963332414627075,
+      "query": "runs/steel_v3/external/severstal_v1/images/6d7bc57d2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8387772362991404,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9892007112503052,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9db16f031.jpg",
+      "residual": 0.813598658707698,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9844896793365479,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "residual": 0.8372914083853321,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9830114841461182,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "residual": 0.8243899039850098,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9930705428123474,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8557971186601943,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934864044189453,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8046035046601553,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9841641783714294,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33469843.jpg",
+      "residual": 0.8052742295422833,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9943889379501343,
+      "query": "runs/steel_v3/external/severstal_v1/images/6e4a7cca6.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8436345620168686,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999980330467224,
+      "query": "runs/steel_v3/external/severstal_v1/images/6eb8690cd.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a67df9196.jpg",
+      "residual": 0.9999999733486513,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9876829981803894,
+      "query": "runs/steel_v3/external/severstal_v1/images/7095dc41e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/febd24f9a.jpg",
+      "residual": 0.8003467644746785,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9962167739868164,
+      "query": "runs/steel_v3/external/severstal_v1/images/732bd67ee.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7bb25cc94.jpg",
+      "residual": 0.856365945440378,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9824428558349609,
+      "query": "runs/steel_v3/external/severstal_v1/images/739a0aa20.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b9b5cb6f5.jpg",
+      "residual": 0.9609116955903183,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/741a5c461.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dae3c563a.jpg",
+      "residual": 0.9999999985133112,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994617760181427,
+      "query": "runs/steel_v3/external/severstal_v1/images/748dffce7.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ae3ad362b.jpg",
+      "residual": 0.8007994665571442,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999998211860657,
+      "query": "runs/steel_v3/external/severstal_v1/images/76096b17b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d490180a3.jpg",
+      "residual": 0.9999999993187445,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.990119218826294,
+      "query": "runs/steel_v3/external/severstal_v1/images/776ed4605.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/85294cff9.jpg",
+      "residual": 0.8352360651660982,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9901383519172668,
+      "query": "runs/steel_v3/external/severstal_v1/images/776ed4605.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9c1c0d47b.jpg",
+      "residual": 0.8445745129461767,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9861669540405273,
+      "query": "runs/steel_v3/external/severstal_v1/images/776ed4605.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56df9123.jpg",
+      "residual": 0.8228286188565697,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9912600517272949,
+      "query": "runs/steel_v3/external/severstal_v1/images/776ed4605.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8cd71412.jpg",
+      "residual": 0.8663079982746977,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9891313910484314,
+      "query": "runs/steel_v3/external/severstal_v1/images/776ed4605.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dbac90dc5.jpg",
+      "residual": 0.8265109882826855,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999992251396179,
+      "query": "runs/steel_v3/external/severstal_v1/images/78416c3d0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e34f68168.jpg",
+      "residual": 0.9999999958104949,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9940962791442871,
+      "query": "runs/steel_v3/external/severstal_v1/images/78c25510b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/7a7aea2c1.jpg",
+      "residual": 0.8398803882659989,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9935999512672424,
+      "query": "runs/steel_v3/external/severstal_v1/images/7a7aea2c1.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "residual": 0.8060120272389562,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9939740896224976,
+      "query": "runs/steel_v3/external/severstal_v1/images/7a7aea2c1.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c15d5b333.jpg",
+      "residual": 0.8224005860990196,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9712581634521484,
+      "query": "runs/steel_v3/external/severstal_v1/images/7bb25cc94.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b3b1e1046.jpg",
+      "residual": 0.8180049313499963,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932530522346497,
+      "query": "runs/steel_v3/external/severstal_v1/images/7c3930f4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8591850844734934,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9982041120529175,
+      "query": "runs/steel_v3/external/severstal_v1/images/7da901e89.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a5ed4358c.jpg",
+      "residual": 0.8019443562410719,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9904274940490723,
+      "query": "runs/steel_v3/external/severstal_v1/images/7eb958c89.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a2889c2fa.jpg",
+      "residual": 0.8570637650593025,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9929769039154053,
+      "query": "runs/steel_v3/external/severstal_v1/images/7eb958c89.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "residual": 0.8837544796402593,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9929776191711426,
+      "query": "runs/steel_v3/external/severstal_v1/images/7eb958c89.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "residual": 0.8837546815128503,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9912437200546265,
+      "query": "runs/steel_v3/external/severstal_v1/images/7eb958c89.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.8646573337986654,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869257211685181,
+      "query": "runs/steel_v3/external/severstal_v1/images/7f4bbb940.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "residual": 0.8499850083294272,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9888789653778076,
+      "query": "runs/steel_v3/external/severstal_v1/images/8345249a8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/febd24f9a.jpg",
+      "residual": 0.8272545004208821,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9837822914123535,
+      "query": "runs/steel_v3/external/severstal_v1/images/83e63937d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/aee116071.jpg",
+      "residual": 0.8333249520053406,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9833158254623413,
+      "query": "runs/steel_v3/external/severstal_v1/images/83e63937d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c6faa8c55.jpg",
+      "residual": 0.8401428503771574,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.991425096988678,
+      "query": "runs/steel_v3/external/severstal_v1/images/85294cff9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9c1c0d47b.jpg",
+      "residual": 0.886666095876675,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9926848411560059,
+      "query": "runs/steel_v3/external/severstal_v1/images/85294cff9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56df9123.jpg",
+      "residual": 0.8798123706433669,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9906332492828369,
+      "query": "runs/steel_v3/external/severstal_v1/images/85294cff9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8cd71412.jpg",
+      "residual": 0.8304295039328555,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9910138845443726,
+      "query": "runs/steel_v3/external/severstal_v1/images/85294cff9.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dbac90dc5.jpg",
+      "residual": 0.8753252932210398,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.995520293712616,
+      "query": "runs/steel_v3/external/severstal_v1/images/854baa70c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "residual": 0.847321726478671,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9823628664016724,
+      "query": "runs/steel_v3/external/severstal_v1/images/854baa70c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.836802345316445,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9951376914978027,
+      "query": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/9efc6682e.jpg",
+      "residual": 0.8456995515140994,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9931602478027344,
+      "query": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c15d5b333.jpg",
+      "residual": 0.8049019441527718,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9928317070007324,
+      "query": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/caf49d870.jpg",
+      "residual": 0.8494845358294112,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.992832601070404,
+      "query": "runs/steel_v3/external/severstal_v1/images/85adaa491.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ef5c1b08e.jpg",
+      "residual": 0.8494836205154177,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9647495746612549,
+      "query": "runs/steel_v3/external/severstal_v1/images/87a5ac2f8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "residual": 0.8281821735716065,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999999403953552,
+      "query": "runs/steel_v3/external/severstal_v1/images/8c2a5c8f7.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/abedd15e2.jpg",
+      "residual": 0.9999999986716511,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.990530252456665,
+      "query": "runs/steel_v3/external/severstal_v1/images/8c75dcd4a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.831913033066302,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9957525730133057,
+      "query": "runs/steel_v3/external/severstal_v1/images/8c75dcd4a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8107685453822094,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9947731494903564,
+      "query": "runs/steel_v3/external/severstal_v1/images/8cd9ca854.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8212234300601766,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9934283494949341,
+      "query": "runs/steel_v3/external/severstal_v1/images/8d5dde91c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "residual": 0.8053926158689872,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9862475395202637,
+      "query": "runs/steel_v3/external/severstal_v1/images/8ddf889d8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a2889c2fa.jpg",
+      "residual": 0.8996572504025311,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9903782606124878,
+      "query": "runs/steel_v3/external/severstal_v1/images/8ddf889d8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "residual": 0.8323004927286803,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9955941438674927,
+      "query": "runs/steel_v3/external/severstal_v1/images/8ddf889d8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d9077b7f2.jpg",
+      "residual": 0.908653745236553,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.990379810333252,
+      "query": "runs/steel_v3/external/severstal_v1/images/8ddf889d8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "residual": 0.8323006289278327,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9896220564842224,
+      "query": "runs/steel_v3/external/severstal_v1/images/8ddf889d8.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.8251110308572316,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.986697793006897,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f5e37d0a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ad6506c7b.jpg",
+      "residual": 0.8099642031214785,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9902750253677368,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f5e37d0a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/be65d7bb7.jpg",
+      "residual": 0.8610015191616394,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9889518618583679,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f5e37d0a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e658a2891.jpg",
+      "residual": 0.829946088274544,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9892489910125732,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f5e37d0a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ec58aa10d.jpg",
+      "residual": 0.8335823539975231,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9872248768806458,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f5e37d0a.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/febd24f9a.jpg",
+      "residual": 0.8145081196136876,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9887915849685669,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8227582116178715,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.991364598274231,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8076526158208809,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9956405758857727,
+      "query": "runs/steel_v3/external/severstal_v1/images/8f7a6532b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33469843.jpg",
+      "residual": 0.8599524946415733,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9850304126739502,
+      "query": "runs/steel_v3/external/severstal_v1/images/933a9dc8b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "residual": 0.8168294242454897,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9929490089416504,
+      "query": "runs/steel_v3/external/severstal_v1/images/933a9dc8b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8464656067052341,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9933039546012878,
+      "query": "runs/steel_v3/external/severstal_v1/images/9844183a4.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c7fb9db8c.jpg",
+      "residual": 0.8172936140215759,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9964666962623596,
+      "query": "runs/steel_v3/external/severstal_v1/images/99923d074.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/df6e8da02.jpg",
+      "residual": 0.8557120343986218,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.992685079574585,
+      "query": "runs/steel_v3/external/severstal_v1/images/9c1c0d47b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8cd71412.jpg",
+      "residual": 0.8209692405317326,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9936933517456055,
+      "query": "runs/steel_v3/external/severstal_v1/images/9c1c0d47b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dbac90dc5.jpg",
+      "residual": 0.8532419996446003,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9513978958129883,
+      "query": "runs/steel_v3/external/severstal_v1/images/9c4ed4726.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab710a287.jpg",
+      "residual": 0.808129857818342,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.971818745136261,
+      "query": "runs/steel_v3/external/severstal_v1/images/9db16f031.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "residual": 0.8282407568331565,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9918419122695923,
+      "query": "runs/steel_v3/external/severstal_v1/images/9db16f031.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "residual": 0.8469098092300401,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.994723916053772,
+      "query": "runs/steel_v3/external/severstal_v1/images/9db16f031.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8876046753572708,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9659801721572876,
+      "query": "runs/steel_v3/external/severstal_v1/images/9dc65bc1e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ba0e69f45.jpg",
+      "residual": 0.833344672081303,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9781826734542847,
+      "query": "runs/steel_v3/external/severstal_v1/images/9dc65bc1e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fe689cf0a.jpg",
+      "residual": 0.8956523942369772,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9936023354530334,
+      "query": "runs/steel_v3/external/severstal_v1/images/9efc6682e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/caf49d870.jpg",
+      "residual": 0.8100864817550749,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9913120269775391,
+      "query": "runs/steel_v3/external/severstal_v1/images/9efc6682e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ec8c34113.jpg",
+      "residual": 0.8634189714734559,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9936027526855469,
+      "query": "runs/steel_v3/external/severstal_v1/images/9efc6682e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ef5c1b08e.jpg",
+      "residual": 0.8100855331693195,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9817171096801758,
+      "query": "runs/steel_v3/external/severstal_v1/images/9f054c54f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "residual": 0.8258490267611284,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9806865453720093,
+      "query": "runs/steel_v3/external/severstal_v1/images/9f054c54f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8061025106685138,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.981570839881897,
+      "query": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "residual": 0.8095756950412869,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9859493374824524,
+      "query": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8594259300167338,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9890773892402649,
+      "query": "runs/steel_v3/external/severstal_v1/images/a16672b15.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.812460044925593,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.991797924041748,
+      "query": "runs/steel_v3/external/severstal_v1/images/a2889c2fa.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "residual": 0.8887212625083457,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9862071871757507,
+      "query": "runs/steel_v3/external/severstal_v1/images/a2889c2fa.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d9077b7f2.jpg",
+      "residual": 0.8915512278701552,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9917981028556824,
+      "query": "runs/steel_v3/external/severstal_v1/images/a2889c2fa.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "residual": 0.8887216531831659,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9882551431655884,
+      "query": "runs/steel_v3/external/severstal_v1/images/a2889c2fa.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.8834902786840205,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999973177909851,
+      "query": "runs/steel_v3/external/severstal_v1/images/a335fc5cc.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fb352c185.jpg",
+      "residual": 0.9999999733489439,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9819575548171997,
+      "query": "runs/steel_v3/external/severstal_v1/images/a3eac30dc.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac912ddc4.jpg",
+      "residual": 0.8186274824615727,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.989246129989624,
+      "query": "runs/steel_v3/external/severstal_v1/images/a44dd8116.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b98aee209.jpg",
+      "residual": 0.9088991928398693,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9914811253547668,
+      "query": "runs/steel_v3/external/severstal_v1/images/a44dd8116.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e86b2f3e2.jpg",
+      "residual": 0.8776880426399506,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.974990725517273,
+      "query": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.9013913305860121,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9960910081863403,
+      "query": "runs/steel_v3/external/severstal_v1/images/a56d4b7be.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f62546cde.jpg",
+      "residual": 0.8215739825860167,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.987855076789856,
+      "query": "runs/steel_v3/external/severstal_v1/images/a56df9123.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dbac90dc5.jpg",
+      "residual": 0.8203393730114095,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9711340069770813,
+      "query": "runs/steel_v3/external/severstal_v1/images/a886bfcfc.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c0e34b64b.jpg",
+      "residual": 0.8042357135620225,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9667252898216248,
+      "query": "runs/steel_v3/external/severstal_v1/images/a886bfcfc.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8117693439531533,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9956680536270142,
+      "query": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "residual": 0.8287610322097844,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9890993237495422,
+      "query": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8607355456374258,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9588111042976379,
+      "query": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eb630c931.jpg",
+      "residual": 0.8310393254239449,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9821779727935791,
+      "query": "runs/steel_v3/external/severstal_v1/images/a8b77ce4d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8576354420462993,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9919448494911194,
+      "query": "runs/steel_v3/external/severstal_v1/images/a8cd71412.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/dbac90dc5.jpg",
+      "residual": 0.824349930693747,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9790288209915161,
+      "query": "runs/steel_v3/external/severstal_v1/images/a9414f90f.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f81b617ec.jpg",
+      "residual": 0.8188761663567452,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9807372093200684,
+      "query": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "residual": 0.8212077941623879,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9819977283477783,
+      "query": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c5f88471b.jpg",
+      "residual": 0.8159400951537472,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9694743752479553,
+      "query": "runs/steel_v3/external/severstal_v1/images/ab16f0e09.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8816707460793451,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9687647819519043,
+      "query": "runs/steel_v3/external/severstal_v1/images/ab710a287.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "residual": 0.831333587244903,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9894988536834717,
+      "query": "runs/steel_v3/external/severstal_v1/images/ab710a287.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c0e34b64b.jpg",
+      "residual": 0.8352480092609773,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.995164155960083,
+      "query": "runs/steel_v3/external/severstal_v1/images/abab01f92.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ff6e35e0a.jpg",
+      "residual": 0.8235138461107894,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9851851463317871,
+      "query": "runs/steel_v3/external/severstal_v1/images/ac0682b30.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ad6506c7b.jpg",
+      "residual": 0.8030350451405461,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9845501184463501,
+      "query": "runs/steel_v3/external/severstal_v1/images/ac0682b30.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d81eb8a93.jpg",
+      "residual": 0.8000246345523194,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9830401539802551,
+      "query": "runs/steel_v3/external/severstal_v1/images/ac0682b30.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e5ea04944.jpg",
+      "residual": 0.8033152709388112,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9852522015571594,
+      "query": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c0e34b64b.jpg",
+      "residual": 0.8495884041130415,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9920635223388672,
+      "query": "runs/steel_v3/external/severstal_v1/images/ac48ab24b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8321857788410209,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/ad5a2ea44.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e9fa75516.jpg",
+      "residual": 0.9999999946370013,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9881777167320251,
+      "query": "runs/steel_v3/external/severstal_v1/images/ad6506c7b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/be65d7bb7.jpg",
+      "residual": 0.8158917296931331,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9869498610496521,
+      "query": "runs/steel_v3/external/severstal_v1/images/ad6506c7b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e658a2891.jpg",
+      "residual": 0.8040088261699193,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999997615814209,
+      "query": "runs/steel_v3/external/severstal_v1/images/ae35b6067.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/fdb5ae9d4.jpg",
+      "residual": 0.9999999942626828,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9849850535392761,
+      "query": "runs/steel_v3/external/severstal_v1/images/aee116071.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c6faa8c55.jpg",
+      "residual": 0.8384745695135558,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9933508038520813,
+      "query": "runs/steel_v3/external/severstal_v1/images/b34091037.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c199d741a.jpg",
+      "residual": 0.900384773188967,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9896783828735352,
+      "query": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/c5f88471b.jpg",
+      "residual": 0.8371386328795752,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9949253797531128,
+      "query": "runs/steel_v3/external/severstal_v1/images/b43ea2c01.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8930653241202103,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999993443489075,
+      "query": "runs/steel_v3/external/severstal_v1/images/b46dafae2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ce5f0cec3.jpg",
+      "residual": 0.9999999965913668,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.968306839466095,
+      "query": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "residual": 0.8528327252909149,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9939032793045044,
+      "query": "runs/steel_v3/external/severstal_v1/images/b57d15322.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.8134564101094719,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9961103200912476,
+      "query": "runs/steel_v3/external/severstal_v1/images/b66e31dfb.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e2b3cf9a4.jpg",
+      "residual": 0.8554721834200203,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9931020736694336,
+      "query": "runs/steel_v3/external/severstal_v1/images/b98aee209.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e86b2f3e2.jpg",
+      "residual": 0.8982026744284849,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 1.0,
+      "query": "runs/steel_v3/external/severstal_v1/images/bd0e26062.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e7d7c87e2.jpg",
+      "residual": 0.9999999949072349,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9915227293968201,
+      "query": "runs/steel_v3/external/severstal_v1/images/be65d7bb7.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e658a2891.jpg",
+      "residual": 0.868419883202543,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9891626834869385,
+      "query": "runs/steel_v3/external/severstal_v1/images/be65d7bb7.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ec58aa10d.jpg",
+      "residual": 0.8474311120699276,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9928382635116577,
+      "query": "runs/steel_v3/external/severstal_v1/images/c0e34b64b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "residual": 0.8118046200678553,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9886714220046997,
+      "query": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8188825803109857,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9798493385314941,
+      "query": "runs/steel_v3/external/severstal_v1/images/c330ba942.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33e7a4b3.jpg",
+      "residual": 0.8155410424988161,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9894214868545532,
+      "query": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d9077b7f2.jpg",
+      "residual": 0.8391515232925878,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999985694885254,
+      "query": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "residual": 0.999999971423424,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932113885879517,
+      "query": "runs/steel_v3/external/severstal_v1/images/c35fa49e2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.9175150782112647,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9842242002487183,
+      "query": "runs/steel_v3/external/severstal_v1/images/c5f88471b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d0befd683.jpg",
+      "residual": 0.8547977270075382,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999971985816956,
+      "query": "runs/steel_v3/external/severstal_v1/images/caf49d870.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ef5c1b08e.jpg",
+      "residual": 0.9999999341707528,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9710651636123657,
+      "query": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "residual": 0.849653863901745,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.968595027923584,
+      "query": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5b37beb7.jpg",
+      "residual": 0.8198294451877559,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9518603682518005,
+      "query": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d5e8af85b.jpg",
+      "residual": 0.8085214811757477,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9715262651443481,
+      "query": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "residual": 0.8409284747739373,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9717347621917725,
+      "query": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8016033282314109,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.958012580871582,
+      "query": "runs/steel_v3/external/severstal_v1/images/cbb659739.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f03379160.jpg",
+      "residual": 0.8241775311663433,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9912848472595215,
+      "query": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d38a0784b.jpg",
+      "residual": 0.8199189961936906,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9761682748794556,
+      "query": "runs/steel_v3/external/severstal_v1/images/cd04164a0.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/d7eb453fe.jpg",
+      "residual": 0.8288360665245597,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9952152371406555,
+      "query": "runs/steel_v3/external/severstal_v1/images/d31e0200c.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8000610256217272,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9684970378875732,
+      "query": "runs/steel_v3/external/severstal_v1/images/d5e8af85b.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8099261246342264,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9850457906723022,
+      "query": "runs/steel_v3/external/severstal_v1/images/d70e75dca.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "residual": 0.8724890336149232,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9901698231697083,
+      "query": "runs/steel_v3/external/severstal_v1/images/d81eb8a93.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e5ea04944.jpg",
+      "residual": 0.8746328857236096,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9894227981567383,
+      "query": "runs/steel_v3/external/severstal_v1/images/d9077b7f2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "residual": 0.8391517858153772,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9907534122467041,
+      "query": "runs/steel_v3/external/severstal_v1/images/d9077b7f2.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.8411696481602355,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9999997615814209,
+      "query": "runs/steel_v3/external/severstal_v1/images/dc0c6c0de.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e4d9efbaa.jpg",
+      "residual": 0.9999999997690772,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9918594360351562,
+      "query": "runs/steel_v3/external/severstal_v1/images/dc4c76517.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e89c99064.jpg",
+      "residual": 0.8700895380025135,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9932122230529785,
+      "query": "runs/steel_v3/external/severstal_v1/images/e4da37c1e.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/e8b4ddc4d.jpg",
+      "residual": 0.9175154313834936,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9890520572662354,
+      "query": "runs/steel_v3/external/severstal_v1/images/e658a2891.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/ec58aa10d.jpg",
+      "residual": 0.8225261005516576,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9672685861587524,
+      "query": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eb630c931.jpg",
+      "residual": 0.8079150978662264,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9913995265960693,
+      "query": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "residual": 0.8624962205495623,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.993970513343811,
+      "query": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f03379160.jpg",
+      "residual": 0.8648401063074693,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.984541118144989,
+      "query": "runs/steel_v3/external/severstal_v1/images/e941885fb.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f33469843.jpg",
+      "residual": 0.8022084738481234,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.987141489982605,
+      "query": "runs/steel_v3/external/severstal_v1/images/ec58aa10d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/febd24f9a.jpg",
+      "residual": 0.8068217685895399,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9837825298309326,
+      "query": "runs/steel_v3/external/severstal_v1/images/eed932172.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f03379160.jpg",
+      "residual": 0.850470983604669,
+      "view": "full"
+    },
+    {
+      "dataset": "within",
+      "intensity": 0.9672362804412842,
+      "query": "runs/steel_v3/external/severstal_v1/images/f2a7da76d.jpg",
+      "reference": "runs/steel_v3/external/severstal_v1/images/f62546cde.jpg",
+      "residual": 0.830694980077816,
+      "view": "full"
+    }
+  ],
+  "summary": {
+    "across": 116988300,
+    "both": 24,
+    "high": 8607,
+    "high_residual": 42,
+    "unique": 2346,
+    "within": {
+      "coarse": 190160,
+      "dataset": "within",
+      "flagged": 76995,
+      "maximum": 0.9999999997690772,
+      "median": 0.12805660964696647,
+      "p95": 0.6224728195218295,
+      "pairs": 22214445,
+      "residual_ge_80": 502,
+      "unique_queries": 3293,
+      "unique_references": 3264,
+      "view": "full",
+      "zero_variance": 0
+    }
+  },
+  "tables": [
+    {
+      "coarse": 584,
+      "dataset": "gc10",
+      "flagged": 153,
+      "maximum": 0.770778609790845,
+      "median": 0.3077802774210845,
+      "p95": 0.6134370839030967,
+      "pairs": 13798620,
+      "residual_ge_80": 0,
+      "unique_queries": 49,
+      "unique_references": 108,
+      "view": "0",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 1697,
+      "dataset": "gc10",
+      "flagged": 510,
+      "maximum": 0.817002910489798,
+      "median": 0.19229008228736078,
+      "p95": 0.463271460578517,
+      "pairs": 13798620,
+      "residual_ge_80": 1,
+      "unique_queries": 138,
+      "unique_references": 199,
+      "view": "1088",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 688,
+      "dataset": "gc10",
+      "flagged": 225,
+      "maximum": 0.9146812086975854,
+      "median": 0.28645218439237813,
+      "p95": 0.5779754543675916,
+      "pairs": 13798620,
+      "residual_ge_80": 1,
+      "unique_queries": 130,
+      "unique_references": 65,
+      "view": "384",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 2810,
+      "dataset": "gc10",
+      "flagged": 813,
+      "maximum": 0.6837252908879388,
+      "median": 0.06380461139228266,
+      "p95": 0.5425119089457704,
+      "pairs": 13798620,
+      "residual_ge_80": 0,
+      "unique_queries": 186,
+      "unique_references": 220,
+      "view": "768",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 5716,
+      "dataset": "gc10",
+      "flagged": 2068,
+      "maximum": 0.905369364192734,
+      "median": 0.44188523252854583,
+      "p95": 0.7711697282786889,
+      "pairs": 13798620,
+      "residual_ge_80": 40,
+      "unique_queries": 668,
+      "unique_references": 302,
+      "view": "full",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 2504,
+      "dataset": "neu",
+      "flagged": 265,
+      "maximum": 0.05497204378797567,
+      "median": -0.00012619965509481912,
+      "p95": 0.0295881804079621,
+      "pairs": 9599040,
+      "residual_ge_80": 0,
+      "unique_queries": 195,
+      "unique_references": 15,
+      "view": "0",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 6706,
+      "dataset": "neu",
+      "flagged": 1884,
+      "maximum": 0.08887936983628525,
+      "median": -9.106883009226893e-05,
+      "p95": 0.030625859798259977,
+      "pairs": 9599040,
+      "residual_ge_80": 0,
+      "unique_queries": 936,
+      "unique_references": 32,
+      "view": "1088",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 4194,
+      "dataset": "neu",
+      "flagged": 924,
+      "maximum": 0.08454148972429024,
+      "median": 0.002408886970042357,
+      "p95": 0.03369252684792592,
+      "pairs": 9599040,
+      "residual_ge_80": 0,
+      "unique_queries": 521,
+      "unique_references": 19,
+      "view": "384",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 7208,
+      "dataset": "neu",
+      "flagged": 1758,
+      "maximum": 0.11105904695921673,
+      "median": 0.0014713574342427548,
+      "p95": 0.03251581089218295,
+      "pairs": 9599040,
+      "residual_ge_80": 0,
+      "unique_queries": 687,
+      "unique_references": 24,
+      "view": "768",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 82,
+      "dataset": "neu",
+      "flagged": 7,
+      "maximum": 0.023778602188214107,
+      "median": 0.0054356434667731015,
+      "p95": 0.023093481586455498,
+      "pairs": 9599040,
+      "residual_ge_80": 0,
+      "unique_queries": 5,
+      "unique_references": 4,
+      "view": "full",
+      "zero_variance": 0
+    },
+    {
+      "coarse": 190160,
+      "dataset": "within",
+      "flagged": 76995,
+      "maximum": 0.9999999997690772,
+      "median": 0.12805660964696647,
+      "p95": 0.6224728195218295,
+      "pairs": 22214445,
+      "residual_ge_80": 502,
+      "unique_queries": 3293,
+      "unique_references": 3264,
+      "view": "full",
+      "zero_variance": 0
+    }
+  ]
+}

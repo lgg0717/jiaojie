@@ -1,0 +1,64 @@
+{
+  "arms": {
+    "blind": [
+      "blind",
+      "short",
+      "survival"
+    ],
+    "both": [
+      "aligned",
+      "both",
+      "survival"
+    ],
+    "geometric": [
+      "aligned",
+      "short",
+      "geometric"
+    ],
+    "long": [
+      "aligned",
+      "long",
+      "survival"
+    ],
+    "move": [
+      "aligned",
+      "short",
+      "none"
+    ],
+    "quality": [
+      "aligned",
+      "none",
+      "survival"
+    ],
+    "short": [
+      "aligned",
+      "short",
+      "survival"
+    ],
+    "transposed": [
+      "transposed",
+      "short",
+      "survival"
+    ]
+  },
+  "code": {
+    "models/contour/transverse.py": "b99e599ad17e781437e0ad61be625a03f98b686bb89c4f5c5436151c722fd452",
+    "reports/crossfit/axis_models_lock.json": "f7710cb33fc4e42cd7d687c11536bbc7ed751c604193ac433fdec272198fb38a",
+    "reports/crossfit/screen_lock.json": "b601303adb179a2ff9e78ad9a50309e08802301c48facd754bf820f9656169af",
+    "reports/crossfit/短向更新补充预设.md": "708e5764cdca9b1d930cc413659c9c1e242da8b3c01b05ac508c935aad02605c",
+    "runs/cf_axis_models/exclude0_aligned/receipt.json": "0e9d9faf859ef639a6b10cc4bf59684296decaa36ac8b8c57dc58e57cf2f7297",
+    "runs/cf_axis_models/exclude0_blind/receipt.json": "472f84b03d5bf8c8865dd4eb08c93764c6fdd006658e0358265a1895d4f9aa44",
+    "runs/cf_axis_models/exclude0_transposed/receipt.json": "d9f380c9ae50c6659790b846739b26ecd7b190787b074e7235c0bc8d365efe8c",
+    "runs/cf_axis_models/exclude1_aligned/receipt.json": "a3908a3b67a601100dafbd46baa642147a0819d306aa7590b24cdc01840fe494",
+    "runs/cf_axis_models/exclude1_blind/receipt.json": "28bbd7ac754037e52d38647696c6de4f8b1e19b62b99a15fcb931c7d09dd6290",
+    "runs/cf_axis_models/exclude1_transposed/receipt.json": "2409b95ebbce21793242ac4f75928b5c40d0b755fa8c5a835008c79d2ff30a07",
+    "runs/cf_axis_models/exclude2_aligned/receipt.json": "a09da6cf2e4f5f59d853e7bbd4d210a2ca9215ce05b91b3e593fe595f99bca2a",
+    "runs/cf_axis_models/exclude2_blind/receipt.json": "ea3a16a1d5129c4314d71f4f1f913b9253b06f43152c7fb7f10e712738d45d02",
+    "runs/cf_axis_models/exclude2_transposed/receipt.json": "fa75b9d401723954244c8896889013d9d8494e87de1b3ac2b7b03379779a03d7",
+    "runs/cf_candidates/fold0.json": "2d24df0aa0015a5f5e7f6c81acfb6000924acc2f04f78001a58b69efc475b2c4",
+    "scripts/crossfit/transverse.py": "68de28772eaa94b49d09fe20641e48c8c5659b25e66a5a7b846d45a9794f6e20"
+  },
+  "created": "2026-12-23T00:44:51+08:00",
+  "development_fold": 0,
+  "formal": false
+}

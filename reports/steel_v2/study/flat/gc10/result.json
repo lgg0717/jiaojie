@@ -1,0 +1,155 @@
+{
+  "batch": 8,
+  "budgets": {
+    "hit": {
+      "base": [
+        2591790,
+        6509260800
+      ],
+      "detector": [
+        1864494,
+        4793292800
+      ],
+      "operations": {
+        "clip_odds_sort": 153600,
+        "context_pairs": 87552,
+        "geometry": 98304,
+        "trees": 832560
+      },
+      "readout_constants": 11030,
+      "reduction": [
+        27.635958160190444,
+        26.34394344746488
+      ],
+      "total": [
+        1875524,
+        4794464816
+      ],
+      "trees": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 6,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      }
+    },
+    "ordinary": {
+      "base": [
+        2591790,
+        6509260800
+      ],
+      "detector": [
+        1864494,
+        4793292800
+      ],
+      "operations": {
+        "clip_odds_sort": 153600,
+        "context_pairs": 87552,
+        "geometry": 98304,
+        "trees": 832560
+      },
+      "readout_constants": 11030,
+      "reduction": [
+        27.635958160190444,
+        26.34394344746488
+      ],
+      "total": [
+        1875524,
+        4794464816
+      ],
+      "trees": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 6,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      }
+    },
+    "r0_adjusted": {
+      "base": [
+        2591790,
+        6509260800
+      ],
+      "detector": [
+        2591790,
+        6509260800
+      ],
+      "operations": {
+        "clip_odds_sort": 153600,
+        "context_pairs": 87552,
+        "geometry": 98304,
+        "trees": 832560
+      },
+      "readout_constants": 11030,
+      "reduction": [
+        -0.42557460288064064,
+        -0.018005362452222506
+      ],
+      "total": [
+        2602820,
+        6510432816
+      ],
+      "trees": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 6,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      }
+    }
+  },
+  "dataset": "gc10",
+  "decision": {
+    "accepted": true,
+    "residual_interval_above_zero": {
+      "vs_r0": false,
+      "vs_v1": false
+    },
+    "status": "supported_on_development",
+    "tests": {
+      "no_weld_vs_r0": true,
+      "no_weld_vs_v1": true,
+      "operations": true,
+      "overall": true,
+      "positive_joint": true,
+      "slender": true,
+      "weights": true
+    }
+  },
+  "files": {
+    "reports/steel_v2/confirm/gc10.json": "8b0c8a1dbf2df93b8ed83a07c1a3910cc9b47b753719d20f99dfcad60936575e",
+    "reports/steel_v2/study/flat/gc10/best.json": "fe3facb612a2dc70b77b317b2fb2bdfeef69757bc01b7b9ff26806deb5dd526d",
+    "reports/steel_v2/study/flat/gc10/last.json": "df2864b82587495e01cda14505fca0e644a88f42e8f41a4d1bd05408e8f9381f",
+    "reports/steel_v2/study/flat/gc10/lock.json": "a7e9dc274afa8586af23c784e0e39831773f2cc9bc94d228f467080819f82a94"
+  },
+  "precision": "FP32",
+  "primary": "best",
+  "version": "flat"
+}

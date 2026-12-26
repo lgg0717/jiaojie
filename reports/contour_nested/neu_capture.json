@@ -1,0 +1,16 @@
+{
+  "images": 1296,
+  "lock": "5788302526dd981d1ca75541050d98a0ca7057206b5e62872189b6e5071c2ca4",
+  "only_train": true,
+  "receipts": {
+    "runs/contour_nested_candidates/neu/inner0_on1/receipt.json": "ef742841509db488d51772956d91ea67613afe63271550af1b84fbe15e03efcd",
+    "runs/contour_nested_candidates/neu/inner0_on2/receipt.json": "1d8ea16f473d0d81515478bfaf39eb6ae8c91c94c0a622623af4cdcb775b3f2b",
+    "runs/contour_nested_candidates/neu/inner1_on0/receipt.json": "7d501d4b475168f62324f8ec5e53dc3fce53b849822bd9ee7a8e9d69deb58f92",
+    "runs/contour_nested_candidates/neu/inner1_on2/receipt.json": "40929c87aba0b2b55fcb885f02db60024b1d5dbf379636db884a39efe74ab8ab",
+    "runs/contour_nested_candidates/neu/inner2_on0/receipt.json": "c1debbeafe264d23af3ba2a280110d06ac89ae206960af4e3bf940a62ff63b18",
+    "runs/contour_nested_candidates/neu/inner2_on1/receipt.json": "25d2fc35d1a9877d0d3447ee3a3232554a1d920277171d93f38a54c1ba346a9e",
+    "runs/contour_nested_candidates/neu/student0_on0/receipt.json": "ef403a38ae8b372b3bd79aba80084a6b34e2aad5fa7a547a24865e0ee91802a6",
+    "runs/contour_nested_candidates/neu/student1_on1/receipt.json": "cfbd1e1d7ed3870f3525172c60191087eeb32d8d6cc97f569a8a80ca8bb61e29",
+    "runs/contour_nested_candidates/neu/student2_on2/receipt.json": "2e00dcaed50204f2227d1c21afa14426a7270040ba1ee4a4d990d3115a5bd1c3"
+  }
+}

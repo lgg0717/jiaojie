@@ -1,0 +1,15 @@
+{
+  "after": 4512,
+  "backend": "spatial_nhwc",
+  "before": 4512,
+  "dataset": "gc10",
+  "files": {
+    "runs/steel_unified/bundles/gc10_s44/manifest.json": "cc955725c202269c382c6ddc563542c47091842993dfbca01b756cce92eac607",
+    "runs/steel_unified/deploy/gc10/spatial_nhwc/s44.json.gz": "21de7ea61497706595d66707e27165a6c3524dd3a382fee39f518b1f82cf0065"
+  },
+  "frames": 230,
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "nms_changed": [],
+  "reference_changed": [],
+  "seed": 44
+}

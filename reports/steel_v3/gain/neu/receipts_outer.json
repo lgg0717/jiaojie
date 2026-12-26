@@ -1,0 +1,204 @@
+{
+  "all_seconds": 270.05807750020176,
+  "files": {
+    "reports/steel_v3/gain/neu/screen.json": "0fa70b91a6a9094434e2b42958ceec38e6627e30b5f8d2a5c8a1ebcf71134943",
+    "reports/steel_v3/gain/train_lock.json": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e",
+    "runs/steel_v3/gain/neu/hold0/s912/absolute.json": "81ade0b07d2375f21a822a9d3c52b4af096bf2177df928e1d81bf491a49aa2ea",
+    "runs/steel_v3/gain/neu/hold0/s912/absolute.npz": "de1f092a61b59dae7a11a1e9d0c2b112fb091d85981c1b13e00c0df990aed1f7",
+    "runs/steel_v3/gain/neu/hold0/s912/blind.json": "4959cd8eee281f5f534fd91d33ff574dc3a4b1a8a37de3bd4a4718aa0c80dc1c",
+    "runs/steel_v3/gain/neu/hold0/s912/blind.npz": "ff026e994f9d3767fa414176a7fd9f19cf5f3c07afc60bfbf395404f7343df4e",
+    "runs/steel_v3/gain/neu/hold0/s912/direct.json": "57ff6917317713a13bd9d6864ff291fbb7bb5e89d09af532f0ea0780e9354532",
+    "runs/steel_v3/gain/neu/hold0/s912/direct.npz": "7f707509bee3388d979976245b59a4a0d7ca7843470a3793fae9b3d020fbebfe",
+    "runs/steel_v3/gain/neu/hold0/s912/exchange.json": "47ca7569803ed5af771e358083ca32665308405b0302d82538a642724f06e791",
+    "runs/steel_v3/gain/neu/hold0/s912/exchange.npz": "65b64d7a83a6da6587744ab9b0e08963f07a5bc09eca080511cd6d7a7204f869",
+    "runs/steel_v3/gain/neu/hold0/s912/gain.json": "251b4d8ca1419af346e4bc637f302c7475531496ab9f3b11f0daf64a81beda92",
+    "runs/steel_v3/gain/neu/hold0/s912/gain.npz": "d5d365182b5f70c78fa9c10814301d39f08b8399ee97c8e68d0c265361382cc6",
+    "runs/steel_v3/gain/neu/hold1/s913/absolute.json": "eb74847bf8894bb36eae7a2c3469ae0281b2952d98dd28aafb2910b6edbdcfd0",
+    "runs/steel_v3/gain/neu/hold1/s913/absolute.npz": "1d91e0c3ea4c7fa3fcc89c8369170396ba1c50cfc3819dffdb5024aa1ab583ec",
+    "runs/steel_v3/gain/neu/hold1/s913/blind.json": "a3b811b210bf663b5f9abb6075294e4a35ae7296b78c9e935ea25ba941158797",
+    "runs/steel_v3/gain/neu/hold1/s913/blind.npz": "a5ba260d605a229e303119b0e220ba322bef175b20efcbf2cd4dd6c4c37d5666",
+    "runs/steel_v3/gain/neu/hold1/s913/direct.json": "5d75d86725d244f978967630cfed68794a9ef768eef27d6e4aa05e14e9e2e7ac",
+    "runs/steel_v3/gain/neu/hold1/s913/direct.npz": "498ae6f54c0723fdbafd1a5d55ebb1902bc2437fa95f0cb7114f229bffc69b41",
+    "runs/steel_v3/gain/neu/hold1/s913/exchange.json": "3f110b931400054ffc2e626632da4b0a5f193f2ea28681b33c0dc0c1c4f98080",
+    "runs/steel_v3/gain/neu/hold1/s913/exchange.npz": "1f4f47914b683f5a05013cc494e96498465525de7befe728dee89151196e4471",
+    "runs/steel_v3/gain/neu/hold1/s913/gain.json": "120334899b7a1dd6a1eb5e84af09eac17353c93bd5b68a7c9063d20ae59639fc",
+    "runs/steel_v3/gain/neu/hold1/s913/gain.npz": "bc679fb0732ad462d6bde3be46860484c93082b6f6adf5021b8e6d43656068a2",
+    "runs/steel_v3/gain/neu/hold2/s914/absolute.json": "dc4443b4cdf673ad9c56aab943d0cc776059ef725be399032f33500effda0602",
+    "runs/steel_v3/gain/neu/hold2/s914/absolute.npz": "761ad4f98958dcaa7d3626d61b54466042c2e9245fe13666900ce49b9b6c9b0b",
+    "runs/steel_v3/gain/neu/hold2/s914/blind.json": "6e45d76a98db980f6e66827c5280b320f1502cf6c43004cb3525afd9fad9519c",
+    "runs/steel_v3/gain/neu/hold2/s914/blind.npz": "0f4973091fa41ff8de09f45449d6a45b0a77b98babdf0c3f56f10dd5459e034d",
+    "runs/steel_v3/gain/neu/hold2/s914/direct.json": "c45e361f4de0e85c53dd62b920e4aed9c689ccae007d11847678cda5ef01a87a",
+    "runs/steel_v3/gain/neu/hold2/s914/direct.npz": "f2d4ffe1f5bc870ab255ec2cad269a1b7bf982e8d570e67a81c0f6922b844f4e",
+    "runs/steel_v3/gain/neu/hold2/s914/exchange.json": "2402eb38d825eaab0bc910ff7d070c118bae0b572a934b75e7b6b91f33ed607a",
+    "runs/steel_v3/gain/neu/hold2/s914/exchange.npz": "68c76762eef7abd82a1ad9487ca2f94f33d904dab6b9f76ff3c04286f0c45eb1",
+    "runs/steel_v3/gain/neu/hold2/s914/gain.json": "901e7d6fab41f450042d5df6d4afbd65a5a989a558209bf91046cd672a8a313f",
+    "runs/steel_v3/gain/neu/hold2/s914/gain.npz": "d9600793166695058d839ca66b45fb5cbaf2e2a640746c02ceeeb465d6cb7016",
+    "scripts/steel_v3/gain_audit.py": "72877a6102f608772fffbab08815aed0017e6c1a182e43b38ec838b7da3f67ab"
+  },
+  "forward": false,
+  "holdout_signatures": [
+    "99423b335d96a53475ba0b000ff78f38929d433450e80420bf31ac163c8741cc",
+    "d161ecd1cdd1dba845b49fe5220ec07bb9994d2593f260b7b988bcc378104764",
+    "fcc485f68a505f6307ed0cb54d158666a18dea2f4edbf8b2acea3f230c719900"
+  ],
+  "jobs": [
+    {
+      "exclude": 0,
+      "history": "251b4d8ca1419af346e4bc637f302c7475531496ab9f3b11f0daf64a81beda92",
+      "kind": "gain",
+      "n": 61902,
+      "seconds": 19.568157500005327,
+      "seed": 912,
+      "steps": 1944,
+      "weights": "d5d365182b5f70c78fa9c10814301d39f08b8399ee97c8e68d0c265361382cc6"
+    },
+    {
+      "exclude": 0,
+      "history": "81ade0b07d2375f21a822a9d3c52b4af096bf2177df928e1d81bf491a49aa2ea",
+      "kind": "absolute",
+      "n": 61902,
+      "seconds": 16.500915299984626,
+      "seed": 912,
+      "steps": 1944,
+      "weights": "de1f092a61b59dae7a11a1e9d0c2b112fb091d85981c1b13e00c0df990aed1f7"
+    },
+    {
+      "exclude": 0,
+      "history": "57ff6917317713a13bd9d6864ff291fbb7bb5e89d09af532f0ea0780e9354532",
+      "kind": "direct",
+      "n": 61902,
+      "seconds": 16.685389200109057,
+      "seed": 912,
+      "steps": 1944,
+      "weights": "7f707509bee3388d979976245b59a4a0d7ca7843470a3793fae9b3d020fbebfe"
+    },
+    {
+      "exclude": 0,
+      "history": "4959cd8eee281f5f534fd91d33ff574dc3a4b1a8a37de3bd4a4718aa0c80dc1c",
+      "kind": "blind",
+      "n": 61902,
+      "seconds": 18.598982900031842,
+      "seed": 912,
+      "steps": 1944,
+      "weights": "ff026e994f9d3767fa414176a7fd9f19cf5f3c07afc60bfbf395404f7343df4e"
+    },
+    {
+      "exclude": 0,
+      "history": "47ca7569803ed5af771e358083ca32665308405b0302d82538a642724f06e791",
+      "kind": "exchange",
+      "n": 61902,
+      "seconds": 18.658318100031465,
+      "seed": 912,
+      "steps": 1944,
+      "weights": "65b64d7a83a6da6587744ab9b0e08963f07a5bc09eca080511cd6d7a7204f869"
+    },
+    {
+      "exclude": 1,
+      "history": "120334899b7a1dd6a1eb5e84af09eac17353c93bd5b68a7c9063d20ae59639fc",
+      "kind": "gain",
+      "n": 61446,
+      "seconds": 18.81561689998489,
+      "seed": 913,
+      "steps": 1944,
+      "weights": "bc679fb0732ad462d6bde3be46860484c93082b6f6adf5021b8e6d43656068a2"
+    },
+    {
+      "exclude": 1,
+      "history": "eb74847bf8894bb36eae7a2c3469ae0281b2952d98dd28aafb2910b6edbdcfd0",
+      "kind": "absolute",
+      "n": 61446,
+      "seconds": 16.815337800071575,
+      "seed": 913,
+      "steps": 1944,
+      "weights": "1d91e0c3ea4c7fa3fcc89c8369170396ba1c50cfc3819dffdb5024aa1ab583ec"
+    },
+    {
+      "exclude": 1,
+      "history": "5d75d86725d244f978967630cfed68794a9ef768eef27d6e4aa05e14e9e2e7ac",
+      "kind": "direct",
+      "n": 61446,
+      "seconds": 17.111265899962746,
+      "seed": 913,
+      "steps": 1944,
+      "weights": "498ae6f54c0723fdbafd1a5d55ebb1902bc2437fa95f0cb7114f229bffc69b41"
+    },
+    {
+      "exclude": 1,
+      "history": "a3b811b210bf663b5f9abb6075294e4a35ae7296b78c9e935ea25ba941158797",
+      "kind": "blind",
+      "n": 61446,
+      "seconds": 17.98903950001113,
+      "seed": 913,
+      "steps": 1944,
+      "weights": "a5ba260d605a229e303119b0e220ba322bef175b20efcbf2cd4dd6c4c37d5666"
+    },
+    {
+      "exclude": 1,
+      "history": "3f110b931400054ffc2e626632da4b0a5f193f2ea28681b33c0dc0c1c4f98080",
+      "kind": "exchange",
+      "n": 61446,
+      "seconds": 20.292835299973376,
+      "seed": 913,
+      "steps": 1944,
+      "weights": "1f4f47914b683f5a05013cc494e96498465525de7befe728dee89151196e4471"
+    },
+    {
+      "exclude": 2,
+      "history": "901e7d6fab41f450042d5df6d4afbd65a5a989a558209bf91046cd672a8a313f",
+      "kind": "gain",
+      "n": 61627,
+      "seconds": 18.135927799972706,
+      "seed": 914,
+      "steps": 1944,
+      "weights": "d9600793166695058d839ca66b45fb5cbaf2e2a640746c02ceeeb465d6cb7016"
+    },
+    {
+      "exclude": 2,
+      "history": "dc4443b4cdf673ad9c56aab943d0cc776059ef725be399032f33500effda0602",
+      "kind": "absolute",
+      "n": 61627,
+      "seconds": 16.010355799924582,
+      "seed": 914,
+      "steps": 1944,
+      "weights": "761ad4f98958dcaa7d3626d61b54466042c2e9245fe13666900ce49b9b6c9b0b"
+    },
+    {
+      "exclude": 2,
+      "history": "c45e361f4de0e85c53dd62b920e4aed9c689ccae007d11847678cda5ef01a87a",
+      "kind": "direct",
+      "n": 61627,
+      "seconds": 16.99191940005403,
+      "seed": 914,
+      "steps": 1944,
+      "weights": "f2d4ffe1f5bc870ab255ec2cad269a1b7bf982e8d570e67a81c0f6922b844f4e"
+    },
+    {
+      "exclude": 2,
+      "history": "6e45d76a98db980f6e66827c5280b320f1502cf6c43004cb3525afd9fad9519c",
+      "kind": "blind",
+      "n": 61627,
+      "seconds": 18.690096700098366,
+      "seed": 914,
+      "steps": 1944,
+      "weights": "0f4973091fa41ff8de09f45449d6a45b0a77b98babdf0c3f56f10dd5459e034d"
+    },
+    {
+      "exclude": 2,
+      "history": "2402eb38d825eaab0bc910ff7d070c118bae0b572a934b75e7b6b91f33ed607a",
+      "kind": "exchange",
+      "n": 61627,
+      "seconds": 19.193919399986044,
+      "seed": 914,
+      "steps": 1944,
+      "weights": "68c76762eef7abd82a1ad9487ca2f94f33d904dab6b9f76ff3c04286f0c45eb1"
+    }
+  ],
+  "level": "outer",
+  "seconds_by_kind": {
+    "absolute": 49.32660889998078,
+    "blind": 55.27811910014134,
+    "direct": 50.78857450012583,
+    "exchange": 58.145072799990885,
+    "gain": 56.51970219996292
+  }
+}

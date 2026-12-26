@@ -1,0 +1,49 @@
+{
+  "archive": "23d0fdc75688bf378a1eb02a5cc3ff6d923d9fe4115d88a52ff1679706358990",
+  "isolated": true,
+  "self_test": [
+    {
+      "device": "cuda:0",
+      "ds": "neu",
+      "rows": 300,
+      "seed": 42,
+      "sha256": "ccacc4ab70ae0cae2a5806010ff6309c8b0f7e0048cbc9ae892115d582c976ca"
+    },
+    {
+      "device": "cuda:0",
+      "ds": "neu",
+      "rows": 300,
+      "seed": 43,
+      "sha256": "d92ae1c165576b1d1923e5709ed1db12418ffc7f57a3e051a890e5b606e0fabc"
+    },
+    {
+      "device": "cuda:0",
+      "ds": "neu",
+      "rows": 300,
+      "seed": 44,
+      "sha256": "c4e2ba6a4b6aa98449a0854c50be15451ef844d6fe8a1d8855286f7099cd48aa"
+    },
+    {
+      "device": "cuda:0",
+      "ds": "gc10",
+      "rows": 10,
+      "seed": 42,
+      "sha256": "bb8b55d0712a596f2d65aef53d094e882e94761a3bbf0aa9f5b9048ff109abcd"
+    },
+    {
+      "device": "cuda:0",
+      "ds": "gc10",
+      "rows": 5,
+      "seed": 43,
+      "sha256": "d8b1bf372d33216208f03eb549ce0da7c79324591eaefaf445bb96c3a90e948f"
+    },
+    {
+      "device": "cuda:0",
+      "ds": "gc10",
+      "rows": 14,
+      "seed": 44,
+      "sha256": "8bb5136c13daaedd595bfb63b1ac0688a4e46df61f96629e00f47d6a9722ea7a"
+    }
+  ],
+  "synthetic": true
+}

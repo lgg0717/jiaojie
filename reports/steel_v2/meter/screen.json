@@ -1,0 +1,310 @@
+{
+  "continue_nested": false,
+  "files": {
+    "models/steel_v2/fast.cpp": "9e305916177cc360ff3f736f95a6f6f19074c38fdfca30789afdfd2443bf3467",
+    "models/steel_v2/native.py": "3b9d6ceeab943316df6e8e89bd3dfddb81da5b407cbc09499145713e537ccd1c",
+    "models/steel_v2/priority.py": "be99ae13128777370a0a7c530db5782ff7c732edb69dce96475ee4645efe01c0",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/steel_v2/utility/gc10.json": "d4a8f2f82ea53e0adf3693b7a60bef027fdb6f559e4a21bbb3f52cd4dd66b717",
+    "reports/steel_v2/utility/selection.json": "f4d532a2bd02d7f6474fdd42bf2be67bc29dd44e05af32025859f58df5018fe7",
+    "reports/steel_v2/命中质量联合监督.md": "84182257c0f6ab49fe9b90c68bfe5bb9410290acc35240fef6b87ee37cff0f57",
+    "runs/contour_gc_candidates/fold0_original.npz": "d3f38fa184667423674a2247bdc2268e6edbb5002f81e2fa9d8258f535df0990",
+    "runs/contour_gc_candidates/fold1_original.npz": "a300de3d92e7d0b80b9c63114b363276a7a7d3ac1462827a8c97b2bda8344a7e",
+    "runs/contour_gc_candidates/fold2_original.npz": "097ab86bd41d55ebb0c6c5138892bce9af0192c518c9eaa83157d030e506e6e0",
+    "runs/steel_v2/kernels/9420d675cb9bec557c0b/build.json": "92dbd4b252811ef3be16027a640eafd6b8b4055e3975cf854dbc015a3769f810",
+    "runs/steel_v2/kernels/9420d675cb9bec557c0b/steel.dll": "749c167fb5bbb674e3e2b328cd03b25a6b1ce67991c130ab25a1f2690cb3acbe",
+    "runs/steel_v2/meter/screen.npz": "3f099759e5a04de6f030e54d2eaffeb7f691fee98a1dcee0b1b4384525a0642c",
+    "runs/steel_v2/utility/gc10/hold0.npz": "508f2345fe7924b150234c9378874f1e919723dcc24084116efe0faa63f26f2a",
+    "runs/steel_v2/utility/gc10/hold1.npz": "71a45a31442beb7146280d09ad8b463de721d715e51f037770477e7995decbf9",
+    "runs/steel_v2/utility/gc10/hold2.npz": "40b5f386d14fa5574b068e5342cb2d83c9540aa843513b6944a200fa36188aea",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_v2/alarms.py": "957db991cdfdadb05fb6d389948b1ea4a03431a5953b43a6af5d5eaa3cef5681",
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff"
+  },
+  "fits": [
+    {
+      "alerts": 1854,
+      "calibrated": 1623,
+      "counts": [
+        [
+          17,
+          20
+        ],
+        [
+          131,
+          7
+        ],
+        [
+          160,
+          25
+        ],
+        [
+          285,
+          19
+        ],
+        [
+          175,
+          1
+        ],
+        [
+          45,
+          7
+        ],
+        [
+          459,
+          11
+        ],
+        [
+          77,
+          0
+        ],
+        [
+          180,
+          11
+        ],
+        [
+          6,
+          273
+        ]
+      ],
+      "limit": 1934,
+      "limit_reached": true,
+      "matched": 1670,
+      "n_images": 1225,
+      "over_at_zero": false,
+      "spec": {
+        "gain": 15.0,
+        "slope": 8.119083490221783,
+        "weights": [
+          0.6793662204867574,
+          0.9710083124552245,
+          0.9278806856729586,
+          0.9667680812251804,
+          0.9943661523522511,
+          0.9229582069908973,
+          0.9872062961643026,
+          0.99365072945774,
+          0.9684130493735053,
+          0.1578322908294426
+        ]
+      },
+      "thin_hits": 350
+    },
+    {
+      "alerts": 1876,
+      "calibrated": 1627,
+      "counts": [
+        [
+          18,
+          19
+        ],
+        [
+          132,
+          6
+        ],
+        [
+          161,
+          23
+        ],
+        [
+          287,
+          13
+        ],
+        [
+          174,
+          1
+        ],
+        [
+          47,
+          4
+        ],
+        [
+          436,
+          27
+        ],
+        [
+          77,
+          0
+        ],
+        [
+          181,
+          9
+        ],
+        [
+          7,
+          272
+        ]
+      ],
+      "limit": 1968,
+      "limit_reached": true,
+      "matched": 1674,
+      "n_images": 1228,
+      "over_at_zero": false,
+      "spec": {
+        "gain": 15.0,
+        "slope": 7.405637555283647,
+        "weights": [
+          0.6979824404521128,
+          0.9746794344808963,
+          0.9332565252573828,
+          0.9765461505253913,
+          0.9943342320224882,
+          0.951661902861773,
+          0.9694250596289324,
+          0.99365072945774,
+          0.9736101204623269,
+          0.16872981624383912
+        ]
+      },
+      "thin_hits": 348
+    },
+    {
+      "alerts": 1781,
+      "calibrated": 1582,
+      "counts": [
+        [
+          7,
+          29
+        ],
+        [
+          135,
+          3
+        ],
+        [
+          169,
+          14
+        ],
+        [
+          292,
+          10
+        ],
+        [
+          175,
+          0
+        ],
+        [
+          48,
+          3
+        ],
+        [
+          433,
+          30
+        ],
+        [
+          76,
+          0
+        ],
+        [
+          179,
+          12
+        ],
+        [
+          5,
+          273
+        ]
+      ],
+      "limit": 1824,
+      "limit_reached": true,
+      "matched": 1628,
+      "n_images": 1227,
+      "over_at_zero": false,
+      "spec": {
+        "gain": 15.0,
+        "slope": 8.707182722196194,
+        "weights": [
+          0.45883146774112354,
+          0.9856107606091623,
+          0.9586025865388216,
+          0.9817412029010926,
+          0.9971711400185406,
+          0.9615239476408232,
+          0.9660917830792959,
+          0.9935690651280802,
+          0.9657341699694757,
+          0.14638501094227999
+        ]
+      },
+      "thin_hits": 342
+    }
+  ],
+  "lock": "fb5f77843c4686ba7a71a0d00b937ef2283a2a18d0d76eba2f98453befa1877f",
+  "points": {
+    "calibrated": {
+      "alerts": 2416,
+      "all": 26.68050714150862,
+      "ap75": 33.34514117188683,
+      "dominant": 49.95584882551154,
+      "false_per_image": 0.39945652173913043,
+      "other": 24.93990274708152,
+      "recall": 59.02387640449438,
+      "residual": 1.8542229345545953,
+      "residual_false": 680,
+      "residual_recall": 15.789473684210526,
+      "slender": 36.922966231170264
+    },
+    "meter": {
+      "alerts": 2758,
+      "all": 25.28103855821597,
+      "ap75": 34.676049841865094,
+      "dominant": 50.684654304141795,
+      "false_per_image": 0.558695652173913,
+      "other": 22.885951523807208,
+      "recall": 60.74438202247191,
+      "residual": 4.050164598428175,
+      "residual_false": 958,
+      "residual_recall": 30.92105263157895,
+      "slender": 38.04928454430495
+    },
+    "position": {
+      "alerts": 2863,
+      "all": 26.695465028844556,
+      "ap75": 31.894003541597083,
+      "dominant": 48.62116524249644,
+      "false_per_image": 0.5983695652173913,
+      "other": 25.066819377453175,
+      "recall": 61.86797752808989,
+      "residual": 2.2404294407597147,
+      "residual_false": 977,
+      "residual_recall": 20.394736842105264,
+      "slender": 36.05454876858559
+    },
+    "raw": {
+      "alerts": 2863,
+      "all": 24.885650246804182,
+      "ap75": 6.007655244109572,
+      "dominant": 30.294665501428895,
+      "false_per_image": 0.6076086956521739,
+      "other": 25.09314874142192,
+      "recall": 61.27106741573034,
+      "residual": 2.2384700051470863,
+      "residual_false": 982,
+      "residual_recall": 19.736842105263158,
+      "slender": 22.692986864290155
+    },
+    "standard": {
+      "alerts": 2534,
+      "all": 26.618363026310526,
+      "ap75": 34.139792572692386,
+      "dominant": 50.45311853903935,
+      "false_per_image": 0.45163043478260867,
+      "other": 24.734138064680113,
+      "recall": 59.79634831460674,
+      "residual": 2.6685023048279515,
+      "residual_false": 738,
+      "residual_recall": 24.342105263157894,
+      "slender": 37.50612804420847
+    }
+  },
+  "status": "stop_train_only",
+  "tests": {
+    "all": true,
+    "fp": true,
+    "other": false,
+    "recall": true,
+    "residual": true,
+    "sensitivity": true,
+    "slender": true,
+    "vs_standard": false
+  },
+  "training_only": true
+}

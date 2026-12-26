@@ -1,0 +1,28 @@
+{
+  "decision": {
+    "gc10": {
+      "above_background": true,
+      "against_larger": true,
+      "against_mean": true,
+      "coverage": true,
+      "normal": true
+    },
+    "neu": {
+      "above_background": true,
+      "against_larger": true,
+      "against_mean": true,
+      "coverage": true,
+      "normal": true
+    }
+  },
+  "files": {
+    "gc10_42.npz": "f452f993f65a97fd2e8bfb699f1d307bca1ee52fe97677956a662edc5e1f7e8d",
+    "gc10_43.npz": "291098a99f807664b46cdc496691f37abd4dad4af1f289515131a042cec6aa18",
+    "gc10_44.npz": "088c2d398a10c03d4b18916caf514ddec6060c7ac03dfa591970f59828b74217",
+    "neu_42.npz": "2010e42ddda337014a9e3545321c4345812f3886ab8b42b786a8f1ed21afd472",
+    "neu_43.npz": "cbb91f37ad1ebb215081ba74ce2dea2bf66fb7aa16028e6216f2feb871857c09",
+    "neu_44.npz": "91aaed285d101f94600a1b5f66545d853fa5e3ca4bfd968d77e4ae1ee38d21fe"
+  },
+  "lock": "fea906566b2598617a33361ea9c31d2bccaf65f0b8c99a56e707df6e542452e6",
+  "proceed": true
+}

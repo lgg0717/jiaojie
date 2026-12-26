@@ -1,0 +1,18 @@
+{
+  "arm": "joint_nhwc",
+  "batch8_equal": 0,
+  "boxes": 4470,
+  "dataset": "gc10",
+  "different_images": [],
+  "files": {
+    "reports/steel_v2/deploy/flat/gc10/lock.json": "c9cb225a95e805d3c305ff42ec5a3d74435bd51a7a5ee8d70be8f592c5c7ddef",
+    "runs/steel_v2/deploy/flat/gc10/joint_nhwc/s43.json.gz": "f7da284323bbd4e8b77fa3dd6f0fce392420cdd678212307760f4086f4294f69",
+    "runs/steel_v2/study/flat/gc10/best/s43/joint.json.gz": "47c7b392d3992bf912ed90732a91696b114a29f36d7dff60805bb41d9dde63e5"
+  },
+  "frames": 230,
+  "original_xyxy_exact": true,
+  "reference_equal": 230,
+  "s": 43,
+  "same_backend_nms_exact": true,
+  "version": "flat"
+}

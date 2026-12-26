@@ -1,0 +1,18 @@
+{
+  "best": {
+    "at_least_one": 36056,
+    "at_least_sd": 25946,
+    "difference_sd": 0.7351356624509964,
+    "n": 390625,
+    "sd": 1.1254420404548953
+  },
+  "last": {
+    "at_least_one": 101778,
+    "at_least_sd": 25549,
+    "difference_sd": 1.534828866684631,
+    "n": 390625,
+    "sd": 2.3497172286697086
+  },
+  "scores_sha256": "234306a9f6336131d252e06b428d798d25001b5f6afeabd2b8ef863082ce2d90",
+  "script_sha256": "306e261cbb52053b6e34e1ee3a7a6c11f5469f5c331c71da59103fa36ff05d39"
+}

@@ -1,0 +1,40 @@
+{
+  "created": "2026-12-24T17:51:54+08:00",
+  "dataset": "gc10",
+  "development_only": true,
+  "files": {
+    "models/steel_unified/native.py": "d167ab26aaf2f11dfc19159eb1e840f9447c988deefda93f24c09321cec137ba",
+    "models/steel_unified/read.py": "bb86f42992efc660c3a90863b75d3da3b884f893c99aeb40a901ecda9d537bb2",
+    "models/steel_unified/runtime.py": "c35f4e0cdde722f8ed910294eee90b615d18b48462e80fadf1d91dd0c3c70699",
+    "models/steel_v2/runtime.py": "3b397ffb523f863af799560bc19407787c756d8977d73081b2ef3d4c58a82e25",
+    "reports/steel_unified/gc10/best.json": "631c2bc47a34c0184870f466c47065aea4791a8b9b8090b512828180e6359988",
+    "reports/steel_unified/study_lock.json": "167ccadcded22962e552d1f29ba4075714ef5c1ca620b562d1f3ea4c10e727ca",
+    "runs/steel_unified/bundles/gc10_s42/axis.npz": "78541143ba776f32fd4a0932ff89b6746257aac6ea9330a19238559cd223006d",
+    "runs/steel_unified/bundles/gc10_s42/detector.npz": "5b4ce741d96be97e4b8a6c6cc9adee5541e02ccef024551e60a01ba66af304cc",
+    "runs/steel_unified/bundles/gc10_s42/manifest.json": "5fcc5f3d54ed3c876a2dc62db3fc08948e59ed7e8ca4bfc25d6413fad292af09",
+    "runs/steel_unified/bundles/gc10_s42/trees.npz": "c3b939546032c092fc442fb007e6ece91fe625ace256524ad78b8555fa8dc661",
+    "runs/steel_unified/bundles/gc10_s43/axis.npz": "009450f2805d2228a1ea607ce88f042d629e9fcffba81a7c8654b4ef7e74f7e9",
+    "runs/steel_unified/bundles/gc10_s43/detector.npz": "dbfdf3793c664ba68157fa5ae2b30c982529d91240c68d18afb1e9106cc28750",
+    "runs/steel_unified/bundles/gc10_s43/manifest.json": "e4924dab66f7431dc624f97bc6773848e9067428b8d4518b6e57c156c5a34b0c",
+    "runs/steel_unified/bundles/gc10_s43/trees.npz": "12d1367762439baf861aabb815664cc30d20d887732271b386f1a8ab5cd6b19f",
+    "runs/steel_unified/bundles/gc10_s44/axis.npz": "4e308e6e8baa0f5b2f860d25170e65ad3bdee80c98c2d4fa434753a4cfd99b69",
+    "runs/steel_unified/bundles/gc10_s44/detector.npz": "cc3c76c3f78caa0e0e01b0e6c848f5cbe77997c2bd222918fbeda6c861adc5be",
+    "runs/steel_unified/bundles/gc10_s44/manifest.json": "cc955725c202269c382c6ddc563542c47091842993dfbca01b756cce92eac607",
+    "runs/steel_unified/bundles/gc10_s44/trees.npz": "c575755b1873ae5fdcf4c1b41de3cc6f81b7aa070969a108619558c4eea8f081",
+    "scripts/contour/metrics.py": "e8d37d4fba6c9acbc7059f8f173263db4ff09ded1363d01c3526ee6dd23b2c04",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_unified/study.py": "e3a37d313214decbae9c2bb9be9e6fce4d0ed732b23712235fb122268a2bcd2a",
+    "scripts/steel_v2/statistics.py": "08de3e43b8ff44d9c0baa06b8e974e4bede65585b8edd19c5b5daa6334c8224c",
+    "scripts/steel_v3/reporting.py": "3c9ccc84e7b55c904727bf0fc80bd68235a064b17375bec94ffd209cf426b2c6",
+    "scripts/steel_v3/speed_limit.py": "5d5d496d42277874a2f2dd2c3ac1ecb739212309c9ef45a3292515856f864971"
+  },
+  "limits": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "policy": "smallest limit with validation slender drop <=0.20, all drop <=0.50, residual drop <=0.20",
+  "primary": "best"
+}

@@ -1,0 +1,22 @@
+{
+  "ds": "gc10",
+  "geometry_equal": true,
+  "identical": 615,
+  "images": 615,
+  "max_row_change_same_shape": 0.0,
+  "measured_boxes": 3681,
+  "peak_descriptor_error": 6.67572021484375e-06,
+  "seed": 42,
+  "sources": {
+    "models/contour_fast/scan.cpp": "ad2ec24ac9bf685ecff1a490a427a758da5c874c792110138c7458aa53044f6f",
+    "models/steel_unified/encoder.cpp": "df0b4f90f37eff38d940ac70c179d439f22a5c0d5924e0f6c823cd333e01daa4",
+    "models/steel_unified/measure.cpp": "fd6c7338e828c46a6870d97c414ff86fcee8d4fec5cb2205d735972271008af1",
+    "models/steel_unified/native.py": "d167ab26aaf2f11dfc19159eb1e840f9447c988deefda93f24c09321cec137ba",
+    "models/steel_unified/runtime.py": "c35f4e0cdde722f8ed910294eee90b615d18b48462e80fadf1d91dd0c3c70699",
+    "models/steel_v2/fast.cpp": "9e305916177cc360ff3f736f95a6f6f19074c38fdfca30789afdfd2443bf3467",
+    "runs/contour_nested_candidates/gc10/student0_on0/original.npz": "789f7fb56d483c41a4d0c1c771d5841216b8d0d794c9b5e28c44cf840c9fbd8a",
+    "runs/steel_unified/bundles/gc10_s42/manifest.json": "5fcc5f3d54ed3c876a2dc62db3fc08948e59ed7e8ca4bfc25d6413fad292af09",
+    "runs/steel_unified/kernels/1fe81913ca68b82f001e/unified.dll": "d4d5cbab665350765fe0326471a0797f5e0915499a86c4904ab6ebe5a67a1190"
+  },
+  "train_only": true
+}

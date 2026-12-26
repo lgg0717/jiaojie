@@ -1,0 +1,314 @@
+{
+ "request": "https://api.openalex.org/works?filter=doi%3A10.1117%2F1.jei.31.4.043001%7C10.1117%2F12.2305330%7C10.1109%2Fainit70033.2026.11558047%7C10.1109%2Fcvidl70130.2026.11637634%7C10.1109%2Fcscwd68734.2026.11582549%7C10.1088%2F1361-6501%2Fae26a5%7C10.1109%2Ficctit68197.2025.11406547%7C10.1109%2Ficsip70099.2026.11744331%7C10.1109%2Faccess.2026.3750197%7C10.1109%2Fcsis-iac63491.2024.10919284%7C10.1109%2Fjiot.2026.3699312%7C10.1109%2Faccess.2025.3599978%7C10.1088%2F2631-8695%2Fae7d90%7C10.1088%2F2631-8695%2Faebc45&per_page=40&select=id%2Ctitle%2Cpublication_date%2Cdoi%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index%2Ctype",
+ "access_utc": "2026-12-24T02:44:06.137563+00:00",
+ "response_sha256": "27c6834dcffac090a2fbdedc9364454ebf91d7404f9a6edbcadacf7b2dffdc5c",
+ "results": {
+  "10.1109/access.2025.3599978": {
+   "id": "https://openalex.org/W4413277182",
+   "title": "DDR-YOLO: An Efficient Detection Model Based on YOLO11s for Steel Surface Defect",
+   "year": "2025-01-01",
+   "type": "article",
+   "authors": [
+    "Xiaoguang Ren",
+    "Zhendong Liu",
+    "Hui Cheng",
+    "Lidong Chen"
+   ],
+   "abstract": true,
+   "venue": "IEEE Access",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "gc",
+    "elongated"
+   ],
+   "source_url": "https://doi.org/10.1109/access.2025.3599978"
+  },
+  "10.1088/2631-8695/ae7d90": {
+   "id": "https://openalex.org/W7164831254",
+   "title": "Two-stage refinement-based saliency detection for surface defects on steel strips",
+   "year": "2026-06-26",
+   "type": "article",
+   "authors": [
+    "Long Chen",
+    "Chenchen Wang",
+    "Baicheng Bian"
+   ],
+   "abstract": true,
+   "venue": "Engineering Research Express",
+   "flags": [
+    "steel",
+    "defect",
+    "edge"
+   ],
+   "source_url": "https://doi.org/10.1088/2631-8695/ae7d90"
+  },
+  "10.1088/1361-6501/ae26a5": {
+   "id": "https://openalex.org/W4416929388",
+   "title": "Cross-level multiscale feature fusion enhanced YOLO with focused-CIoU for detection of small and extreme aspect ratio defects",
+   "year": "2025-12-30",
+   "type": "article",
+   "authors": [
+    "Yan Zhang",
+    "Yung-Nien Sun",
+    "Qingqing Huang",
+    "Yan Han"
+   ],
+   "abstract": true,
+   "venue": "Measurement Science and Technology",
+   "flags": [
+    "defect",
+    "neu",
+    "gc",
+    "elongated",
+    "geometry"
+   ],
+   "source_url": "https://doi.org/10.1088/1361-6501/ae26a5"
+  },
+  "10.1109/jiot.2026.3699312": {
+   "id": "https://openalex.org/W7163193587",
+   "title": "EDGL-Net: An Efficient Dynamic Global–Local Network for Real-Time Metal Surface Defect Detection in Industrial Edge Intelligence",
+   "year": "2026-06-02",
+   "type": "article",
+   "authors": [
+    "Honghao Gao",
+    "Zherui Zhang",
+    "Lingdong Zeng",
+    "Yuyu Yin",
+    "Yueshen Xu",
+    "Shuai Guo"
+   ],
+   "abstract": true,
+   "venue": "IEEE Internet of Things Journal",
+   "flags": [
+    "defect",
+    "neu",
+    "gc",
+    "elongated",
+    "direction"
+   ],
+   "source_url": "https://doi.org/10.1109/jiot.2026.3699312"
+  },
+  "10.1117/1.jei.31.4.043001": {
+   "id": "https://openalex.org/W4283774201",
+   "title": "SRPAR: anchor-free detector with aspect ratio priority for slender objects",
+   "year": "2022-07-01",
+   "type": "article",
+   "authors": [
+    "Honggang Xie",
+    "Ming–Hsuan Yang",
+    "Bo-Lun Yan",
+    "Kaiyuan Hou",
+    "Di Jiang"
+   ],
+   "abstract": true,
+   "venue": "Journal of Electronic Imaging",
+   "flags": [
+    "elongated",
+    "box",
+    "geometry"
+   ],
+   "source_url": "https://doi.org/10.1117/1.jei.31.4.043001"
+  },
+  "10.1109/csis-iac63491.2024.10919284": {
+   "id": "https://openalex.org/W4408591798",
+   "title": "SN-TOOD: An Improved TOOD-Based Steel Surface Defect Detection",
+   "year": "2024-09-20",
+   "type": "conference-paper",
+   "authors": [
+    "Guanghu Liu",
+    "Maoxiang Chu",
+    "Rongfen Gong"
+   ],
+   "abstract": true,
+   "venue": "International Annual Conference on Complex Systems and Intelligent Science (CSIS-IAC)",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "post",
+    "nms",
+    "box"
+   ],
+   "source_url": "https://doi.org/10.1109/csis-iac63491.2024.10919284"
+  },
+  "10.1117/12.2305330": {
+   "id": "https://openalex.org/W2804574147",
+   "title": "Border-oriented post-processing refinement on detected vehicle bounding box for ADAS",
+   "year": "2018-04-10",
+   "type": "conference-paper",
+   "authors": [
+    "Xinyuan Chen",
+    "Zhaoning Zhang",
+    "Minne Li",
+    "Dongsheng Li"
+   ],
+   "abstract": true,
+   "venue": "International Conference on Graphics and Image Processing (ICGIP)",
+   "flags": [
+    "post",
+    "box",
+    "edge"
+   ],
+   "source_url": "https://doi.org/10.1117/12.2305330"
+  },
+  "10.1109/icctit68197.2025.11406547": {
+   "id": "https://openalex.org/W7133249765",
+   "title": "ACP-Net: A Steel Defect Detection Network Based on Multi-Scale Fusion and Precise Localization",
+   "year": "2025-12-01",
+   "type": "conference-paper",
+   "authors": [
+    "Bangde Cao",
+    "Yanfang Yin",
+    "Changwenyan Chen",
+    "Zhixuan Chen",
+    "Yilin Zhang"
+   ],
+   "abstract": true,
+   "venue": "International Conference on Communication Technology and Information Technology (ICCTIT)",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "gc",
+    "elongated",
+    "direction",
+    "box",
+    "geometry"
+   ],
+   "source_url": "https://doi.org/10.1109/icctit68197.2025.11406547"
+  },
+  "10.1109/ainit70033.2026.11558047": {
+   "id": "https://openalex.org/W7164886024",
+   "title": "SPAD: Structural Prior-Assisted Detection Algorithm for Steel Surface Defect Inspection",
+   "year": "2026-05-15",
+   "type": "conference-paper",
+   "authors": [
+    "Weiqian Yuan"
+   ],
+   "abstract": true,
+   "venue": "International Seminar on Artificial Intelligence, Networking and Information Technology (AINIT)",
+   "flags": [
+    "steel",
+    "defect",
+    "post",
+    "box"
+   ],
+   "source_url": "https://doi.org/10.1109/ainit70033.2026.11558047"
+  },
+  "10.1109/cscwd68734.2026.11582549": {
+   "id": "https://openalex.org/W7167459179",
+   "title": "Lightweight Multi-Scale Attention Fusion and Accurate Localization Network for Industrial Surface Defect Detection",
+   "year": "2026-05-13",
+   "type": "conference-paper",
+   "authors": [
+    "Xianfeng Wang",
+    "Wenzhong Yang",
+    "Yabo Yin",
+    "Wansong ZHANG",
+    "Denny Chen",
+    "Yan Xu"
+   ],
+   "abstract": true,
+   "venue": "International Conference on Computer Supported Cooperative Work in Design (CSCWD)",
+   "flags": [
+    "defect",
+    "neu",
+    "gc",
+    "nms",
+    "box",
+    "quality"
+   ],
+   "source_url": "https://doi.org/10.1109/cscwd68734.2026.11582549"
+  },
+  "10.1109/cvidl70130.2026.11637634": {
+   "id": "https://openalex.org/W7203607065",
+   "title": "Direction-Context and Quality-Aware YOLOv8 for Steel Surface Defect Detection",
+   "year": "2026-05-01",
+   "type": "conference-paper",
+   "authors": [
+    "Huihui Chen"
+   ],
+   "abstract": true,
+   "venue": "International Conference on Computer Vision, Image and Deep Learning (CVIDL)",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "elongated",
+    "quality"
+   ],
+   "source_url": "https://doi.org/10.1109/cvidl70130.2026.11637634"
+  },
+  "10.1109/icsip70099.2026.11744331": {
+   "id": "https://openalex.org/W7224798038",
+   "title": "Research on Lightweight SCA-YOLOv8 Algorithm for Steel Surface Defect Detection",
+   "year": "2026-07-01",
+   "type": "conference-paper",
+   "authors": [
+    "Zhang Ben",
+    "Zhu Denglin"
+   ],
+   "abstract": true,
+   "venue": null,
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "elongated",
+    "box",
+    "geometry",
+    "edge",
+    "protocol"
+   ],
+   "source_url": "https://doi.org/10.1109/icsip70099.2026.11744331"
+  },
+  "10.1109/access.2026.3750197": {
+   "id": "https://openalex.org/W7225265734",
+   "title": "Frequency- and Geometry-Aware YOLO Framework With Dynamic Sampling and EMA-Calibrated IoU for Metal Surface Defect Detection",
+   "year": "2026-01-01",
+   "type": "article",
+   "authors": [
+    "Nan Jiang",
+    "Wisarn Patchoo"
+   ],
+   "abstract": true,
+   "venue": "IEEE Access",
+   "flags": [
+    "defect",
+    "neu",
+    "gc",
+    "box",
+    "edge"
+   ],
+   "source_url": "https://doi.org/10.1109/access.2026.3750197"
+  },
+  "10.1088/2631-8695/aebc45": {
+   "id": "https://openalex.org/W7236993784",
+   "title": "DS-MABNet: a dual-stage multi-scale anti-noise boosting network for low-contrast steel surface defect detection",
+   "year": "2026-11-01",
+   "type": "article",
+   "authors": [
+    "Shiyu Chen",
+    "Mengnan Hao",
+    "Gen Yang",
+    "Jieqi Rong",
+    "Fanghao Zhang",
+    "Xuejun Wu"
+   ],
+   "abstract": true,
+   "venue": "Engineering Research Express",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "gc",
+    "elongated",
+    "box"
+   ],
+   "source_url": "https://doi.org/10.1088/2631-8695/aebc45"
+  }
+ },
+ "missing": []
+}

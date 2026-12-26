@@ -1,0 +1,15 @@
+{
+  "after": 5091,
+  "backend": "fp32",
+  "before": 5091,
+  "dataset": "neu",
+  "files": {
+    "runs/steel_unified/bundles/neu_s43/manifest.json": "6ebd86df7bee9d62931ce05b01296c6a8a1fe6ba4b61853397c17d32d7b898f6",
+    "runs/steel_unified/deploy/neu/fp32/s43.json.gz": "d0fd877ab74d580c4592205933900d867a354bd0e004c48d1ef882c7afead395"
+  },
+  "frames": 144,
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "nms_changed": [],
+  "reference_changed": [],
+  "seed": 43
+}

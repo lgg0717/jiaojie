@@ -1,0 +1,16 @@
+dataset: neu
+part: train
+folds: 3
+split_seed: 20261223
+training_seeds: [912, 913, 914]
+source: weights/yolo11n.pt
+base: configs/steel.yaml
+epochs: 100
+only_checkpoint: last
+grouping:
+  thumbnail: 40
+  shifts: 4
+  min_ncc: 0.96
+  highpass_ncc: 0.88
+test_access: false
+external_data: false

@@ -1,0 +1,59 @@
+{
+  "coefficients": "d5af04a70d070837348503f29e8c7953f9e03070a10428ce16b03a22cff4f34b",
+  "dataset": "neu",
+  "holdout": 1,
+  "lock": "b10a3da9d2fe072cb9379175f48e0997ca780b16c0363215b176ecdb7b5f4832",
+  "only_training": true,
+  "shape": {
+    "geometry_move": [
+      42
+    ],
+    "geometry_score": [
+      53
+    ],
+    "neutral_score": [
+      53
+    ],
+    "peaks_move": [
+      42
+    ],
+    "peaks_score": [
+      53
+    ],
+    "residual_move": [
+      42
+    ],
+    "residual_score": [
+      53
+    ],
+    "swapped_move": [
+      42
+    ],
+    "swapped_score": [
+      53
+    ],
+    "variance_move": [
+      42
+    ],
+    "variance_score": [
+      53
+    ]
+  },
+  "train": {
+    "files": {
+      "runs/contour_nested_candidates/neu/inner0_on2/fliplr.npz": "7fb9608ebdb3861cf345fe9b96581d87b544eedf213dafb08b145528ceae955d",
+      "runs/contour_nested_candidates/neu/inner0_on2/original.npz": "d9beafce10922836f032475479b4a4375a807813f7ab56973353709847af7d3e",
+      "runs/contour_nested_candidates/neu/inner2_on0/fliplr.npz": "6ba7dbb2ed8a8e9028ef42249ebfab0fa068440fdd5079a523e09d2d814881c6",
+      "runs/contour_nested_candidates/neu/inner2_on0/original.npz": "a90df6e529bc0ea8f2b90752bc056b2844435a2b75fcb2f771f56d1dc766ee72"
+    },
+    "images": 864,
+    "minimum_overlap45": 44792,
+    "rows": 73600,
+    "top_native": 12,
+    "top_raw": 32,
+    "views": [
+      "original",
+      "fliplr"
+    ]
+  }
+}

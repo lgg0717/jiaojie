@@ -1,0 +1,171 @@
+{
+  "advance_gc10": true,
+  "cost": {
+    "base": [
+      2591010,
+      6504960000
+    ],
+    "charged_constants": 4952,
+    "compact": [
+      1863714,
+      4788992000
+    ],
+    "extra": [
+      54719,
+      17926696
+    ],
+    "new_trainable": 49767,
+    "operator_counts": {
+      "abs": 239040,
+      "add": 192004,
+      "addmm": 12712832,
+      "amax": 50528,
+      "amin": 256,
+      "bitwise_not": 128,
+      "clamp": 384,
+      "clamp_min": 2752,
+      "div": 9920,
+      "exp": 64,
+      "grid_sampler_2d": 1931264,
+      "gt": 192,
+      "log": 320,
+      "maximum": 120960,
+      "mean": 476032,
+      "minimum": 120960,
+      "mm": 650496,
+      "mul": 362432,
+      "pow": 138880,
+      "relu": 7744,
+      "rsqrt": 2944,
+      "sigmoid": 5632,
+      "silu": 122880,
+      "sqrt": 5312,
+      "sub": 368068,
+      "sum": 7744,
+      "tanh": 6400,
+      "topk": 268800,
+      "where": 121728
+    },
+    "reduction": [
+      25.95810128096765,
+      26.103793167060207
+    ],
+    "total": [
+      1918433,
+      4806918696
+    ]
+  },
+  "dataset": "neu",
+  "decision": {
+    "accepted": true,
+    "all_risk": true,
+    "components": {
+      "absolute": {
+        "joint95": [
+          -1.1583766132213495,
+          3.280550794867943
+        ],
+        "vs_control": 0.989606008375219
+      },
+      "additive": {
+        "joint95": [
+          -2.082141583544169,
+          2.075022000133339
+        ],
+        "vs_control": -0.019124000391030904
+      },
+      "aspect": {
+        "joint95": [
+          -0.8023455647223208,
+          4.409241684105919
+        ],
+        "vs_control": 1.937820941867642
+      },
+      "blind": {
+        "joint95": [
+          -1.3586829328802963,
+          4.040747817238569
+        ],
+        "vs_control": 1.4153870992340671
+      },
+      "clip": {
+        "joint95": [
+          0.4261237503987129,
+          5.854581861948759
+        ],
+        "vs_control": 3.2455979923096976
+      },
+      "direct": {
+        "joint95": [
+          -2.6596914034716574,
+          2.218863067000185
+        ],
+        "vs_control": -0.25893263732956484
+      },
+      "exchange": {
+        "joint95": [
+          -1.135858709962868,
+          4.429689704592601
+        ],
+        "vs_control": 1.6713675868541245
+      },
+      "no_cost": {
+        "joint95": [
+          -1.0264844634548766,
+          3.3729733073742887
+        ],
+        "vs_control": 1.0475657152826656
+      },
+      "no_guard": {
+        "joint95": [
+          -2.2381522073398257,
+          2.8540749470980074
+        ],
+        "vs_control": 0.17321293678676142
+      },
+      "no_quality": {
+        "joint95": [
+          -1.442999288017785,
+          2.7951499399378017
+        ],
+        "vs_control": 0.7174618087519065
+      },
+      "position": {
+        "joint95": [
+          -0.2389955566200228,
+          4.548165035576041
+        ],
+        "vs_control": 2.153982852045118
+      },
+      "score": {
+        "joint95": [
+          -1.511157703038105,
+          2.9252152180444617
+        ],
+        "vs_control": 0.7423289656072996
+      }
+    },
+    "independent": {
+      "lower": true,
+      "overall": true,
+      "slender": true
+    },
+    "primary": {
+      "lower": true,
+      "operations": true,
+      "overall": true,
+      "parameters": true,
+      "slender": true
+    },
+    "r0_sd": 1.125442040454895,
+    "residual_uncertain": true,
+    "vs_u1_descriptive": true
+  },
+  "development_only": true,
+  "files": {
+    "reports/steel_v3/gain/neu/best.json": "59984bdd4e8025c254c8e9293f41377395a38498582ba8da6e91224094f3bc52",
+    "reports/steel_v3/gain/neu/last.json": "f2c38402e2e2ac4e694d3a5ec7dadd6b3245d94cae35150c7e5e09053cdea428"
+  },
+  "lock": "0f89fcab845fe15b5039572f6e20c0497d15508ef59c09e559b4025efb54ea84",
+  "train": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e"
+}

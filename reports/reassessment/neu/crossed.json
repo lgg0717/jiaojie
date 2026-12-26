@@ -1,0 +1,86 @@
+{
+  "rule": "c1fedc3668f476bcab6e9338ce80639c0a247a088f090c7997451e8c35684711",
+  "readouts": {
+    "xp_neu_excess_s42": {
+      "selection": 32,
+      "fitness": 0.51154,
+      "seconds": 178.36761920002755,
+      "receipt": "5b3c49ebb862e697e00796132735d52f6d5d01a9c9e516902b0f8d08d3bb3561"
+    },
+    "xp_neu_excess_s43": {
+      "selection": 25,
+      "fitness": 0.51383,
+      "seconds": 158.04741820000345,
+      "receipt": "d470a72090cd7da16ac85214d625817470f429a5a1b8968e2132afe974f02a9c"
+    },
+    "xp_neu_excess_s44": {
+      "selection": 23,
+      "fitness": 0.50835,
+      "seconds": 161.0282748999889,
+      "receipt": "8fa9e91fcd6bf484eebf31dacc9e00abaef0502c95a0528d466c3f3d079dc5b0"
+    },
+    "xr_neu_native_s42": {
+      "selection": 32,
+      "fitness": 0.5122,
+      "seconds": 105.12209600000642,
+      "receipt": "2591eeaf1319885d0558340ef883e16153e4317b1662047383e45dcfa2663949"
+    },
+    "xr_neu_native_s43": {
+      "selection": 37,
+      "fitness": 0.51236,
+      "seconds": 75.57137880002847,
+      "receipt": "092533138799d6dfc7c2d2efaae21ad12188055cae5bf108ddbba1cdce6a6f50"
+    },
+    "xr_neu_native_s44": {
+      "selection": 5,
+      "fitness": 0.50493,
+      "seconds": 75.5959219999495,
+      "receipt": "ab9fc4072e2de1e09f655a95ea713aa72a4d77cce1bc33942e164f3e8b5e6bfb"
+    },
+    "xr_neu_flat_s42": {
+      "selection": 32,
+      "fitness": 0.51171,
+      "seconds": 172.7467742000008,
+      "receipt": "fff17f4c1dfa9094f7a0623e1439f7284cf2eace5ca281cff32cb2f28247b40a"
+    },
+    "xr_neu_flat_s43": {
+      "selection": 25,
+      "fitness": 0.51125,
+      "seconds": 171.606040499988,
+      "receipt": "1057b6f636480f531c04014fcbdb50ad19ce41bb4035a0b25c213d0942731232"
+    },
+    "xr_neu_flat_s44": {
+      "selection": 20,
+      "fitness": 0.50679,
+      "seconds": 170.742106300022,
+      "receipt": "4ad6d50032d852662262955d5ae519932d968acafeeffcf349cf55c1aca4b424"
+    },
+    "xr_neu_length_s42": {
+      "selection": 32,
+      "fitness": 0.5123,
+      "seconds": 176.96328969998285,
+      "receipt": "db7c823d13782d69c28a3e2b2bee3b0b156e3c7819dcf95193521d276af81ff3"
+    },
+    "xr_neu_length_s43": {
+      "selection": 25,
+      "fitness": 0.51514,
+      "seconds": 151.13224180001998,
+      "receipt": "88b75bbcda675dbb008da8fe9040f4f0bda3e738e77934074ef3304021d75f51"
+    },
+    "xr_neu_length_s44": {
+      "selection": 23,
+      "fitness": 0.50899,
+      "seconds": 172.8424265999929,
+      "receipt": "b7c7ca6f6bb94cf366b3198fb4a62df0bcc65e946f1a680b3dd08f70d40c600c"
+    }
+  },
+  "independent": {
+    "('xp_neu_excess_s42', 'excess', 32)": "f980f52ab664a1a4d27c168d2499ef72fcb5af5357310f8c0b2b53b259ba1fa8",
+    "('xp_neu_excess_s43', 'excess', 37)": "3b05740c7205096e6c61266534fd56ce7378249f54a92c6a22aff0db97a82559",
+    "('xp_neu_excess_s43', 'native', 25)": "165f6f78ddeee27ef2364f7c679ad6305600b31597c62a9d0148054782bf54e3",
+    "('xp_neu_excess_s44', 'excess', 5)": "382988391698b4917b68b627073bc62c51139b09a32e8463dd5ad6d6a91b2f53",
+    "('xp_neu_excess_s44', 'native', 23)": "ce8e909ed75e51586209e73823379335bb9b4e6827dd12632864905e6ce2ef9b",
+    "('xp_neu_excess_s44', 'excess', 20)": "1a01f64364b9b187f48c2207ca34f9a122e0a7722bb744dc3bdfbd649d0c485a",
+    "('xp_neu_excess_s44', 'flat', 23)": "470d2f7145dcf1e4a9f0b29c279311724242237e809c9310973298029e6d8c65"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "created": "2026-12-25T15:41:43+08:00",
+  "development": true,
+  "files": {
+    "reports/steel_v3/gain/gc10/best.json": "79e01d1a5314ac2fd2218ddcf88dc3582089fcb9d795eccbceb4b62d0b875846",
+    "reports/steel_v3/gain/gc10/development_lock2.json": "7eb90ea44195241101b6812cc9240cdc433a17a3c84788bb6d6d9518ffcdc742",
+    "reports/steel_v3/gain/gc10/formal.json": "e6f70651f468bbc2aa3e53075323a89a74038f3197427a4fdddc14dd2121c1eb",
+    "reports/steel_v3/gain/matched_lock.json": "44b6cbef32355fb9fe338d2a8042098bc784080e33bfceaffb94e2d581f6a793",
+    "reports/steel_v3/gain/neu/best.json": "59984bdd4e8025c254c8e9293f41377395a38498582ba8da6e91224094f3bc52",
+    "reports/steel_v3/gain/neu/development_lock2.json": "0f89fcab845fe15b5039572f6e20c0497d15508ef59c09e559b4025efb54ea84",
+    "reports/steel_v3/gain/neu/formal.json": "b00971fa43c8042f93c8b6fabce77ac7db16a47e18801dd85101dbf2de57635e",
+    "reports/steel_v3/independent/同次前向核验.md": "c0ad504dbcaba21ac5bf363740edead88abb0ae32c1d216243281066a3b3beba",
+    "scripts/steel_v2/statistics.py": "08de3e43b8ff44d9c0baa06b8e974e4bede65585b8edd19c5b5daa6334c8224c",
+    "scripts/steel_v3/evidence_pair.py": "5b7d1dbf9179a9d35f55a175f6319850830605de2a95937ecc2294d542b7dbbc",
+    "scripts/steel_v3/gain_formal_native.py": "f29bd56c6d7bb0c29e6817f7a0533fa505757b7373b7931710de84dbb4f50710",
+    "scripts/steel_v3/gain_matched.py": "628483a3690eb267bceb911ef28f4b950862d31226580cbfe29c71eb7436c675",
+    "scripts/steel_v3/reporting.py": "3c9ccc84e7b55c904727bf0fc80bd68235a064b17375bec94ffd209cf426b2c6"
+  },
+  "models": [
+    "student",
+    "full"
+  ],
+  "order": [
+    "neu",
+    "gc10"
+  ],
+  "posthoc": true,
+  "precision": {
+    "benchmark": false,
+    "cudnn": true,
+    "deterministic": true,
+    "matmul": false
+  },
+  "roles": [
+    "best"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

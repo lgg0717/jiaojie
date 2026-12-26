@@ -1,0 +1,55 @@
+{
+  "batch": 8,
+  "created": "2026-12-23T05:45:27+08:00",
+  "files": {
+    ".venv/Lib/site-packages/ultralytics/nn/tasks.py": "95a246f49aedee0f738904fc11b050c43019249e6f08716c1bef0b263e18a922",
+    ".venv/Lib/site-packages/ultralytics/utils/nms.py": "386cd0e3e38fddef5d434fbcfd58264bedfa37295534e9a2b7174a3436d4db62",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "reports/contour_gc/capture_lock.json": "8b933b6a5a709b2664636def1769c5d6958e9ae5c406c500be70e30d1d995908",
+    "reports/contour_nested/membership.json": "ffdab46818dc59a9129bc02b58b7074d8a14b7ec31f921ab7940dc83bd63470f",
+    "reports/contour_nested/training_lock.json": "c2e0480f750a9215a702222dd9d94602f65e61f829082b4b1e8e35c9e1532f02",
+    "reports/contour_nested/验证设计.md": "a3cbd94a193c94f4adc8547dbf03b955df70d0b925fe51697409a253c66c074a",
+    "reports/crossfit/capture_lock.json": "ca15a193b8233d6bd872879c5998abdef62ab102ddf38d8e116a1b36f33b5275",
+    "runs/cf_candidates/fold0.json": "2d24df0aa0015a5f5e7f6c81acfb6000924acc2f04f78001a58b69efc475b2c4",
+    "runs/cf_candidates/fold1.json": "490c73b0e9f896ee26231ddd846930880610e35280655592f3d937265311012d",
+    "runs/cf_candidates/fold2.json": "25a1a3e28066b0a235c3495de86968220c9d5bc4f08e755d876b0c58826e6829",
+    "runs/contour_gc_candidates/fold0.json": "005cda1780e8f887516cb33223fe02a232a9f15711aec0b18492608efacdf1b1",
+    "runs/contour_gc_candidates/fold1.json": "b1819156e0cf78ec4b9c16e6d119ec29b20b98723d35e4931ffd9841cf09af9c",
+    "runs/contour_gc_candidates/fold2.json": "22f7661a8946aefbc15f4088ef74978c806ea058a1ab71bb9bad15782778d206",
+    "scripts/contour_gc/candidates.py": "35fbb5c23df7a71f4d3ef2c66a82fe04db8e48d43d937732e13933abc248cd86",
+    "scripts/contour_gc/partition.py": "2d33b8d63e2bfc324b0c2668f9006c3ae3dd712796bcf75b151ee03d1d320d4e",
+    "scripts/contour_gc/prior.py": "f769b12ecf74101e27c245b5e1907d9cdcb7fe2dfbe4acbb4575e8badb12f222",
+    "scripts/contour_nested/capture.py": "02983ae505fc5990f384a8d7fe417318b49fc057824735110748831fb9164957",
+    "scripts/contour_nested/layout.py": "e052296affcdf9398f2eb4096bd81f8f049cc3337621f31718f567ad850922e5",
+    "scripts/contour_nested/train.py": "c5024a923c70769209c03244cc678631ade91a391b621fcc7bc470ec4ee8be74",
+    "scripts/crossfit/capture.py": "108bdf193e4d1054290a4fe554a2c57ab3376646d0d5db64f00546c0f5e64e15",
+    "scripts/crossfit/samples.py": "057c7ea945314f2a644e19e7f3dc2f55f28521551f5317ecc24555003e08ec27"
+  },
+  "inner_views": 2,
+  "nms": [
+    0.001,
+    0.7,
+    300
+  ],
+  "outer_views": 1,
+  "precision": "FP32",
+  "training_only": true,
+  "views": [
+    "original",
+    "fliplr"
+  ],
+  "windows": {
+    "gc10": [
+      16,
+      19,
+      656,
+      332
+    ],
+    "neu": [
+      16,
+      16,
+      656,
+      656
+    ]
+  }
+}

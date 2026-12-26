@@ -1,0 +1,15 @@
+{
+  "cases": 23,
+  "changes": {
+    "增": 6,
+    "平": 17
+  },
+  "files": {
+    "reports/steel_unified/gc10/nonweld.csv": "c156caf9849207b5e9925c36e2baada2b9b44f5e48d7820acfdf64ae8f0b014b",
+    "reports/steel_unified/非焊缝复核.html": "bb58981ece94fc588d3cd72f9e3608bf39849267f74c6c95d4394cfa14b4bde8",
+    "runs/gc10_r0_s42/validation/predictions.json.gz": "026778bf98c17b7e0235d7f4f874251517cc1bf45d0741e1f1a0c096312f06e6",
+    "runs/steel_unified/gc10/best/s42/unified.json.gz": "a9ee623c6bf18b6c57138879390e996f60c31f3cd7d2ce0ccba320e832a93215",
+    "scripts/steel_unified/gallery.py": "66d0596fcf7a65bdf63d53cf77d47bea493a2066159ae3ba204bc970c28f58d1"
+  },
+  "seed": 42
+}

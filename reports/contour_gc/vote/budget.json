@@ -1,0 +1,104 @@
+{
+  "42": {
+    "base": [
+      1864494,
+      4793292800
+    ],
+    "cost": {
+      "audit": {},
+      "convention": "Unfused THOP times two plus explicit reserves, including non-neural scalar work. All tree arrays and side network buffers counted as parameter equivalents. Native NMS is common. The reserves are engineering estimates, not timing or instruction counts.",
+      "ops": 4570240,
+      "parameters": 0,
+      "segments": {
+        "aggregate": 57600,
+        "box_geometry_and_clip": 48000,
+        "candidate_pairs": 552960,
+        "conflicts": 69120,
+        "raw_top_score_and_selection": 1344000,
+        "side_stats": 245760,
+        "single_channel_resize": 1280000,
+        "top_side_softmax_and_gather": 972800
+      }
+    },
+    "reduction": [
+      28.061532763071085,
+      26.291737458115062
+    ],
+    "reference": [
+      2591790,
+      6509260800
+    ],
+    "total": [
+      1864494,
+      4797863040
+    ]
+  },
+  "43": {
+    "base": [
+      1864494,
+      4793292800
+    ],
+    "cost": {
+      "audit": {},
+      "convention": "Unfused THOP times two plus explicit reserves, including non-neural scalar work. All tree arrays and side network buffers counted as parameter equivalents. Native NMS is common. The reserves are engineering estimates, not timing or instruction counts.",
+      "ops": 4570240,
+      "parameters": 0,
+      "segments": {
+        "aggregate": 57600,
+        "box_geometry_and_clip": 48000,
+        "candidate_pairs": 552960,
+        "conflicts": 69120,
+        "raw_top_score_and_selection": 1344000,
+        "side_stats": 245760,
+        "single_channel_resize": 1280000,
+        "top_side_softmax_and_gather": 972800
+      }
+    },
+    "reduction": [
+      28.061532763071085,
+      26.291737458115062
+    ],
+    "reference": [
+      2591790,
+      6509260800
+    ],
+    "total": [
+      1864494,
+      4797863040
+    ]
+  },
+  "44": {
+    "base": [
+      1864494,
+      4793292800
+    ],
+    "cost": {
+      "audit": {},
+      "convention": "Unfused THOP times two plus explicit reserves, including non-neural scalar work. All tree arrays and side network buffers counted as parameter equivalents. Native NMS is common. The reserves are engineering estimates, not timing or instruction counts.",
+      "ops": 4570240,
+      "parameters": 0,
+      "segments": {
+        "aggregate": 57600,
+        "box_geometry_and_clip": 48000,
+        "candidate_pairs": 552960,
+        "conflicts": 69120,
+        "raw_top_score_and_selection": 1344000,
+        "side_stats": 245760,
+        "single_channel_resize": 1280000,
+        "top_side_softmax_and_gather": 972800
+      }
+    },
+    "reduction": [
+      28.061532763071085,
+      26.291737458115062
+    ],
+    "reference": [
+      2591790,
+      6509260800
+    ],
+    "total": [
+      1864494,
+      4797863040
+    ]
+  }
+}

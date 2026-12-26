@@ -1,0 +1,15 @@
+{
+  "after": 4356,
+  "backend": "fp32",
+  "before": 4356,
+  "dataset": "gc10",
+  "files": {
+    "runs/steel_unified/bundles/gc10_s42/manifest.json": "5fcc5f3d54ed3c876a2dc62db3fc08948e59ed7e8ca4bfc25d6413fad292af09",
+    "runs/steel_unified/deploy/gc10/fp32/s42.json.gz": "82deb973287f845420afda293bbb8ba68b25579fa4bdf7fe4edf2255d82471e2"
+  },
+  "frames": 230,
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "nms_changed": [],
+  "reference_changed": [],
+  "seed": 42
+}

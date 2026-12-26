@@ -1,0 +1,361 @@
+{
+  "arms": {
+    "0": {
+      "pooled": {
+        "all": 24.885650246804182,
+        "ap75": 6.007655244109572,
+        "dominant": 30.294665501428895,
+        "false_per_image": 0.6076086956521739,
+        "other": 25.09314874142192,
+        "recall": 61.27106741573034,
+        "residual": 2.2384700051470863,
+        "residual_false": 982,
+        "residual_recall": 19.736842105263158,
+        "slender": 22.692986864290155
+      }
+    },
+    "1": {
+      "pooled": {
+        "all": 25.07982614962386,
+        "ap75": 6.055725675832821,
+        "dominant": 30.78886673035216,
+        "false_per_image": 0.6059782608695652,
+        "other": 25.208691051261667,
+        "recall": 61.37640449438202,
+        "residual": 2.2722661771397017,
+        "residual_false": 980,
+        "residual_recall": 20.394736842105264,
+        "slender": 23.06244376406287
+      }
+    },
+    "16": {
+      "pooled": {
+        "all": 23.232457051237027,
+        "ap75": 6.905280677044661,
+        "dominant": 31.33484444168842,
+        "false_per_image": 1.2994565217391305,
+        "other": 22.503516849619768,
+        "recall": 64.78230337078652,
+        "residual": 4.79517697323813,
+        "residual_false": 1923,
+        "residual_recall": 46.05263157894737,
+        "slender": 24.144061099078
+      }
+    },
+    "2": {
+      "pooled": {
+        "all": 25.059815383186724,
+        "ap75": 6.518586024627838,
+        "dominant": 31.267187183147023,
+        "false_per_image": 0.6934782608695652,
+        "other": 24.971834290921972,
+        "recall": 62.11376404494382,
+        "residual": 3.028801397155505,
+        "residual_false": 1066,
+        "residual_recall": 26.31578947368421,
+        "slender": 23.616145045053063
+      }
+    },
+    "32": {
+      "pooled": {
+        "all": 22.290753890528407,
+        "ap75": 6.947535018864281,
+        "dominant": 31.340448387290387,
+        "false_per_image": 1.7228260869565217,
+        "other": 21.120250555453218,
+        "recall": 65.83567415730337,
+        "residual": 5.021056638890701,
+        "residual_false": 2573,
+        "residual_recall": 51.31578947368421,
+        "slender": 24.209347592715076
+      }
+    },
+    "4": {
+      "pooled": {
+        "all": 24.736825326659183,
+        "ap75": 6.60129773220602,
+        "dominant": 31.345398604134704,
+        "false_per_image": 0.8282608695652174,
+        "other": 24.510951722599366,
+        "recall": 62.74578651685393,
+        "residual": 3.4115309751657295,
+        "residual_false": 1232,
+        "residual_recall": 34.86842105263158,
+        "slender": 23.776864059387325
+      }
+    },
+    "64": {
+      "pooled": {
+        "all": 21.399268646870244,
+        "ap75": 6.969782317690024,
+        "dominant": 31.342084107772056,
+        "false_per_image": 2.3581521739130435,
+        "other": 19.825482292234298,
+        "recall": 66.92415730337079,
+        "residual": 5.1415245475035745,
+        "residual_false": 3585,
+        "residual_recall": 58.55263157894737,
+        "slender": 24.243180269695756
+      }
+    },
+    "8": {
+      "pooled": {
+        "all": 24.116695484802168,
+        "ap75": 6.7270772941273345,
+        "dominant": 31.334444744516084,
+        "false_per_image": 1.0157608695652174,
+        "other": 23.72014553939671,
+        "recall": 63.76404494382022,
+        "residual": 4.232989641456252,
+        "residual_false": 1499,
+        "residual_recall": 38.81578947368421,
+        "slender": 23.991447996449967
+      }
+    }
+  },
+  "coverage": {
+    "crease": {
+      "above_025": 6,
+      "has_50": 29,
+      "horizontal": 34,
+      "not_slender_ar_hist": [
+        4,
+        2,
+        5,
+        1,
+        0
+      ],
+      "positive": 34,
+      "predicted_ar_hist": [
+        1,
+        1,
+        1,
+        6,
+        20
+      ],
+      "total": 55
+    },
+    "crescent_gap": {
+      "above_025": 2,
+      "has_50": 7,
+      "horizontal": 0,
+      "not_slender_ar_hist": [
+        165,
+        28,
+        4,
+        2,
+        0
+      ],
+      "positive": 8,
+      "predicted_ar_hist": [
+        0,
+        0,
+        2,
+        5,
+        0
+      ],
+      "total": 207
+    },
+    "inclusion": {
+      "above_025": 9,
+      "has_50": 26,
+      "horizontal": 2,
+      "not_slender_ar_hist": [
+        159,
+        17,
+        10,
+        3,
+        0
+      ],
+      "positive": 31,
+      "predicted_ar_hist": [
+        0,
+        2,
+        4,
+        10,
+        10
+      ],
+      "total": 276
+    },
+    "oil_spot": {
+      "above_025": 4,
+      "has_50": 13,
+      "horizontal": 5,
+      "not_slender_ar_hist": [
+        311,
+        41,
+        9,
+        2,
+        0
+      ],
+      "positive": 21,
+      "predicted_ar_hist": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "total": 453
+    },
+    "punching_hole": {
+      "above_025": 1,
+      "has_50": 1,
+      "horizontal": 1,
+      "not_slender_ar_hist": [
+        242,
+        18,
+        1,
+        0,
+        0
+      ],
+      "positive": 1,
+      "predicted_ar_hist": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "total": 263
+    },
+    "rolled_pit": {
+      "above_025": 0,
+      "has_50": 2,
+      "horizontal": 5,
+      "not_slender_ar_hist": [
+        32,
+        14,
+        3,
+        0,
+        0
+      ],
+      "positive": 7,
+      "predicted_ar_hist": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "total": 77
+    },
+    "silk_spot": {
+      "above_025": 7,
+      "has_50": 25,
+      "horizontal": 2,
+      "not_slender_ar_hist": [
+        400,
+        91,
+        47,
+        8,
+        0
+      ],
+      "positive": 34,
+      "predicted_ar_hist": [
+        0,
+        4,
+        8,
+        12,
+        1
+      ],
+      "total": 698
+    },
+    "waist_folding": {
+      "above_025": 0,
+      "has_50": 0,
+      "horizontal": 0,
+      "not_slender_ar_hist": [
+        69,
+        36,
+        0,
+        0,
+        0
+      ],
+      "positive": 0,
+      "predicted_ar_hist": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 115
+    },
+    "water_spot": {
+      "above_025": 1,
+      "has_50": 11,
+      "horizontal": 4,
+      "not_slender_ar_hist": [
+        185,
+        38,
+        10,
+        1,
+        0
+      ],
+      "positive": 16,
+      "predicted_ar_hist": [
+        0,
+        0,
+        0,
+        6,
+        5
+      ],
+      "total": 286
+    },
+    "welding_line": {
+      "above_025": 385,
+      "has_50": 400,
+      "horizontal": 409,
+      "not_slender_ar_hist": [
+        2,
+        3,
+        1,
+        3,
+        0
+      ],
+      "positive": 409,
+      "predicted_ar_hist": [
+        0,
+        0,
+        1,
+        12,
+        387
+      ],
+      "total": 418
+    },
+    "without_dominant": {
+      "above_025": 30,
+      "has_50": 114,
+      "horizontal": 53,
+      "not_slender_ar_hist": [
+        1567,
+        285,
+        89,
+        17,
+        0
+      ],
+      "positive": 152,
+      "predicted_ar_hist": [
+        1,
+        9,
+        18,
+        43,
+        43
+      ],
+      "total": 2430
+    }
+  },
+  "files": {
+    "models/steel_v2/priority.py": "be99ae13128777370a0a7c530db5782ff7c732edb69dce96475ee4645efe01c0",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/steel_v2/研究约定.md": "89864030d7e1287c66155944e4fb28342f85a13e97436858797071259b3b60a6",
+    "runs/contour_gc_candidates/fold0_original.npz": "d3f38fa184667423674a2247bdc2268e6edbb5002f81e2fa9d8258f535df0990",
+    "runs/contour_gc_candidates/fold1_original.npz": "a300de3d92e7d0b80b9c63114b363276a7a7d3ac1462827a8c97b2bda8344a7e",
+    "runs/contour_gc_candidates/fold2_original.npz": "097ab86bd41d55ebb0c6c5138892bce9af0192c518c9eaa83157d030e506e6e0",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+    "scripts/steel_v2/diagnose.py": "5dbd71ec3236882e0bca023175f379496f40de0902233cbc8fa435654dcbae22"
+  },
+  "training_only": true
+}

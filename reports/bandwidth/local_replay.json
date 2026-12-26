@@ -1,0 +1,11 @@
+{
+  "verified": {
+    "bw_neu_tied_s42": "2baf712fd09618dd9288aed382c7caf7ea612faa1f57d6608180369fd0fac0c2",
+    "bw_neu_tied_s43": "afcc36fbc640cbb39a8c30f366154270b7a80a58b8ee530d295f2c6a819a50a1",
+    "bw_neu_tied_s44": "94754c10828934a9c27cdf597307e8d95f97e0e97f4b082827e053de5756badc"
+  },
+  "adapter": "271c9b9d544c6493d09def15f372dda069e8f88b82592eaddcad5dc27457570c",
+  "study": "bf6508634628659937726f9e29b00f9bb4e3de026d944d35ec5e1cd6509071f9",
+  "decision": "be83e0afd9101d7e765fb1d27ca6f4506485b7b31753b4d907d67e4b89f58a36",
+  "comparison": "frozen and current config digests, exact roots, splits, arguments, ordered frame truth"
+}

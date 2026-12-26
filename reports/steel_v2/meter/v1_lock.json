@@ -1,0 +1,19 @@
+{
+  "created": "2026-12-23T13:11:03+08:00",
+  "dataset": "gc10",
+  "files": {
+    "models/steel_v2/meter.py": "ed2abf59a9297643bdafdef6d05803b5ccd761ddef95e7fe5de272538179b09b",
+    "reports/steel_v2/meter/formal_lock.json": "003c11f759f36176c88242dabc5b076501e51de1e3a5f5b2f0429d1e6c7fcfa1",
+    "reports/steel_v2/报警预算结果.md": "2c39280df678606c50c0b20a8c3251ec96229c84f7da2a916262bed584a51c5f",
+    "reports/steel_v2/研究约定.md": "89864030d7e1287c66155944e4fb28342f85a13e97436858797071259b3b60a6",
+    "runs/contour_gc10_main_s42/best/predictions.json.gz": "7c40da412696700e6dc2d3218af613eb8fa18375e9a8d71e958dc17349b1755b",
+    "runs/contour_gc10_main_s43/best/predictions.json.gz": "d69d600e074ee2c0f8a0de941bad82f3ddcc5ec54b10c167471307890f8736d0",
+    "runs/contour_gc10_main_s44/best/predictions.json.gz": "d655427444df84ca2fdce6c9fd2182a71fe386b1fff0d7bd900b8eb479ebe1e2",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/sensitivity/joint.py": "98be78b728e78dcb961320b6589b266414a63fa57648a17d394e47326dadd7e0",
+    "scripts/steel_v2/meter_v1_eval.py": "57e747eac2e7e6a635eae473a2460c0653cba1805c0f11ee39583dac9e6a6d75"
+  },
+  "gain": 1.0,
+  "source": "fixed first-version readout",
+  "training_only": true
+}

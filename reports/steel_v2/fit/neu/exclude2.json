@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "0_fliplr": {
+      "position": 1960,
+      "usable": 6767
+    },
+    "0_original": {
+      "position": 1934,
+      "usable": 6683
+    },
+    "1_fliplr": {
+      "position": 2139,
+      "usable": 6989
+    },
+    "1_original": {
+      "position": 2133,
+      "usable": 6986
+    }
+  },
+  "dataset": "neu",
+  "detail": {
+    "hit": {
+      "box": {
+        "bytes": 27576,
+        "constants": 4943,
+        "depth": 7,
+        "nodes": 975,
+        "trees": 65
+      },
+      "score": {
+        "bytes": 33616,
+        "constants": 6023,
+        "depth": 8,
+        "nodes": 1190,
+        "trees": 70
+      }
+    },
+    "ordinary": {
+      "box": {
+        "bytes": 27576,
+        "constants": 4943,
+        "depth": 7,
+        "nodes": 975,
+        "trees": 65
+      },
+      "score": {
+        "bytes": 33616,
+        "constants": 6023,
+        "depth": 8,
+        "nodes": 1190,
+        "trees": 70
+      }
+    }
+  },
+  "excludes": 2,
+  "files": {
+    "runs/contour_nested_candidates/neu/inner0_on1/fliplr.npz": "ea154eebbefcd2d65e81c8ceae4f93b5ba28cc61b23bb3abcae47d2f55f4f013",
+    "runs/contour_nested_candidates/neu/inner0_on1/original.npz": "2af431eefb4c8f0b1e74b9ae36cc32d1e89ce65f94da4cbc9da280337433d731",
+    "runs/contour_nested_candidates/neu/inner0_on1/receipt.json": "ef742841509db488d51772956d91ea67613afe63271550af1b84fbe15e03efcd",
+    "runs/contour_nested_candidates/neu/inner1_on0/fliplr.npz": "e154d6d6d8f0ec724368ade1b3d295df2a5a0694d4dda5580f8533d9d535746a",
+    "runs/contour_nested_candidates/neu/inner1_on0/original.npz": "6711ddec52de621fe8059d015de1531a020853b802ae6310810701b9e817ec99",
+    "runs/contour_nested_candidates/neu/inner1_on0/receipt.json": "7d501d4b475168f62324f8ec5e53dc3fce53b849822bd9ee7a8e9d69deb58f92",
+    "runs/nested_neu_inner0/membership.json": "4a0c10b93dcda3b63e9865a4ffa1195494ab4ba8e55b9ac3c35c0856d41d7ce1",
+    "runs/nested_neu_inner0/record.json": "8b6d2ccf1e854fe8837ffe3e4c54febb274afc8793ab2f2a56ceea89b585b499",
+    "runs/nested_neu_inner0/weights/last.pt": "7f72084e8841e0df7fbb0e4917d6887c3700be93a80cd088ccefd0abd4ba1b6e",
+    "runs/nested_neu_inner1/membership.json": "d6274d70c7c897afed4f810f60a52b0bed80fa03bd59f4cb660b559296179cdd",
+    "runs/nested_neu_inner1/record.json": "db8bebf7c59d72bbffeb6c803d057143d460b4e6cc22b184d502903ffe8f823b",
+    "runs/nested_neu_inner1/weights/last.pt": "87ada0159bb611486210214943396ac3ba250a3687359f6ac4af6ab1123f8a5c"
+  },
+  "images": 864,
+  "lock": "75bdc85930b1424c16961656936437c749e1e36544dae780fe6928f48f43c913",
+  "receipt": "967ea0a41b666568d7bc13e698eb8a86f6d6be56a2d1d11838d8ac17b228d1ae",
+  "training_only": true,
+  "trees": {
+    "hit": "dbe0e4bc5b7e4097561cabc49ed38dc3303a8e6d3e49c6b8a5034f0f797f9e0e",
+    "ordinary": "763d217b982ddbeb90d5c2f91dae6316f81e2ac4e267a99ce700cf29b12fdfc6"
+  }
+}

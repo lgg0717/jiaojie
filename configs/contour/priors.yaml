@@ -1,0 +1,16 @@
+dataset: neu
+split: train
+initializations: [42, 43, 44]
+views: [aligned, transposed, blind]
+device: cpu
+noise_seed: 20261224
+noise_sd: 0.10
+noise_clip: 0.25
+perturbations: 6
+hidden_trials: false
+epochs: 15
+lr: 0.003
+batch: 256
+optimizer: AdamW
+checkpoint: last
+test_access: false

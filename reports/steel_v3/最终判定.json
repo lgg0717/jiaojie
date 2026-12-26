@@ -1,0 +1,32 @@
+{
+  "development_only": true,
+  "method": "D3 short-axis strip net-overlap gain decoder",
+  "neu": {
+    "accepted": true,
+    "slender": 55.263,
+    "all_macro": 51.157,
+    "residual_slender": 42.676,
+    "r0_slender": 51.679,
+    "student_slender": 52.043,
+    "delta_vs_r0": 3.584,
+    "delta_vs_student": 3.221,
+    "student_joint95": [0.423, 5.849]
+  },
+  "gc10": {
+    "accepted": true,
+    "slender": 40.116,
+    "all_macro": 35.556,
+    "residual_slender": 14.993,
+    "r0_slender": 26.116,
+    "student_slender": 37.007,
+    "delta_vs_r0": 14.000,
+    "delta_vs_student": 3.109,
+    "non_weld_delta_vs_r0": 3.850,
+    "non_weld_joint95_vs_r0": [-1.925, 8.678]
+  },
+  "parameter_reduction_percent": {"neu": 25.96, "gc10": 25.95},
+  "operation_reduction_percent": {"neu": 26.10, "gc10": 26.09},
+  "independent_test": "not_run",
+  "rtx4060ti": "not_run",
+  "note": "Use formal.json decision.accepted as the gate. The implementation field advance_gc10 is only the transition flag from NEU to GC10 and is false by construction for the GC10 record."
+}

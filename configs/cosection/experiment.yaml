@@ -1,0 +1,17 @@
+dataset: neu
+seeds: [42, 43, 44]
+baseline_seeds: [42, 43, 44, 45, 46]
+protocol: configs/protocol/r0_five_seed.yaml
+source_epochs: 100
+source_selection: standard_best
+recovery_epochs: 60
+test_access: false
+allow_external: false
+minimum_aspect: 4
+readout: uniform_epoch
+order: [shared, mean, larger]
+versions:
+  shared: {parent: r0, loss: span, compression: cosection, objective: shared}
+  mean: {parent: r0, loss: span, compression: cosection, objective: mean}
+  larger: {parent: r0, loss: span, compression: cosection, objective: larger}
+  "off": {parent: r0, loss: span, compression: depthwise, objective: "off"}

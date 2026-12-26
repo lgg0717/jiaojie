@@ -1,0 +1,48 @@
+{
+  "config": {
+    "batch": 256,
+    "checkpoint": "last",
+    "dataset": "neu",
+    "device": "cpu",
+    "epochs": 15,
+    "hidden_trials": false,
+    "initializations": [
+      42,
+      43,
+      44
+    ],
+    "lr": 0.003,
+    "noise_clip": 0.25,
+    "noise_sd": 0.1,
+    "noise_seed": 20261224,
+    "optimizer": "AdamW",
+    "perturbations": 6,
+    "split": "train",
+    "test_access": false,
+    "views": [
+      "aligned",
+      "transposed",
+      "blind"
+    ]
+  },
+  "files": {
+    "configs/contour/priors.yaml": "878b823780997d960e2c3fa73944f6a0ddc7de08eb04e1f0b06f88e81dd4b1ea",
+    "models/contour/axis.py": "771142a0a6f01781016d8bb1bdb64bcea0009707d210242aaa07360e4cfca275",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "models/contour/features.py": "8c449b1a0d0cc18635a79de8704617d81762bd5de5e8b2cc620efe34f69f31a6",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "models/contour/transverse.py": "b99e599ad17e781437e0ad61be625a03f98b686bb89c4f5c5436151c722fd452",
+    "reports/contour/标定预设.md": "b0f74818cc28b4c2695377c50dd8606458da84130ae2dee7e0ef954283f8541a",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "reports/crossfit/study_lock.json": "b235658ebdac2ec2dc3fecee0f4a948cab0f5514845691d6370ea5e988743543",
+    "reports/crossfit/transverse_diagnostic_lock.json": "db62bd6c6fcba516fd437293778d367f3e5f299b76f6941111cd5b07fb9b040f",
+    "scripts/contour/axis_fit.py": "22007f272664a915b8ccb3e4ad4cb031816a004631708232c833bd2e02d91bbf",
+    "scripts/contour/budget.py": "98cb3cd089d7c16a19036734508b252aa1e5866ea7a161052fa65f8b3f7a22cd",
+    "scripts/crossfit/axis_train.py": "8d5a3a7fb4591c66dd0066d4515feeb88a734327a7302756c959b8a5791dd85f",
+    "scripts/crossfit/folds.py": "3e9dec004ce3e25cfee142b3dea5539e1f17009c5cb27b2bd9bb6566c824df5e",
+    "scripts/crossfit/perturb.py": "3e27b605ae6f82a4bc49b23c836aa748c5e197c4a0721d40997d183a88878683",
+    "scripts/crossfit/samples.py": "057c7ea945314f2a644e19e7f3dc2f55f28521551f5317ecc24555003e08ec27",
+    "scripts/crossfit/transverse.py": "68de28772eaa94b49d09fe20641e48c8c5659b25e66a5a7b846d45a9794f6e20"
+  },
+  "time": "2026-12-23T00:47:05+08:00"
+}

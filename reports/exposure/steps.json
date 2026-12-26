@@ -1,0 +1,151 @@
+{
+  "evidence": true,
+  "fields": [
+    {
+      "seed": 42,
+      "epoch": 5,
+      "steps": 19,
+      "summary": {
+        "ema": 1.143923836528039,
+        "quality": 18.91815507444383,
+        "thin": 18.436053389406105,
+        "along": 18.317774093696844,
+        "excess": 18.355071785034532
+      },
+      "last": 0.9328668473712175,
+      "unobserved": 1.4807143877168165e-23
+    },
+    {
+      "seed": 42,
+      "epoch": 20,
+      "steps": 20,
+      "summary": {
+        "ema": 1.4957813217092761,
+        "quality": 19.907682174854344,
+        "thin": 19.527708734509186,
+        "along": 19.41212220143433,
+        "excess": 19.525215930004507
+      },
+      "last": 0.8013357905557201,
+      "unobserved": 6.2117052908531785e-15
+    },
+    {
+      "seed": 42,
+      "epoch": 50,
+      "steps": 19,
+      "summary": {
+        "ema": 2.380345730426572,
+        "quality": 18.94460006994269,
+        "thin": 18.426262293896524,
+        "along": 18.306537030096603,
+        "excess": 18.32815752401642
+      },
+      "last": 0.5915962088303784,
+      "unobserved": 3.601777457351124e-08
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "steps": 19,
+      "summary": {
+        "ema": 1.143923836528039,
+        "quality": 18.89323835057017,
+        "thin": 18.44628329280011,
+        "along": 18.32323584989573,
+        "excess": 18.342712945341198
+      },
+      "last": 0.9328668473712175,
+      "unobserved": 1.4807143877168165e-23
+    },
+    {
+      "seed": 43,
+      "epoch": 20,
+      "steps": 20,
+      "summary": {
+        "ema": 1.4957813217092761,
+        "quality": 19.887910215261435,
+        "thin": 19.52111723706499,
+        "along": 19.42882385180581,
+        "excess": 19.55160940729546
+      },
+      "last": 0.8013357905557201,
+      "unobserved": 6.2117052908531785e-15
+    },
+    {
+      "seed": 43,
+      "epoch": 50,
+      "steps": 19,
+      "summary": {
+        "ema": 2.380345730426572,
+        "quality": 18.928912105169474,
+        "thin": 18.36382516693764,
+        "along": 18.19947156248398,
+        "excess": 18.243470831963393
+      },
+      "last": 0.5915962088303784,
+      "unobserved": 3.601777457351124e-08
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "steps": 19,
+      "summary": {
+        "ema": 1.143923836528039,
+        "quality": 18.917432473709827,
+        "thin": 18.499170537509922,
+        "along": 18.472651332801707,
+        "excess": 18.43848373904099
+      },
+      "last": 0.9328668473712175,
+      "unobserved": 1.4807143877168165e-23
+    },
+    {
+      "seed": 44,
+      "epoch": 20,
+      "steps": 20,
+      "summary": {
+        "ema": 1.4957813217092761,
+        "quality": 19.908716584744834,
+        "thin": 19.463812951362513,
+        "along": 19.420837727883043,
+        "excess": 19.397087902770274
+      },
+      "last": 0.8013357905557201,
+      "unobserved": 6.2117052908531785e-15
+    },
+    {
+      "seed": 44,
+      "epoch": 50,
+      "steps": 19,
+      "summary": {
+        "ema": 2.380345730426572,
+        "quality": 18.936036378220326,
+        "thin": 18.28031966346053,
+        "along": 18.255851156378778,
+        "excess": 18.246482676186062
+      },
+      "last": 0.5915962088303784,
+      "unobserved": 3.601777457351124e-08
+    }
+  ],
+  "files": {
+    "scripts/exposure/history.py": "f84b6c49b2da0f87bbbe5b289d14dca8cfe2ab8d27133b5608fa757858403685",
+    "reports/exposure/轨迹检查预设.md": "eb3b009fd5193d9676792e1fe15e2550061fafe6f98e9cfe5044b44412e1abcb",
+    ".venv/Lib/site-packages/ultralytics/engine/trainer.py": "c19e599197a076bc9ef1b200c83bbb0b348a7c50bfbeaf3f4ae73c74b5815a26",
+    ".venv/Lib/site-packages/ultralytics/utils/torch_utils.py": "ff53d5405789efcf4b5882d81f8820122b9820f0ec636b82a1b75700308b5f3d",
+    "runs/tv_neu_isotropic_s42/record.json": "ac601ac9b0163d18df958f992be1b386fac6ca52704689fba8991b6d30e56124",
+    "runs/tv_neu_isotropic_s42/assignment/epoch005.npz": "a84cb9dfd1256d8b1de4c2fa7ed5e662e2d361833402418f2bbaa182235d9b70",
+    "runs/tv_neu_isotropic_s42/assignment/epoch020.npz": "08b7df0785bbf85b48dce53ce21d4bcfa2f19d5322b4dd6b15ef787a09811554",
+    "runs/tv_neu_isotropic_s42/assignment/epoch050.npz": "61911ce380112e077f45d250672fa8fe09b811875713e24edf074e2e94c69333",
+    "runs/tv_neu_isotropic_s43/record.json": "8cfffbaffe78a6fa6ef3bf916a24b192a7412518a4bdacf553543a4dc949485d",
+    "runs/tv_neu_isotropic_s43/assignment/epoch005.npz": "e6dc06fed15aaf478afd47868b23439a8b29d0328578927bb6265c12bcf4cf5f",
+    "runs/tv_neu_isotropic_s43/assignment/epoch020.npz": "6a505c5aedba50414d5f885b4844a48b3a6ba033d5e7bff847679fa4c8640986",
+    "runs/tv_neu_isotropic_s43/assignment/epoch050.npz": "a48dc65d6850808e6197101e273d10c291445adc70b0887f3c665bd8319c471b",
+    "runs/tv_neu_isotropic_s44/record.json": "abbf4339a52d0136a1ca9ee0c4806554f4dc5f2614278fdeb6f0500d243cdaa9",
+    "runs/tv_neu_isotropic_s44/assignment/epoch005.npz": "32fefc8aca442b601d95f5d1d858f180d74c960ff99d4d57e39413affafd0f82",
+    "runs/tv_neu_isotropic_s44/assignment/epoch020.npz": "38e85b5b0ba2c08ce53901a82096bd99eeed27aa13e9e396abd195c7639ba7c3",
+    "runs/tv_neu_isotropic_s44/assignment/epoch050.npz": "32834443190553705e1bde45a64c45f567e9bbae245f18bf41a08fd8135187d8",
+    "reports/exposure/mass.csv": "02f8571a602b46f00c9db0db970daa547bd1077cc4981758aed348a3096a53bf",
+    "reports/exposure/轨迹检查结果.md": "dc75bd9c220d734b874c44538adb24e80d6cc3581cc256369b1a0dd412db902a"
+  }
+}

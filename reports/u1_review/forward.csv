@@ -1,0 +1,375 @@
+﻿title,date,doi,work,roots,distinct_roots,abstract_scan,flags
+Improved instance segmentation for slender urban road facility extraction using oblique aerial images,2023-05-26,10.1016/j.jag.2023.103362,https://openalex.org/W4378450140,Q01 Q02,2,1,elongated box geometry
+A survey on deep learning based visual object detection,2022-01-01,10.11834/jig.220069,https://openalex.org/W4403233855,B01 Q03,2,1,post
+Segment-to-track for pavement crack with light-weight neural network on unmanned wheeled robot,2024-02-28,10.1016/j.autcon.2024.105346,https://openalex.org/W4392266833,Q01 Q02,2,0,
+Star-IBR: Star-Shaped Iterative Box Refinement for Insulator Defect Localization,2026-09-15,10.3390/electronics15184183,https://openalex.org/W7213311135,B01,1,1,defect box quality edge protocol
+DETR-Serpent: Dynamic Serpentine Spatial Enhancement Module for Fine-Grained Slender Object Detection,2025-09-19,10.1109/aiim67611.2025.11233100,https://openalex.org/W7105916086,Q01,1,1,elongated geometry protocol
+GPSDet: Geometric Parallelism Embedded Structure-Aware Slender Object Detection in Remote Sensing Images,2026-01-01,10.1109/tgrs.2026.3653106,https://openalex.org/W7123347193,Q01,1,1,elongated box geometry edge
+"A Review of Steel Surface Defect Detection for Industrial Applications: Evaluation Frameworks, Data Challenges, and Model Mechanisms",2026-10-08,10.3390/technologies14100644,https://openalex.org/W7221127133,S05,1,1,steel defect post protocol
+EN-YOLO: a featured-enhanced model for precise hot rolled steel surface defect detection,2025-06-25,10.1080/10589759.2025.2524604,https://openalex.org/W4411633537,S05,1,1,steel defect neu direction
+Occluded Insulator Detection System Based on YOLOX of Multi-Scale Feature Fusion,2024-01-09,10.1109/tpwrd.2024.3350162,https://openalex.org/W4390781257,Q02,1,1,defect elongated geometry
+Narrowband-aware signal recognition and time-frequency localization in wideband spectrograms,2026-10-28,10.1016/j.phycom.2026.103432,https://openalex.org/W7224128981,B01,1,1,elongated direction box
+Slender Flexible Object Segmentation Based on Object Correlation Module and Loss Function Optimization,2023-01-01,10.1109/access.2023.3261543,https://openalex.org/W4360897689,Q01,1,1,elongated box geometry
+Cascaded adaptive global localisation network for steel defect detection,2023-11-21,10.1080/00207543.2023.2281664,https://openalex.org/W4388860721,B01,1,1,steel defect neu edge
+Cross-view agreement rescoring improves tiled small-object detection without retraining,2026-12-07,10.1038/s41598-026-83533-z,https://openalex.org/W7214780317,Q03,1,1,post quality protocol
+"Deep Learning for Industrial Visual Inspection: A Review of Small-Target Detection, Lighting Robustness, and Imbalance-Aware Learning",2026-09-28,10.62836/iaet.v5i1.0008,https://openalex.org/W7225660123,S04,1,1,steel defect protocol
+基于机器视觉的普洱茶饼外观质量检测融合算法,2025-05-14,10.7525/j.issn.1006-8023.2025.03.015,https://openalex.org/W7247745128,Q01,1,1,defect edge protocol
+FMV-YOLO: A Steel Surface Defect Detection Algorithm for Real-World Scenarios,2025-03-14,10.3390/electronics14061143,https://openalex.org/W4408453136,S05,1,1,steel defect neu gc
+High-precision adaptive convolution kernel YOLO-HACK algorithm and experiments for tire defect detection,2026-06-01,10.1088/2631-8695/ae79f1,https://openalex.org/W7163907170,S04,1,1,defect box protocol
+A Decoupled Cross-layer Fusion Network with Bidirectional Guidance for Detecting Small Logos,2023-12-06,10.1145/3595916.3626409,https://openalex.org/W4390479008,B01,1,1,direction box edge
+An adaptive label assignment scheme for slender object detection,2024-05-01,10.1088/1742-6596/2770/1/012026,https://openalex.org/W4399056474,Q01,1,1,elongated geometry
+Effect of Post-Processing Methods on CPU-based 3D Object Detection from Camera and LiDAR Data,2025-09-15,10.1109/elmar66948.2025.11193995,https://openalex.org/W4415222761,B02,1,1,elongated post box
+Long-Range Dependence Involutional Network for Logo Detection,2023-01-15,10.3390/e25010174,https://openalex.org/W4316465235,B01,1,1,elongated geometry
+Mutual-Assistance Learning for Object Detection,2023-09-27,10.1109/tpami.2023.3319634,https://openalex.org/W4387092712,B01,1,1,elongated geometry
+PriorBox: Long-tail calibration with priors,2022-01-01,,https://openalex.org/W7110648421,Q03,1,1,elongated geometry
+Structures Detection Based on CLSK Model Combined With Shadow Information Using High-Resolution Remote Sensing Images,2024-01-01,10.1109/jstars.2024.3355992,https://openalex.org/W4391020027,Q01,1,1,elongated geometry
+Detectors++: The Robust Baseline for a Defect Detection System,2021-09-15,10.1109/icce-tw52618.2021.9603063,https://openalex.org/W3215796955,B01,1,1,steel defect edge
+Enhancing Precision with an Ensemble Generative Adversarial Network for Steel Surface Defect Detectors (EnsGAN-SDD),2022-06-02,10.3390/s22114257,https://openalex.org/W4281758984,B01,1,1,steel defect edge
+Gradient-Based Quantification of Epistemic Uncertainty for Deep Object Detectors,2023-01-01,10.1109/wacv56688.2023.00391,https://openalex.org/W3177724741,Q04,1,1,direction quality
+"Long object correlation-based analysis and localisation system: optimized, real-time object detection for long, slender objects",2026-11-17,10.7717/peerj-cs.4150,https://openalex.org/W7235074018,Q01,1,1,elongated quality
+NumbOD: A Spatial-Frequency Fusion Attack Against Object Detectors,2025-04-11,10.1609/aaai.v39i1.32108,https://openalex.org/W4409369290,B01,1,1,direction nms box
+Rethinking Pseudo Labels for Semi-supervised Object Detection,2022-06-28,10.1609/aaai.v36i2.20019,https://openalex.org/W3170602832,B01,1,1,direction quality
+An Intelligent Framework for Micro-LED Defect Detection With Deep Learning,2025-12-24,10.1109/jsen.2025.3645818,https://openalex.org/W7117109267,Q01,1,1,defect elongated
+Dental bur detection system based on asymmetric double convolution and adaptive feature fusion,2024-12-30,10.1038/s41598-024-83241-6,https://openalex.org/W4405897514,Q01,1,1,defect elongated
+Detecting Defects on Slender Structures in High-Speed Railway Catenary: A Deformable Geometry-Aware Detection Framework,2026-10-01,10.1109/smc63593.2026.11788209,https://openalex.org/W7239868054,Q01,1,1,defect elongated
+Do We Still Need Non-Maximum Suppression? Accurate Confidence Estimates and Implicit Duplication Modeling with IoU-Aware Calibration,2024-01-03,10.1109/wacv57701.2024.00478,https://openalex.org/W4394597048,Q10,1,1,post nms quality
+Localisation-Aware Uncertainty for Pretrained Object Detection,2026-10-01,10.48550/arxiv.2610.01409,https://openalex.org/W7216059708,Q04,1,1,post box quality
+MPA-YOLO: Steel surface defect detection based on improved YOLOv8 framework,2025-05-22,10.1016/j.patcog.2025.111897,https://openalex.org/W4410610821,S05,1,1,steel defect neu
+SMSDDNet: An enhanced network for slender and multi-scale defects detection in automated fiber placement using novel feature extraction and loss function,2025-03-04,10.1016/j.measurement.2025.117161,https://openalex.org/W4408150113,Q01,1,0,defect elongated
+SimYOLO: A Lightweight Steel Defect Detection Model Based on Improved YOLOv8,2024-06-21,10.1145/3690407.3690443,https://openalex.org/W4403717803,S05,1,1,steel defect neu
+Slender defect segmentation network of workpiece surface based on deep learning,2023-12-20,10.1088/1361-6501/ad157a,https://openalex.org/W4389658892,Q01,1,1,defect elongated
+Boundary distribution estimation for precise object detection,2023-01-01,10.3934/era.2023257,https://openalex.org/W4384346714,B01,1,1,defect box edge
+Construct Effective Geometry Aware Feature Pyramid Network for Multi-Scale Object Detection,2022-06-28,10.1609/aaai.v36i1.19932,https://openalex.org/W4283807197,B01,1,1,defect geometry
+Generalized Focal Loss V2: Learning Reliable Localization Quality Estimation for Dense Object Detection,2021-06-01,10.1109/cvpr46437.2021.01146,https://openalex.org/W3176187859,B01,1,1,nms box quality
+Boundary-Aware Feature Fusion With Dual-Stream Attention for Remote Sensing Small Object Detection,2024-12-09,10.1109/tgrs.2024.3514376,https://openalex.org/W4405179719,Q03,1,1,direction edge
+Contrastive Proposal Extension With LSTM Network for Weakly Supervised Object Detection,2022-01-01,10.1109/tip.2022.3216772,https://openalex.org/W4307497498,Q03,1,1,direction edge
+A Novel Dense Object Detector With Scale Balanced Sample Assignment and Refinement,2025-03-18,10.1109/tcsvt.2025.3551912,https://openalex.org/W4408564064,B01,1,1,post quality
+Active Fire Mapping on Brazilian Pantanal Based on Deep Learning and CBERS 04A Imagery,2022-01-31,10.3390/rs14030688,https://openalex.org/W4210661665,B01,1,1,post nms box
+Confidence Calibration Across Tiling Configurations in Sliced Object Detection,2026-12-01,10.48550/arxiv.2612.01706,https://openalex.org/W7242123525,Q10,1,1,post quality
+LMD: Light-Weight Prediction Quality Estimation for Object Detection in Lidar Point Clouds,2025-02-28,10.1007/s11263-025-02377-8,https://openalex.org/W4408051660,Q04,1,1,post quality
+Looking Again at Monocular 3D Detection: A Controlled Study of Test-Time Augmentation,2026-12-12,10.48550/arxiv.2612.19701,https://openalex.org/W7252307024,Q03,1,1,post quality
+Object Detection in Autonomous Driving Scenarios Based on an Improved Faster-RCNN,2021-12-08,10.3390/app112411630,https://openalex.org/W4200288733,B01,1,1,nms box edge
+Uncertainty Quantification for Object Detection: Output- and Gradient-Based Approaches,2022-06-18,10.1007/978-3-031-01233-4_9,https://openalex.org/W4285126899,Q04,1,1,post quality
+A multi-scale attention mechanism for detecting defects in leather fabrics,2024-08-01,10.1016/j.heliyon.2024.e35957,https://openalex.org/W4401432397,B01,1,1,defect edge
+"AMA-Det: Enhancing Shared Head of One-Stage Object Detection With Adaptation, Merging, and Alignment",2022-12-07,10.1109/access.2022.3227325,https://openalex.org/W4312987045,B01,1,1,box quality
+An improved cascade RCNN detection method for key components and defects of transmission lines,2023-08-18,10.1049/gtd2.12948,https://openalex.org/W4386023101,B01,1,1,defect edge
+BEA: Revisiting anchor-based object detection DNN using Budding Ensemble Architecture,2023-09-14,10.48550/arxiv.2309.08036,https://openalex.org/W4386840129,Q04,1,1,box quality
+Demystifying IoU score prediction in 3D LIDAR-based object detectors,2025-08-11,10.1109/avss65446.2025.11149884,https://openalex.org/W4414169770,Q04,1,1,box quality
+Denoising and boundary guidance for Multi-Scale feature learning for transmission line defect detection in aerial inspection,2026-10-31,10.1016/j.aei.2026.105432,https://openalex.org/W7225009439,B01,1,0,defect edge
+Towards Reliable Object Detection with Confidence Calibration,2025-01-01,,https://openalex.org/W7117636678,Q10,1,1,nms quality
+An Underwater Organism Image Dataset and a Lightweight Module Designed for Object Detection Networks,2024-02-07,10.1145/3640465,https://openalex.org/W4390740999,B01,1,1,defect box
+Optimizing Automated Optical Inspection: An Adaptive Fusion and Semi-Supervised Self-Learning Approach for Elevated Accuracy and Efficiency in Scenarios with Scarce Labeled Data,2024-09-04,10.3390/s24175737,https://openalex.org/W4402242746,B03,1,1,defect box
+A Weakly Supervised Slender Object Detection Network for Fishing Rods in UAV Inspection Images,2026-10-08,10.3390/rs18193434,https://openalex.org/W7220903741,Q02,1,1,elongated
+AD-Net: Towards Slender Object Detection,2026-07-14,10.1007/978-981-92-3504-9_13,https://openalex.org/W7168183329,Q01,1,0,elongated
+DAF-Net: Dual-Aperture Feature Fusion Network for Aircraft Detection on Complex-Valued SAR Image,2025-01-01,10.1109/jstars.2025.3549134,https://openalex.org/W4408235947,B01,1,1,direction
+DFAM-DETR: Deformable Feature Based Attention Mechanism DETR on Slender Object Detection,2023-02-28,10.1587/transinf.2022edp7111,https://openalex.org/W4322622394,Q01,1,1,elongated
+EMBFN: an efficient multi-scale bidirectional parallel fusion network for answer sheet text analysis,2026-04-27,10.1007/s10032-026-00592-8,https://openalex.org/W7155695523,B01,1,0,direction
+Earf-YOLO: An Efficient Attention Receptive Field Model for Recognizing Symbols of Zhuang Minority Patterns,2022-03-21,10.1155/2022/1290369,https://openalex.org/W4220732524,B01,1,1,direction
+Research on interpretable methods for detecting elongated objects in power operations,2025-10-27,,https://openalex.org/W7238712119,Q01,1,1,elongated
+Stolon-DETR: A Multi-Development Stage Detection Method for Strawberry Stolons with Slender and Weak Features,2026-01-01,10.2139/ssrn.7274509,https://openalex.org/W7202288689,Q01,1,0,elongated
+AUTOMATED DETECTION AND SEGMENTATION OF MILITARY VEHICLES IN STREAMING IMAGES USING YOLO ARCHITECTURES,2026-12-16,10.23939/cds2026.02.195,https://openalex.org/W7252581831,S05,1,1,nms edge
+An Improved Deep Learning Algorithm for Obstacle Detection in Complex Rail Transit Environments,2023-12-14,10.1109/jsen.2023.3340688,https://openalex.org/W4389747856,B01,1,1,box edge
+Classification Matters More: Global Instance Contrast for Fine-Grained SAR Aircraft Detection,2023-01-01,10.1109/tgrs.2023.3250507,https://openalex.org/W4322706842,B01,1,1,box edge
+Find Beauty in the Rare: Contrastive Composition Feature Clustering for Nontrivial Cropping Box Regression,2023-06-26,10.1609/aaai.v37i2.25293,https://openalex.org/W4382777567,B01,1,1,box edge
+Frame-Level Error Diagnosis and Exploratory Score Rescaling for Tiny-Animal Detection in Tibetan Plateau Aerial Surveys,2026-12-15,10.3390/rs18244338,https://openalex.org/W7252422245,Q03,1,1,nms edge
+PBRnet: Pyramidal Bounding Box Refinement to Improve Object Localization Accuracy,2020-03-10,10.48550/arxiv.2003.04541,https://openalex.org/W3010801020,B01,1,1,box edge
+YOdar: Uncertainty-based Sensor Fusion for Vehicle Detection with Camera and Radar Sensors,2021-01-01,10.5220/0010239301770186,https://openalex.org/W3091995038,Q04,1,1,post gbt
+An Enhanced Insect Pest Counter Based on Saliency Map and Improved Non-Maximum Suppression,2021-08-06,10.3390/insects12080705,https://openalex.org/W3193131274,Q03,1,1,nms box
+CCDet: Confidence-Consistent Learning for Dense Object Detection,2024-01-01,10.1109/tip.2024.3378457,https://openalex.org/W4393066127,B01,1,1,quality
+Depth-Guided Progressive Network for Object Detection,2022-03-09,10.1109/tits.2022.3156365,https://openalex.org/W4225787349,B01,1,1,quality
+Epistemic uncertainty estimation for object detection in open-set conditions,2021-01-01,10.5204/thesis.eprints.213588,https://openalex.org/W3208493954,Q04,1,1,quality
+Identifying Out-of-Distribution Samples in Real-Time for Safety-Critical 2D Object Detection with Margin Entropy Loss,2022-09-01,10.48550/arxiv.2209.00364,https://openalex.org/W4294530003,Q04,1,1,quality
+Pixel-Wise Gradient Uncertainty for Convolutional Neural Networks Applied to Out-of-Distribution Segmentation,2024-01-01,10.5220/0012353300003660,https://openalex.org/W4392402550,Q04,1,1,quality
+Uncertainty and Prediction Quality Estimation for Semantic Segmentation via Graph Neural Networks,2024-09-17,10.48550/arxiv.2409.11373,https://openalex.org/W4403707296,Q04,1,1,quality
+Automated optical inspection of FAST’s reflector surface using drones and computer vision,2022-12-10,10.37188/lam.2023.001,https://openalex.org/W4310979108,B01,1,1,defect
+Automatic detection method of tunnel lining multi‐defects via an enhanced You Only Look Once network,2022-03-17,10.1111/mice.12836,https://openalex.org/W4220801936,Q01,1,1,defect
+CenterNet-based defect detection for additive manufacturing,2021-10-11,10.1016/j.eswa.2021.116000,https://openalex.org/W3206564050,B01,1,0,defect
+Dual-head detector with point-driven transformer and semantic-spatial gating for liquid crystal display defects,2025-10-07,10.1016/j.engappai.2025.112565,https://openalex.org/W4414904883,Q01,1,0,defect
+Efficient and Secure Communication in Vanets Using Block Chain,2024-04-05,10.26562/irjcs.2024.v1104.02,https://openalex.org/W4394794160,Q04,1,1,defect
+FDHNet: Frequency-aware decomposition with hypergraph modeling network for real-time surface defect segmentation,2026-08-14,10.1016/j.knosys.2026.116853,https://openalex.org/W7203458905,S04,1,0,defect
+Fault Prediction Using Fuzzy Convolution Neural Network on IOT Environment with Heterogeneous Sensing Data Fusion,2024-01-04,10.9756/bijnta/v11i1/bij24001,https://openalex.org/W4390586331,Q04,1,1,defect
+Fault Prediction Using Fuzzy Convolution Neural Network on IoT Environment with Heterogeneous Sensing Data Fusion,2025-05-24,10.2991/978-94-6463-718-2_53,https://openalex.org/W4410610205,Q04,1,1,defect
+From Label Error Detection to Correction: A Modular Framework and Benchmark for Object Detection Datasets,2026-01-01,10.5220/0014281200004084,https://openalex.org/W7138851123,Q04,1,1,defect
+LAA-D-FINE: A surface defect detection method for shaft-hole parts based on large-kernel context consolidation and anti-aliased feature fusion,2026-11-16,10.1016/j.measurement.2026.123945,https://openalex.org/W7160265577,S04,1,0,defect
+MSRN: Multilevel Spatial Refinement Network for Transmission Line Fastener Defect Detection,2024-06-24,10.1109/tii.2024.3409448,https://openalex.org/W4399939376,B01,1,1,defect
+Power Grid Fastener Defect Detection Based on Dual Context Information Fusion,2022-12-16,10.1109/imcec55388.2022.10020129,https://openalex.org/W4320024885,B01,1,1,defect
+Putting Current State of the art Object Detectors to the Test: Towards Industry Applicable Leather Surface Defect Detection,2021-11-01,10.1109/dicta52665.2021.9647409,https://openalex.org/W4200602436,B01,1,1,defect
+Statistical Machine Learning Methods for Condition Monitoring of Electric Drive Trains,2026-03-28,10.15662/ijeetr.2026.0802196,https://openalex.org/W7163406894,Q04,1,1,defect
+Strategic Layer Reworking Using Hybrid Additive Manufacturing and Deep Learning for Defect-Free Parts,2024-01-01,10.2139/ssrn.4855922,https://openalex.org/W4399404980,B01,1,0,defect
+Strategic layer reworking using hybrid additive manufacturing for defect-free ceramic parts,2025-03-01,10.1016/j.addma.2025.104752,https://openalex.org/W4408703995,B01,1,1,defect
+Trainable guided attention based robust leather defect detection,2023-06-13,10.1016/j.engappai.2023.106438,https://openalex.org/W4380479897,B01,1,0,defect
+Target Detection of Leakage Bubbles in Stainless Steel Welded Pipe Gas Airtightness Experiments Based on YOLOv8-BGA,2025-01-01,10.14569/ijacsa.2025.0160264,https://openalex.org/W4408069480,S05,1,1,steel
+A Multi-scale Perception Enhancement Network for Underwater Waste Detection,2024-07-15,10.1109/icivc61627.2024.10837492,https://openalex.org/W4406613937,B01,1,1,edge
+Aedes aegypti Egg Counting with Neural Networks for Object Detection,2025-02-20,10.22456/2175-2745.143494,https://openalex.org/W4407772836,B01,1,1,edge
+Automated detection and annotation of toothed-whale whistles using transformer-based instance segmentation,2026-06-01,10.1121/10.0044187,https://openalex.org/W7165734476,Q01,1,1,edge
+Automated detection of dental restorations using deep learning on panoramic radiographs,2022-08-31,10.1259/dmfr.20220244,https://openalex.org/W4293740153,B01,1,1,edge
+Box-conditional Hypothesis Testing for Out-of-Distribution Object Detection,2026-11-13,10.48550/arxiv.2611.18519,https://openalex.org/W7233880949,Q10,1,1,post
+Can We Challenge Open-Vocabulary Object Detectors with Generated Content in Street Scenes?,2026-03-06,10.1109/wacv61042.2026.00079,https://openalex.org/W7160251786,Q04,1,1,edge
+"Choosing Supervised Post-Processing for Frozen Person Detectors: Information, Object Changes, and Complete Cost",2026-11-18,10.48550/arxiv.2611.24003,https://openalex.org/W7236651495,Q04,1,1,post
+Comparative Analysis of Traffic Detection Using Deep Learning: A Case Study in Debrecen,2025-06-24,10.3390/smartcities8040103,https://openalex.org/W4411578129,B01,1,1,edge
+Conformal Object Detection by Sequential Risk Control,2025-05-29,10.48550/arxiv.2505.24038,https://openalex.org/W4417137914,Q04,1,1,post
+CrossDet++: Growing Crossline Representation for Object Detection,2022-10-03,10.1109/tcsvt.2022.3211734,https://openalex.org/W4312313652,B01,1,1,edge
+CrossDet: Crossline Representation for Object Detection,2021-10-01,10.1109/iccv48922.2021.00318,https://openalex.org/W3209857404,B01,1,1,edge
+DA-FPN: Deformable Convolution and Feature Alignment for Object Detection,2023-03-12,10.3390/electronics12061354,https://openalex.org/W4324092203,B01,1,1,edge
+Deep learning applied to equipment detection on flat roofs in images captured by UAV,2023-02-09,10.1016/j.cscm.2023.e01917,https://openalex.org/W4319756415,B01,1,1,edge
+Deep neural networks with attention mechanisms for Spodoptera frugiperda pupae sexing,2023-02-24,10.1016/j.atech.2023.100200,https://openalex.org/W4321793625,B01,1,1,edge
+Drone-View Detection of YOLO via Tandem Cross Self-Attention and Contextual-Aware Module,2024-06-18,10.21203/rs.3.rs-4410939/v1,https://openalex.org/W4399789622,Q03,1,1,edge
+Early Warning of Performance Degradation in Object Detection Models via Explainable AI,2026-05-18,10.1109/icstw72326.2026.00034,https://openalex.org/W7168482017,Q10,1,1,post
+Edge‐guided representation learning for underwater object detection,2024-04-01,10.1049/cit2.12325,https://openalex.org/W4393443761,B01,1,1,edge
+Explainable AI to identify radiographic features of pulmonary edema,2024-03-19,10.1093/radadv/umae003,https://openalex.org/W4392954034,B01,1,1,edge
+From Keypoints to Predictive Distributions: Post-Hoc Uncertainty for YOLO-Pose Models,2026-11-01,10.48550/arxiv.2607.26921,https://openalex.org/W7171872486,Q10,1,1,post
+GCBANet: A Global Context Boundary-Aware Network for SAR Ship Instance Segmentation,2022-04-30,10.3390/rs14092165,https://openalex.org/W4225268843,B01,1,1,edge
+Hierarchical Information Enhancing Detector for Remotely Sensed Object Detection,2022-12-12,10.1109/lgrs.2022.3228591,https://openalex.org/W4312550395,B01,1,1,edge
+Human Detection in Low-Resolution Depth Images,2024-12-29,10.1109/iceace63551.2024.10898330,https://openalex.org/W4408092358,B01,1,1,edge
+Improving Video Instance Segmentation by Light-weight Temporal Uncertainty Estimates,2021-07-18,10.1109/ijcnn52387.2021.9534407,https://openalex.org/W3203111377,Q04,1,1,post
+Multi-Dimensional Collaborative Enhancement Method for Small-Object Detection in Complex Underwater Scenarios,2026-08-14,10.3390/electronics15163634,https://openalex.org/W7203457233,B01,1,1,edge
+Multi-scale aware turbulence network for underwater object recognition,2024-03-27,10.3389/fmars.2024.1301072,https://openalex.org/W4393229934,Q03,1,1,edge
+Object detection by the combination of generic roi extractor and dynamic R-CNN with side-aware boundary localization in aerial images,2023-03-30,10.22144/ctu.jen.2023.006,https://openalex.org/W4380684598,B01,1,1,edge
+PDNet: Toward Better One-Stage Object Detection With Prediction Decoupling,2022-07-28,10.1109/tip.2022.3193223,https://openalex.org/W3159885298,B01,1,1,edge
+Post-hoc Models for Performance Estimation of Machine Learning Inference,2021-10-06,10.48550/arxiv.2110.02459,https://openalex.org/W3203885644,Q04,1,1,post
+Style-Transfer Augmentation and Multi-Scale Edge-Aware Spatial Attention for Adverse Weather Object Detection in Autonomous Driving,2026-12-01,10.1016/j.dsp.2026.106691,https://openalex.org/W7253987901,B01,1,0,edge
+Texture and semantic integrated small objects detection in foggy scenes,2022-08-18,10.1371/journal.pone.0270356,https://openalex.org/W4292220054,B01,1,1,edge
+To make yourself invisible with Adversarial Semantic Contours,2023-02-17,10.1016/j.cviu.2023.103659,https://openalex.org/W4321204485,B01,1,0,edge
+Uncertainty quantification in deep learning with high-dimensional sequential data,2026-01-01,10.14279/depositonce-25935,https://openalex.org/W7214994306,Q04,1,1,post
+WheatSpikeNet: an improved wheat spike segmentation model for accurate estimation from field imaging,2023-08-25,10.3389/fpls.2023.1226190,https://openalex.org/W4386156483,B01,1,1,edge
+A Novel Approach of Hybrid Bounding Box Regression Mechanism to Improve Convergency Rate and Accuracy,2024-04-30,10.22266/ijies2024.0430.57,https://openalex.org/W4392262381,B01,1,1,box
+An Investigation of Context-Aware Object Detection based on Scene Recognition,2023-12-07,10.1109/mosicom59118.2023.10458735,https://openalex.org/W4392943535,Q03,1,1,box
+An image dataset for surveillance of personal protective equipment adherence in healthcare,2025-01-17,10.1038/s41597-024-04355-0,https://openalex.org/W4406545502,Q01,1,1,box
+An improved real-time detection model for small targets in UAV aerial photography based on YOLOv11s,2026-08-19,10.1088/1361-6501/ae96cd,https://openalex.org/W7201831194,B01,1,1,box
+Bounding Box Discrepancy-Driven Building Height Reconstruction from Optical and SAR Imagery,2026-04-17,10.1109/icgmrs70230.2026.11542276,https://openalex.org/W7163875448,B01,1,1,box
+COUNTS: Benchmarking Object Detectors and Multimodal Large Language Models under Distribution Shifts,2025-06-10,10.1109/cvpr52734.2025.00858,https://openalex.org/W4413145658,B01,1,1,box
+Generalized Focal Loss: Towards Efficient Representation Learning for Dense Object Detection,2022-01-01,10.1109/tpami.2022.3180392,https://openalex.org/W4282919254,B01,1,1,box
+Hierarchical Regression and Classification for Accurate Object Detection,2021-10-25,10.1109/tnnls.2021.3106641,https://openalex.org/W3208871062,B01,1,1,box
+MCRO-YOLO: An evolved Version of YOLO for Small Object Detection,2025-06-01,10.1109/ijcnn64981.2025.11227312,https://openalex.org/W4416250031,B01,1,1,box
+Motion-Aware Reinforcement Learning For Object Localization,2026-06-19,10.48550/arxiv.2606.21764,https://openalex.org/W7165616934,B03,1,1,box
+Multiscale Attention and Feature Decomposition Network for Surveillance Vehicle Detection,2024-08-30,10.1109/jsen.2024.3449329,https://openalex.org/W4402039828,B01,1,1,box
+Poses of People in Art: A Dataset for Human Pose Estimation in Digital Art History,2024-12-05,10.1145/3696455,https://openalex.org/W4402877955,B01,1,1,box
+RPS-YOLO: A Recursive Pyramid Structure-Based YOLO Network for Small Object Detection in Unmanned Aerial Vehicle Scenarios,2025-02-15,10.3390/app15042039,https://openalex.org/W4407658757,B01,1,1,box
+Smoking target detection based on Yolo V3,2020-12-01,10.1109/icmcce51767.2020.00486,https://openalex.org/W3162411975,B01,1,1,box
+Toward Generic and Controllable Attacks Against Object Detection,2024-01-01,10.1109/tgrs.2024.3417958,https://openalex.org/W4399939483,B01,1,1,nms
+V3Det: Vast Vocabulary Visual Detection Dataset,2023-10-01,10.1109/iccv51070.2023.01817,https://openalex.org/W4390871915,B01,1,1,box
+Visible-Thermal Tiny Object Detection: A Benchmark Dataset and Baselines,2025-03-05,10.1109/tpami.2025.3544621,https://openalex.org/W4408245958,B01,1,1,box
+Weakly Supervised Approach for Joint Object and Lane Marking Detection,2021-10-01,10.1109/iccvw54120.2021.00323,https://openalex.org/W3210909518,B01,1,1,box
+3D Graph-Based Individual-Tree Isolation (Treeiso) from Terrestrial Laser Scanning Point Clouds,2022-12-02,10.3390/rs14236116,https://openalex.org/W4311528296,Q04,1,1,
+"A Comprehensive Review of Bias in Deep Learning Models: Methods, Impacts, and Future Directions",2024-05-08,10.1007/s11831-024-10134-2,https://openalex.org/W4396733184,Q10,1,0,
+A Cross-direction Task Decoupling Network for Small Logo Detection,2023-07-01,10.1109/icme55011.2023.00258,https://openalex.org/W4386159748,B01,1,1,
+A Dynamic Dual-Processing Object Detection Framework Inspired by the Brain’s Recognition Mechanism,2023-10-01,10.1109/iccv51070.2023.00576,https://openalex.org/W4390872944,Q03,1,1,
+A Mixed-Scale Self-Distillation Network for Accurate Ship Detection in SAR Images,2023-01-01,10.1109/jstars.2023.3324496,https://openalex.org/W4387623853,B01,1,1,
+A More Lightweight and Accurate Object Detection Network for UAV Aerial Images,2024-11-01,10.1109/cac63892.2024.10864982,https://openalex.org/W4407563538,B01,1,1,
+A Multi-Scale Fusion Residual Encoder-Decoder Approach for Low Illumination Image Enhancement,2022-01-01,10.3724/sp.j.1089.2022.18833,https://openalex.org/W4313169432,Q03,1,1,
+A Novel Lightweight Object Detection Network with Attention Modules and Hierarchical Feature Pyramid,2023-11-17,10.3390/sym15112080,https://openalex.org/W4388775101,B01,1,1,
+A Review of Intrusion Detection for Railway Perimeter Using Deep Learning-Based Methods,2024-01-01,10.1109/access.2024.3510746,https://openalex.org/W4405022513,B01,1,1,
+A Spatial-Channel Feature-Enriched Module Based on Multicontext Statistics Attention,2023-12-06,10.1109/jiot.2023.3339722,https://openalex.org/W4389403333,B01,1,1,
+A UAV-Based Image Dataset and a Novel Morphological Feature Extraction Framework for Identifying Ground Fissures Caused by Coal Mining Activities,2026-01-01,10.1109/jstars.2026.3683185,https://openalex.org/W7154183434,Q10,1,1,
+A complementary object detection method via integrating CNN with Vision Transformer(ViT),2022-10-01,10.1109/isoirs57349.2022.00009,https://openalex.org/W4385504906,Q03,1,1,
+A gated cross-domain collaborative network for underwater object detection,2023-12-27,10.1016/j.patcog.2023.110222,https://openalex.org/W4390276929,B01,1,0,
+A lightweight granular perception feature pyramid network with context-awareness for small traffic sign detection,2026-03-05,10.1016/j.eswa.2026.131885,https://openalex.org/W7133515339,S04,1,0,
+A review of underwater object detection methods based on deep learning,2026-04-08,10.1177/14750902261423406,https://openalex.org/W7152533644,B01,1,1,
+A review on anchor assignment and sampling heuristics in deep learning-based object detection,2022-07-16,10.1016/j.neucom.2022.07.003,https://openalex.org/W4285606930,B01,1,0,
+A review on deep learning in UAV remote sensing,2021-07-27,10.1016/j.jag.2021.102456,https://openalex.org/W3125664696,B01,1,1,
+A survey on epistemic (model) uncertainty in supervised learning: Recent advances and applications,2021-12-24,10.1016/j.neucom.2021.10.119,https://openalex.org/W3210146484,Q04,1,0,
+ADD-YOLO: a cotton leaf disease recognition algorithm integrating cross-attention and graph augmentation,2026-04-01,10.1088/2631-8695/ae55fd,https://openalex.org/W7140125182,S05,1,1,
+ADV-YOLO: improved SAR ship detection model based on YOLOv8,2024-10-19,10.1007/s11227-024-06527-6,https://openalex.org/W4403556973,B01,1,0,
+AGPF: Dynamic Source Selection for Feature Pyramid Fusion,2026-11-15,10.48550/arxiv.2611.19836,https://openalex.org/W7235181389,B01,1,1,
+AI-Based Automatic Counting and Classification of aedes Mosquito Eggs In Field Traps,2025-06-22,10.1007/978-3-031-96196-0_3,https://openalex.org/W4411509516,B01,1,0,
+AMFT-YOLO: A Adaptive Multi-scale YOLO Algorithm with Multi-level Feature Fusion for Object Detection in UAV Scenes,2025-01-03,10.1007/978-981-96-2054-8_6,https://openalex.org/W4405989561,B01,1,0,
+ARTD-Net: Anchor-Free Based Recyclable Trash Detection Net Using Edgeless Module,2023-03-07,10.3390/s23062907,https://openalex.org/W4323566398,B01,1,1,
+AYO-GAN: A Novel GAN-Based Adversarial Attack on YOLO Object Detection Models,2025-04-26,10.1007/978-981-96-4285-4_40,https://openalex.org/W4409806538,B01,1,0,
+Accurate Measurement of Bridge Vibration Displacement via Deep Convolutional Neural Network,2023-01-01,10.1109/tim.2023.3291786,https://openalex.org/W4382998724,B01,1,1,
+Active Fire Detection in Forests with 5 Deep Learning Techniques,2023-11-13,10.5753/wvc.2023.27523,https://openalex.org/W4392478599,B01,1,1,
+Adaptive detection methods for fuzzy underwater objects,2025-01-01,10.5768/jao202546.0502002,https://openalex.org/W4414973881,B01,1,1,
+Adaptive region-aware feature enhancement for object detection,2021-12-17,10.1016/j.patcog.2021.108437,https://openalex.org/W4200266630,Q03,1,0,
+AdvETC: Adversarial Electrothermal Clothes for Attacking Infrared Object Detectors,2026-01-01,10.2139/ssrn.7022849,https://openalex.org/W7166534439,B01,1,0,
+Advancements in UAV image semantic segmentation: A comprehensive literature review,2024-03-11,10.31893/multirev.2024118,https://openalex.org/W4396232007,B01,1,1,
+An Anomaly Detection Method Based on Object Continuity Changes,2024-11-21,10.1145/3708657.3708757,https://openalex.org/W4410858740,Q01,1,1,
+An enhanced YOLOv12 framework for accurate and efficient small object detection in aerial images,2026-06-22,10.1007/s42452-026-08496-2,https://openalex.org/W7165538717,B01,1,1,
+An improved cascade R-CNN and RGB-D camera-based method for dynamic cotton top bud recognition and localization in the field,2022-10-18,10.1016/j.compag.2022.107442,https://openalex.org/W4306745052,B01,1,1,
+Anais do XVIII Workshop de Visão Computacional (WVC 2023),2023-11-13,10.5753/wvc.2023,https://openalex.org/W4392460339,B01,1,1,
+Anemone Image Generation Based on Diffusion-Stylegan2,2024-01-01,10.1109/access.2024.3369234,https://openalex.org/W4392123818,B01,1,1,
+Automatic Flame Detection: Evaluation of Deep Learning Algorithms Using a Custom Thermal Image Dataset,2025-09-26,10.1007/s10694-025-01810-1,https://openalex.org/W4414548368,B01,1,1,
+Automatic damage detection and localization of ancient city walls—a case study of the Great Wall,2025-05-15,10.1038/s40494-025-01749-0,https://openalex.org/W4410455553,S05,1,1,
+AuxDet: Auxiliary Metadata Matters for Omni-Domain Infrared Small Target Detection,2026-01-01,10.1109/tgrs.2026.3674761,https://openalex.org/W7137801906,B01,1,1,
+BFP Net: Balanced Feature Pyramid Network for Small Apple Detection in Complex Orchard Environment,2022-01-01,10.34133/2022/9892464,https://openalex.org/W4297102691,B01,1,1,
+Background Semantics Matter: Cross-Task Feature Exchange Network for Clustered Infrared Small Target Detection,2024-07-29,10.48550/arxiv.2407.20078,https://openalex.org/W4401202483,B01,1,1,
+Benchmarking Anchor-Based and Anchor-Free State-of-the-Art Deep Learning Methods for Individual Tree Detection in RGB High-Resolution Images,2021-06-25,10.3390/rs13132482,https://openalex.org/W3174543926,B01,1,1,
+Boosting R-CNN: Reweighting R-CNN samples by RPN’s error for underwater object detection,2023-02-11,10.1016/j.neucom.2023.01.088,https://openalex.org/W4320033720,B01,1,0,
+BorderDet: Border Feature for Dense Object Detection,2020-11-03,10.1007/978-3-030-58452-8_32,https://openalex.org/W3109381875,B01,1,0,
+CARAFE++: Unified Content-Aware ReAssembly of FEatures,2021-01-01,10.1109/tpami.2021.3074370,https://openalex.org/W3155119746,B01,1,1,
+CBP detection using template matching to compute the solar rotation profile,2024-07-05,10.1109/yef-ece62614.2024.10625484,https://openalex.org/W4401540685,S05,1,1,
+CG-DINO: Improved Network for Small Object Detection in Uncrewed Aerial Vehicle Imagery Based on DINO,2026-01-01,10.1109/jstars.2026.3729713,https://openalex.org/W7204941294,B01,1,1,
+CNN-Based Classification of Ziziphus Seeds with Focal Loss for Overcoming Size-Based Shortcut Learning,2026-06-02,10.3390/bios16060320,https://openalex.org/W7163215800,Q10,1,1,
+COCO-O: A Benchmark for Object Detectors under Natural Distribution Shifts,2023-10-01,10.1109/iccv51070.2023.00583,https://openalex.org/W4390874554,B01,1,1,
+CRNet: Context-guided Reasoning Network for Detecting Hard Objects,2023-09-15,10.1109/tmm.2023.3315558,https://openalex.org/W4386766902,Q03,1,1,
+Cascaded multi-point regression Network for high-quality generic lesion detection,2022-10-28,10.1016/j.eswa.2022.119141,https://openalex.org/W4307725027,B01,1,0,
+Causal GNNs and the Anthropology of Data: An Ethical Approach to Fairness and Transparency in Financial AI,2025-01-01,10.2139/ssrn.5196394,https://openalex.org/W4409629774,Q10,1,0,
+"Causal-GNN for ethical AI in financial services: ensuring fairness, compliance, and transparency in automated decision-making",2025-11-08,10.1007/s10506-025-09485-3,https://openalex.org/W4416024634,Q10,1,0,
+CoFF: Cooperative Spatial Feature Fusion for 3-D Object Detection on Autonomous Vehicles,2021-01-21,10.1109/jiot.2021.3053184,https://openalex.org/W3123928227,B01,1,1,
+Conformal prediction for trustworthy computer vision : applications to railway signaling detection and train tracking,2025-12-17,10.70675/524149d7zff64z41f2z98e5z1408b4b43772,https://openalex.org/W7152584925,Q04,1,1,
+Context-based modeling for accurate logo detection in complex environments,2024-01-20,10.1016/j.jvcir.2024.104061,https://openalex.org/W4391048135,B01,1,0,
+Context-detail dual-path fusion network for pavement uneven object detection via scale-adaptive attention and dynamic channel allocation,2026-08-13,10.1016/j.engappai.2026.115995,https://openalex.org/W7202344854,B01,1,0,
+Cross-Domain in-the-Wild Crack Segmentation with Spatial and Topological Priors,2026-09-01,10.1109/sibgrapi72550.2026.11799194,https://openalex.org/W7241956939,Q01,1,1,
+DA3Net: Dual-axis aggregation attention network for efficient object detection,2026-12-11,10.1016/j.neunet.2026.110028,https://openalex.org/W7250352151,B01,1,0,
+DCPNet: Enhancing small object detection in remote sensing with Dual-Stream complementary perception,2026-09-19,10.1016/j.rsase.2026.102266,https://openalex.org/W7213625345,B01,1,0,
+DDOD: Dive Deeper into the Disentanglement of Object Detector,2023-04-05,10.1109/tmm.2023.3264008,https://openalex.org/W4362653142,B01,1,1,
+DE-CrossDet: Divisible and Extensible Crossline Representation for Object Detection,2022-12-13,10.1109/vcip56404.2022.10008820,https://openalex.org/W4316660163,B01,1,1,
+"Deep Learning Approaches for Wildland Fires Using Satellite Remote Sensing Data: Detection, Mapping, and Prediction",2023-05-07,10.3390/fire6050192,https://openalex.org/W4382624116,B01,1,1,
+Deep Learning object detection models: evolution and evaluation,2023-05-19,10.1145/3604078.3604126,https://openalex.org/W4388208356,B01,1,1,
+Deep Learning-Based Object Detection And Bacteria Morphological Feature Extraction For Antibiotic Mode Of Action Study,2023-10-28,10.1109/bmeicon60347.2023.10322010,https://openalex.org/W4388902215,B01,1,1,
+"Deep Neural Networks and Data for Automated Driving: Robustness, Uncertainty Quantification, and Insights Towards Safety",2022-01-01,10.1007/978-3-031-01233-4,https://openalex.org/W4285172631,Q04,1,1,
+Deep learning models for detection and recognition of weed species in corn crop,2025-04-19,10.1016/j.cropro.2025.107237,https://openalex.org/W4409594607,B01,1,0,
+Deep learning-driven road crack segmentation and real-time tracing for automated repair: Survey and benchmarks,2026-10-07,10.1016/j.measurement.2026.123117,https://openalex.org/W7220912700,Q01,1,0,
+Delve into balanced and accurate approaches for ship detection in aerial images,2021-07-24,10.1007/s00521-021-06275-1,https://openalex.org/W3184935568,B01,1,0,
+Dense Tiny Object Detection: A Scene Context Guided Approach and a Unified Benchmark,2024-01-01,10.1109/tgrs.2024.3357706,https://openalex.org/W4391128812,Q03,1,1,
+Detection and recognition of tea buds by integrating deep learning and image-processing algorithm,2024-02-10,10.1007/s11694-023-02351-3,https://openalex.org/W4391723758,Q01,1,0,
+Development of an application for recognizing mathematical formulas using convolutional neural networks,2024-03-15,10.1109/icitiit61487.2024.10580119,https://openalex.org/W4400491084,B01,1,1,
+Disentangle Your Dense Object Detector,2021-10-17,10.1145/3474085.3475351,https://openalex.org/W3205483686,B01,1,1,
+Do We Really Reduce Bias for Scene Graph Generation?,2021-07-18,10.1109/ijcnn52387.2021.9533447,https://openalex.org/W3199179967,Q03,1,1,
+DroneNet: Rescue Drone-View Object Detection,2023-07-03,10.3390/drones7070441,https://openalex.org/W4383068175,B01,1,1,
+Dynamic Local and Global Context Exploration for Small Object Detection,2023-05-05,10.1109/icassp49357.2023.10095314,https://openalex.org/W4372260606,Q03,1,1,
+Dynamic R-CNN: Towards High Quality Object Detection via Dynamic Training,2020-11-16,10.1007/978-3-030-58555-6_16,https://openalex.org/W3107867277,B01,1,0,
+ECD: Efficient Contrastive Decoding with Probabilistic Hallucination Detection,2025-10-01,10.1007/978-3-032-06109-6_2,https://openalex.org/W4414664775,Q04,1,0,
+Effective selective residual fusion method for occlusion-aware object detection in traffic investigations,2026-03-13,10.1088/1361-6501/ae4ac6,https://openalex.org/W7131640536,S04,1,1,
+Efficient Contrastive Decoding with Probabilistic Hallucination Detection - Mitigating Hallucinations in Large Vision Language Models -,2025-04-16,10.48550/arxiv.2504.12137,https://openalex.org/W4416543549,Q04,1,1,
+Efficient multi-scale representation learning via global-local collaborative network for object detection,2026-11-06,10.1080/23307706.2026.2748559,https://openalex.org/W7225452361,B01,1,1,
+Enhanced Task-Aware Spatial Disentanglement Head for Oil Tanks Detection in High-Resolution Optical Imagery,2022-01-01,10.1109/lgrs.2022.3184836,https://openalex.org/W4285130279,B01,1,1,
+FMDet: Face Mask Detection Based on Improved Cascade rcnn,2023-08-04,10.1109/prml59573.2023.10348209,https://openalex.org/W4389724175,B01,1,1,
+Fast implementation of object detection algorithm based on homomorphic model transformation,2024-02-01,10.1016/j.neucom.2024.127313,https://openalex.org/W4391431500,B01,1,1,
+Feature Fusion Network with Local Information Exchange for Underwater Object Detection,2025-02-01,10.3390/electronics14030587,https://openalex.org/W4407085905,B01,1,1,
+FoodLogoDet-1500: A Dataset for Large-Scale Food Logo Detection via Multi-Scale Feature Decoupling Network,2021-10-17,10.1145/3474085.3475289,https://openalex.org/W3192194028,B01,1,1,
+Fracture Detection in Wrist X-ray Images Using Deep Learning-Based Object Detection Models,2022-02-08,10.3390/s22031285,https://openalex.org/W3211975597,B01,1,1,
+Fracture R‐CNN: An anchor‐efficient anti‐interference framework for skull fracture detection in CT images,2022-07-10,10.1002/mp.15809,https://openalex.org/W4283021337,B01,1,1,
+From Fuzzy Global to Clear Local: A Focus and Super-Resolution-Guided Tiny Target Detection Method for Full-Scene Images,2026-01-01,10.1109/tgrs.2026.3676397,https://openalex.org/W7143489893,Q03,1,1,
+"From Spatial to Spectral: An Efficient, Frequency-Guided Feature Representation Learner for Small Object Detection",2026-06-22,10.48550/arxiv.2606.23825,https://openalex.org/W7165809129,B01,1,1,
+From internal representations to model improvement through prediction errors,2026-09-28,10.48550/arxiv.2609.35449,https://openalex.org/W7214736222,Q04,1,1,
+Fusing Deep Object Detectors via Spatial Heatmap-Based Relevance Modelling,2026-02-13,10.1007/978-981-95-6786-7_16,https://openalex.org/W7128675070,Q03,1,0,
+GACFNet: A global attention cross-level feature fusion network for aerial image object detection,2025-01-06,10.1016/j.compeleceng.2024.110042,https://openalex.org/W4406091201,B01,1,0,
+GaTector: A Unified Framework for Gaze Object Prediction,2022-06-01,10.1109/cvpr52688.2022.01898,https://openalex.org/W4225464511,B01,1,1,
+Generating robust real-time object detector with uncertainty via virtual adversarial training,2021-08-30,10.1007/s13042-021-01416-3,https://openalex.org/W3196843416,Q04,1,0,
+Global contextual attention for pure regression object detection,2022-03-01,10.1007/s13042-022-01514-w,https://openalex.org/W4214675311,Q03,1,0,
+HDA-Net: Hybrid Convolutional Neural Networks for Small Objects Recognization at Airports,2022-01-01,10.1109/tim.2022.3219500,https://openalex.org/W4313044093,B01,1,1,
+HICID: A hierarchical classification framework for intrusion detection under extreme class imbalance,2026-07-01,10.1016/j.comnet.2026.112532,https://openalex.org/W7166875257,S04,1,0,
+HPN-SOE: Infrared Small Target Detection and Identification Algorithm Based on Heterogeneous Parallel Networks With Similarity Object Enhancement,2023-04-26,10.1109/jsen.2023.3269085,https://openalex.org/W4367146526,B01,1,1,
+HR-RCNN: Hierarchical Relational Reasoning for Object Detection,2021-01-01,10.5244/c.35.172,https://openalex.org/W4411245202,B01,1,1,
+HTD: Heterogeneous Task Decoupling for Two-Stage Object Detection,2021-01-01,10.1109/tip.2021.3126423,https://openalex.org/W3213476061,B01,1,1,
+Harmonizing Regression-Classification Inconsistency for Task-Specific Decoupling in Underwater Object Detection,2024-12-04,10.1007/978-3-031-78444-6_14,https://openalex.org/W4404968647,B01,1,0,
+High-Resolution Feature Pyramid Network for Small Object Detection on Drone View,2023-06-16,10.1109/tcsvt.2023.3286896,https://openalex.org/W4380905880,B01,1,1,
+Holi-DETR: holistic fashion item detection leveraging contextual information,2026-04-01,10.1007/s00521-026-12030-1,https://openalex.org/W7153580084,Q03,1,0,
+HolisticNet: remote sensing small object detection algorithm based on neighborhood regression and dynamic adjustment,2025-07-30,10.1007/s11760-025-04529-2,https://openalex.org/W4412749297,B01,1,0,
+HollowBox: An anchor‐free UAV detection method,2022-06-15,10.1049/ipr2.12523,https://openalex.org/W4282918242,B01,1,1,
+Hydra-Mask-RCNN: An Adaptive HydraNet Architecture for Autonomous Aerial Vehicle Object Detection,2024-11-20,10.1109/ojim.2024.3502886,https://openalex.org/W4404562889,B01,1,1,
+Identity Model Transformation for boosting performance and efficiency in object detection network,2024-12-31,10.1016/j.neunet.2024.107098,https://openalex.org/W4405950548,B01,1,0,
+Improved stacked-denoising auto encoder for tide image denoising,2023-10-17,10.1117/12.3009252,https://openalex.org/W4387666155,B01,1,1,
+Improving Re-Identification by Estimating and Utilizing Diverse Uncertainty Types for Embeddings,2024-09-26,10.3390/a17100430,https://openalex.org/W4402860289,Q04,1,1,
+In-vitro blood purification using tiny pinch holographic optical tweezers based on deep learning,2024-09-12,10.1016/j.bios.2024.116781,https://openalex.org/W4402469748,B01,1,0,
+Infrared small target detection via region super resolution generative adversarial network,2022-01-29,10.1007/s10489-021-02955-6,https://openalex.org/W4220827371,B01,1,0,
+Intelligent X-ray waste detection and classification via X-ray characteristic enhancement and deep learning,2024-01-01,10.1016/j.jclepro.2024.140573,https://openalex.org/W4390533207,B01,1,0,
+Interaction-Oriented Feature Decomposition for Medical Image Lesion Detection,2022-09-16,10.1007/978-3-031-16437-8_31,https://openalex.org/W4296122709,B01,1,0,
+Interactive Regression and Classification for Dense Object Detector,2022-01-01,10.1109/tip.2022.3174391,https://openalex.org/W4280598541,B01,1,1,
+Intra-Inter Perspective: An Efficient Network for Logo Detection,2025-01-01,10.1109/tim.2025.3644558,https://openalex.org/W4417439218,B01,1,1,
+Introspection of 2D Object Detection using Processed Neural Activation Patterns in Automated Driving Systems,2023-10-02,10.1109/iccvw60793.2023.00437,https://openalex.org/W4390190561,Q04,1,1,
+Introspection of DNN-Based Perception Functions in Automated Driving Systems: State-of-the-Art and Open Research Challenges,2023-09-21,10.1109/tits.2023.3315070,https://openalex.org/W4386918898,Q04,1,1,
+Introspective False Negative Prediction for Black-Box Object Detectors in Autonomous Driving,2021-04-16,10.3390/s21082819,https://openalex.org/W3152952672,Q04,1,1,
+InvisibiliTee: Angle-Agnostic Cloaking from Person-Tracking Systems with a Tee,2022-09-15,10.1007/978-3-031-15934-3_14,https://openalex.org/W4294967898,B01,1,0,
+KEMİK RÖNTGEN GÖRÜNTÜLERİNDE DERİN ÖĞRENMEYLE SINIFLANDIRMA VE KIRIK TESPİTİ,2022-06-01,,https://openalex.org/W7241807302,B01,1,1,
+Knowledge Augmented Machine Learning with Applications in Autonomous Driving: A Survey,2022-05-10,10.48550/arxiv.2205.04712,https://openalex.org/W4320024127,Q04,1,1,
+Knowledge-informed deep network with label propagation for semi-supervised fault diagnosis under varying conditions,2026-05-20,10.1016/j.measurement.2026.121948,https://openalex.org/W7161851607,S04,1,0,
+LMD: Light-Weight Prediction Quality Estimation for Object Detection in Lidar Point Clouds,2024-03-08,10.1007/978-3-031-54605-1_6,https://openalex.org/W4392552177,Q04,1,0,
+"LS-YOLO: A Lightweight, Real-Time YOLO-Based Target Detection Algorithm for Autonomous Driving Under Adverse Environmental Conditions",2025-01-01,10.1109/access.2025.3586599,https://openalex.org/W4412081692,B01,1,1,
+LT-YO-AN: lightweight YOLOv12 with asymmetric neck for apple fruitlet detection in complex orchard environments,2026-10-14,10.3389/fpls.2026.1958019,https://openalex.org/W7221755258,S04,1,1,
+Large-Scale Logo Detection,2025-11-07,10.1109/tpami.2025.3630505,https://openalex.org/W4416011390,B01,1,1,
+Latent Feature Pyramid Network for Object Detection,2022-01-18,10.1109/tmm.2022.3143707,https://openalex.org/W4205334590,B01,1,1,
+Leaf-DETR: Progressive adaptive network with lower matching cost for dense leaves detection,2026-02-17,10.1016/j.plaphe.2026.100182,https://openalex.org/W7129473414,B01,1,1,
+Learning Offset Probability Distribution for Accurate Object Detection,2024-01-22,10.1145/3637214,https://openalex.org/W4389675241,B01,1,1,
+Learning a Dynamic Cross-Modal Network for Multispectral Pedestrian Detection,2022-10-10,10.1145/3503161.3547895,https://openalex.org/W4304080855,B01,1,1,
+Lightweight YOLO-SR: A Method for Small Object Detection in UAV Aerial Images,2025-12-11,10.3390/app152413063,https://openalex.org/W4417241247,B01,1,1,
+Localization Distillation for Dense Object Detection,2022-06-01,10.1109/cvpr52688.2022.00919,https://openalex.org/W4313119505,B01,1,1,
+Localization Distillation for Object Detection,2023-02-24,10.1109/tpami.2023.3248583,https://openalex.org/W4321770555,B01,1,1,
+Long-Term Motion-Assisted Remote Sensing Object Tracking,2024-01-01,10.1109/tgrs.2024.3429497,https://openalex.org/W4400727387,Q01,1,1,
+MRSA-Net: Anomaly Detection of Metro Stations Based on Residual Attention Network With Path Aggregation and Efficient Representation,2023-10-02,10.1109/jsen.2023.3318998,https://openalex.org/W4387245354,B01,1,1,
+MSFC: Multi-scale Significant Feature Correction Method for Distorted Underwater Target Recognition,2022-07-09,10.1109/icarm54641.2022.9959229,https://openalex.org/W4312516618,Q03,1,1,
+MST-YOLO: A Low-Light Target Detection Algorithm with Temporal Multi-scale Feature Reconstruction and Adaptive Task Alignment,2025-07-14,10.1007/978-981-96-9952-0_33,https://openalex.org/W4412374086,B01,1,0,
+Machine Vision-Aware Quality Metrics for Compressed Image and Video Assessment,2024-12-02,10.1007/978-3-031-78347-0_18,https://openalex.org/W4404889835,Q04,1,0,
+Machine-Learning-Enabled Cooperative Perception on Connected Autonomous Vehicles,2021-12-01,10.12794/metadc1873842,https://openalex.org/W4406834772,B01,1,1,
+Mask-guided explicit feature modulation for multispectral pedestrian detection,2022-09-21,10.1016/j.compeleceng.2022.108385,https://openalex.org/W4296558522,Q03,1,0,
+MetaToken: Detecting Hallucination in Image Descriptions by Meta Classification,2025-01-01,10.5220/0013165700003912,https://openalex.org/W4408111725,Q04,1,1,
+Mitigate the classification ambiguity via localization-classification sequence in object detection,2023-02-13,10.1016/j.patcog.2023.109418,https://openalex.org/W4320481252,B01,1,0,
+Multi-Stage Progressive Refinement and RoI Context Enhancement Network for Small Logo Detection,2024-03-18,10.1109/icassp48485.2024.10448440,https://openalex.org/W4392903715,B01,1,1,
+Multi-layer Cross-Scale Coupling Feature Pyramid Network for Food Logo Detection,2024-05-19,10.1007/978-3-031-56521-2_11,https://openalex.org/W4397033612,B01,1,0,
+Multi-person Pose Estimation in Complex Physical Interactions,2020-10-12,10.1145/3394171.3416519,https://openalex.org/W3093123681,Q03,1,1,
+Multi-person Pose Understanding in Complex Physical Interactions,2023-06-12,10.70675/50c6aed5zc01bz4599z92c7z8dc9e7af5067,https://openalex.org/W7151507496,Q03,1,1,
+Multi-scale Cross-Modal Transformer Network for RGB-D Object Detection,2022-03-15,10.1007/978-3-030-98358-1_28,https://openalex.org/W4225591754,B01,1,0,
+Multi-scale adversarial network for vehicle detection in UAV imagery,2021-09-01,10.1016/j.isprsjprs.2021.08.002,https://openalex.org/W3198011468,B01,1,0,
+Multimodal Remote Sensing Object Detection Based on Prior-Enhanced Mixture-of-Experts Fusion Network,2025-01-01,10.1109/tgrs.2025.3585634,https://openalex.org/W4412030463,B01,1,1,
+Multispectral Remote Sensing Image Change Detection Based on Twin Neural Networks,2023-09-06,10.3390/electronics12183766,https://openalex.org/W4386485543,Q02,1,1,
+NACAD: A Noise-Adaptive Context-Aware Detector for Remote Sensing Small Objects,2023-01-01,10.1109/tgrs.2023.3316277,https://openalex.org/W4386825413,B01,1,1,
+Neuro-inspired dynamic dual-processing framework for object detection,2025-11-15,10.1016/j.neucom.2025.132027,https://openalex.org/W4416497949,Q03,1,0,
+Nodule-DETR: a novel DETR architecture with frequency-channel attention for thyroid nodule detection and benign-malignant classification in ultrasound images,2026-11-02,10.1016/j.bspc.2026.111778,https://openalex.org/W7119000623,Q10,1,0,
+OAPR: An Offset-Aware Progressive Regression Object Detector,2025-02-27,10.1109/tcsvt.2025.3546309,https://openalex.org/W4408017174,B01,1,1,
+OLCN: An Optimized Low Coupling Network for Small Objects Detection,2021-10-25,10.1109/lgrs.2021.3122190,https://openalex.org/W3209823299,B01,1,1,
+OSFormer: One-Step Transformer for Infrared Video Small Object Detection,2025-01-01,10.1109/tip.2025.3598426,https://openalex.org/W4413318772,B01,1,1,
+Object Detection Benchmarks are Incomplete: The Role of Label Errors and Annotation Uncertainty,2026-09-18,10.48550/arxiv.2609.21822,https://openalex.org/W7213933511,Q04,1,1,
+"Object Detection Using Deep Learning, CNNs and Vision Transformers: A Review",2023-01-01,10.1109/access.2023.3266093,https://openalex.org/W4364323147,B01,1,1,
+Object Detection in 20 Years: A Survey,2023-01-27,10.1109/jproc.2023.3238524,https://openalex.org/W4320002812,Q03,1,1,
+One size doesn’t fit all: Divide-and-conquer detector for UAV images,2026-07-29,10.1016/j.eswa.2026.133761,https://openalex.org/W7171627510,B01,1,0,
+PADetBench: Towards benchmarking texture- and patch-based physical attacks against object detection,2025-09-05,10.1016/j.knosys.2025.114395,https://openalex.org/W4414030733,B01,1,0,
+PETNet: A YOLO-based prior enhanced transformer network for aerial image detection,2023-05-26,10.1016/j.neucom.2023.126384,https://openalex.org/W4378364194,B01,1,0,
+PI-Net: Pose Interacting Network for Multi-Person Monocular 3D Pose Estimation,2021-01-01,10.1109/wacv48630.2021.00284,https://openalex.org/W3120121970,Q03,1,1,
+Performance Comparative Analysis of the Accuracy of CNN and RNN in Identifying Photovoltaic Cell Malfunctions,2024-04-26,10.1109/icstem61137.2024.10561186,https://openalex.org/W4400020783,Q04,1,1,
+Performance monitoring of deep learning vision systems during deployment,2022-01-01,10.5204/thesis.eprints.229733,https://openalex.org/W4224951925,Q04,1,1,
+Plant Leaf Diseases Classification Using Knowledge Distillation Methodologies,2025-07-24,10.1007/978-3-031-93697-5_11,https://openalex.org/W4412612862,S05,1,0,
+PoiseNet: Dealing With Data Imbalance in DensePose,2023-03-06,10.1109/tcsvt.2023.3253190,https://openalex.org/W4323338684,B01,1,1,
+Prediction Surface Uncertainty Quantification in Object Detection Models for Autonomous Driving,2021-08-01,10.1109/aitest52744.2021.00027,https://openalex.org/W3181597434,Q04,1,1,
+ProFPN: Progressive feature pyramid network with soft proposal assignment for object detection,2024-06-13,10.1016/j.knosys.2024.112078,https://openalex.org/W4399629210,B01,1,0,
+ProG-Net: Prompted Guidance Network for Visible–Thermal Tiny-Object Detection,2026-09-20,10.3390/rs18183239,https://openalex.org/W7213886455,B01,1,1,
+RBF Weighted Hyper-Involution for RGB-D Object Detection,2026-06-01,10.1007/s11760-026-05386-3,https://openalex.org/W4387323441,B01,1,0,
+Realizing balanced object detection through prior location scale information and repulsive loss,2021-12-02,10.1016/j.neucom.2021.11.105,https://openalex.org/W4200200940,B01,1,0,
+Recovering versus certifying detector rankings under annotation correction: a KITTI case study,2026-11-28,10.5281/zenodo.24627358,https://openalex.org/W7240546140,Q10,1,1,
+Relation-aware graph convolutional network for waste battery inspection based on X-ray images,2024-01-29,10.1016/j.seta.2024.103651,https://openalex.org/W4391333254,B01,1,0,
+Research on Traffic Sign Recognition Algorithm Based on Improved YOLO,2026-03-20,10.1145/3813822.3813834,https://openalex.org/W7204907661,S04,1,1,
+Research on eucalyptus individual tree segmentation and age estimation utilizing improved Mask R-CNN algorithm based on UAV stereo images,2025-04-22,10.1016/j.indcrop.2025.121073,https://openalex.org/W4409658579,B01,1,1,
+Retinanet_G2S: a multi-scale feature fusion-based network for fruit detection of punna navel oranges in complex field environments,2023-12-19,10.1007/s11119-023-10098-6,https://openalex.org/W4389936152,B01,1,0,
+Robust Detection of Aggregated Small Objects in Degraded Underwater Environments via Adaptive Receptive Field Learning,2026-04-10,10.1109/ispp69262.2026.11542919,https://openalex.org/W7164942080,B01,1,1,
+Robust Object Detection of Underwater Robot based on Domain Generalization,2025-03-18,10.48550/arxiv.2503.19929,https://openalex.org/W4409002044,B01,1,1,
+Root Dilaceration Using Deep Learning: A Diagnostic Approach,2023-07-17,10.3390/app13148260,https://openalex.org/W4384666078,B01,1,1,
+Run-Time Monitoring of Machine Learning for Robotic Perception: A Survey of Emerging Trends,2021-01-01,10.1109/access.2021.3055015,https://openalex.org/W3118738952,Q04,1,1,
+SARFB: Strengthened Asymmetric Receptive Field Block for Accurate Infrared Ship Detection,2023-01-20,10.1109/jsen.2023.3237031,https://openalex.org/W4320004380,B01,1,1,
+SF-YOLO: RGB-T Fusion Object Detection in UAV Scenes,2023-07-27,10.1109/icivc58118.2023.10270358,https://openalex.org/W4387445382,B01,1,1,
+SIEP-YOLO: Small Target Cluster Detection in Aerial Images,2025-10-05,10.1109/smc58881.2025.11343074,https://openalex.org/W7125939784,Q03,1,1,
+STC-Net: Scattering Topology Cue-Based Network for Aircraft Detection in SAR Images,2024-12-30,10.1109/tgrs.2024.3522186,https://openalex.org/W4405895829,B01,1,1,
+SV-FPN: Small Object Feature Enhancement and Variance-Guided RoI Fusion for Feature Pyramid Networks,2022-06-28,10.3390/electronics11132028,https://openalex.org/W4283697374,Q03,1,1,
+Scale-invariant object detection by adaptive convolution with unified global-local context,2025-10-15,10.1007/s12530-025-09749-y,https://openalex.org/W4415185837,Q10,1,0,
+Scaled-YOLOv4: Scaling Cross Stage Partial Network,2021-06-01,10.1109/cvpr46437.2021.01283,https://openalex.org/W3180134609,B01,1,1,
+Seesaw Loss for Long-Tailed Instance Segmentation,2021-06-01,10.1109/cvpr46437.2021.00957,https://openalex.org/W3182635745,B01,1,1,
+Ship detection with deep learning: a survey,2023-03-20,10.1007/s10462-023-10455-x,https://openalex.org/W4327956269,Q03,1,0,
+Small Target Detection Algorithm Based on SDBNet and Multiple Detection Heads,2024-11-22,10.1109/icicml63543.2024.10957927,https://openalex.org/W4409426987,B01,1,1,
+Split-Check: Boosting Product Recognition via Instance-Level Retrieval,2023-09-12,10.1109/tii.2023.3308771,https://openalex.org/W4386634538,B01,1,1,
+Study on 3D pallet recognition and localization based on a depth camera,2025-12-01,10.1007/s12206-025-1135-z,https://openalex.org/W4417180422,S05,1,0,
+Surgical action detection based on path aggregation adaptive spatial network,2023-03-08,10.1007/s11042-023-14990-1,https://openalex.org/W4360981118,B01,1,0,
+Synergistic multiview contrastive learning network with graph regularization for fault diagnosis under missing views,2026-12-05,10.1016/j.asoc.2026.117020,https://openalex.org/W7243184965,S04,1,0,
+TGADHead: An efficient and accurate task-guided attention-decoupled head for single-stage object detection,2024-08-08,10.1016/j.knosys.2024.112349,https://openalex.org/W4401437655,B01,1,0,
+TSBP: Improving Object Detection in Histology Images via Test-Time Self-guided Bounding-Box Propagation,2024-10-14,10.1007/978-3-031-72083-3_49,https://openalex.org/W4403365570,Q10,1,0,
+The Role of Artificial Intelligence in the Identification and Evaluation of Bone Fractures,2024-03-29,10.3390/bioengineering11040338,https://openalex.org/W4393352564,B01,1,1,
+The role of deep learning for periapical lesion detection on panoramic radiographs,2023-10-18,10.1259/dmfr.20230118,https://openalex.org/W4386246274,B01,1,1,
+Topology-Aware Query Selection for Surgical Instrument Instance Segmentation,2026-08-12,10.48550/arxiv.2608.11607,https://openalex.org/W7202368579,Q03,1,1,
+Towards Large-Scale Small Object Detection: Survey and Benchmarks,2023-11-01,10.1109/tpami.2023.3290594,https://openalex.org/W4382568144,Q03,1,1,
+"Towards Reliable Object Detection: Uncertainty Quantification, Open-Vocabulary Detection and Motion-Based Error Correction",2025-09-01,,https://openalex.org/W7250780517,Q04,1,1,
+Towards Silhouette-Aware Human Detection in Depth Images,2021-07-18,10.1109/ijcnn52387.2021.9534347,https://openalex.org/W3201896231,B01,1,1,
+Tower Anomaly Detection Model Based on Improved MobileNetv3 and BRA,2025-11-01,10.1007/978-981-95-3729-7_36,https://openalex.org/W4415742665,Q03,1,0,
+Traffic Fixated Object Detection Guided by Region and Category,2022-01-01,10.2139/ssrn.4111797,https://openalex.org/W4285226115,B01,1,0,
+Traffic Video Object Detection using Motion Prior,2023-11-16,10.48550/arxiv.2311.10092,https://openalex.org/W4388788985,B01,1,1,
+Two-Stage Adaptive Network for Semi-Supervised Cross-Domain Crater Detection under Varying Scenario Distributions,2024-06-05,10.3390/rs16112024,https://openalex.org/W4399358654,B01,1,1,
+Two-stage re-parameterization and sample disentanglement network for surveillance vehicle detection,2024-07-12,10.1088/1361-6501/ad5ea6,https://openalex.org/W4400268645,B01,1,1,
+Unbiased Object Detection Beyond Frequency with Visually Prompted Image Synthesis,2026-04-20,10.48550/arxiv.2510.18229,https://openalex.org/W4416055507,Q10,1,1,
+Uncertainty Aware Deep Learning Model for Secure and Trustworthy Channel Estimation in 5G Networks,2023-06-06,10.1109/meco58584.2023.10155011,https://openalex.org/W4382050614,Q04,1,1,
+Uncertainty Quantification and Resource-Demanding Computer Vision Applications of Deep Learning,2022-05-30,10.48550/arxiv.2205.14917,https://openalex.org/W4281787806,Q04,1,1,
+Uncertainty-aware Prediction Validator in Deep Learning Models for Cyber-physical System Data,2022-07-28,10.1145/3527451,https://openalex.org/W4220753921,Q04,1,1,
+Underwater small object detection: A survey,2026-10-14,10.26599/air.2026.9150010,https://openalex.org/W7204992344,Q10,1,1,
+Unified Cross-Model Credibility Modeling for Heterogeneous Object Detector Fusion,2026-01-01,10.2139/ssrn.7506857,https://openalex.org/W7214050374,Q04,1,0,
+ViT-BF: vision transformer with border-aware features for visual tracking,2025-05-25,10.1007/s00371-025-03964-z,https://openalex.org/W4410711975,B01,1,0,
+Video Self-Stitching Graph Network for Temporal Action Localization,2021-10-01,10.1109/iccv48922.2021.01340,https://openalex.org/W3202076256,B01,1,1,
+"Vietnamese Document Analysis: Dataset, Method and Benchmark Suite",2022-01-01,10.1109/access.2022.3211069,https://openalex.org/W4312327053,B01,1,1,
+Visual localization with a monocular camera for unmanned aerial vehicle based on landmark detection and tracking using YOLOv5 and DeepSORT,2023-05-01,10.1177/17298806231164831,https://openalex.org/W4379746172,B01,1,1,
+WDM-DETR: Frequency-selective detail enhancement and scale-robust matching forsmall object detection in UAV imagery,2026-01-01,10.2139/ssrn.7650132,https://openalex.org/W7223109976,B01,1,0,
+YOLO-DMSA: Improved Low-Light Object Detection via Adaptive Feature Extraction and Attention Fusion,2026-11-04,10.5755/j01.itc.55.3.42479,https://openalex.org/W7225247059,B01,1,1,
+YOLOv8-MDN-Tiny: A lightweight model for multi-scale disease detection of postharvest golden passion fruit,2024-10-28,10.1016/j.postharvbio.2024.113281,https://openalex.org/W4403838544,B01,1,0,
+Young White Pine Detection Using UAV Imagery and Deep Learning Object Detection Models,2026-02-16,10.3390/s26041284,https://openalex.org/W7129047359,B01,1,1,

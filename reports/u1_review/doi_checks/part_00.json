@@ -1,0 +1,362 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi%3A10.3390%2Fapp162412468%2Cdoi%3A10.1109%2Fainit70033.2026.11558047%2Cdoi%3A10.1109%2Fcvidl70130.2026.11637634%2Cdoi%3A10.1088%2F1361-6501%2Fae26a5%2Cdoi%3A10.3390%2Fmath11183898%2Cdoi%3A10.3390%2Fmet16060666%2Cdoi%3A10.3390%2Felectronics15215061%2Cdoi%3A10.3390%2Felectronics15215196%2Cdoi%3A10.3390%2Fmachines13040301%2Cdoi%3A10.3390%2Fmachines14080845&rows=10",
+ "time": "2026-12-24T02:59:05.663462+00:00",
+ "raw_sha256": "8608c5ec3816d10ed55b928eac5c2229944a3e2a13f3b86572ec3f10c32e8b61",
+ "works": [
+  {
+   "doi": "10.1109/ainit70033.2026.11558047",
+   "title": "SPAD: Structural Prior-Assisted Detection Algorithm for Steel Surface Defect Inspection",
+   "kind": "proceedings-article",
+   "date": [
+    2026,
+    5,
+    15
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "912-920",
+   "number": null,
+   "authors": [
+    [
+     "Weiqian",
+     "Yuan"
+    ]
+   ],
+   "journal": "2026 7th International Seminar on Artificial Intelligence, Networking and Information Technology (AINIT)"
+  },
+  {
+   "doi": "10.3390/math11183898",
+   "title": "Enhanced Non-Maximum Suppression for the Detection of Steel Surface Defects",
+   "kind": "journal-article",
+   "date": [
+    2023,
+    9,
+    13
+   ],
+   "online": [
+    2023,
+    9,
+    13
+   ],
+   "volume": "11",
+   "issue": "18",
+   "page": "3898",
+   "number": null,
+   "authors": [
+    [
+     "Seong-Hwan",
+     "Kang"
+    ],
+    [
+     "Vikas",
+     "Palakonda"
+    ],
+    [
+     "Il-Min",
+     "Kim"
+    ],
+    [
+     "Jae-Mo",
+     "Kang"
+    ],
+    [
+     "Sangseok",
+     "Yun"
+    ]
+   ],
+   "journal": "Mathematics"
+  },
+  {
+   "doi": "10.3390/electronics15215061",
+   "title": "PFL-YOLO: A Lightweight Model for Steel Surface Defect Detection via Partial Frequency-Domain Fusion and Scale-Aware Prediction",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    11,
+    1
+   ],
+   "online": [
+    2026,
+    11,
+    1
+   ],
+   "volume": "15",
+   "issue": "21",
+   "page": "5061",
+   "number": null,
+   "authors": [
+    [
+     "Long",
+     "Li"
+    ],
+    [
+     "Huilin",
+     "Zheng"
+    ],
+    [
+     "Xiaolan",
+     "Xie"
+    ]
+   ],
+   "journal": "Electronics"
+  },
+  {
+   "doi": "10.3390/machines13040301",
+   "title": "CTL-YOLO: A Surface Defect Detection Algorithm for Lightweight Hot-Rolled Strip Steel Under Complex Backgrounds",
+   "kind": "journal-article",
+   "date": [
+    2025,
+    4,
+    7
+   ],
+   "online": [
+    2025,
+    4,
+    7
+   ],
+   "volume": "13",
+   "issue": "4",
+   "page": "301",
+   "number": null,
+   "authors": [
+    [
+     "Wenzheng",
+     "Sun"
+    ],
+    [
+     "Na",
+     "Meng"
+    ],
+    [
+     "Longfa",
+     "Chen"
+    ],
+    [
+     "Sen",
+     "Yang"
+    ],
+    [
+     "Yuguo",
+     "Li"
+    ],
+    [
+     "Shuo",
+     "Tian"
+    ]
+   ],
+   "journal": "Machines"
+  },
+  {
+   "doi": "10.3390/app162412468",
+   "title": "A Compact Hierarchical Context and Quality-Aware Network for Steel Surface Defect Detection",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    12,
+    16
+   ],
+   "online": [
+    2026,
+    12,
+    16
+   ],
+   "volume": "16",
+   "issue": "24",
+   "page": "12468",
+   "number": null,
+   "authors": [
+    [
+     "Chengfei",
+     "Li"
+    ],
+    [
+     "Yifan",
+     "Wang"
+    ],
+    [
+     "Zhitian",
+     "Dong"
+    ],
+    [
+     "Wenhui",
+     "Jiang"
+    ],
+    [
+     "Li",
+     "Chen"
+    ],
+    [
+     "Yongkai",
+     "Wu"
+    ]
+   ],
+   "journal": "Applied Sciences"
+  },
+  {
+   "doi": "10.1088/1361-6501/ae26a5",
+   "title": "Cross-level multiscale feature fusion enhanced YOLO with focused-CIoU for detection of small and extreme aspect ratio defects",
+   "kind": "journal-article",
+   "date": [
+    2025,
+    12,
+    30
+   ],
+   "online": [
+    2025,
+    12,
+    30
+   ],
+   "volume": "37",
+   "issue": "2",
+   "page": "025401",
+   "number": null,
+   "authors": [
+    [
+     "Yan",
+     "Zhang"
+    ],
+    [
+     "Youqiao",
+     "Sun"
+    ],
+    [
+     "Qingqing",
+     "Huang"
+    ],
+    [
+     "Yan",
+     "Han"
+    ]
+   ],
+   "journal": "Measurement Science and Technology"
+  },
+  {
+   "doi": "10.1109/cvidl70130.2026.11637634",
+   "title": "Direction-Context and Quality-Aware YOLOv8 for Steel Surface Defect Detection",
+   "kind": "proceedings-article",
+   "date": [
+    2026,
+    5
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "315-319",
+   "number": null,
+   "authors": [
+    [
+     "Huihui",
+     "Chen"
+    ]
+   ],
+   "journal": "2026 7th International Conference on Computer Vision, Image and Deep Learning (CVIDL)"
+  },
+  {
+   "doi": "10.3390/met16060666",
+   "title": "OAD-YOLOv8n: A Lightweight Direction-Adaptive Framework for Steel Strip Surface Defect Detection",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    6,
+    16
+   ],
+   "online": [
+    2026,
+    6,
+    16
+   ],
+   "volume": "16",
+   "issue": "6",
+   "page": "666",
+   "number": null,
+   "authors": [
+    [
+     "Yuji",
+     "Liu"
+    ],
+    [
+     "Piwei",
+     "Chen"
+    ]
+   ],
+   "journal": "Metals"
+  },
+  {
+   "doi": "10.3390/electronics15215196",
+   "title": "DFE-Net: Dual-Stream Gated Cross-Modulation and Spatial-Frequency Detail Compensation for Steel Surface Defect Detection",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    11,
+    9
+   ],
+   "online": [
+    2026,
+    11,
+    9
+   ],
+   "volume": "15",
+   "issue": "21",
+   "page": "5196",
+   "number": null,
+   "authors": [
+    [
+     "Mingshang",
+     "Shi"
+    ],
+    [
+     "Jing",
+     "Zhao"
+    ],
+    [
+     "Weibin",
+     "Cai"
+    ],
+    [
+     "Zhipeng",
+     "Xue"
+    ]
+   ],
+   "journal": "Electronics"
+  },
+  {
+   "doi": "10.3390/machines14080845",
+   "title": "TAD-YOLO11n: A Lightweight Network with Multiscale Feature Enhancement for Steel Surface Defect Inspection",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    7,
+    26
+   ],
+   "online": [
+    2026,
+    7,
+    26
+   ],
+   "volume": "14",
+   "issue": "8",
+   "page": "845",
+   "number": null,
+   "authors": [
+    [
+     "Huajun",
+     "Dong"
+    ],
+    [
+     "Minghan",
+     "Yang"
+    ],
+    [
+     "Xingyu",
+     "Guo"
+    ],
+    [
+     "Zhaoyu",
+     "Ku"
+    ]
+   ],
+   "journal": "Machines"
+  }
+ ]
+}

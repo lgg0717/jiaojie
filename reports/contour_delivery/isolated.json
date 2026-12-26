@@ -1,0 +1,86 @@
+{
+  "backend": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "batch": 8,
+  "exact": true,
+  "isolated": true,
+  "models": {
+    "gc10_42": {
+      "before_clip": 4364,
+      "display_sha256": "5b31c2dba9d0368e23c749cb6a0ea2e996098c28323e4aa135b79af751df53b6",
+      "display_threshold": 0.001,
+      "frames": 230,
+      "manifest": "2645b141b27716ed246d8e626cc98a910f296918cbec7886e0882467f73bd3f7",
+      "public_api_rows": 4342,
+      "reference": "7c40da412696700e6dc2d3218af613eb8fa18375e9a8d71e958dc17349b1755b"
+    },
+    "gc10_43": {
+      "before_clip": 4470,
+      "display_sha256": "0ea9812bc500a93a08ba9e5ce351e80cedfc03e8e82cfe8919f43423ef9d5e9a",
+      "display_threshold": 0.001,
+      "frames": 230,
+      "manifest": "b4faffdc33a5f5ef51e908a9fb38c4eb5108ecc156ac3834d01fb9e0d1786c20",
+      "public_api_rows": 4410,
+      "reference": "d69d600e074ee2c0f8a0de941bad82f3ddcc5ec54b10c167471307890f8736d0"
+    },
+    "gc10_44": {
+      "before_clip": 4511,
+      "display_sha256": "ef04e42f38b5d88a08c8697f0eef42872d4a3c781ab5448b0b774421fea99f9f",
+      "display_threshold": 0.001,
+      "frames": 230,
+      "manifest": "9815c5d8b73df4fec463c60c11d7b17a21dd240181458cc0b8c5937b58679687",
+      "public_api_rows": 4444,
+      "reference": "d655427444df84ca2fdce6c9fd2182a71fe386b1fff0d7bd900b8eb479ebe1e2"
+    },
+    "neu_42": {
+      "before_clip": 4748,
+      "display_sha256": "a346f24dbcec1a3b5fa57f2ab91de8358d93f9e7d92782285b15b4b2637ae1aa",
+      "display_threshold": 0.001,
+      "frames": 144,
+      "manifest": "8116223647f1617e1e9019228b8c75c12f3b5355243fb7e15dd4efc3d106def5",
+      "public_api_rows": 4731,
+      "reference": "6c3df82a66f25efbac4f7c9dcc2cb0c036553c8621f545ca59b309638cd26faf"
+    },
+    "neu_43": {
+      "before_clip": 5086,
+      "display_sha256": "cecf8e9d3a93fdeda76d08391c7292b4bf39a9836dc3e7be808fe726dc01f246",
+      "display_threshold": 0.001,
+      "frames": 144,
+      "manifest": "102fa82ed52b4e40aa5fe19fbb10e85c451f350a783a962603b398e1b6866d82",
+      "public_api_rows": 5060,
+      "reference": "c20258ade8b4b7f6f9472eece0fce27cf213b4af610a7c8a50c4be5d0ba9c9eb"
+    },
+    "neu_44": {
+      "before_clip": 5745,
+      "display_sha256": "d9ce48b50df61f84d2772e5b296d036c896075f0ebc5a9d038e64391f6dde7b2",
+      "display_threshold": 0.001,
+      "frames": 144,
+      "manifest": "9917459be1df89994a434c4bcb324d3cefd587cb7c8934ac59a94455e3b0f51d",
+      "public_api_rows": 5685,
+      "reference": "27bfb5f0a10c08548e00c358349ec15d3a4ae5adca4d1f51fc4e225c927d648b"
+    }
+  },
+  "modules": {
+    "models/__init__.py": "25be3dc414e772a38024a0ce4db0af7e5f0993d9e22d2068c409889fba72ab96",
+    "models/contour/__init__.py": "0e8dec8c0ec40958910ca0f20f8c3c99b8d293524235fd06eeb9ae53080daa11",
+    "models/contour/axis.py": "771142a0a6f01781016d8bb1bdb64bcea0009707d210242aaa07360e4cfca275",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "models/contour/features.py": "8c449b1a0d0cc18635a79de8704617d81762bd5de5e8b2cc620efe34f69f31a6",
+    "models/contour/forest.py": "2066b89b30f5976da27e18202dc30944fb32d179a4875611554b915b052576c4",
+    "models/contour/fusion.py": "718a32860d8d0c44185a5368d444856b89b73309a9ae642764c72cc3dfd2f7cf",
+    "models/contour/readout.py": "40e02a0b6c94a7ce802bf00c24b0d319ccdbe10296b7f3d0d37ee727e83f7f2e",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "models/contour/transverse.py": "b99e599ad17e781437e0ad61be625a03f98b686bb89c4f5c5436151c722fd452",
+    "models/contour_runtime.py": "859986a6acf5f12ad04b0d0496560b872bca9b6352c2d216031d44d1e1ec144b",
+    "models/peer/__init__.py": "5fe24e1152ca2dbc380de37b6a5d5771daf37b92d0cb01719eba72128f10413d",
+    "models/peer/network.py": "836c8d668c5e75536e218805b8e50408ca07385351c13222c9de0ba3e3a69ee5",
+    "models/regression.py": "0f87ccf6d1bab65932fb9e4070ffafc87bb913892bdfc3a212cd09a78c18fffe",
+    "models/section/__init__.py": "8108774b128399f2256d5ef58dfdf4337252d772f6a82b8149433ca8b3aa022d",
+    "models/section/filters.py": "41d4b58ac5fdc0e97774de382ce63da6c48b4eb6bb80b7e68c2845653b6cfc1a",
+    "models/steel.py": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+    "models/subspace/__init__.py": "68c5cecef99437348d8f66f79f57a9bc7a00d8ef7fae5873ca6a3349862acbf1",
+    "models/subspace/operators.py": "4ac253dc2f5db3375576816f8d3be5174883d7aeaaa326abb4eb4e8b71b3c96a"
+  },
+  "precision": "FP32",
+  "release": "6dc1080e094a0dc883f0b2c746787f7f4060abddd818b3c9c6655ed6ecd57afc",
+  "source": "fc086a538d2fc96b8959c1690d0226ce6a2d3e91beb6c05de713c673899d0693"
+}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外部逐框核对 · Severstal</title>
+<style>
+:root{--ink:#183247;--sub:#4b6071;--rule:#dce4e6;--sea:#0d7069;--a:#eaf5f1}
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 4%;max-width:1560px;color:var(--ink);background:#eef2f3;font:16px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+header{border-top:4px solid var(--ink);padding:16px 0 12px} h1{margin:4px 0 0;line-height:1.28;font-size:clamp(23px,3.2vw,36px)}
+h2{margin:8px 0;font-size:18px}p{margin:6px 0}small,.muted{color:var(--sub);font-size:14px}a{color:var(--sea);text-underline-offset:3px}
+section,article{border:1px solid var(--rule);background:#fff;border-radius:10px;padding:15px 20px;margin-bottom:14px}
+.controls{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:end}label{display:block;color:var(--sub);font-size:14px}button,select,input{border:1px solid #b6c9cf;background:white;color:var(--ink);border-radius:6px;font:inherit;font-size:15px;padding:7px 10px;min-height:38px}
+input[type=checkbox]{min-height:0;accent-color:var(--sea)}button,select{cursor:pointer}button{background:var(--sea);color:white;border-color:transparent}button:disabled{opacity:.5}select,input[type=number],input[type=search]{display:block}
+.controls+div{margin-top:11px} .head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.tag{color:#06655d;background:var(--a);padding:3px 9px;border-radius:4px;font-weight:600}.dim{color:#6d3f11;background:#fcf0dc}
+#legend{background:#153046;color:white;padding:9px 14px;border-radius:5px;font-size:14px}
+svg{display:block;width:100%;height:auto;max-height:56vh;background:#121e27;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:5px 11px;border-bottom:1px solid var(--rule);white-space:nowrap}th{background:#f0f5f5}td:first-child,th:first-child{text-align:left}
+#tally{font-weight:bold;font-variant-numeric:tabular-nums}#info{padding:8px 0}#pos{width:105px}#search{width:165px}
+@media(max-width:700px){body{padding:10px}article,section{padding:10px}.controls{gap:10px}#pos{width:80px}.head{gap:5px}small{font-size:13px}}
+</style></head>
+<body>
+<header><small>SEVERSTAL　/　独立数据源　/　定位复核</small><h1>同一处缺陷，三个模型各自看到了什么？</h1>
+<p>6,666 张正图 · 19,958 个原掩膜连通区域 · 8,141 个细长标注。选择目标后，同一行框号在三种模型之间对应。</p>
+<small>矩形按原始 CSV 每类的 8 连通区域生成。全体先匹配，再分形状。只看二值定位，不检验类别。以下改变显示，不重新推理。</small></header>
+<section><div class="controls">
+<label>目标形态<select id="shape"><option value="thin">全部细长</option><option value="tall">纵向细长</option><option value="wide">横向细长</option><option value="other">非细长</option><option value="all">全部框</option></select></label>
+<label>原标注类<select id="kind"><option value="0">全部四类</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+<label>编号<select id="seed"><option>42</option><option>43</option><option>44</option></select></label>
+<label>IoU 下限<select id="iou"><option value="50">0.50</option><option value="75">0.75</option></select></label>
+<label>对照<select id="ref"><option value="0">R0 原版</option><option value="1">S 学生</option></select></label>
+<label>相对对照<select id="filter"><option value="all">全部情况</option><option value="2">仅 D3 命中</option><option value="1">仅对照命中</option><option value="3">同时命中</option><option value="0">同时漏检</option></select></label>
+<label>按原图名搜索<input id="search" type="search" placeholder="输入文件名片段"></label></div>
+<div class="controls"><button id="prev">上一框</button><button id="next">下一框</button>
+<label>跳至序号<input id="pos" type="number" min="1" value="1"></label>
+<p id="tally" aria-live="polite"></p>
+<label><input type="checkbox" id="zoom">放大目标</label><label><input id="truth" type="checkbox" checked>其余标注</label>
+<label><input id="pred" type="checkbox" checked>其他预测</label><label><input type="checkbox" id="tile">窗口界线</label></div>
+<div id="info"></div>
+<div id="legend"><b style="color:#ffdc27">黄色实线</b> 当前标注　<b style="color:#1fffa1">绿色虚线</b> 命中当前框　<b style="color:#ff8569">红色虚线</b> 误报　<b style="color:#79ccff">蓝色虚线</b> 命中其他框　白色细框为其他标注</div></section>
+<main id="view"></main>
+<section><h2>同一目标的三个编号</h2><div style="overflow:auto"><table id="history"></table></div>
+<p class="muted">单元格为该编号的命中框分数和 IoU。置信度固定为 0.25，匹配和阈值判断使用未取整的数值。较小的框可勾选放大。窗口界线只标在内部起点和终点。遇到图片不能显示时请从本机原项目的报告目录打开本页。</p>
+<p><a href="external_transitions.csv">命中变化表</a>　<a href="external_stability.csv">三次重复性</a>　<a href="external_objects.csv">逐框记录</a>　<a href="论文证据.html">证据总览</a></p></section>
+<script>
+'use strict';
+const images=ROW_DATA_MARKER;
+const e=k=>document.getElementById(k);
+const keys=['shape','kind','seed','iou','ref','filter','search','pos','zoom','truth','pred','tile','next','prev','tally','info','history','view'];
+const ui=Object.fromEntries(keys.map(k=>[k,e(k)]));
+const names=['R0 · 原版','S · 轻量学生','D3 · 完整方法'];
+const sets=[];const found=[];
+let ix=[],at=0;
+for(let i=0;i<images.length;i++){
+ const [file,gt,preds]=images[i],seen=preds.map(q=>[new Map(),new Map()]);
+ preds.forEach((list,m)=>list.forEach(p=>{for(let k=0;k<2;k++)if(p[5+k]>=0)seen[m][k].set(p[5+k],p);}));
+ found.push(seen);
+ gt.forEach(([c,x,y,z,w],j)=>{const a=z-x,b=w-y;sets.push([i,j,c,a>=4*b?'wide':b>=4*a?'tall':'other'])});
+}
+const getSeed=()=>Number(ui.seed.value)-42;
+const getIou=()=>ui.iou.value==='50'?0:1;
+function pick(keep=false){
+ const s=getSeed(),k=getIou(),ref=3*Number(ui.ref.value)+s,which=ui.filter.value;
+ const before=keep&&ix.length?ix[at]:null;
+ const sh=ui.shape.value,kind=Number(ui.kind.value),q=ui.search.value.trim().toLowerCase();
+ ix=sets.filter(([i,j,c,d])=>{
+  if((kind&&kind!==c)||(sh==='thin'?d==='other':sh!=='all'&&d!==sh))return false;
+  if(q&&!images[i][0].toLowerCase().includes(q))return false;
+  return which==='all'||Number(which)===(Number(found[i][ref][k].has(j))+2*Number(found[i][6+s][k].has(j)));
+ });
+ at=Math.max(ix.indexOf(before),0);draw();
+}
+const coords=p=>p.slice(0,4).map(x=>x/1000);
+function score(p,g){
+ if(!p)return '漏检';
+ const [x,y,w,h]=coords(p),[c,l,t,r,b]=g;
+ const both=Math.max(0,Math.min(w,r)-Math.max(x,l))*Math.max(0,Math.min(h,b)-Math.max(y,t));
+ return (p[4]/1e6).toFixed(3)+' / '+(both/((r-l)*(b-t)+(w-x)*(h-y)-both)).toFixed(3);
+}
+function rect(v,col,width,dash){
+ const [x,y,z,t]=v;
+ return '<rect x="'+x+'" y="'+y+'" width="'+(z-x)+'" height="'+(t-y)+'" fill="none" stroke="'+col+'" vector-effect="non-scaling-stroke" stroke-width="'+width+'" '+(dash?'stroke-dasharray="7 4"':'')+'/>';
+}
+function draw(){
+ ui.tally.textContent=ix.length?(at+1)+' / '+ix.length+' 框':'没有满足条件的目标';
+ ui.pos.value=ix.length?at+1:'';ui.pos.max=ix.length;
+ for(const k of ['prev','next','pos'])ui[k].disabled=!ix.length;
+ if(!ix.length){for(const k of ['info','view','history'])ui[k].innerHTML='';return;}
+ const [i,j,c,d]=ix[at], [file,gt,preds]=images[i],g=gt[j];
+ const url='../../../runs/steel_v3/external/severstal_v1/images/'+file;
+ const [cc,x,y,z,w]=g,s=getSeed(),k=getIou(),a=z-x,b=w-y;
+ const height=Math.min(256,Math.max(42,2.5*b)),width=Math.min(1600,Math.max(3*height,2*a,130));
+ const box=ui.zoom.checked?[Math.min(1600-width,Math.max(0,(x+z-width)/2)),Math.min(256-height,Math.max(0,(y+w-height)/2)),width,height].join(' '):'0 0 1600 256';
+ ui.info.innerHTML='<a href="'+url+'">'+file+'</a>　框 '+(j+1)+' / '+gt.length+'　原标注类 '+c+'　'+a+' × '+b+' 像素　长短比 '+(Math.max(a,b)/Math.min(a,b)).toFixed(2)+'　'+({tall:'纵向细长',wide:'横向细长',other:'非细长'}[d]);
+ let cards=[],hist='<tr><th>方法</th><th>42</th><th>43</th><th>44</th></tr>';
+ names.forEach((name,index)=>{
+   const m=index*3+s,list=preds[m],best=found[i][m][k].get(j);
+   const fp=list.filter(p=>p[5+k]<0).length;
+   let lines=['<svg viewBox="'+box+'" role="img" aria-label="'+name+'"><image href="'+url+'" width="1600" height="256"/>'];
+   if(ui.tile.checked)for(const v of [384,512,768,896,1088,1280])lines.push('<path stroke="#d785ff" stroke-width="1.6" stroke-dasharray="4 4" d="M'+v+' 0v256"/>');
+   if(ui.truth.checked)gt.forEach((u,y)=>{if(y!==j)lines.push(rect(u.slice(1),'#ffffff',1,false))});
+   if(ui.pred.checked)for(const p of list)if(p!==best)lines.push(rect(coords(p),p[5+k]<0?'#ff6650':'#69c9fc',1.7,true));
+   lines.push(rect(g.slice(1),'#ffdc27',2.3,false));
+   if(best)lines.push(rect(coords(best),'#1fffa1',2.8,true));
+   cards.push('<article><div class="head"><h2>'+name+'</h2><span class="tag '+(best?'':'dim')+'">'+(best?'命中　'+score(best,g):'漏检')+'</span><small>整图共 '+list.length+' 个预测，误报 '+fp+' 个</small></div>'+lines.join('')+'</svg></article>');
+   hist+='<tr><td>'+name+'</td>'+[0,1,2].map(r=>'<td>'+score(found[i][index*3+r][k].get(j),g)+'</td>').join('')+'</tr>';
+ });
+ ui.view.innerHTML=cards.join('');ui.history.innerHTML=hist;
+}
+for(const k of ['shape','kind','seed','iou','ref','filter'])ui[k].onchange=()=>pick(true);
+for(const k of ['zoom','truth','pred','tile'])ui[k].onchange=draw;
+ui.search.oninput=()=>pick(true);
+ui.pos.onchange=()=>{at=Math.max(0,Math.min(ix.length-1,Math.round(Number(ui.pos.value)||1)-1));draw()};
+ui.prev.onclick=()=>{if(ix.length){at=(at-1+ix.length)%ix.length;draw()}};
+ui.next.onclick=()=>{if(ix.length){at=(at+1)%ix.length;draw()}};
+pick();
+</script></body></html>

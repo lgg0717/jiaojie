@@ -1,0 +1,407 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi%3A10.1038%2Fs41598-026-60355-7%2Cdoi%3A10.1109%2Fcscwd68734.2026.11582549%2Cdoi%3A10.1038%2Fs41598-025-29751-3%2Cdoi%3A10.1088%2F1361-6501%2Fae9976%2Cdoi%3A10.1088%2F2631-8695%2Fae7d90%2Cdoi%3A10.1109%2Faccess.2026.3750197%2Cdoi%3A10.3390%2Fs25133990%2Cdoi%3A10.3390%2Fs20061562%2Cdoi%3A10.3390%2Ftechnologies14100644%2Cdoi%3A10.1007%2F978-3-030-58548-8_24&rows=10",
+ "time": "2026-12-24T02:59:23.130427+00:00",
+ "raw_sha256": "9f02b5aafdf833d3c62bd7ec48e0b5434b9a5825ca7207dd1d9c64b5a746c8b6",
+ "works": [
+  {
+   "doi": "10.1088/2631-8695/ae7d90",
+   "title": "Two-stage refinement-based saliency detection for surface defects on steel strips",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    6,
+    26
+   ],
+   "online": [
+    2026,
+    6,
+    26
+   ],
+   "volume": "8",
+   "issue": "13",
+   "page": "135504",
+   "number": null,
+   "authors": [
+    [
+     "Chen",
+     "Long"
+    ],
+    [
+     "Wang",
+     "Chenchen"
+    ],
+    [
+     "Bian",
+     "Baicheng"
+    ]
+   ],
+   "journal": "Engineering Research Express"
+  },
+  {
+   "doi": "10.1038/s41598-026-60355-7",
+   "title": "WSO-YOLO11: a wavelet–strip-oriented YOLO11 framework for hot-rolled steel strip surface defect detection",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    6,
+    30
+   ],
+   "online": [
+    2026,
+    6,
+    30
+   ],
+   "volume": "16",
+   "issue": "1",
+   "page": null,
+   "number": "30129",
+   "authors": [
+    [
+     "Junwu",
+     "Lin"
+    ],
+    [
+     "Linxuan",
+     "Chen"
+    ],
+    [
+     "Cunhan",
+     "Guo"
+    ],
+    [
+     "Xiaofang",
+     "Wu"
+    ],
+    [
+     "Huilin",
+     "Xu"
+    ],
+    [
+     "Na",
+     "Song"
+    ]
+   ],
+   "journal": "Scientific Reports"
+  },
+  {
+   "doi": "10.1109/cscwd68734.2026.11582549",
+   "title": "Lightweight Multi-Scale Attention Fusion and Accurate Localization Network for Industrial Surface Defect Detection",
+   "kind": "proceedings-article",
+   "date": [
+    2026,
+    5,
+    13
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "3429-3434",
+   "number": null,
+   "authors": [
+    [
+     "Xianfeng",
+     "Wang"
+    ],
+    [
+     "Wenzhong",
+     "Yang"
+    ],
+    [
+     "Yabo",
+     "Yin"
+    ],
+    [
+     "Wansong",
+     "Zhang"
+    ],
+    [
+     "Denny",
+     "Chen"
+    ],
+    [
+     "Yan",
+     "Xu"
+    ]
+   ],
+   "journal": "2026 29th International Conference on Computer Supported Cooperative Work in Design (CSCWD)"
+  },
+  {
+   "doi": "10.1109/access.2026.3750197",
+   "title": "Frequency- and Geometry-Aware YOLO Framework With Dynamic Sampling and EMA-Calibrated IoU for Metal Surface Defect Detection",
+   "kind": "journal-article",
+   "date": [
+    2026
+   ],
+   "online": [],
+   "volume": "14",
+   "issue": null,
+   "page": "172563-172583",
+   "number": null,
+   "authors": [
+    [
+     "Nan",
+     "Jiang"
+    ],
+    [
+     "Wisarn",
+     "Patchoo"
+    ]
+   ],
+   "journal": "IEEE Access"
+  },
+  {
+   "doi": "10.1088/1361-6501/ae9976",
+   "title": "GSLA-YOLOV11: lightweight steel surface defect detector with gated multi-branch aggregation",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    8,
+    27
+   ],
+   "online": [
+    2026,
+    8,
+    27
+   ],
+   "volume": "37",
+   "issue": "34",
+   "page": "345402",
+   "number": null,
+   "authors": [
+    [
+     "Long",
+     "Chen"
+    ],
+    [
+     "Yu",
+     "Wang"
+    ]
+   ],
+   "journal": "Measurement Science and Technology"
+  },
+  {
+   "doi": "10.1007/978-3-030-58548-8_24",
+   "title": "Side-Aware Boundary Localization for More Precise Object Detection",
+   "kind": "book-chapter",
+   "date": [
+    2020
+   ],
+   "online": [
+    2020,
+    10,
+    29
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "403-419",
+   "number": null,
+   "authors": [
+    [
+     "Jiaqi",
+     "Wang"
+    ],
+    [
+     "Wenwei",
+     "Zhang"
+    ],
+    [
+     "Yuhang",
+     "Cao"
+    ],
+    [
+     "Kai",
+     "Chen"
+    ],
+    [
+     "Jiangmiao",
+     "Pang"
+    ],
+    [
+     "Tao",
+     "Gong"
+    ],
+    [
+     "Jianping",
+     "Shi"
+    ],
+    [
+     "Chen Change",
+     "Loy"
+    ],
+    [
+     "Dahua",
+     "Lin"
+    ]
+   ],
+   "journal": "Lecture Notes in Computer Science"
+  },
+  {
+   "doi": "10.3390/technologies14100644",
+   "title": "A Review of Steel Surface Defect Detection for Industrial Applications: Evaluation Frameworks, Data Challenges, and Model Mechanisms",
+   "kind": "journal-article",
+   "date": [
+    2026,
+    10,
+    8
+   ],
+   "online": [
+    2026,
+    10,
+    8
+   ],
+   "volume": "14",
+   "issue": "10",
+   "page": "644",
+   "number": null,
+   "authors": [
+    [
+     "Dan",
+     "Wang"
+    ],
+    [
+     "Shengsheng",
+     "Xie"
+    ],
+    [
+     "Yuanxiao",
+     "Li"
+    ],
+    [
+     "Lisha",
+     "Zhu"
+    ],
+    [
+     "Yun",
+     "Lin"
+    ],
+    [
+     "Cong",
+     "Yuan"
+    ]
+   ],
+   "journal": "Technologies"
+  },
+  {
+   "doi": "10.1038/s41598-025-29751-3",
+   "title": "Rethinking multi-stage calibration fusion network and loss function for steel surface defect detection",
+   "kind": "journal-article",
+   "date": [
+    2025,
+    11,
+    27
+   ],
+   "online": [
+    2025,
+    11,
+    27
+   ],
+   "volume": "15",
+   "issue": "1",
+   "page": null,
+   "number": "45509",
+   "authors": [
+    [
+     "Xue",
+     "Li"
+    ],
+    [
+     "Shilong",
+     "Zhao"
+    ],
+    [
+     "Yuting",
+     "Wang"
+    ]
+   ],
+   "journal": "Scientific Reports"
+  },
+  {
+   "doi": "10.3390/s20061562",
+   "title": "Deep Metallic Surface Defect Detection: The New Benchmark and Detection Network",
+   "kind": "journal-article",
+   "date": [
+    2020,
+    3,
+    11
+   ],
+   "online": [
+    2020,
+    3,
+    11
+   ],
+   "volume": "20",
+   "issue": "6",
+   "page": "1562",
+   "number": null,
+   "authors": [
+    [
+     "Xiaoming",
+     "Lv"
+    ],
+    [
+     "Fajie",
+     "Duan"
+    ],
+    [
+     "Jia-jia",
+     "Jiang"
+    ],
+    [
+     "Xiao",
+     "Fu"
+    ],
+    [
+     "Lin",
+     "Gan"
+    ]
+   ],
+   "journal": "Sensors"
+  },
+  {
+   "doi": "10.3390/s25133990",
+   "title": "ZoomHead: A Flexible and Lightweight Detection Head Structure Design for Slender Cracks",
+   "kind": "journal-article",
+   "date": [
+    2025,
+    6,
+    26
+   ],
+   "online": [
+    2025,
+    6,
+    26
+   ],
+   "volume": "25",
+   "issue": "13",
+   "page": "3990",
+   "number": null,
+   "authors": [
+    [
+     "Hua",
+     "Li"
+    ],
+    [
+     "Fan",
+     "Yang"
+    ],
+    [
+     "Junzhou",
+     "Huo"
+    ],
+    [
+     "Qiang",
+     "Gao"
+    ],
+    [
+     "Shusen",
+     "Deng"
+    ],
+    [
+     "Chang",
+     "Guo"
+    ]
+   ],
+   "journal": "Sensors"
+  }
+ ]
+}

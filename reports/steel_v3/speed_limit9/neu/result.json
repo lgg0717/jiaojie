@@ -1,0 +1,206 @@
+{
+  "chosen": 20,
+  "dataset": "neu",
+  "development_only": true,
+  "eligible": [
+    20,
+    24
+  ],
+  "files": {
+    "reports/steel_v3/speed_limit9/neu/lock.json": "ee402e86e8982e4211221f540eca518cba33f1bc01fe4fee18af6ad1ace53cdd",
+    "reports/steel_v3/speed_limit9/neu/s42/limit12.json": "8e33460801cd88f10000f30912297a9e66c08c00ec2dd3cb985f7fa0c63cc7c9",
+    "reports/steel_v3/speed_limit9/neu/s42/limit16.json": "499706c8e57fada3b9d058aacda790e11ecef1ac53a4513eb36ccb8766a6032c",
+    "reports/steel_v3/speed_limit9/neu/s42/limit20.json": "576031189fe0d93059bad102c005a4f3d0bbb7c8899105a952bc9fc2eaee440d",
+    "reports/steel_v3/speed_limit9/neu/s42/limit24.json": "06cfcf35a8d80e77f9242f8cb3d318cebae40869e6b623a643be9707ea178e78",
+    "reports/steel_v3/speed_limit9/neu/s42/limit8.json": "6bf55d5d70413ca48d68e9e3ea4babebfea79a3d7b48aa463a75150cf2cd3ec4",
+    "reports/steel_v3/speed_limit9/neu/s43/limit12.json": "d8b36a9ed477e33461277ae1d0551683195460578c7678104f1e56be3c4ff107",
+    "reports/steel_v3/speed_limit9/neu/s43/limit16.json": "c18d53a165178b922f9c23519421b3a8bb18ab23aee52a4d86ce8002175d52fc",
+    "reports/steel_v3/speed_limit9/neu/s43/limit20.json": "b57db421ededcc88b6ee72897c9024b5ea2471562dc5d6e291745e54fc5a8396",
+    "reports/steel_v3/speed_limit9/neu/s43/limit24.json": "d4dba6b979eeeb953df81bcebecf0d21bff4b5649c50c0f4179fa16636fb226b",
+    "reports/steel_v3/speed_limit9/neu/s43/limit8.json": "ec636bd17073f87bc416dfe1c71b8f9ad9a133f724ef3f7e3a877361de01073b",
+    "reports/steel_v3/speed_limit9/neu/s44/limit12.json": "8312e2053bf73867020007ac0b0ac95b0c8c8e37b20c0fab778e2a6c42e1be91",
+    "reports/steel_v3/speed_limit9/neu/s44/limit16.json": "89c03a5e71aa1c6c420a9b01bab1ff01731755deca6b28e5f5b515a9979ac831",
+    "reports/steel_v3/speed_limit9/neu/s44/limit20.json": "317fa6a1d6ce3b5231ba223d542170c17ccb9cc0967977700ffdfe3d7fdd70d3",
+    "reports/steel_v3/speed_limit9/neu/s44/limit24.json": "86106e51d818e01608b4caff008756c1a31f7baa82da62522c02585f30aa999c",
+    "reports/steel_v3/speed_limit9/neu/s44/limit8.json": "460a492b8e2ddfe44196dfe1ff972931b9d625c447d33a57d7297bb83caf60a2",
+    "runs/steel_v3/speed_limit9/neu/s42/limit12.json.gz": "1558cf7299125cc0547e34ddd1b339a63f9bce72064cdc369c1b0a330a99df96",
+    "runs/steel_v3/speed_limit9/neu/s42/limit16.json.gz": "e13b291f441c47e691ce1d6ec5cd6e1439570b5a577e324c2664e67bfd0da61f",
+    "runs/steel_v3/speed_limit9/neu/s42/limit20.json.gz": "3d676ff9c0969c4fa6dedb042e07685f86f093195ce0f049615fae04dd8b4560",
+    "runs/steel_v3/speed_limit9/neu/s42/limit24.json.gz": "f4b7bf577ce0ef4ca788b7a8872464c1ee4b143178c948efa3e53eeb6e8b7d53",
+    "runs/steel_v3/speed_limit9/neu/s42/limit8.json.gz": "04a05919f2d4277d5b4b344dc9cf299f687594162f44629ae54861e4b9e24efa",
+    "runs/steel_v3/speed_limit9/neu/s43/limit12.json.gz": "2cbc711d84931641451fbfa4b1d6da43d3247e08f7cc7d784e2a3d480b736281",
+    "runs/steel_v3/speed_limit9/neu/s43/limit16.json.gz": "fb4e5d06fe9c6c139c2de15d139b55bb21aa9798dabee3815e51c65e8a423143",
+    "runs/steel_v3/speed_limit9/neu/s43/limit20.json.gz": "8da56d1be24152069326f7d868a3756f395ebbaec3c05102c54073255aa2a258",
+    "runs/steel_v3/speed_limit9/neu/s43/limit24.json.gz": "63c75d38da052ebb7626eb391e9dcc9214a344fe46c58deb98c749a0bfe2f07c",
+    "runs/steel_v3/speed_limit9/neu/s43/limit8.json.gz": "c848d97695ff4399b56c6274175b0b8e359d46b805942e1563121b2fca51ea32",
+    "runs/steel_v3/speed_limit9/neu/s44/limit12.json.gz": "aeaa7b09e171fb98e734b901923de4e9c9bc62551973ecd144dcb871b2021a54",
+    "runs/steel_v3/speed_limit9/neu/s44/limit16.json.gz": "e6254d4a8b7c21cdc6b5ab24315df0f58c92726d3a2aa8575fd525b79dc8b988",
+    "runs/steel_v3/speed_limit9/neu/s44/limit20.json.gz": "80d78b5819a4a49acae98bd2743c4139308b285574803c5e8071ec89e4d05bb3",
+    "runs/steel_v3/speed_limit9/neu/s44/limit24.json.gz": "c42e84ec8b61a2e5963be566d7006a8c91c46376a146886bc31cb40ef57bec26",
+    "runs/steel_v3/speed_limit9/neu/s44/limit8.json.gz": "9c501d321d385bdf014cafa9c1b3c6065c79cb74745e3ecf7a58dc55d04cdd22"
+  },
+  "limits": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "policy": {
+    "all": 0.5,
+    "residual": 0.2,
+    "slender": 0.2
+  },
+  "reference": {
+    "all": 51.36744044222638,
+    "residual": 42.813009393864206,
+    "slender": 56.5900496846295
+  },
+  "values": {
+    "12": {
+      "delta_vs_limit24": {
+        "all": -0.5040180429798511,
+        "residual": -0.3086559832466307,
+        "slender": -0.0702611727408069
+      },
+      "individual": [
+        {
+          "all": 50.94669326321818,
+          "residual": 38.84985196213394,
+          "slender": 55.938737115747706
+        },
+        {
+          "all": 51.55409714225917,
+          "residual": 43.70437333219092,
+          "slender": 57.54602860050594
+        },
+        {
+          "all": 50.08947679226223,
+          "residual": 44.95883493752789,
+          "slender": 56.07459981941242
+        }
+      ],
+      "mean": {
+        "all": 50.86342239924653,
+        "residual": 42.504353410617576,
+        "slender": 56.51978851188869
+      }
+    },
+    "16": {
+      "delta_vs_limit24": {
+        "all": -0.2930821321881254,
+        "residual": -0.22346481828686393,
+        "slender": -0.06028008345313651
+      },
+      "individual": [
+        {
+          "all": 51.02575649915525,
+          "residual": 39.07798157725959,
+          "slender": 56.022143629717235
+        },
+        {
+          "all": 51.64920840049273,
+          "residual": 43.68184704265888,
+          "slender": 57.47666257487397
+        },
+        {
+          "all": 50.548110030466766,
+          "residual": 45.008805106813554,
+          "slender": 56.09050259893789
+        }
+      ],
+      "mean": {
+        "all": 51.07435831003826,
+        "residual": 42.58954457557734,
+        "slender": 56.52976960117636
+      }
+    },
+    "20": {
+      "delta_vs_limit24": {
+        "all": -0.1832324429515424,
+        "residual": -0.14140641353206007,
+        "slender": -0.03132423613541846
+      },
+      "individual": [
+        {
+          "all": 51.20788399748214,
+          "residual": 39.16049924242894,
+          "slender": 56.04740498390438
+        },
+        {
+          "all": 51.749729676766655,
+          "residual": 43.84607486453153,
+          "slender": 57.5395184215037
+        },
+        {
+          "all": 50.59501032357574,
+          "residual": 45.008234834035946,
+          "slender": 56.08925294007419
+        }
+      ],
+      "mean": {
+        "all": 51.18420799927484,
+        "residual": 42.671602980332146,
+        "slender": 56.55872544849408
+      }
+    },
+    "24": {
+      "delta_vs_limit24": {
+        "all": -0.11757988456293589,
+        "residual": -0.13551507013756492,
+        "slender": 0.03939087343380265
+      },
+      "individual": [
+        {
+          "all": 51.293184022849815,
+          "residual": 39.160459372224466,
+          "slender": 56.148702108238126
+        },
+        {
+          "all": 51.80844007970666,
+          "residual": 43.85752953685227,
+          "slender": 57.53834090858139
+        },
+        {
+          "all": 50.647957570433846,
+          "residual": 45.014494062103175,
+          "slender": 56.20127865737039
+        }
+      ],
+      "mean": {
+        "all": 51.249860557663446,
+        "residual": 42.67749432372664,
+        "slender": 56.6294405580633
+      }
+    },
+    "8": {
+      "delta_vs_limit24": {
+        "all": -1.010937865658029,
+        "residual": -0.4702180508771292,
+        "slender": -0.3928135722380688
+      },
+      "individual": [
+        {
+          "all": 50.35859915830947,
+          "residual": 38.85577960044498,
+          "slender": 55.70412058196029
+        },
+        {
+          "all": 51.021294446667696,
+          "residual": 43.60117019504975,
+          "slender": 57.016147548949604
+        },
+        {
+          "all": 49.6896141247279,
+          "residual": 44.571424233466495,
+          "slender": 55.87144020626439
+        }
+      ],
+      "mean": {
+        "all": 50.35650257656835,
+        "residual": 42.34279134298708,
+        "slender": 56.19723611239143
+      }
+    }
+  }
+}

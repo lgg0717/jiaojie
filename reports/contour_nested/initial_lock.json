@@ -1,0 +1,29 @@
+{
+  "compression": "depthwise",
+  "created": "2026-12-23T05:41:35+08:00",
+  "files": {
+    "models/exposure/average.py": "fa779012e13bedf93eaba08d3034d163a1c380b8a1911cc9b8a4c437fad47907",
+    "models/peer/network.py": "836c8d668c5e75536e218805b8e50408ca07385351c13222c9de0ba3e3a69ee5",
+    "models/regression.py": "0f87ccf6d1bab65932fb9e4070ffafc87bb913892bdfc3a212cd09a78c18fffe",
+    "models/repay/mean.py": "4d0bf47b46df0c46364c3dd4edd9599595dfdf03596964078379dddd480d33c8",
+    "models/section/filters.py": "41d4b58ac5fdc0e97774de382ce63da6c48b4eb6bb80b7e68c2845653b6cfc1a",
+    "models/steel.py": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+    "reports/contour_nested/membership.json": "ffdab46818dc59a9129bc02b58b7074d8a14b7ec31f921ab7940dc83bd63470f",
+    "reports/contour_nested/验证设计.md": "a3cbd94a193c94f4adc8547dbf03b955df70d0b925fe51697409a253c66c074a",
+    "scripts/contour_nested/initial.py": "9e277590e96a9eca2535e31142d57a85a380582c2864e630033d9660799caac9",
+    "scripts/contour_nested/layout.py": "e052296affcdf9398f2eb4096bd81f8f049cc3337621f31718f567ad850922e5",
+    "scripts/edge_init.py": "2f32e0150fc10615e749d079f4d301a0c5c591ef471b6df555ee3354ff3d25a9",
+    "scripts/guided_train.py": "9e25c2a0d39ee8545ed4a5ba086a720eedd9f402105a66f29e4de96d956c044b",
+    "scripts/peer/prepare.py": "f519c1ebce782de4fd19509d212f1fce76a7501a8021f08484aa10dbf87f1108",
+    "scripts/retention/observe.py": "448ddc0cd11248e0daa93f082914b53de9a01ffd8453925073a7231faefa527a",
+    "scripts/section/sampling.py": "48498965ad75a2c03bc10537ef82377e5060f19b5e749daf514998a0b18816de",
+    "scripts/subspace/diagnose.py": "ca4e5aa6a6c604adfcc101963997c198f25fab7b145929da6f15f18f26919d31",
+    "scripts/subspace/sample.py": "1f545604db292ec83da5e212d8bd1c2fdd4151fa441cf8bb0da86b7dc125b864",
+    "scripts/transverse/initialize.py": "5d747303d5a3ef1142117bd3cf9569589dcbefd133affe14fe470cb6a6ac2cde",
+    "weights/yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+  },
+  "inner_fit": 192,
+  "teacher_epoch": 100,
+  "tensor_mean_unit": true,
+  "train_only": true
+}

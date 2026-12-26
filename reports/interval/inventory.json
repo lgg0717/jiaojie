@@ -1,0 +1,126 @@
+{
+  "totals": {
+    "training": 172,
+    "epochs": 16240,
+    "train_batches": 1432040,
+    "train_log_hours": 81.25596861111113,
+    "frames": 31906,
+    "predictions": 1155383
+  },
+  "prev_order": {
+    "training": 169,
+    "epochs": 16060,
+    "train_batches": 1417460,
+    "train_log_hours": 79.9213602777778,
+    "frames": 31474,
+    "predictions": 1140932
+  },
+  "prev_digest": "b1af8d4bfa4ca2b83eec06484485fdcbdd536b278af004c3482ec01a006cc9e3",
+  "first_stage": {
+    "training": 148,
+    "epochs": 14680,
+    "train_batches": 1305680,
+    "train_log_hours": 71.84135472222223,
+    "frames": 28450,
+    "predictions": 1038353
+  },
+  "extra": {
+    "visibility": {
+      "training": 3,
+      "epochs": 300,
+      "train_batches": 24300,
+      "train_log_hours": 0.9691416666666667,
+      "frames": 432,
+      "predictions": 14370
+    },
+    "subspace": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.035951111111111,
+      "frames": 432,
+      "predictions": 14499
+    },
+    "retention": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.0042702777777779,
+      "frames": 432,
+      "predictions": 14236
+    },
+    "peer": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.145357777777778,
+      "frames": 432,
+      "predictions": 14352
+    },
+    "stripe": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.2163791666666668,
+      "frames": 432,
+      "predictions": 12931
+    },
+    "phase": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.322713888888889,
+      "frames": 432,
+      "predictions": 19052
+    },
+    "order": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.3861916666666667,
+      "frames": 432,
+      "predictions": 13139
+    },
+    "interval": {
+      "training": 3,
+      "epochs": 180,
+      "train_batches": 14580,
+      "train_log_hours": 1.3346083333333334,
+      "frames": 432,
+      "predictions": 14451
+    }
+  },
+  "additional_initialization_seconds": 751.8446697000436,
+  "excluded_partial_csv_epochs": [
+    59,
+    55,
+    47,
+    22
+  ],
+  "extra_validation_last": 24,
+  "extra_validation_teachers": 3,
+  "old_inventory": "57ba45ab7aa34fc0dd5bbcdb4afcf38ee7eb29a50f03c4e896c30d3fee8ea2d7",
+  "source": "d048fa2e2dd8a75293614113958727d32da9314c51484aec52f5099c197b119f",
+  "new_locks": {
+    "visibility": "46d224d7d092f81a463107a47c015946603b8ff4a2b92b6cacc84ae428c22bd5",
+    "subspace": "848dbf5d37dcb47042d5860143d4646a7bfabccc2b88863fcee5c8fb649a0598",
+    "retention": "41a3e5492256a3525a7e021e42efb4144a902371272c19dd3051314ed06de4b3",
+    "peer": "6fe5e1f2b2a2914d87f516b6557a64132f29ebe5e610fb148ea8c9938df144d5",
+    "stripe": "3a9f955cd00aed7a20655976032db6bf3b9a40d34b6ff23b7e862b57efae689f",
+    "phase": "4efca18e565f767f1ab54bd5fba71ce9fc36d5e7e6daf70b5f84f52aae08727c",
+    "order": "4dd7a5c0fe09aa381b7c95eb8387b06eaf874ac2d2498892c49dd1fd7ca83807",
+    "interval": "f10e5a4065a4b65b765f74fd0846d9cabc603ef63b1e0dc095485b23bd220649"
+  },
+  "new_lock_entries": {
+    "visibility": 45,
+    "subspace": 49,
+    "retention": 64,
+    "peer": 69,
+    "stripe": 85,
+    "phase": 71,
+    "order": 76,
+    "interval": 80
+  },
+  "test_and_cr7_accesses": 0,
+  "inventory": "da4cfed2c8e869eac67c601ad76c5676ccfaf3961fd2ae0f4a452304ed336ac0"
+}

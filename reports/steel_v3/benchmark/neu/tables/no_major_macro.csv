@@ -1,0 +1,12 @@
+﻿dataset,role,method,seed,macro_no_major
+neu,best,r0,42,48.19869453680286
+neu,best,r0,43,48.29348404796908
+neu,best,r0,44,47.52240923484642
+neu,best,r0,45,49.201497228896805
+neu,best,r0,46,47.9916748795668
+neu,best,student,42,48.62604062272055
+neu,best,student,43,49.02292156483032
+neu,best,student,44,48.27648007520143
+neu,best,unified,42,47.80478189402178
+neu,best,unified,43,48.723870223890884
+neu,best,unified,44,47.81608103569127

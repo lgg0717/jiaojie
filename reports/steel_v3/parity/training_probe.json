@@ -1,0 +1,53 @@
+{
+  "exact_inputs": [
+    [
+      0,
+      0
+    ],
+    [
+      -0.12,
+      0
+    ],
+    [
+      0.12,
+      0
+    ],
+    [
+      0,
+      -0.2
+    ],
+    [
+      0,
+      0.2
+    ]
+  ],
+  "files": {
+    "models/steel_v3/sections.py": "16c4952b16e3d94089d03e48b76a9a0bbced5152c80096aaecf43abd52259522",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "scripts/crossfit/capture.py": "108bdf193e4d1054290a4fe554a2c57ab3376646d0d5db64f00546c0f5e64e15",
+    "scripts/steel_v3/mirror_diag.py": "f90545030325879bc39bdaef8bab1c1743286933b9fe4cfc150e40bc332ccba0"
+  },
+  "inversion_error": 6.67572021484375e-06,
+  "n": 559,
+  "only_train": true,
+  "residual_off_diag_fraction": 0.7360055446624756,
+  "residual_only": {
+    "center_direction": 0.9767441860465116,
+    "median_center_drift": 0.18882040679454803,
+    "median_spread_change": 0.04380086064338684,
+    "width_direction": 0.8300536672629696
+  },
+  "reverse_error": 2.86102294921875e-06,
+  "same_mean_only": {
+    "center_direction": 0.9516994633273703,
+    "median_center_drift": 0.23503439128398895,
+    "median_spread_change": 0.0395122691988945,
+    "width_direction": 0.7871198568872988
+  },
+  "total": {
+    "center_direction": 0.962432915921288,
+    "median_center_drift": 0.22675418853759766,
+    "median_spread_change": 0.03956913948059082,
+    "width_direction": 0.8246869409660107
+  }
+}

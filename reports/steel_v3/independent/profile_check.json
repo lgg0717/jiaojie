@@ -1,0 +1,18 @@
+{
+  "files": {
+    "reports/steel_v3/independent/profile_pairs.csv": "90e3dc01c1f33eeeaa3ebb63b4e96cfd76e567a45b9675da9aacdfd27ed57669",
+    "reports/steel_v3/independent/texture.json": "29d30010aa57d7d3fa3606c42fa00532e727d6fe65fc710e60aabe5e24087262",
+    "scripts/steel_v3/columns.py": "2509d6754cb281873455650de2b9ded6f726319901eeb87fa2894d6f16567d3d",
+    "scripts/steel_v3/severstal_texture.py": "b0e736caf7a7bb5b879fb488f3c9d38b20c3b1443e09be3e525a68e80346eec8"
+  },
+  "summary": {
+    "counts": {
+      "gc10": 42,
+      "neu": 0
+    },
+    "max_correlation": 0.2074362444799461,
+    "median_fraction": 0.9001010417015133,
+    "min_fraction": 0.7536232924860246,
+    "min_rmse": 11.524367017595804
+  }
+}

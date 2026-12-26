@@ -1,0 +1,18 @@
+{
+  "arm": "spatial_nhwc",
+  "batch8_equal": 0,
+  "boxes": 4512,
+  "dataset": "gc10",
+  "different_images": [],
+  "files": {
+    "reports/steel_v2/spatial/flat/gc10/lock.json": "9beb5ccc789d1cab5e390cebe91738a76837a1a2475a5f5ab551c1dad2c5550a",
+    "runs/steel_v2/spatial/flat/gc10/nhwc/s44.json.gz": "e0d4cfcdd4e06c8e9baa3517f2cbb8c42b102c2eed98aa167ad476d88fac7f09",
+    "runs/steel_v2/study/flat/gc10/best/s44/joint.json.gz": "1ecc789867ee01f218c111b250a2a41338bd90e9b9165e6561e9b5f597e43b30"
+  },
+  "frames": 230,
+  "original_xyxy_exact": true,
+  "reference_equal": 230,
+  "s": 44,
+  "same_backend_nms_exact": true,
+  "version": "flat"
+}

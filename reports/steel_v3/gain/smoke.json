@@ -1,0 +1,35 @@
+{
+  "files": {
+    "models/steel_v3/gain.py": "e7fbb575e2400022c2d2550c5b0798ecd71d93009e7f62de8a1651cf32fdb2bc",
+    "scripts/steel_v3/gain_data.py": "60ac8d9dc1172607f1b8b87b4feec05b928d5004387ddcf34e4f4e28d561ffe4",
+    "scripts/steel_v3/gain_fit.py": "7c1c18f332611dec25ceec77a5d3dbe719560a5e1ae7c9916e794f7a6a53a814",
+    "scripts/steel_v3/gain_formal.py": "102b47794453cc86eee5c77d7f2e1322ee504ba4460938890023d4ce9f1dfbcf",
+    "scripts/steel_v3/gain_probe.py": "fef38b75e33d1626066aa0fec34d79319a41fd7f9cd7f834ff595cb80c44caba",
+    "scripts/steel_v3/gain_screen.py": "c92523159c16980359d0daaffec9ac8aff01f8c32609cfe2abd62de485ef6510",
+    "scripts/steel_v3/gain_smoke.py": "ec176743e5aab6226384d0a3d9ab852c735405ca5d5ee84480444c480b5b0b28",
+    "scripts/steel_v3/reporting.py": "3c9ccc84e7b55c904727bf0fc80bd68235a064b17375bec94ffd209cf426b2c6"
+  },
+  "flags": {
+    "benchmark": false,
+    "cudnn": true,
+    "deterministic": true,
+    "matmul": false
+  },
+  "optimizer": "random-data-only",
+  "training_neutral": {
+    "names": [
+      "crazing_101.jpg",
+      "crazing_106.jpg",
+      "crazing_11.jpg",
+      "crazing_110.jpg",
+      "crazing_111.jpg",
+      "crazing_113.jpg",
+      "crazing_117.jpg",
+      "crazing_118.jpg"
+    ],
+    "records_exact": true,
+    "top64_same": 512,
+    "total": 512,
+    "variants": 13
+  }
+}

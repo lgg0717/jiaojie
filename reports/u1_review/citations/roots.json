@@ -1,0 +1,106 @@
+{
+ "query": "https://api.openalex.org/works?filter=doi%3A10.3390%2Fapp162412468%7C10.1109%2Fainit70033.2026.11558047%7C10.1109%2Fcvidl70130.2026.11637634%7C10.1088%2F1361-6501%2Fae26a5%7C10.3390%2Fmath11183898%7C10.1007%2F978-3-030-58548-8_24%7C10.1117%2F12.2305330%7C10.3390%2Fapp12073402%7C10.1007%2F978-3-032-37490-5_14%7C10.1117%2F1.jei.31.4.043001%7C10.1109%2Fcvpr42600.2020.01462%7C10.1109%2Fijcnn52387.2021.9534289%7C10.1109%2Fwacv56688.2023.00152%7C10.48550%2Farxiv.2011.08529%7C10.48550%2Farxiv.1912.12290%7C10.48550%2Farxiv.2010.01695%7C10.48550%2Farxiv.2112.01901%7C10.48550%2Farxiv.1912.04260&per_page=50&select=id%2Cdoi%2Ctitle%2Ccited_by_count",
+ "utc": "2026-12-24T03:02:10.615675+00:00",
+ "response_sha256": "bb4b176419e629c18a2c56f54382d414aafc62dc5158b5d351856834208f9964",
+ "total": 14,
+ "rows": [
+  {
+   "id": "B01",
+   "work": "W3096166514",
+   "title": "Side-Aware Boundary Localization for More Precise Object Detection",
+   "cited": 219,
+   "doi": "10.1007/978-3-030-58548-8_24"
+  },
+  {
+   "id": "B02",
+   "work": "W2804574147",
+   "title": "Border-oriented post-processing refinement on detected vehicle bounding box for ADAS",
+   "cited": 1,
+   "doi": "10.1117/12.2305330"
+  },
+  {
+   "id": "B03",
+   "work": "W3130632624",
+   "title": "BBRefinement: A Universal Scheme to Improve the Precision of Box Object Detectors",
+   "cited": 2,
+   "doi": "10.3390/app12073402"
+  },
+  {
+   "id": "B04",
+   "work": "W7172326583",
+   "title": "Rethinking Detection Calibration: A Coordinate and Direction Perspective",
+   "cited": 0,
+   "doi": "10.1007/978-3-032-37490-5_14"
+  },
+  {
+   "id": "Q01",
+   "work": "W3101798041",
+   "title": "Slender Object Detection: Diagnoses and Improvements",
+   "cited": 27,
+   "doi": "10.48550/arxiv.2011.08529"
+  },
+  {
+   "id": "Q02",
+   "work": "W4283774201",
+   "title": "SRPAR: anchor-free detector with aspect ratio priority for slender objects",
+   "cited": 5,
+   "doi": "10.1117/1.jei.31.4.043001"
+  },
+  {
+   "id": "Q03",
+   "work": "W2997278100",
+   "title": "Seeing without Looking: Contextual Rescoring of Object Detections for AP Maximization",
+   "cited": 37,
+   "doi": "10.1109/cvpr42600.2020.01462"
+  },
+  {
+   "id": "Q04",
+   "work": "W3092572785",
+   "title": "MetaDetect: Uncertainty Quantification and Prediction Quality Estimates for Object Detection",
+   "cited": 51,
+   "doi": "10.1109/ijcnn52387.2021.9534289"
+  },
+  {
+   "id": "Q10",
+   "work": "W4226057709",
+   "title": "The Box Size Confidence Bias Harms Your Object Detector",
+   "cited": 18,
+   "doi": "10.1109/wacv56688.2023.00152"
+  },
+  {
+   "id": "S01",
+   "work": "W7252539070",
+   "title": "A Compact Hierarchical Context and Quality-Aware Network for Steel Surface Defect Detection",
+   "cited": 0,
+   "doi": "10.3390/app162412468"
+  },
+  {
+   "id": "S02",
+   "work": "W7164886024",
+   "title": "SPAD: Structural Prior-Assisted Detection Algorithm for Steel Surface Defect Inspection",
+   "cited": 0,
+   "doi": "10.1109/ainit70033.2026.11558047"
+  },
+  {
+   "id": "S03",
+   "work": "W7203607065",
+   "title": "Direction-Context and Quality-Aware YOLOv8 for Steel Surface Defect Detection",
+   "cited": 0,
+   "doi": "10.1109/cvidl70130.2026.11637634"
+  },
+  {
+   "id": "S04",
+   "work": "W4416929388",
+   "title": "Cross-level multiscale feature fusion enhanced YOLO with focused-CIoU for detection of small and extreme aspect ratio defects",
+   "cited": 11,
+   "doi": "10.1088/1361-6501/ae26a5"
+  },
+  {
+   "id": "S05",
+   "work": "W4386743161",
+   "title": "Enhanced Non-Maximum Suppression for the Detection of Steel Surface Defects",
+   "cited": 12,
+   "doi": "10.3390/math11183898"
+  }
+ ]
+}

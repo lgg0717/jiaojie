@@ -1,0 +1,8 @@
+# Override only the recovery schedule and student warmup after projecting the
+# full 100-epoch detector. No extra augmentations or change to selection.
+epochs: 60
+patience: 60
+lr0: 0.0025
+warmup_epochs: 2.0
+warmup_bias_lr: 0.0025
+close_mosaic: 10

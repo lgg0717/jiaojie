@@ -1,0 +1,281 @@
+{
+  "comparison_only_seconds": 4421.92,
+  "dataset": "neu",
+  "files": {
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+    "scripts/steel_v3/time_ledger.py": "7d29d9b68f9d92283eea3b012f18a31580e70735a6a710ad6ad0143eba360542"
+  },
+  "inner_screen_seconds": 1057.198,
+  "links": [
+    {
+      "additional_updates": 0,
+      "files": {
+        "runs/xr_neu_flat_s42/record.json": "1d7a7636afbfb28e8b423bfd57627ad8f12e0651e78bb84d3db4e6604cdc32e6",
+        "runs/xr_neu_flat_s42/weights/best.pt": "d80ccba18df49127131741f5fef82c351490d0ebaeac8a4c6b00a45c4c122153",
+        "runs/xr_neu_flat_s42/weights/last.pt": "bf27a9f3037691de9422a8e190844ba8d6cbf81d26322a5793e858c1b6af99e6"
+      },
+      "readout": "xr_neu_flat_s42",
+      "selection": 32,
+      "trajectory": "xp_neu_excess_s42"
+    },
+    {
+      "additional_updates": 0,
+      "files": {
+        "runs/xr_neu_flat_s43/record.json": "c60d0b0a81f971e5d8d5d87f70577cbfe3d97ce4513da09b9130886d59360719",
+        "runs/xr_neu_flat_s43/weights/best.pt": "cd231debcfd44a1c94dac8600c61a7c1e5e5d25e8f7ac92d0387abd734d573c1",
+        "runs/xr_neu_flat_s43/weights/last.pt": "185ef3aeb6d81d875ec9d70cdeecacb3c36980e7e6eb753d008a877d4802074c"
+      },
+      "readout": "xr_neu_flat_s43",
+      "selection": 25,
+      "trajectory": "xp_neu_excess_s43"
+    },
+    {
+      "additional_updates": 0,
+      "files": {
+        "runs/xr_neu_flat_s44/record.json": "42e3e1ec883560f1becf894c9a0f60445676ba93b5d6a5595d458e2ee4b88796",
+        "runs/xr_neu_flat_s44/weights/best.pt": "a9a8b78ce7b19fb7f403d3bc11a651d7d454fd55564a22ab443c70f911c8e0a2",
+        "runs/xr_neu_flat_s44/weights/last.pt": "3f0ca39b375e23aaa8367c77d610738a0e5b82685d00a89390bb024a9060cb63"
+      },
+      "readout": "xr_neu_flat_s44",
+      "selection": 20,
+      "trajectory": "xp_neu_excess_s44"
+    }
+  ],
+  "model_seconds": {
+    "extra_reference": 4421.92,
+    "holdout_students": 2285.511,
+    "holdout_teacher": 2501.335,
+    "inner": 1057.198,
+    "recovery": 5585.34,
+    "teacher": 4658.929999999999
+  },
+  "pools": {
+    "extra_reference": [
+      {
+        "epochs": 100,
+        "files": {
+          "runs/neu_r0_s45/record.json": "2e46ae1fb699de2cb1334642637dfb03e37b55bb0abc0fea90425dae311e6a3b",
+          "runs/neu_r0_s45/results.csv": "b067e0d6d49258266b92894c3fafe7f3cb827722159e681901974656d7b2accc"
+        },
+        "name": "neu_r0_s45",
+        "seconds": 2223.42,
+        "weights": {
+          "best": "613e7da650be07e66fabf09ab039cc890384f7f5234ea24631ee6be8078d71ca",
+          "last": "e650fc67799807c8958883e4636f9633160373a531635ce9e4244ad6a105fc7b"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/neu_r0_s46/record.json": "722ef92b62c84e9b73b337bf649c44b8b5446879ae1079ef1797a8ef2ab045c3",
+          "runs/neu_r0_s46/results.csv": "5fb8fe22dc9e40431f17ffd9307263c0345c59ee3e4824db083d6731ebea7690"
+        },
+        "name": "neu_r0_s46",
+        "seconds": 2198.5,
+        "weights": {
+          "best": "ca3ba18d1ea516173350811d8886037d3144daf8714513da1e8b1db225fd7439",
+          "last": "97e52a4044af66980497b5309fa98476763efa7963222a78d5789d98eeee6329"
+        }
+      }
+    ],
+    "holdout_students": [
+      {
+        "epochs": 60,
+        "files": {
+          "runs/nested_neu_student0/record.json": "82c3f48a9ef43d6a3990dac4c463d49653e0890ea23ead13425808564845d22e",
+          "runs/nested_neu_student0/results.csv": "983bd030439c68bf17950a5f6cb3e1411a2451bbf8f7306f2eb08800bd69fe41"
+        },
+        "name": "nested_neu_student0",
+        "seconds": 896.659,
+        "weights": {
+          "last": "3c7378310c16b9bc2ba4b467714fcfabdd0d74959048d5b9db0a2209d24d89d3"
+        }
+      },
+      {
+        "epochs": 60,
+        "files": {
+          "runs/nested_neu_student1/record.json": "30ef31d78b36a26c6a0d4b1ad430b28613cea47c2df1f1cde8648f196f268951",
+          "runs/nested_neu_student1/results.csv": "bfac54dc46ce6de8563514fd641500355ee62cd8c1fa7dea1401b8718c31f39e"
+        },
+        "name": "nested_neu_student1",
+        "seconds": 701.693,
+        "weights": {
+          "last": "ee09e021928566e01ba7faf4569d7e33067059d5c5d38a193ac18b5031094149"
+        }
+      },
+      {
+        "epochs": 60,
+        "files": {
+          "runs/nested_neu_student2/record.json": "0b21c62593f5e96e14cd935819925d72be9df95ac14930007cec813810173390",
+          "runs/nested_neu_student2/results.csv": "bdde5b7a8720e2a912d22e3b08d4fbdac5fdbdcef727598f330d3bffb85b02d6"
+        },
+        "name": "nested_neu_student2",
+        "seconds": 687.159,
+        "weights": {
+          "last": "9e220f31f72d1b68931f86e2db354d2e0325caffc351e32e5cd6e8493fa91030"
+        }
+      }
+    ],
+    "holdout_teacher": [
+      {
+        "epochs": 100,
+        "files": {
+          "runs/cf_neu_fold0/record.json": "894a21e52028d44183e5b37331d9ff7fa6823809f9c3e71f70e67f61d6da4b01",
+          "runs/cf_neu_fold0/results.csv": "6e5002ca50f1a2656945131477367d47091431e39175cf72a7ec5b29c7c76386"
+        },
+        "name": "cf_neu_fold0",
+        "seconds": 1171.98,
+        "weights": {
+          "last": "db9d8e68cbd27e4369d8e0bfb685bfa48ed8949774044dc19bdf57685f88d504"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/cf_neu_fold1/record.json": "faf780375bf4b62c28fe69a75564bb4f08aad545646f6242e7f61fff7dbaabbb",
+          "runs/cf_neu_fold1/results.csv": "dfee44f26e498dd935049aedb381e67964e5175150118153ba865c289c4dd276"
+        },
+        "name": "cf_neu_fold1",
+        "seconds": 676.553,
+        "weights": {
+          "last": "e52a8075c750e06f12d77ee433a5f47829a061d6b7da551184a34a294839c646"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/cf_neu_fold2/record.json": "3b7164fcc79f0d1aaa3a677c8e13adb23834a8b2aa1f12e9f4e8156deecfa732",
+          "runs/cf_neu_fold2/results.csv": "50d9663b88d51e25763ed2aac5ca216067ebb24fbc66c08a0d564b49e28bafc1"
+        },
+        "name": "cf_neu_fold2",
+        "seconds": 652.802,
+        "weights": {
+          "last": "4818c8ad7dc7a3aec5acd5f00fc2da65dddb0635b8b3467096b85eb8771dba1c"
+        }
+      }
+    ],
+    "inner": [
+      {
+        "epochs": 100,
+        "files": {
+          "runs/nested_neu_inner0/record.json": "8b6d2ccf1e854fe8837ffe3e4c54febb274afc8793ab2f2a56ceea89b585b499",
+          "runs/nested_neu_inner0/results.csv": "6d6eeb2a6c7a982b6953a131ef25334ac30e28f45e72d8f834280cc762d20a43"
+        },
+        "name": "nested_neu_inner0",
+        "seconds": 351.377,
+        "weights": {
+          "last": "7f72084e8841e0df7fbb0e4917d6887c3700be93a80cd088ccefd0abd4ba1b6e"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/nested_neu_inner1/record.json": "db8bebf7c59d72bbffeb6c803d057143d460b4e6cc22b184d502903ffe8f823b",
+          "runs/nested_neu_inner1/results.csv": "5a9096dd342a0dc79f436dd8a64d716ad0ba0d5c0a6c73868eca8d5d41ab2963"
+        },
+        "name": "nested_neu_inner1",
+        "seconds": 351.185,
+        "weights": {
+          "last": "87ada0159bb611486210214943396ac3ba250a3687359f6ac4af6ab1123f8a5c"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/nested_neu_inner2/record.json": "8afefd6a2b7b9f4cb51163066a8a3bca1ea17ef329fcae84e25210fdb1f851e6",
+          "runs/nested_neu_inner2/results.csv": "4c3b784aafe00dff0ddee298e6a7733510b5fd36713bf48aef287eb30abea0a3"
+        },
+        "name": "nested_neu_inner2",
+        "seconds": 354.636,
+        "weights": {
+          "last": "be3e96034cd728fbbd099654282d8f5bd7053d1dcaef2eaf822e06bd2a59fbd2"
+        }
+      }
+    ],
+    "recovery": [
+      {
+        "epochs": 60,
+        "files": {
+          "runs/xp_neu_excess_s42/record.json": "b406698ac39822dbed5e5eb311435e0a6f61740b3f8b5f90a07756db323e5b3f",
+          "runs/xp_neu_excess_s42/results.csv": "283737ac05978a51b39ab445c0fa7053e2a3d46b980b742084eb3b4053b9d208"
+        },
+        "name": "xp_neu_excess_s42",
+        "seconds": 1708.24,
+        "weights": {
+          "best": "1d4002645005a9d94a5b33b85cc044759cd6403c0dd2f9645f1ffccd1751ffdf",
+          "last": "1d027a96c1557997262e9685dd600c2816f55d384f9d56f61e4ff8396a1dd887"
+        }
+      },
+      {
+        "epochs": 60,
+        "files": {
+          "runs/xp_neu_excess_s43/record.json": "182f31bf9d6e7fa8f80d3356f763f12cc0ae05990196f14ad9b2e2f654240bd3",
+          "runs/xp_neu_excess_s43/results.csv": "65511c309669812df848037c80923695c46ce1c9ef0bed6f07f435843b53df9d"
+        },
+        "name": "xp_neu_excess_s43",
+        "seconds": 1802.65,
+        "weights": {
+          "best": "5785fee9b83e7aa488aca45122c7899e870ceb961a3e07f398e15b93430827d0",
+          "last": "34eb304ab392dfde621ea8038e1348f1684981161dce6dc34f80ed24feb738d6"
+        }
+      },
+      {
+        "epochs": 60,
+        "files": {
+          "runs/xp_neu_excess_s44/record.json": "9078a7322d0795491c11e47538843e4b1a8e6f12f09d32f6caf3ef69d36d78be",
+          "runs/xp_neu_excess_s44/results.csv": "58550917ea305b4f31eceb8ac0bf711981e0adb0f2138d652f57999190294648"
+        },
+        "name": "xp_neu_excess_s44",
+        "seconds": 2074.45,
+        "weights": {
+          "best": "a536460b795bf27a7c01d3498aa5d72b3f672210c57ce84e3825245c3d0950e9",
+          "last": "36f30a1d962ce5ca79db820321f18056093c32135b2aeafd7afd1bfa1b253112"
+        }
+      }
+    ],
+    "teacher": [
+      {
+        "epochs": 100,
+        "files": {
+          "runs/neu_r0_s42/record.json": "00678a75c1b5732ad50d5182b2c081f99e8bc0bc84d20b683bde44989cd91052",
+          "runs/neu_r0_s42/results.csv": "3cb78d05a5f46e50a010e09939634bc973442676724edff1ca40d62e6eefa386"
+        },
+        "name": "neu_r0_s42",
+        "seconds": 1626.33,
+        "weights": {
+          "best": "697e562eddcf2ec5efaf553fda21845d4cd9a4d245257d2a988cee80cb015f36",
+          "last": "4b87535e4787e088c9a16d039813b4d0191b0c51dad304f5f15ee4284bbed988"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/neu_r0_s43/record.json": "f0e2bae79ec1289750fd003bddda141a0fd680d9cca41a05e31b061061ab5f1f",
+          "runs/neu_r0_s43/results.csv": "80a3d784037b37209532549a161aac4fee468ab0f926c63c8a8f948d21a8ee74"
+        },
+        "name": "neu_r0_s43",
+        "seconds": 1904.53,
+        "weights": {
+          "best": "061a6328d1b1cbf5beeaf3f2fc7fb64690ad456e4914cddbb6cb90da13e23e68",
+          "last": "210122024b0036c2f5e9c4bfdb59c05d737d04ea67e1c66c285495687a14a726"
+        }
+      },
+      {
+        "epochs": 100,
+        "files": {
+          "runs/neu_r0_s44/record.json": "e30d382b68bc5d40fa9a26c7cd23a86f57ab1177f643329b7b8a1a9c3b59288b",
+          "runs/neu_r0_s44/results.csv": "346ff974043f368599fc73cb137f6184952c782d7e96b7f398af46aab99734e5"
+        },
+        "name": "neu_r0_s44",
+        "seconds": 1128.07,
+        "weights": {
+          "best": "a386c048695de989636f13427234f0d2f4b893584442323278e2e202de6e9f42",
+          "last": "f17aeb160d545b90682351aed4e90bb7ff19284c3a5434fb31b62d802b913bcc"
+        }
+      }
+    ]
+  },
+  "recorded_training_only": true,
+  "seconds_for_three_and_shared_folds": 15031.116,
+  "shared_detection_trajectories": true
+}

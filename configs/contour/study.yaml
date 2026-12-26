@@ -1,0 +1,42 @@
+dataset: neu
+split: val
+test_access: false
+cr7_access: false
+train_only_screened: true
+student: xr_neu_flat
+baseline_seeds: [42, 43, 44, 45, 46]
+seeds: [42, 43, 44]
+roles: [best, last]
+selection: frozen_student_all_class_best
+verify_last: true
+method: main
+directional_controls_only_after_pass: true
+order: ['off', main, transposed, blind, move, quality, short, long, candidate, clip, vote]
+arms:
+  'off': {family: 'off'}
+  main: &joint
+    family: fusion
+    kind: aligned
+    weights: 'runs/contour_fit/fusion_aligned_s{seed}.npz'
+    weight: 0.75
+    stage: both
+  transposed:
+    <<: *joint
+    kind: transposed
+    weights: 'runs/contour_fit/fusion_transposed_s{seed}.npz'
+  blind:
+    <<: *joint
+    kind: blind
+    weights: 'runs/contour_fit/fusion_blind_s{seed}.npz'
+  move: {<<: *joint, stage: box}
+  quality: {<<: *joint, stage: score}
+  short: {<<: *joint, axis: short}
+  long: {<<: *joint, axis: long}
+  candidate:
+    family: tree
+    photo: false
+    weights: runs/contour_fit/candidate.npz
+    weight: 0.75
+    stage: both
+  clip: {family: simple, move: clip}
+  vote: {family: simple, move: vote}

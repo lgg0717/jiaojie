@@ -1,0 +1,203 @@
+{
+  "chosen": 24,
+  "dataset": "neu",
+  "development_only": true,
+  "eligible": [],
+  "files": {
+    "reports/steel_v3/speed_limit4/neu/lock.json": "4802ea59358ad56271936b322eaca945058c5c94c270711cd05fb0d719a38b3a",
+    "reports/steel_v3/speed_limit4/neu/s42/limit12.json": "1aa2635740786dc1ce8d32877c236e3ad72de8c36cac52a222adb2cd66138e81",
+    "reports/steel_v3/speed_limit4/neu/s42/limit16.json": "21163dd3c7df391db240ad1d57932ab003d81d965535e1c0da46c764893b4bfe",
+    "reports/steel_v3/speed_limit4/neu/s42/limit20.json": "3c8388159908fdea8f1c8157e9cf69a83a6edff1a3f889569a3966f71eb5d484",
+    "reports/steel_v3/speed_limit4/neu/s42/limit24.json": "6cfedd29db3a9ee3b15cd2012fe2e1c074989cc3d2c38d5e178c274e43d25d8a",
+    "reports/steel_v3/speed_limit4/neu/s42/limit8.json": "e57e57473c3b606eba06f80d7dfec281205d7c20946b90556abdfe6308841ffa",
+    "reports/steel_v3/speed_limit4/neu/s43/limit12.json": "39c54f17da53f8e14654436faf2ba614282255f444551eb0838aa28db31a6e94",
+    "reports/steel_v3/speed_limit4/neu/s43/limit16.json": "3c4c6c21fc383c2be01ea2cc54217ab60e9c6e81cfcc78df2b2740e1cd8660f7",
+    "reports/steel_v3/speed_limit4/neu/s43/limit20.json": "c17c9ad16e6d66d2af9f0b0e2783e9f318bb2800a7f3451a00add9be37472277",
+    "reports/steel_v3/speed_limit4/neu/s43/limit24.json": "8df1cac5ba4ea90298d2fa5afd42105acc368db4b252e80e10cf7b1e121a67a5",
+    "reports/steel_v3/speed_limit4/neu/s43/limit8.json": "1353d2e06248dfe444ca348a8c0739daafdccb9a17992de7e3bb7a4cc40d3b9c",
+    "reports/steel_v3/speed_limit4/neu/s44/limit12.json": "b840cdd2620842867000f7ff4b686e69814ee9ac0ebde9c00f83ae9054fe857e",
+    "reports/steel_v3/speed_limit4/neu/s44/limit16.json": "4da7aeaa8a938a5d96d8c4288b4591f16e41a1a7b8f961bd23dbad7a14fd4212",
+    "reports/steel_v3/speed_limit4/neu/s44/limit20.json": "47f3e8cc5d37e20989cc88e7ba3a10d842e123c6610a59652ceb96e4ad1953b6",
+    "reports/steel_v3/speed_limit4/neu/s44/limit24.json": "8a503b68e2ed5d8879257cedda4828c544eb6b24ed09b4950a38676b328e5656",
+    "reports/steel_v3/speed_limit4/neu/s44/limit8.json": "c257449e8b517d31c7f1df87f4b12e8e2d44f0ea0e1a26a4bb32607d0fe48309",
+    "runs/steel_v3/speed_limit4/neu/s42/limit12.json.gz": "041dbd0a486eba16e6dd2fe7b75ff73ce9a0834e0761ef92ece10006b93f4d63",
+    "runs/steel_v3/speed_limit4/neu/s42/limit16.json.gz": "69eba8d45854c3bc3d6086fc6780d5bb3835b0f6cf80737d186ad775eed96644",
+    "runs/steel_v3/speed_limit4/neu/s42/limit20.json.gz": "dcb5d23dfa46937db5ede10e7c510f6e734d9c5646d3fc114fb532d9b0b7aa3d",
+    "runs/steel_v3/speed_limit4/neu/s42/limit24.json.gz": "6be15057f333c89c2ab47fef2f37f5a7e5684c0e1ed5b9305b95d51e120dab3d",
+    "runs/steel_v3/speed_limit4/neu/s42/limit8.json.gz": "3983923787d0cd5e103b8e0c3e77b9e4a93bf296422ae94424fad1753bc19d1e",
+    "runs/steel_v3/speed_limit4/neu/s43/limit12.json.gz": "95a7023435cae194ce3e2a5afd6c4dec4c7dd4118733d6fe9ff4912ce6ab96cc",
+    "runs/steel_v3/speed_limit4/neu/s43/limit16.json.gz": "f26e09ede72c10779a001f368b0cf8404ba8342bfcac758aae9455e2a1e654c5",
+    "runs/steel_v3/speed_limit4/neu/s43/limit20.json.gz": "23e0686d4df2e00e4bf04e31dc8aa14aa5eaeaf8a1355ec856153ff7ea3a4ef1",
+    "runs/steel_v3/speed_limit4/neu/s43/limit24.json.gz": "9ca39dabd2a70532e25b48e32fedb487fba079ec838120a8e990d7117f389440",
+    "runs/steel_v3/speed_limit4/neu/s43/limit8.json.gz": "3d3dc840b4a476196bef0d3ec320400c601cf410ea10dd2a18c2212c71be2091",
+    "runs/steel_v3/speed_limit4/neu/s44/limit12.json.gz": "1f7069e86360ae6078ba926c08c016896654b6281c3738ae18b95ac80607c7ca",
+    "runs/steel_v3/speed_limit4/neu/s44/limit16.json.gz": "dd5e796d6ef07bfba6cb190b39bfce38a5ace05136e655a403ec42e25eb890bf",
+    "runs/steel_v3/speed_limit4/neu/s44/limit20.json.gz": "070ec66ff9a1f5b1813a8cfce10c201e143d9df2bff4b85c59190971b2f900f8",
+    "runs/steel_v3/speed_limit4/neu/s44/limit24.json.gz": "62bada740e85cd91c976d0466ed638b6d0c55e538fd450641ea055f116c3fca1",
+    "runs/steel_v3/speed_limit4/neu/s44/limit8.json.gz": "f0fb462b0d4f917ae2a8c8f395bd6d64f6a9efdf03e689dcf4c72dfd5d70bf80"
+  },
+  "limits": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "policy": {
+    "all": 0.5,
+    "residual": 0.2,
+    "slender": 0.2
+  },
+  "reference": {
+    "all": 51.36744044222638,
+    "residual": 42.813009393864206,
+    "slender": 56.5900496846295
+  },
+  "values": {
+    "12": {
+      "delta_vs_limit24": {
+        "all": -51.36744044222638,
+        "residual": -42.813009393864206,
+        "slender": -56.5900496846295
+      },
+      "individual": [
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        }
+      ],
+      "mean": {
+        "all": 0.0,
+        "residual": 0.0,
+        "slender": 0.0
+      }
+    },
+    "16": {
+      "delta_vs_limit24": {
+        "all": -51.36744044222638,
+        "residual": -42.813009393864206,
+        "slender": -56.5900496846295
+      },
+      "individual": [
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        }
+      ],
+      "mean": {
+        "all": 0.0,
+        "residual": 0.0,
+        "slender": 0.0
+      }
+    },
+    "20": {
+      "delta_vs_limit24": {
+        "all": -51.36744044222638,
+        "residual": -42.813009393864206,
+        "slender": -56.5900496846295
+      },
+      "individual": [
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        }
+      ],
+      "mean": {
+        "all": 0.0,
+        "residual": 0.0,
+        "slender": 0.0
+      }
+    },
+    "24": {
+      "delta_vs_limit24": {
+        "all": -51.36744044222638,
+        "residual": -42.813009393864206,
+        "slender": -56.5900496846295
+      },
+      "individual": [
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        }
+      ],
+      "mean": {
+        "all": 0.0,
+        "residual": 0.0,
+        "slender": 0.0
+      }
+    },
+    "8": {
+      "delta_vs_limit24": {
+        "all": -51.36744044222638,
+        "residual": -42.813009393864206,
+        "slender": -56.5900496846295
+      },
+      "individual": [
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        },
+        {
+          "all": 0.0,
+          "residual": 0.0,
+          "slender": 0.0
+        }
+      ],
+      "mean": {
+        "all": 0.0,
+        "residual": 0.0,
+        "slender": 0.0
+      }
+    }
+  }
+}

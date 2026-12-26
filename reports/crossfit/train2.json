@@ -1,0 +1,18 @@
+{
+  "adapter": "17de66112774fb4a6e02c93cbf348047182444780cfe199fbb8b3d94cb52b947",
+  "epoch": 100,
+  "files": {
+    "args.yaml": "586ede1d885de9345ddc839f512a5e9afb21eecceeeb380034f37486c0c535b7",
+    "membership.json": "cb661a4f9f47ed318bc3adb594ba16727685500f54cf7fb9a5eb6fe6cd39e91e",
+    "results.csv": "50d9663b88d51e25763ed2aac5ca216067ebb24fbc66c08a0d564b49e28bafc1",
+    "subset/subset.yaml": "f12957361352ae640a3f70dd18b9ec34091e441527c1b12cc37724e9635c603c",
+    "transfer.json": "5d209ed417dcfa8364d9f074412dd1faa3569e55d6c0127b910c90d261e3b7b7"
+  },
+  "fold": 2,
+  "lock": "b235658ebdac2ec2dc3fecee0f4a948cab0f5514845691d6370ea5e988743543",
+  "record": "3b7164fcc79f0d1aaa3a677c8e13adb23834a8b2aa1f12e9f4e8156deecfa732",
+  "seconds": 652.802,
+  "seed": 914,
+  "updates": 1388,
+  "weight": "4818c8ad7dc7a3aec5acd5f00fc2da65dddb0635b8b3467096b85eb8771dba1c"
+}

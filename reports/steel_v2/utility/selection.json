@@ -1,0 +1,15 @@
+{
+  "common": [
+    "hit_w50_r2"
+  ],
+  "files": {
+    "reports/steel_v2/utility/gc10.json": "d4a8f2f82ea53e0adf3693b7a60bef027fdb6f559e4a21bbb3f52cd4dd66b717",
+    "reports/steel_v2/utility/neu.json": "079e6a7f565e6aac570827d55367cfd9dfb0842867b3864452c4bf6185ff15c1"
+  },
+  "lock": "47c43858105467f918d633298e642f4e5d8fee5839ce7c22b46a297db5579870",
+  "selected": {
+    "gc10": "hit_w50_r2",
+    "neu": "hit_w50_r2"
+  },
+  "training_only": true
+}

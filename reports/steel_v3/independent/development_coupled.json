@@ -1,0 +1,40 @@
+{
+  "controls": [
+    "student",
+    "direct",
+    "absolute",
+    "blind",
+    "exchange",
+    "position",
+    "score",
+    "clip",
+    "no_quality",
+    "no_cost",
+    "no_guard",
+    "additive",
+    "aspect"
+  ],
+  "files": {
+    "reports/steel_v3/gain/gc10/best.json": "79e01d1a5314ac2fd2218ddcf88dc3582089fcb9d795eccbceb4b62d0b875846",
+    "reports/steel_v3/gain/gc10/last.json": "cb5c9a16c7eee0a8150ce931928c6adfa2a57cebc6afb4fcfaf165f33fc6e8eb",
+    "reports/steel_v3/gain/neu/best.json": "59984bdd4e8025c254c8e9293f41377395a38498582ba8da6e91224094f3bc52",
+    "reports/steel_v3/gain/neu/last.json": "f2c38402e2e2ac4e694d3a5ec7dadd6b3245d94cae35150c7e5e09053cdea428",
+    "reports/steel_v3/independent/development_coupled.csv": "47e073a2830b75c2216987ef0d7416963232efc9e7f5a0a679ab04243a88784e",
+    "reports/steel_v3/independent/同编号读出敏感性约定.md": "d1579f888c89db59e2c39f9617382c077f9223e322271b66e425f07845191e19",
+    "runs/steel_v3/gain/gc10/best/curves.npz": "bad83c2bceeb4e555085add77a4706c4f01be512e3fcba5fc7ecf061abdfde44",
+    "runs/steel_v3/gain/gc10/last/curves.npz": "60a4b3557c7fe0285d05ff01f87d4260a39694341d569515773d7c68f5f1aec6",
+    "runs/steel_v3/gain/neu/best/curves.npz": "d3096382f9b6e15ba01018f1efc74cd972117409873077dc76477764f8844b9d",
+    "runs/steel_v3/gain/neu/last/curves.npz": "18f97b7499abba2174338ef410c86e016681ce5cb2625b8f6dbeb0d91edf63e2",
+    "scripts/steel_v3/development_coupled.py": "472cd90b06e013bd7d5e78b9a522447b0a9c8c7ac258bed614b157b4d8c8b679"
+  },
+  "metrics": [
+    "slender",
+    "all",
+    "slender_without_dominant",
+    "all_without_dominant",
+    "other"
+  ],
+  "n": 260,
+  "reps": 5000,
+  "rng": 20261228
+}

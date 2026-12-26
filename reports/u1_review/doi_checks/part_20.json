@@ -1,0 +1,372 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi%3A10.1117%2F12.2305330%2Cdoi%3A10.3390%2Fapp12073402%2Cdoi%3A10.1007%2F978-3-032-37490-5_14%2Cdoi%3A10.1109%2Fcvpr.2016.92%2Cdoi%3A10.1007%2F978-3-030-01264-9_48%2Cdoi%3A10.1007%2F978-3-030-20876-9_24%2Cdoi%3A10.1109%2Fcvpr.2019.00300%2Cdoi%3A10.3390%2Fmath14010004%2Cdoi%3A10.1016%2Fj.neucom.2016.09.045%2Cdoi%3A10.3934%2Fera.2023257&rows=10",
+ "time": "2026-12-24T02:59:39.690367+00:00",
+ "raw_sha256": "28b8269323775eb8f11fd1104fec42452b4163c539273f8e09a1ddeb98131cee",
+ "works": [
+  {
+   "doi": "10.3390/app12073402",
+   "title": "BBRefinement: A Universal Scheme to Improve the Precision of Box Object Detectors",
+   "kind": "journal-article",
+   "date": [
+    2022,
+    3,
+    27
+   ],
+   "online": [
+    2022,
+    3,
+    27
+   ],
+   "volume": "12",
+   "issue": "7",
+   "page": "3402",
+   "number": null,
+   "authors": [
+    [
+     "Petr",
+     "Hurtik"
+    ],
+    [
+     "Marek",
+     "Vajgl"
+    ],
+    [
+     "David",
+     "Hynar"
+    ]
+   ],
+   "journal": "Applied Sciences"
+  },
+  {
+   "doi": "10.1109/cvpr.2016.92",
+   "title": "LocNet: Improving Localization Accuracy for Object Detection",
+   "kind": "proceedings-article",
+   "date": [
+    2016,
+    6
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "789-798",
+   "number": null,
+   "authors": [
+    [
+     "Spyros",
+     "Gidaris"
+    ],
+    [
+     "Nikos",
+     "Komodakis"
+    ]
+   ],
+   "journal": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+  },
+  {
+   "doi": "10.3934/era.2023257",
+   "title": "Boundary distribution estimation for precise object detection",
+   "kind": "journal-article",
+   "date": [
+    2023
+   ],
+   "online": [],
+   "volume": "31",
+   "issue": "8",
+   "page": "5025-5038",
+   "number": null,
+   "authors": [
+    [
+     "Peng",
+     "Zhi"
+    ],
+    [
+     "Haoran",
+     "Zhou"
+    ],
+    [
+     "Hang",
+     "Huang"
+    ],
+    [
+     "Rui",
+     "Zhao"
+    ],
+    [
+     "Rui",
+     "Zhou"
+    ],
+    [
+     "Qingguo",
+     "Zhou"
+    ]
+   ],
+   "journal": "Electronic Research Archive"
+  },
+  {
+   "doi": "10.1007/978-3-030-20876-9_24",
+   "title": "Universal Bounding Box Regression and Its Applications",
+   "kind": "book-chapter",
+   "date": [
+    2019
+   ],
+   "online": [
+    2019,
+    5,
+    26
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "373-387",
+   "number": null,
+   "authors": [
+    [
+     "Seungkwan",
+     "Lee"
+    ],
+    [
+     "Suha",
+     "Kwak"
+    ],
+    [
+     "Minsu",
+     "Cho"
+    ]
+   ],
+   "journal": "Lecture Notes in Computer Science"
+  },
+  {
+   "doi": "10.1109/cvpr.2019.00300",
+   "title": "Bounding Box Regression With Uncertainty for Accurate Object Detection",
+   "kind": "proceedings-article",
+   "date": [
+    2019,
+    6
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "2883-2892",
+   "number": null,
+   "authors": [
+    [
+     "Yihui",
+     "He"
+    ],
+    [
+     "Chenchen",
+     "Zhu"
+    ],
+    [
+     "Jianren",
+     "Wang"
+    ],
+    [
+     "Marios",
+     "Savvides"
+    ],
+    [
+     "Xiangyu",
+     "Zhang"
+    ]
+   ],
+   "journal": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  },
+  {
+   "doi": "10.1007/978-3-030-01264-9_48",
+   "title": "Acquisition of Localization Confidence for Accurate Object Detection",
+   "kind": "book-chapter",
+   "date": [
+    2018
+   ],
+   "online": [
+    2018,
+    10,
+    9
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "816-832",
+   "number": null,
+   "authors": [
+    [
+     "Borui",
+     "Jiang"
+    ],
+    [
+     "Ruixuan",
+     "Luo"
+    ],
+    [
+     "Jiayuan",
+     "Mao"
+    ],
+    [
+     "Tete",
+     "Xiao"
+    ],
+    [
+     "Yuning",
+     "Jiang"
+    ]
+   ],
+   "journal": "Lecture Notes in Computer Science"
+  },
+  {
+   "doi": "10.3390/math14010004",
+   "title": "A Two-Stage High-Precision Recognition and Localization Framework for Key Components on Industrial PCBs",
+   "kind": "journal-article",
+   "date": [
+    2025,
+    12,
+    19
+   ],
+   "online": [
+    2025,
+    12,
+    19
+   ],
+   "volume": "14",
+   "issue": "1",
+   "page": "4",
+   "number": null,
+   "authors": [
+    [
+     "Li",
+     "Wang"
+    ],
+    [
+     "Liu",
+     "Ouyang"
+    ],
+    [
+     "Huiying",
+     "Weng"
+    ],
+    [
+     "Xiang",
+     "Chen"
+    ],
+    [
+     "Anna",
+     "Wang"
+    ],
+    [
+     "Kexin",
+     "Zhang"
+    ]
+   ],
+   "journal": "Mathematics"
+  },
+  {
+   "doi": "10.1117/12.2305330",
+   "title": "Border-oriented post-processing refinement on detected vehicle bounding box for ADAS",
+   "kind": "proceedings-article",
+   "date": [
+    2018,
+    4,
+    10
+   ],
+   "online": [],
+   "volume": null,
+   "issue": null,
+   "page": "243",
+   "number": null,
+   "authors": [
+    [
+     "Xinyuan",
+     "Chen"
+    ],
+    [
+     "Zhaoning",
+     "Zhang"
+    ],
+    [
+     "Minne",
+     "Li"
+    ],
+    [
+     "Dongsheng",
+     "Li"
+    ]
+   ],
+   "journal": "Ninth International Conference on Graphic and Image Processing (ICGIP 2017)"
+  },
+  {
+   "doi": "10.1007/978-3-032-37490-5_14",
+   "title": "Rethinking Detection Calibration: A Coordinate and Direction Perspective",
+   "kind": "book-chapter",
+   "date": [
+    2026
+   ],
+   "online": [
+    2026,
+    9,
+    16
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "246-262",
+   "number": null,
+   "authors": [
+    [
+     "Juyong",
+     "Lee"
+    ],
+    [
+     "Seungjin",
+     "Jung"
+    ],
+    [
+     "Jungmin",
+     "Lee"
+    ],
+    [
+     "Sunju",
+     "Lee"
+    ],
+    [
+     "Jongwon",
+     "Choi"
+    ]
+   ],
+   "journal": "Lecture Notes in Computer Science"
+  },
+  {
+   "doi": "10.1016/j.neucom.2016.09.045",
+   "title": "Boundary-aware box refinement for object proposal generation",
+   "kind": "journal-article",
+   "date": [
+    2017,
+    1
+   ],
+   "online": [],
+   "volume": "219",
+   "issue": null,
+   "page": "323-332",
+   "number": null,
+   "authors": [
+    [
+     "Xiaozhi",
+     "Chen"
+    ],
+    [
+     "Huimin",
+     "Ma"
+    ],
+    [
+     "Chenzhuo",
+     "Zhu"
+    ],
+    [
+     "Xiang",
+     "Wang"
+    ],
+    [
+     "Zhichen",
+     "Zhao"
+    ]
+   ],
+   "journal": "Neurocomputing"
+  }
+ ]
+}

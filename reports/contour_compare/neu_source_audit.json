@@ -1,0 +1,50 @@
+{
+  "dataset": "neu",
+  "files": {
+    "configs/crossfit/neu.yaml": "a3ee8f0104c3196dc4be2c3fd6e2b3767d099811c491c2b4b57d4c5c7b4974de",
+    "reports/contour_compare/敏感性检查.md": "5df6bbb9d647cd4211bfdbb532d91c030e1550f971b4b653dff8b145410d2bcf",
+    "scripts/contour_compare/sources.py": "3628c458d70ab141f2744258cb6e280e48ff7a22a14214db5112e54ee0fddd91",
+    "scripts/crossfit/folds.py": "3e9dec004ce3e25cfee142b3dea5539e1f17009c5cb27b2bd9bb6566c824df5e",
+    "scripts/support.py": "d321767621e048f6a7e1de64009e1c161591b650737397b82446269198ad51b4"
+  },
+  "near": [
+    {
+      "dx": -2,
+      "dy": 4,
+      "highpass": 0.8844645023345947,
+      "pixels": 0.9962123036384583,
+      "train": "patches_21.jpg",
+      "val": "patches_19.jpg"
+    }
+  ],
+  "shared": {
+    "pixels": {
+      "count": 0,
+      "pairs": {},
+      "shared_val_boxes": 0,
+      "shared_val_images": 0,
+      "train": 1295,
+      "val": 144
+    },
+    "raw": {
+      "count": 0,
+      "pairs": {},
+      "shared_val_boxes": 0,
+      "shared_val_images": 0,
+      "train": 1295,
+      "val": 144
+    },
+    "source": {
+      "count": 0,
+      "pairs": {},
+      "shared_val_boxes": 0,
+      "shared_val_images": 0,
+      "train": 1296,
+      "val": 144
+    }
+  },
+  "train": "2dacd109a306588e754b023527894b2ece238f7339819f0f01a0b20824c924f8",
+  "train_count": 1296,
+  "val_count": 144,
+  "validation": "f2d75c777b0611c57dc0e72ef2ee9f74870eeaf53c38bf3294e5183363a64725"
+}

@@ -1,0 +1,13 @@
+{
+  "cache_adapter": "1d390b9bfde29c05105f88281d7ba25a3574bb2a98b65317fec0c5f7867122c4",
+  "checks": {
+    "42_best": "b2792886b89710494dc9a0517e9e6f71fdb3130c9d48ea3c182beed255788dca",
+    "42_last": "15e0d6ef2bc6a0bb259966f9d6fdeaedbe3bde33cc6220caea4f5045a22e6b4c",
+    "43_best": "c4e9565891ac7a641123d00045d1c62ed41d0ae50715f1852614d3cc9523e3e7",
+    "43_last": "f3ccc8c019d5f29917accd4556f19bf6bb6a7c9119e7da18500dad7ec4324cd3",
+    "44_best": "475dc1f2e64a2b8bf913848e27c807eb95fae474593a5f5f3fc6a2b878defa65",
+    "44_last": "da3ea25a42ea19abb00bb18dfd492ae364c63cab138175b8af1dff7befbc2bc0"
+  },
+  "source": "2c7d2f26613de2fffb60ad61e853011f4c817d6defb5c2371308507d10fe8860",
+  "version": "1.0.12"
+}

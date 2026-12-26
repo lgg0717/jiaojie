@@ -1,0 +1,715 @@
+{
+  "arm": "constant",
+  "curves": {
+    "best": "0b8ef9718afeaeb209dcc8ee457733329ebd75d9738114f72dedbbbed4e4ea53",
+    "last": "6c5d3f9af73becf2ef04071251982bef27c66406b200c86df30d91023ea2f03e"
+  },
+  "dataset": "neu",
+  "fit": "a3e2f2b8fe0f6cb331f78fb7b3243c55120ce40e4ff7b6b5648def16321bfe93",
+  "groups": {
+    "best": {
+      "all": {
+        "classes": {
+          "crazing": {
+            "ap": 22.29427446233815,
+            "ap50": 52.51921583277811,
+            "ap75": 11.362648613419585,
+            "n": 52,
+            "r50": 25.0
+          },
+          "inclusion": {
+            "ap": 48.282438660703846,
+            "ap50": 87.88153311320286,
+            "ap75": 46.754424372068854,
+            "n": 77,
+            "r50": 81.81818181818183
+          },
+          "patches": {
+            "ap": 63.67832620418059,
+            "ap50": 95.15751308113704,
+            "ap75": 68.00322840020995,
+            "n": 80,
+            "r50": 88.75
+          },
+          "pitted_surface": {
+            "ap": 73.40353786339602,
+            "ap50": 96.52979490798246,
+            "ap75": 78.06486992740255,
+            "n": 31,
+            "r50": 91.39784946236558
+          },
+          "rolled-in_scale": {
+            "ap": 38.34080326197536,
+            "ap50": 76.26740018603907,
+            "ap75": 35.95721838493716,
+            "n": 51,
+            "r50": 58.82352941176471
+          },
+          "scratches": {
+            "ap": 64.62862371657559,
+            "ap50": 94.85246318359833,
+            "ap75": 80.23012757526547,
+            "n": 40,
+            "r50": 93.33333333333333
+          }
+        },
+        "macro_ap": 51.77133402819493,
+        "macro_ap50": 83.86798671745632,
+        "macro_ap75": 53.395419545550595,
+        "n": 331,
+        "r50_at_025": 73.31319234642497,
+        "weighted_ap": 50.717074725194166,
+        "weighted_ap50": 83.94754652112213,
+        "weighted_ap75": 51.64423228083326
+      },
+      "horizontal": {
+        "classes": {
+          "crazing": {
+            "ap": 17.96121279497928,
+            "ap50": 43.37002685238507,
+            "ap75": 1.3743471997118675,
+            "n": 4,
+            "r50": 58.333333333333336
+          },
+          "inclusion": {
+            "ap": 24.752347456465102,
+            "ap50": 66.33333333333333,
+            "ap75": 16.109523809523807,
+            "n": 1,
+            "r50": 100.0
+          },
+          "patches": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "pitted_surface": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled-in_scale": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "scratches": {
+            "ap": 59.427827018221414,
+            "ap50": 92.21068242454976,
+            "ap75": 75.90103477263237,
+            "n": 15,
+            "r50": 93.33333333333333
+          }
+        },
+        "macro_ap": 25.53534681741645,
+        "n": 21,
+        "weighted_ap": 47.04831447189064,
+        "weighted_ap50": 77.28446081481525,
+        "weighted_ap75": 55.24392543799318
+      },
+      "other": {
+        "classes": {
+          "crazing": {
+            "ap": 21.086945846452167,
+            "ap50": 49.23180833562228,
+            "ap75": 12.21832569490735,
+            "n": 48,
+            "r50": 22.222222222222225
+          },
+          "inclusion": {
+            "ap": 41.57460000134587,
+            "ap50": 82.76485841791988,
+            "ap75": 34.54210664270966,
+            "n": 53,
+            "r50": 78.61635220125787
+          },
+          "patches": {
+            "ap": 63.67832620418059,
+            "ap50": 95.15751308113704,
+            "ap75": 68.00322840020995,
+            "n": 80,
+            "r50": 88.75
+          },
+          "pitted_surface": {
+            "ap": 74.92028521673873,
+            "ap50": 98.26867409746426,
+            "ap75": 79.65642318417898,
+            "n": 30,
+            "r50": 94.44444444444443
+          },
+          "rolled-in_scale": {
+            "ap": 38.707826318514634,
+            "ap50": 77.08788393509425,
+            "ap75": 36.205853692718804,
+            "n": 50,
+            "r50": 60.00000000000001
+          },
+          "scratches": {
+            "ap": 45.02789978927144,
+            "ap50": 84.68611111111112,
+            "ap75": 51.17008271422064,
+            "n": 6,
+            "r50": 94.44444444444446
+          }
+        },
+        "macro_ap": 47.4993138960839,
+        "macro_ap50": 81.1994748297248,
+        "macro_ap75": 46.96600338815757,
+        "n": 267,
+        "r50_at_025": 70.16229712858927,
+        "weighted_ap": 47.801724974528106,
+        "weighted_ap50": 81.17167201908576,
+        "weighted_ap75": 46.30889675611458
+      },
+      "slender": {
+        "classes": {
+          "crazing": {
+            "ap": 17.96121279497928,
+            "ap50": 43.37002685238507,
+            "ap75": 1.3743471997118675,
+            "n": 4,
+            "r50": 58.333333333333336
+          },
+          "inclusion": {
+            "ap": 48.95905614424389,
+            "ap50": 87.76753449811712,
+            "ap75": 49.96794967453155,
+            "n": 24,
+            "r50": 88.88888888888889
+          },
+          "patches": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "pitted_surface": {
+            "ap": 1.4674316492836708,
+            "ap50": 3.479003882254656,
+            "ap75": 1.2011717857306092,
+            "n": 1,
+            "r50": 0.0
+          },
+          "rolled-in_scale": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "scratches": {
+            "ap": 64.64455276280022,
+            "ap50": 94.78536464170473,
+            "ap75": 80.91398551272468,
+            "n": 34,
+            "r50": 93.13725490196077
+          }
+        },
+        "macro_ap": 26.60645067026141,
+        "macro_ap50": 45.88038597489232,
+        "macro_ap75": 26.69149083453974,
+        "n": 64,
+        "r50_at_025": 86.45833333333334,
+        "weighted_ap": 53.84756912853533,
+        "weighted_ap50": 86.03253651663385,
+        "weighted_ap75": 61.82820094071834,
+        "without_dominant": 41.61098767636847
+      },
+      "vertical": {
+        "classes": {
+          "crazing": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "inclusion": {
+            "ap": 48.2309727217252,
+            "ap50": 87.25592071456019,
+            "ap75": 48.69167170051702,
+            "n": 23,
+            "r50": 88.40579710144927
+          },
+          "patches": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "pitted_surface": {
+            "ap": 1.4674316492836708,
+            "ap50": 3.479003882254656,
+            "ap75": 1.2011717857306092,
+            "n": 1,
+            "r50": 0.0
+          },
+          "rolled-in_scale": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "scratches": {
+            "ap": 61.09072493307001,
+            "ap50": 93.41037665225191,
+            "ap75": 76.119237398039,
+            "n": 19,
+            "r50": 92.98245614035086
+          }
+        },
+        "macro_ap": 36.92970976802628,
+        "n": 43,
+        "weighted_ap": 52.825664604123105,
+        "weighted_ap50": 88.02703108627733,
+        "weighted_ap75": 59.70639840605495
+      }
+    },
+    "last": {
+      "all": {
+        "classes": {
+          "crazing": {
+            "ap": 23.130858453982704,
+            "ap50": 52.59753353681944,
+            "ap75": 14.4478482463921,
+            "n": 52,
+            "r50": 28.84615384615385
+          },
+          "inclusion": {
+            "ap": 46.95579758768403,
+            "ap50": 86.6599838055294,
+            "ap75": 46.522856021352425,
+            "n": 77,
+            "r50": 80.51948051948052
+          },
+          "patches": {
+            "ap": 63.780975968586986,
+            "ap50": 95.85371234228826,
+            "ap75": 71.60297923160445,
+            "n": 80,
+            "r50": 91.66666666666666
+          },
+          "pitted_surface": {
+            "ap": 71.3939230472776,
+            "ap50": 95.3897900603512,
+            "ap75": 76.55158570067438,
+            "n": 31,
+            "r50": 91.39784946236558
+          },
+          "rolled-in_scale": {
+            "ap": 34.64086261497001,
+            "ap50": 73.23663381315019,
+            "ap75": 26.1679398685658,
+            "n": 51,
+            "r50": 58.82352941176471
+          },
+          "scratches": {
+            "ap": 63.911232024042086,
+            "ap50": 94.76496649870178,
+            "ap75": 80.65361005447325,
+            "n": 40,
+            "r50": 94.16666666666667
+          }
+        },
+        "macro_ap": 50.635608282757225,
+        "macro_ap50": 83.08377000947338,
+        "macro_ap75": 52.657803187177066,
+        "n": 331,
+        "r50_at_025": 74.42094662638469,
+        "weighted_ap": 49.71971003062384,
+        "weighted_ap50": 83.25963130094577,
+        "weighted_ap75": 51.34620801565429
+      },
+      "horizontal": {
+        "classes": {
+          "crazing": {
+            "ap": 19.795744132234237,
+            "ap50": 44.0100214469967,
+            "ap75": 3.3402188762157636,
+            "n": 4,
+            "r50": 66.66666666666666
+          },
+          "inclusion": {
+            "ap": 26.250382164132162,
+            "ap50": 77.3888888888889,
+            "ap75": 14.07070707070707,
+            "n": 1,
+            "r50": 100.0
+          },
+          "patches": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "pitted_surface": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled-in_scale": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "scratches": {
+            "ap": 60.153724937984265,
+            "ap50": 92.12707129551161,
+            "ap75": 78.91318392277887,
+            "n": 15,
+            "r50": 93.33333333333333
+          }
+        },
+        "macro_ap": 26.54996280858767,
+        "n": 21,
+        "weighted_ap": 47.98758251251587,
+        "weighted_ap50": 77.87309733854998,
+        "weighted_ap75": 57.67282578177396
+      },
+      "other": {
+        "classes": {
+          "crazing": {
+            "ap": 21.705086758289607,
+            "ap50": 49.387402795800824,
+            "ap75": 14.775723188843534,
+            "n": 48,
+            "r50": 25.694444444444443
+          },
+          "inclusion": {
+            "ap": 41.05393964888869,
+            "ap50": 81.1523764727982,
+            "ap75": 36.61133043071632,
+            "n": 53,
+            "r50": 76.10062893081762
+          },
+          "patches": {
+            "ap": 63.780975968586986,
+            "ap50": 95.85371234228826,
+            "ap75": 71.60297923160445,
+            "n": 80,
+            "r50": 91.66666666666666
+          },
+          "pitted_surface": {
+            "ap": 73.05320402269494,
+            "ap50": 97.45292645020997,
+            "ap75": 78.30546770101749,
+            "n": 30,
+            "r50": 94.44444444444446
+          },
+          "rolled-in_scale": {
+            "ap": 34.96344565675802,
+            "ap50": 74.06461000362637,
+            "ap75": 26.257902390611658,
+            "n": 50,
+            "r50": 60.0
+          },
+          "scratches": {
+            "ap": 44.509775670851084,
+            "ap50": 82.5826358826359,
+            "ap75": 49.568848969756644,
+            "n": 6,
+            "r50": 94.44444444444446
+          }
+        },
+        "macro_ap": 46.511071287678234,
+        "macro_ap50": 80.08227732455991,
+        "macro_ap75": 46.18704198542501,
+        "n": 267,
+        "r50_at_025": 71.16104868913857,
+        "weighted_ap": 46.9176333364038,
+        "weighted_ap50": 80.38308008847656,
+        "weighted_ap75": 46.20728767340995
+      },
+      "slender": {
+        "classes": {
+          "crazing": {
+            "ap": 19.795744132234237,
+            "ap50": 44.0100214469967,
+            "ap75": 3.3402188762157636,
+            "n": 4,
+            "r50": 66.66666666666666
+          },
+          "inclusion": {
+            "ap": 47.0378977890976,
+            "ap50": 88.34379696908842,
+            "ap75": 46.82033639419426,
+            "n": 24,
+            "r50": 90.27777777777777
+          },
+          "patches": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "pitted_surface": {
+            "ap": 0.8261868340499128,
+            "ap50": 1.378402678901018,
+            "ap75": 0.7025852007469653,
+            "n": 1,
+            "r50": 0.0
+          },
+          "rolled-in_scale": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "scratches": {
+            "ap": 63.80806547521617,
+            "ap50": 94.89763838202529,
+            "ap75": 81.07113948153098,
+            "n": 34,
+            "r50": 94.11764705882352
+          }
+        },
+        "macro_ap": 26.293578846119587,
+        "macro_ap50": 45.72597189540228,
+        "macro_ap75": 26.3868559905376,
+        "n": 64,
+        "r50_at_025": 88.02083333333334,
+        "weighted_ap": 52.78738963216687,
+        "weighted_ap50": 86.3154581361542,
+        "weighted_ap75": 60.846410570911345,
+        "without_dominant": 40.297290343377654
+      },
+      "vertical": {
+        "classes": {
+          "crazing": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "inclusion": {
+            "ap": 46.44106584430629,
+            "ap50": 87.90909884721933,
+            "ap75": 45.751720762803274,
+            "n": 23,
+            "r50": 89.85507246376811
+          },
+          "patches": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "pitted_surface": {
+            "ap": 0.8261868340499128,
+            "ap50": 1.378402678901018,
+            "ap75": 0.7025852007469653,
+            "n": 1,
+            "r50": 0.0
+          },
+          "rolled-in_scale": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "scratches": {
+            "ap": 60.225452846685016,
+            "ap50": 94.0853597834837,
+            "ap75": 74.82697712105852,
+            "n": 19,
+            "r50": 94.73684210526315
+          }
+        },
+        "macro_ap": 35.830901841680415,
+        "n": 43,
+        "weighted_ap": 51.47103035674675,
+        "weighted_ap50": 88.62580260584036,
+        "weighted_ap75": 57.55127274524031
+      }
+    }
+  },
+  "logs": [
+    {
+      "absent": {
+        "all": {
+          "crazing": 0,
+          "inclusion": 0,
+          "patches": 0,
+          "pitted_surface": 0,
+          "rolled-in_scale": 0,
+          "scratches": 0
+        },
+        "slender": {
+          "crazing": 256,
+          "inclusion": 0,
+          "pitted_surface": 1858,
+          "rolled-in_scale": 1806,
+          "scratches": 0
+        }
+      },
+      "files": {
+        "runs/contour_constant/neu/constant/s42/best/metrics.json": "97f41f74a2a4a911cd04acb2cf9ba7f1947b76496c0b1cc3fdfd651a0a13d829",
+        "runs/contour_constant/neu/constant/s42/best/predictions.json.gz": "d7db7bb59b7a220a8053392d712851f31f0c7312d576b58a04a9c8b9bdf08df7",
+        "runs/contour_source/xr_neu_flat_s42/best/audit.json": "74d28437afccefa234ed0413d8f996cba3e3d8ca619f6eee12bd86e60d4a01d1"
+      },
+      "model": "3344937feb8556657837b044e78f72afaf06a99f3d1cd944c393d74dae909d11",
+      "role": "best",
+      "seed": 42,
+      "weight": "d80ccba18df49127131741f5fef82c351490d0ebaeac8a4c6b00a45c4c122153"
+    },
+    {
+      "absent": {
+        "all": {
+          "crazing": 0,
+          "inclusion": 0,
+          "patches": 0,
+          "pitted_surface": 0,
+          "rolled-in_scale": 0,
+          "scratches": 0
+        },
+        "slender": {
+          "crazing": 256,
+          "inclusion": 0,
+          "pitted_surface": 1858,
+          "rolled-in_scale": 1806,
+          "scratches": 0
+        }
+      },
+      "files": {
+        "runs/contour_constant/neu/constant/s42/last/metrics.json": "018b4cbde6fa74aa24717ef91874adb08312341dfa4a9731112567878b2b3bd9",
+        "runs/contour_constant/neu/constant/s42/last/predictions.json.gz": "40a03e8f455f7598bda42ed2e068bbbfdf5bab159df4589f59b8cd49e2516241",
+        "runs/contour_source/xr_neu_flat_s42/last/audit.json": "937a6d9fdcadb0f7a2abe9e9ea69452440c1e0136156e94edc4c827b7d5e94c6"
+      },
+      "model": "febac0613f4ccf62c8479fed5aad393d1330570c654a30768a34958f220c8cc3",
+      "role": "last",
+      "seed": 42,
+      "weight": "bf27a9f3037691de9422a8e190844ba8d6cbf81d26322a5793e858c1b6af99e6"
+    },
+    {
+      "absent": {
+        "all": {
+          "crazing": 0,
+          "inclusion": 0,
+          "patches": 0,
+          "pitted_surface": 0,
+          "rolled-in_scale": 0,
+          "scratches": 0
+        },
+        "slender": {
+          "crazing": 256,
+          "inclusion": 0,
+          "pitted_surface": 1858,
+          "rolled-in_scale": 1806,
+          "scratches": 0
+        }
+      },
+      "files": {
+        "runs/contour_constant/neu/constant/s43/best/metrics.json": "9fe2ddf9f512a5475e52ed976c06bc5ac23fb95760d7ee4f68ca059dc0282748",
+        "runs/contour_constant/neu/constant/s43/best/predictions.json.gz": "8621c430aeca2f172f9de81698f6eb313c1edc659346272f8f5b6e6339915ce1",
+        "runs/contour_source/xr_neu_flat_s43/best/audit.json": "93582232e33f41d6049bbf44b85e25be0febe136e74650863f04c173e7312b9a"
+      },
+      "model": "b6b8152342cbb9ecbb013407ea801ec6b4aea4a6ce4e1c6c18baa2c85b813a63",
+      "role": "best",
+      "seed": 43,
+      "weight": "cd231debcfd44a1c94dac8600c61a7c1e5e5d25e8f7ac92d0387abd734d573c1"
+    },
+    {
+      "absent": {
+        "all": {
+          "crazing": 0,
+          "inclusion": 0,
+          "patches": 0,
+          "pitted_surface": 0,
+          "rolled-in_scale": 0,
+          "scratches": 0
+        },
+        "slender": {
+          "crazing": 256,
+          "inclusion": 0,
+          "pitted_surface": 1858,
+          "rolled-in_scale": 1806,
+          "scratches": 0
+        }
+      },
+      "files": {
+        "runs/contour_constant/neu/constant/s43/last/metrics.json": "600b0cd0f2dd2ef8cd1122450062310399d13dc53f630ac9f98645fc26df5297",
+        "runs/contour_constant/neu/constant/s43/last/predictions.json.gz": "b475a44049be1398e568f66c4e20df0d695383d983f05bd674d5e43d4331b569",
+        "runs/contour_source/xr_neu_flat_s43/last/audit.json": "95f166d3f7f4161ad44bdcd0010107a46b5c7e4cb88d686c880b71ed4f68a1c8"
+      },
+      "model": "72f39f0cd5abfa25c824998b9a0e8a19d1967c36c356490e7c2b0f0e8c4b0871",
+      "role": "last",
+      "seed": 43,
+      "weight": "185ef3aeb6d81d875ec9d70cdeecacb3c36980e7e6eb753d008a877d4802074c"
+    },
+    {
+      "absent": {
+        "all": {
+          "crazing": 0,
+          "inclusion": 0,
+          "patches": 0,
+          "pitted_surface": 0,
+          "rolled-in_scale": 0,
+          "scratches": 0
+        },
+        "slender": {
+          "crazing": 256,
+          "inclusion": 0,
+          "pitted_surface": 1858,
+          "rolled-in_scale": 1806,
+          "scratches": 0
+        }
+      },
+      "files": {
+        "runs/contour_constant/neu/constant/s44/best/metrics.json": "49897eb0434a85600c7dea9833cb46c382c3d307f6c3322ad84815a1e9818049",
+        "runs/contour_constant/neu/constant/s44/best/predictions.json.gz": "a6a1a8bfacf1e9a1689c43220d4e272c148ccfb6653f49ff2f7226eee380c0e4",
+        "runs/contour_source/xr_neu_flat_s44/best/audit.json": "58511911b8d7a600e873c0ed6b837f6203aad1ae77df77dd8656b295b43f4426"
+      },
+      "model": "3d41fcb394ed898a20050bcac5f751aa07f241a639f648e5f37d9c59874c2200",
+      "role": "best",
+      "seed": 44,
+      "weight": "a9a8b78ce7b19fb7f403d3bc11a651d7d454fd55564a22ab443c70f911c8e0a2"
+    },
+    {
+      "absent": {
+        "all": {
+          "crazing": 0,
+          "inclusion": 0,
+          "patches": 0,
+          "pitted_surface": 0,
+          "rolled-in_scale": 0,
+          "scratches": 0
+        },
+        "slender": {
+          "crazing": 256,
+          "inclusion": 0,
+          "pitted_surface": 1858,
+          "rolled-in_scale": 1806,
+          "scratches": 0
+        }
+      },
+      "files": {
+        "runs/contour_constant/neu/constant/s44/last/metrics.json": "f69d4e6bbd00de091ec8b93362827bfdfb67575ceee8436c21364949620d27b3",
+        "runs/contour_constant/neu/constant/s44/last/predictions.json.gz": "010048bf68466b5fe3ce091f2f68bb61b879169f3cb67849e359929e4d9af5ad",
+        "runs/contour_source/xr_neu_flat_s44/last/audit.json": "2abf5cd87add1a7c12f08d8c6e8b0eb98da08cf3c461826f32ecb2804132268f"
+      },
+      "model": "eacfaf12f9e22c938ab6f0dd06b368f125ea08ed9a59eb377ced82aa90f2987e",
+      "role": "last",
+      "seed": 44,
+      "weight": "3f0ca39b375e23aaa8367c77d610738a0e5b82685d00a89390bb024a9060cb63"
+    }
+  ]
+}

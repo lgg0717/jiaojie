@@ -1,0 +1,27 @@
+{
+  "time": "2026-12-21T13:29:12+08:00",
+  "order": [
+    "excess",
+    "native",
+    "flat",
+    "length"
+  ],
+  "runs": [
+    "xp_neu_excess_s42",
+    "xp_neu_excess_s43",
+    "xp_neu_excess_s44"
+  ],
+  "files": {
+    "scripts/reassessment/replay.py": "3a3c6c817e65fb68a695cccca48944688aaf84f1f2ceef7cfc221d45ae4e0d51",
+    "reports/reassessment/追加核查.md": "96ddfaff6edc2e4e9ad3ea82d126501dbe3ed8cfa2d166356a000f7143e3b684",
+    "reports/exposure/study_lock.json": "28ff52659cf3c8b57804c0e918852d5cf5c70cf4e5fea89eeb3fdb73ea65cb24",
+    "scripts/exposure/replay.py": "2cd20d62e65722158e887788b0ad1fb55fc9a5cba8cdefaea56051dab4310183",
+    "scripts/train.py": "437f0fca686952e790c283152e11933101697b18e98c47951baa722da13764c1",
+    "scripts/evaluate.py": "29c599e8b83716a5969ac3d1149302a2d62bffcd5509e9bab6268aecc6b4ce6f",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "reports/exposure/results.json": "72cba131c784b4bb2e32e19bd064a4a82ca888d9417d372bcd55a97674648a16",
+    "runs/xp_neu_excess_s42/exposure_audit.json": "c8efe76388e411ae0937998e1f0f7265cf6ea849831e4c92154cfb9dd43d9c9e",
+    "runs/xp_neu_excess_s43/exposure_audit.json": "0c65d7008f0863f008d9ea671bcb4af20079f222045cc96f400f22554edfdcbb",
+    "runs/xp_neu_excess_s44/exposure_audit.json": "ce08723fb4fe2f441754e51dde4ee37c41cbb5bacb3c40fe3eb3e7077d52b046"
+  }
+}

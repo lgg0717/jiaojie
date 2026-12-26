@@ -1,0 +1,86 @@
+{
+  "files": {
+    "runs/steel_unified/gc10/nested/s0/fit.json": "19239069dcaa11bcbde33abd5fab13d659893224d3c5928633fef59a4bac1246",
+    "runs/steel_unified/gc10/nested/s1/fit.json": "8e38917fd944167c041e28c440131f142366c85ff8fd363cd9494eb3297bba50",
+    "runs/steel_unified/gc10/nested/s2/fit.json": "ad03aa827ebb0e1eeeafaebbd46aafb757c917ac722051608669ab6bd22062d6"
+  },
+  "only_train": true,
+  "source": "4627d674d11e48b5e1068706681e743806b29896b0ee16557c92bf4961507ed9",
+  "student_reference": "8b0c8a1dbf2df93b8ed83a07c1a3910cc9b47b753719d20f99dfcad60936575e",
+  "table": {
+    "r2w50": {
+      "all": 27.055167666226794,
+      "false_per_image": 0.3070652173913043,
+      "other": 24.84827560297494,
+      "recall": 56.46067415730337,
+      "residual": 2.8603587085997697,
+      "residual_recall": 20.394736842105264,
+      "slender": 39.11357611292786
+    },
+    "r2w75": {
+      "all": 26.982562121586962,
+      "false_per_image": 0.23369565217391305,
+      "other": 24.761007147236953,
+      "recall": 52.45786516853933,
+      "residual": 2.860494564979198,
+      "residual_recall": 16.44736842105263,
+      "slender": 39.01198930105054
+    },
+    "r3w50": {
+      "all": 26.863519515989488,
+      "false_per_image": 0.34130434782608693,
+      "other": 24.47426193210039,
+      "recall": 56.91713483146067,
+      "residual": 3.2933890537912367,
+      "residual_recall": 23.68421052631579,
+      "slender": 39.24078861636655
+    },
+    "r3w75": {
+      "all": 26.803512610283274,
+      "false_per_image": 0.2619565217391304,
+      "other": 24.396725092132503,
+      "recall": 53.08988764044944,
+      "residual": 3.231440992079752,
+      "residual_recall": 20.394736842105264,
+      "slender": 39.126038315520425
+    },
+    "r4w50": {
+      "all": 26.610190287727743,
+      "false_per_image": 0.3630434782608696,
+      "other": 24.11400059623942,
+      "recall": 57.37359550561798,
+      "residual": 3.5551650807765416,
+      "residual_recall": 26.973684210526315,
+      "slender": 39.311360584937646
+    },
+    "r4w75": {
+      "all": 26.52608085037035,
+      "false_per_image": 0.2875,
+      "other": 24.008813543453115,
+      "recall": 53.40589887640449,
+      "residual": 3.5210670083864715,
+      "residual_recall": 23.026315789473685,
+      "slender": 39.213018100775585
+    },
+    "student": {
+      "all": 26.568037704281533,
+      "false_per_image": 0.6146739130434783,
+      "other": 24.760345761415365,
+      "recall": 62.46488764044944,
+      "residual": 2.2008835325024276,
+      "residual_recall": 22.36842105263158,
+      "slender": 36.91344601177563
+    }
+  },
+  "teacher": {
+    "all": 24.885650246804182,
+    "all_without_dominant": 24.278664824263778,
+    "horizontal": 27.35681781318384,
+    "other": 25.09314874142192,
+    "other_without_dominant": 25.169897541545772,
+    "slender": 22.692986864290155,
+    "slender75": 6.007655244109572,
+    "slender_without_dominant": 2.2384700051470867,
+    "vertical": 0.9425871382208215
+  }
+}

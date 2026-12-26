@@ -1,0 +1,272 @@
+{
+  "check": "2f2405179f7c3aa21e24c6561352356b57c3ea44f4260c3ca7661fcc93f77e5e",
+  "device": "cuda:0",
+  "files": 77,
+  "identical_to_v8_code_and_weights": 75,
+  "isolated": true,
+  "outputs": [
+    {
+      "archive_run": {
+        "canvas": [
+          672,
+          672
+        ],
+        "coordinate_system": "original xyxy pixels",
+        "dataset": "neu",
+        "device": "cuda:0",
+        "image_size": [
+          200,
+          200
+        ],
+        "input_sha256": "5278cd3695adbcbd7a16a7e4b2c6bc27f18095ab8a1e034d2b06c0fc42020eca",
+        "manifest": "0f2efada5f6dd8eebe0da051a96c476affe5b811e8570f42a68c61489f4d78d1",
+        "model": "gain",
+        "native_nms": false,
+        "outputs": [
+          {
+            "class_id": 0,
+            "name": "crazing",
+            "score": 0.32781511545181274,
+            "xyxy": [
+              6.131324768066406,
+              9.746055603027344,
+              193.153076171875,
+              163.62396240234375
+            ]
+          },
+          {
+            "class_id": 0,
+            "name": "crazing",
+            "score": 0.2767668664455414,
+            "xyxy": [
+              10.048465728759766,
+              3.843660354614258,
+              187.84829711914062,
+              99.8963851928711
+            ]
+          },
+          {
+            "class_id": 0,
+            "name": "crazing",
+            "score": 0.2574121356010437,
+            "xyxy": [
+              6.394138336181641,
+              94.7231674194336,
+              194.69552612304688,
+              166.124755859375
+            ]
+          }
+        ],
+        "precision": "fp32",
+        "seed": 42,
+        "threshold": 0.25,
+        "version": "gain"
+      },
+      "input": "data/neu/images/train/crazing_1.jpg",
+      "png_sha256": "b6489d81860df53181fef70cc24d2a45c89f3225b7b705c3030ff3f47532bfa2"
+    },
+    {
+      "archive_run": {
+        "canvas": [
+          672,
+          672
+        ],
+        "coordinate_system": "original xyxy pixels",
+        "dataset": "neu",
+        "device": "cuda:0",
+        "image_size": [
+          200,
+          200
+        ],
+        "input_sha256": "5278cd3695adbcbd7a16a7e4b2c6bc27f18095ab8a1e034d2b06c0fc42020eca",
+        "manifest": "1cedffe795b20c2562c3d0fab1e23f929f797036dce5a94fa451c65aae64ee04",
+        "model": "gain",
+        "native_nms": false,
+        "outputs": [
+          {
+            "class_id": 0,
+            "name": "crazing",
+            "score": 0.30893293023109436,
+            "xyxy": [
+              5.815086364746094,
+              8.707599639892578,
+              193.7883758544922,
+              163.56149291992188
+            ]
+          },
+          {
+            "class_id": 0,
+            "name": "crazing",
+            "score": 0.29288551211357117,
+            "xyxy": [
+              11.575069427490234,
+              96.18307495117188,
+              195.6607208251953,
+              161.18618774414062
+            ]
+          }
+        ],
+        "precision": "fp32",
+        "seed": 43,
+        "threshold": 0.25,
+        "version": "gain"
+      },
+      "input": "data/neu/images/train/crazing_1.jpg",
+      "png_sha256": "0525f029277a0ba59e83d221937b43b9e5112bd6ae1ffa37be72af8863cc9046"
+    },
+    {
+      "archive_run": {
+        "canvas": [
+          672,
+          672
+        ],
+        "coordinate_system": "original xyxy pixels",
+        "dataset": "neu",
+        "device": "cuda:0",
+        "image_size": [
+          200,
+          200
+        ],
+        "input_sha256": "5278cd3695adbcbd7a16a7e4b2c6bc27f18095ab8a1e034d2b06c0fc42020eca",
+        "manifest": "ed960a2f8c5518caa4598d0d237fc881f122767e407f229e149eb115d43c5741",
+        "model": "gain",
+        "native_nms": false,
+        "outputs": [
+          {
+            "class_id": 0,
+            "name": "crazing",
+            "score": 0.2587900459766388,
+            "xyxy": [
+              5.089435577392578,
+              1.9223642349243164,
+              183.52891540527344,
+              60.56837463378906
+            ]
+          }
+        ],
+        "precision": "fp32",
+        "seed": 44,
+        "threshold": 0.25,
+        "version": "gain"
+      },
+      "input": "data/neu/images/train/crazing_1.jpg",
+      "png_sha256": "515bee343a04843a0ce84d3f7e64a3fbaf68338e566d8004d8b9770d4fe53673"
+    },
+    {
+      "archive_run": {
+        "canvas": [
+          352,
+          672
+        ],
+        "coordinate_system": "original xyxy pixels",
+        "dataset": "gc10",
+        "device": "cuda:0",
+        "image_size": [
+          1000,
+          2048
+        ],
+        "input_sha256": "39d3e8863734e79add5e51802c9a20d119f07e4ef0f2e8265c4353514dacd164",
+        "manifest": "15d8127ed7aed63044fb9f1b191a11a20e196490ea29d6488ca4eb5acf0ed0a9",
+        "model": "gain",
+        "native_nms": false,
+        "outputs": [
+          {
+            "class_id": 1,
+            "name": "crescent_gap",
+            "score": 0.785796046257019,
+            "xyxy": [
+              1727.8284912109375,
+              809.6163330078125,
+              1938.4996337890625,
+              998.8077392578125
+            ]
+          }
+        ],
+        "precision": "fp32",
+        "seed": 42,
+        "threshold": 0.25,
+        "version": "gain"
+      },
+      "input": "data/gc10/images/train/img_01_3402617700_00001.jpg",
+      "png_sha256": "2cb914fa8bfef6fbc81c50f6ab92abb15a28241d768a0bbe6d6453ced4253930"
+    },
+    {
+      "archive_run": {
+        "canvas": [
+          352,
+          672
+        ],
+        "coordinate_system": "original xyxy pixels",
+        "dataset": "gc10",
+        "device": "cuda:0",
+        "image_size": [
+          1000,
+          2048
+        ],
+        "input_sha256": "39d3e8863734e79add5e51802c9a20d119f07e4ef0f2e8265c4353514dacd164",
+        "manifest": "02674d9cc07ba6b6a1d7be1c262177e5257c628949001ffb467ee3f9aaef6fc5",
+        "model": "gain",
+        "native_nms": false,
+        "outputs": [
+          {
+            "class_id": 1,
+            "name": "crescent_gap",
+            "score": 0.8012089729309082,
+            "xyxy": [
+              1727.6976318359375,
+              808.0311889648438,
+              1927.926513671875,
+              997.90625
+            ]
+          }
+        ],
+        "precision": "fp32",
+        "seed": 43,
+        "threshold": 0.25,
+        "version": "gain"
+      },
+      "input": "data/gc10/images/train/img_01_3402617700_00001.jpg",
+      "png_sha256": "012a828f44c6d03a72e445725fa657403ed24f1ad483e59e989d5445fd48799b"
+    },
+    {
+      "archive_run": {
+        "canvas": [
+          352,
+          672
+        ],
+        "coordinate_system": "original xyxy pixels",
+        "dataset": "gc10",
+        "device": "cuda:0",
+        "image_size": [
+          1000,
+          2048
+        ],
+        "input_sha256": "39d3e8863734e79add5e51802c9a20d119f07e4ef0f2e8265c4353514dacd164",
+        "manifest": "909b71fb6857da3c0161def1f6878d52103d21ba0388d1eb8a112cc99b23dbf0",
+        "model": "gain",
+        "native_nms": false,
+        "outputs": [
+          {
+            "class_id": 1,
+            "name": "crescent_gap",
+            "score": 0.8005451560020447,
+            "xyxy": [
+              1727.2523193359375,
+              809.6582641601562,
+              1929.2523193359375,
+              998.322021484375
+            ]
+          }
+        ],
+        "precision": "fp32",
+        "seed": 44,
+        "threshold": 0.25,
+        "version": "gain"
+      },
+      "input": "data/gc10/images/train/img_01_3402617700_00001.jpg",
+      "png_sha256": "0ec81907de2382e7ffb247606ebf6f0343e8b7d38ecfe6d324896136a08eee18"
+    }
+  ],
+  "sha256": "ffbbe1d798f3de479e98ed28a56fc356319b1997c2dd5891304274ca308dafba",
+  "size": 52056281
+}

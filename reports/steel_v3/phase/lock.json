@@ -1,0 +1,60 @@
+{
+  "created": "2026-12-24T16:45:11+08:00",
+  "files": {
+    ".venv/Lib/site-packages/ultralytics/utils/nms.py": "386cd0e3e38fddef5d434fbcfd58264bedfa37295534e9a2b7174a3436d4db62",
+    "configs/neu.yaml": "bcf04562024cfb895fadcd899bf85664e231f86f39cfe3ce199b59626c6b55e9",
+    "models/steel_v3/phase_decode.py": "ed621811ad3059c39aaba3e117cb7419f6e7415e59afaf6f06b6ec27dfa1c73f",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "reports/protocol/R0五种子比较预设.md": "5d34ac1e5264d8e4796ae419f537249c084539d82314b2722185c85a70d584cc",
+    "reports/steel_v3/neu_geometry.json": "904a4a239ec63b10b2966bc4aaf1da3f3e212f68f8a2c31c78604cb05007b10e",
+    "reports/steel_v3/phase/预设.md": "0d7e331e6208a0fed236563b04e610512bc0d4b8cbd9de1172ab270387aeb978",
+    "reports/steel_v3/分布解码查新.md": "510be8567ba45e693063c6e557a7d8169992aac6e2747ff2d3678efa9e2aba36",
+    "runs/nested_neu_inner0/membership.json": "4a0c10b93dcda3b63e9865a4ffa1195494ab4ba8e55b9ac3c35c0856d41d7ce1",
+    "runs/nested_neu_inner0/record.json": "8b6d2ccf1e854fe8837ffe3e4c54febb274afc8793ab2f2a56ceea89b585b499",
+    "runs/nested_neu_inner0/weights/last.pt": "7f72084e8841e0df7fbb0e4917d6887c3700be93a80cd088ccefd0abd4ba1b6e",
+    "runs/nested_neu_inner1/membership.json": "d6274d70c7c897afed4f810f60a52b0bed80fa03bd59f4cb660b559296179cdd",
+    "runs/nested_neu_inner1/record.json": "db8bebf7c59d72bbffeb6c803d057143d460b4e6cc22b184d502903ffe8f823b",
+    "runs/nested_neu_inner1/weights/last.pt": "87ada0159bb611486210214943396ac3ba250a3687359f6ac4af6ab1123f8a5c",
+    "runs/nested_neu_inner2/membership.json": "75ce9b4e625345e52ee1dd9d2f9b0caf2af5f9d36ae243f57d92ca1da4ab9207",
+    "runs/nested_neu_inner2/record.json": "8afefd6a2b7b9f4cb51163066a8a3bca1ea17ef329fcae84e25210fdb1f851e6",
+    "runs/nested_neu_inner2/weights/last.pt": "be3e96034cd728fbbd099654282d8f5bd7053d1dcaef2eaf822e06bd2a59fbd2",
+    "runs/nested_neu_student0/membership.json": "d5780f8e73bd8f5a2617e60162e7852be5554face59803fc856af5be061d4785",
+    "runs/nested_neu_student0/record.json": "82c3f48a9ef43d6a3990dac4c463d49653e0890ea23ead13425808564845d22e",
+    "runs/nested_neu_student0/weights/last.pt": "3c7378310c16b9bc2ba4b467714fcfabdd0d74959048d5b9db0a2209d24d89d3",
+    "runs/nested_neu_student1/membership.json": "eef39d1afc68430c3e2fab09998fd7961050c08de45fe70a699f56a93d072c77",
+    "runs/nested_neu_student1/record.json": "30ef31d78b36a26c6a0d4b1ad430b28613cea47c2df1f1cde8648f196f268951",
+    "runs/nested_neu_student1/weights/last.pt": "ee09e021928566e01ba7faf4569d7e33067059d5c5d38a193ac18b5031094149",
+    "runs/nested_neu_student2/membership.json": "cb661a4f9f47ed318bc3adb594ba16727685500f54cf7fb9a5eb6fe6cd39e91e",
+    "runs/nested_neu_student2/record.json": "0b21c62593f5e96e14cd935819925d72be9df95ac14930007cec813810173390",
+    "runs/nested_neu_student2/weights/last.pt": "9e220f31f72d1b68931f86e2db354d2e0325caffc351e32e5cd6e8493fa91030",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/contour_nested/layout.py": "e052296affcdf9398f2eb4096bd81f8f049cc3337621f31718f567ad850922e5",
+    "scripts/contour_nested/score.py": "b8135d9c216497aa3c6785662606232ed98795ba67d433f0e8874ca1b00957ae",
+    "scripts/crossfit/capture.py": "108bdf193e4d1054290a4fe554a2c57ab3376646d0d5db64f00546c0f5e64e15",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+    "scripts/steel_v3/phase_fit.py": "9a2fb6ee652eac0207a568ddd5ddc11959a0d4fc25ef27cf68d1d4bc48215f28",
+    "scripts/steel_v3/phase_screen.py": "3ed708768e56507a1e1b941b6a6305326ea2ed63742212d1aab7ada5233f057e"
+  },
+  "formal_seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "full",
+    "variance",
+    "peaks",
+    "geometry",
+    "swapped",
+    "neutral",
+    "position",
+    "score"
+  ],
+  "outer": [
+    0,
+    1,
+    2
+  ],
+  "train_only": true
+}

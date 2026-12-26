@@ -1,0 +1,19 @@
+{
+  "changes": "read-only progress callback only",
+  "complete_epochs_saved": 0,
+  "created": "2026-12-23T00:21:06+08:00",
+  "discarded": true,
+  "files": {
+    ".venv/Lib/site-packages/ultralytics/engine/trainer.py": "c19e599197a076bc9ef1b200c83bbb0b348a7c50bfbeaf3f4ae73c74b5815a26",
+    "reports/crossfit/study_lock.json": "b235658ebdac2ec2dc3fecee0f4a948cab0f5514845691d6370ea5e988743543",
+    "runs/cf_interrupt_20261223_0019/cf_neu_fold0/args.yaml": "75018f16b0c89c32a07bf8672a9f71a2226dff4a00016543b72a751ca48ea1cf",
+    "runs/cf_interrupt_20261223_0019/cf_neu_fold0/membership.json": "d5780f8e73bd8f5a2617e60162e7852be5554face59803fc856af5be061d4785",
+    "runs/cf_interrupt_20261223_0019/cf_neu_fold0/record.json": "53684310f1b1501ef742d579e70d665acfd5df7d8bba3969b11fa360fd1fa1b6",
+    "runs/cf_interrupt_20261223_0019/cf_neu_fold0/transfer.json": "945d489a71ad96e28c776b4b4bdc771ad75d64267d47c362095e17afeca9ecdb",
+    "runs/cf_series.err": "64d4a19f697331f000caaafc7c0c4de468b17377b08530a9c32afbdacb6e868d",
+    "runs/cf_series.log": "73a761dba8d65aa92a9ba8193a7e132cdbe9c72a3c637379231aaa16907a5e0b",
+    "scripts/crossfit/runner.py": "d199e05b4212b69331c2a8ad6d6f99cd3bcbbb23604ef2d0138d7da76c3be67f",
+    "scripts/crossfit/trial.py": "8eaa3aabcab296da55fe74a193e98b711737b7d1ce85307524f0a29e780010cf"
+  },
+  "interrupted_epoch": 1
+}

@@ -1,0 +1,3587 @@
+{
+  "batch": 1,
+  "code": {
+    ".venv/Lib/site-packages/ultralytics/utils/nms.py": "386cd0e3e38fddef5d434fbcfd58264bedfa37295534e9a2b7174a3436d4db62",
+    "models/contour/axis.py": "771142a0a6f01781016d8bb1bdb64bcea0009707d210242aaa07360e4cfca275",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "models/contour/features.py": "8c449b1a0d0cc18635a79de8704617d81762bd5de5e8b2cc620efe34f69f31a6",
+    "models/contour/forest.py": "2066b89b30f5976da27e18202dc30944fb32d179a4875611554b915b052576c4",
+    "models/contour/fusion.py": "718a32860d8d0c44185a5368d444856b89b73309a9ae642764c72cc3dfd2f7cf",
+    "models/contour/readout.py": "40e02a0b6c94a7ce802bf00c24b0d319ccdbe10296b7f3d0d37ee727e83f7f2e",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "models/contour_fast/native.py": "d0bd93dfb31211bc0a2bf54257313d63804dac96b41400885acb05efef849e73",
+    "models/contour_fast/runtime.py": "f2762bcc511d1bbf870446e8b369c4a1ac9abb30c43759ac354ce33d6aeabebb",
+    "models/contour_fast/scan.cpp": "ad2ec24ac9bf685ecff1a490a427a758da5c874c792110138c7458aa53044f6f",
+    "models/contour_runtime.py": "859986a6acf5f12ad04b0d0496560b872bca9b6352c2d216031d44d1e1ec144b",
+    "reports/contour_delivery/计时与部署核验.md": "a0023e88ed32aa1f99b85349cbf6f6c78e355552a63366857d9206f7bbafca3c",
+    "runs/contour_cpu/cab50f07c033509f1fef/build.json": "b3f3b1967ce7bc4ef44a4f7adeed03ffcbe05c425a9befdb3c0ea790bb531c92",
+    "runs/contour_cpu/cab50f07c033509f1fef/readout.dll": "f0718bfa82d7a04fc57426e4feeddbdba46c5b7d9bdc144f28a1621acf3c9877",
+    "scripts/contour/timing.py": "0ce8dcdd9ced71b974018b60c2d10a126032a1c4d8f693cf38ec4012c8f94328",
+    "scripts/contour_delivery/benchmark.py": "cf72bed0adfe656625add2c09c91ba4b39b03b46aed9859345a05d7a63d8027f",
+    "scripts/contour_delivery/compile_cpu.py": "0971f10e212f2c1ca87aae0bc96432d5d67075f7e8feb65daa183fbcccd7915c",
+    "scripts/contour_delivery/package.py": "3cca92bb04fbe25d49d17f1ac8705d01854c43c316d75b3a292dc33b6b8c7baf"
+  },
+  "cv_threads": 1,
+  "dataset": "neu",
+  "device": "cpu",
+  "device_name": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "difference_ms": {
+    "fast_minus_main": {
+      "mean": -1.3973423611111113,
+      "median": -2.0808000000000035,
+      "n": 144,
+      "p90": 35.35637000000001,
+      "p95": 45.706214999999986
+    },
+    "fast_minus_r0": {
+      "mean": 21.774766666666665,
+      "median": 19.244750000000003,
+      "n": 144,
+      "p90": 56.36626000000003,
+      "p95": 67.29343499999999
+    },
+    "main_minus_r0": {
+      "mean": 23.17210902777778,
+      "median": 23.525199999999998,
+      "n": 144,
+      "p90": 57.52086000000001,
+      "p95": 65.494725
+    },
+    "off_minus_r0": {
+      "mean": 21.700652083333335,
+      "median": 23.082049999999995,
+      "n": 144,
+      "p90": 54.60561000000001,
+      "p95": 62.366099999999975
+    },
+    "r0_calibrated_minus_r0": {
+      "mean": 7.404822916666668,
+      "median": 8.33175,
+      "n": 144,
+      "p90": 41.897950000000016,
+      "p95": 48.207454999999996
+    }
+  },
+  "finished": "2026-12-23T07:00:15+08:00",
+  "fused": true,
+  "inputs": {
+    "reports/contour_delivery/latency/neu_s42_best_exact.json": "f28d4f9c0dfcceb12da30bee39f170638badf7c7be14284fac80f535f466ddfb",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "runs/contour_packages/neu_s42_best/axis.npz": "64b37c470cee97225c5ba07af70d92feabaaafaf4afc58c9a99d99a67d515d95",
+    "runs/contour_packages/neu_s42_best/detector.npz": "7d58615a64bc401cf678ceef218a82281281945094d67a05861ea436879c0bc0",
+    "runs/contour_packages/neu_s42_best/manifest.json": "8116223647f1617e1e9019228b8c75c12f3b5355243fb7e15dd4efc3d106def5",
+    "runs/contour_packages/neu_s42_best/trees.npz": "6d39dd8962dbd61040d6c26f6f0cf7ea9e56c2d4d35907047ba196f30090b5d1",
+    "runs/neu_r0_s42/record.json": "00678a75c1b5732ad50d5182b2c081f99e8bc0bc84d20b683bde44989cd91052",
+    "runs/neu_r0_s42/weights/best.pt": "697e562eddcf2ec5efaf553fda21845d4cd9a4d245257d2a988cee80cb015f36"
+  },
+  "measurements": [
+    {
+      "counts": {
+        "fast": 71,
+        "main": 71,
+        "off": 71,
+        "r0": 83,
+        "r0_calibrated": 83
+      },
+      "ms": {
+        "fast": 126.1583,
+        "main": 99.8394,
+        "off": 106.6335,
+        "r0": 86.1278,
+        "r0_calibrated": 85.7563
+      },
+      "name": "crazing_221.jpg",
+      "order": [
+        "r0",
+        "main",
+        "r0_calibrated",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 57,
+        "main": 57,
+        "off": 57,
+        "r0": 51,
+        "r0_calibrated": 51
+      },
+      "ms": {
+        "fast": 93.7991,
+        "main": 141.13989999999998,
+        "off": 159.0202,
+        "r0": 95.5105,
+        "r0_calibrated": 100.99369999999999
+      },
+      "name": "rolled-in_scale_245.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "off",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 14,
+        "main": 14,
+        "off": 14,
+        "r0": 8,
+        "r0_calibrated": 8
+      },
+      "ms": {
+        "fast": 166.7088,
+        "main": 96.7526,
+        "off": 93.8852,
+        "r0": 109.3744,
+        "r0_calibrated": 109.0662
+      },
+      "name": "inclusion_142.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 48,
+        "main": 48,
+        "off": 48,
+        "r0": 64,
+        "r0_calibrated": 64
+      },
+      "ms": {
+        "fast": 105.057,
+        "main": 128.3391,
+        "off": 111.0837,
+        "r0": 75.133,
+        "r0_calibrated": 158.1187
+      },
+      "name": "rolled-in_scale_255.jpg",
+      "order": [
+        "main",
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 23,
+        "main": 23,
+        "off": 23,
+        "r0": 23,
+        "r0_calibrated": 23
+      },
+      "ms": {
+        "fast": 115.2482,
+        "main": 125.773,
+        "off": 126.443,
+        "r0": 133.74009999999998,
+        "r0_calibrated": 117.39179999999999
+      },
+      "name": "inclusion_225.jpg",
+      "order": [
+        "main",
+        "off",
+        "r0_calibrated",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 22,
+        "main": 22,
+        "off": 22,
+        "r0": 27,
+        "r0_calibrated": 27
+      },
+      "ms": {
+        "fast": 96.3835,
+        "main": 106.43549999999999,
+        "off": 122.7156,
+        "r0": 82.2225,
+        "r0_calibrated": 87.1156
+      },
+      "name": "rolled-in_scale_41.jpg",
+      "order": [
+        "r0",
+        "main",
+        "fast",
+        "off",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "main": 19,
+        "off": 19,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 95.9079,
+        "main": 99.26679999999999,
+        "off": 144.4273,
+        "r0": 97.84469999999999,
+        "r0_calibrated": 95.01989999999999
+      },
+      "name": "scratches_122.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "off",
+        "fast",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "main": 24,
+        "off": 24,
+        "r0": 39,
+        "r0_calibrated": 39
+      },
+      "ms": {
+        "fast": 123.1292,
+        "main": 115.8795,
+        "off": 129.2971,
+        "r0": 117.50699999999999,
+        "r0_calibrated": 124.899
+      },
+      "name": "rolled-in_scale_151.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "off",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "main": 19,
+        "off": 19,
+        "r0": 23,
+        "r0_calibrated": 23
+      },
+      "ms": {
+        "fast": 114.38709999999999,
+        "main": 99.74969999999999,
+        "off": 115.14659999999999,
+        "r0": 82.3269,
+        "r0_calibrated": 114.2063
+      },
+      "name": "rolled-in_scale_82.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "off",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 119.6965,
+        "main": 106.23349999999999,
+        "off": 121.4649,
+        "r0": 75.2775,
+        "r0_calibrated": 117.5923
+      },
+      "name": "pitted_surface_51.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "off",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 13,
+        "r0_calibrated": 13
+      },
+      "ms": {
+        "fast": 127.01299999999999,
+        "main": 94.6231,
+        "off": 123.9863,
+        "r0": 79.8814,
+        "r0_calibrated": 120.80669999999999
+      },
+      "name": "scratches_174.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 80,
+        "main": 80,
+        "off": 80,
+        "r0": 98,
+        "r0_calibrated": 98
+      },
+      "ms": {
+        "fast": 136.7995,
+        "main": 139.7192,
+        "off": 162.8551,
+        "r0": 76.71509999999999,
+        "r0_calibrated": 121.29759999999999
+      },
+      "name": "crazing_281.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0",
+        "fast",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 62,
+        "main": 62,
+        "off": 62,
+        "r0": 79,
+        "r0_calibrated": 79
+      },
+      "ms": {
+        "fast": 121.1689,
+        "main": 137.8076,
+        "off": 151.1773,
+        "r0": 164.4588,
+        "r0_calibrated": 104.0152
+      },
+      "name": "crazing_4.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 92,
+        "main": 92,
+        "off": 92,
+        "r0": 93,
+        "r0_calibrated": 93
+      },
+      "ms": {
+        "fast": 97.6702,
+        "main": 99.6835,
+        "off": 154.2048,
+        "r0": 90.7551,
+        "r0_calibrated": 113.28349999999999
+      },
+      "name": "crazing_148.jpg",
+      "order": [
+        "off",
+        "r0",
+        "fast",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 27,
+        "main": 27,
+        "off": 27,
+        "r0": 35,
+        "r0_calibrated": 35
+      },
+      "ms": {
+        "fast": 180.2068,
+        "main": 173.1847,
+        "off": 171.3525,
+        "r0": 125.5582,
+        "r0_calibrated": 152.01399999999998
+      },
+      "name": "rolled-in_scale_197.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 20,
+        "main": 20,
+        "off": 20,
+        "r0": 37,
+        "r0_calibrated": 37
+      },
+      "ms": {
+        "fast": 116.0594,
+        "main": 183.2525,
+        "off": 117.6613,
+        "r0": 117.75529999999999,
+        "r0_calibrated": 136.965
+      },
+      "name": "pitted_surface_126.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 58,
+        "main": 58,
+        "off": 58,
+        "r0": 66,
+        "r0_calibrated": 66
+      },
+      "ms": {
+        "fast": 108.97789999999999,
+        "main": 99.2889,
+        "off": 97.1959,
+        "r0": 150.1128,
+        "r0_calibrated": 132.6615
+      },
+      "name": "crazing_163.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "off",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 90,
+        "main": 90,
+        "off": 90,
+        "r0": 97,
+        "r0_calibrated": 97
+      },
+      "ms": {
+        "fast": 147.54579999999999,
+        "main": 118.72279999999999,
+        "off": 164.40359999999998,
+        "r0": 101.5503,
+        "r0_calibrated": 101.169
+      },
+      "name": "crazing_173.jpg",
+      "order": [
+        "off",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "main": 16,
+        "off": 16,
+        "r0": 17,
+        "r0_calibrated": 17
+      },
+      "ms": {
+        "fast": 134.8235,
+        "main": 187.9465,
+        "off": 95.8111,
+        "r0": 130.78109999999998,
+        "r0_calibrated": 98.0075
+      },
+      "name": "inclusion_193.jpg",
+      "order": [
+        "main",
+        "off",
+        "r0_calibrated",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "main": 16,
+        "off": 16,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 127.9571,
+        "main": 140.1315,
+        "off": 140.26229999999998,
+        "r0": 80.657,
+        "r0_calibrated": 100.1549
+      },
+      "name": "pitted_surface_158.jpg",
+      "order": [
+        "main",
+        "off",
+        "fast",
+        "r0_calibrated",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 6,
+        "main": 6,
+        "off": 6,
+        "r0": 10,
+        "r0_calibrated": 10
+      },
+      "ms": {
+        "fast": 130.0567,
+        "main": 95.2709,
+        "off": 131.8168,
+        "r0": 80.33239999999999,
+        "r0_calibrated": 128.7412
+      },
+      "name": "rolled-in_scale_119.jpg",
+      "order": [
+        "fast",
+        "off",
+        "r0",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 37,
+        "main": 37,
+        "off": 37,
+        "r0": 39,
+        "r0_calibrated": 39
+      },
+      "ms": {
+        "fast": 93.7734,
+        "main": 145.40019999999998,
+        "off": 132.5773,
+        "r0": 74.4513,
+        "r0_calibrated": 86.563
+      },
+      "name": "pitted_surface_53.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "main": 16,
+        "off": 16,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 149.8372,
+        "main": 113.03,
+        "off": 174.509,
+        "r0": 88.8937,
+        "r0_calibrated": 81.1327
+      },
+      "name": "pitted_surface_36.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "r0",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 21,
+        "main": 21,
+        "off": 21,
+        "r0": 21,
+        "r0_calibrated": 21
+      },
+      "ms": {
+        "fast": 147.8546,
+        "main": 120.972,
+        "off": 116.1031,
+        "r0": 126.262,
+        "r0_calibrated": 81.6844
+      },
+      "name": "scratches_132.jpg",
+      "order": [
+        "r0",
+        "main",
+        "r0_calibrated",
+        "off",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 17,
+        "r0_calibrated": 17
+      },
+      "ms": {
+        "fast": 99.40249999999999,
+        "main": 136.066,
+        "off": 150.8032,
+        "r0": 115.6609,
+        "r0_calibrated": 92.92779999999999
+      },
+      "name": "pitted_surface_40.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 50,
+        "main": 50,
+        "off": 50,
+        "r0": 112,
+        "r0_calibrated": 112
+      },
+      "ms": {
+        "fast": 131.9016,
+        "main": 105.5807,
+        "off": 131.95759999999999,
+        "r0": 117.8634,
+        "r0_calibrated": 90.8579
+      },
+      "name": "pitted_surface_150.jpg",
+      "order": [
+        "main",
+        "r0",
+        "off",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 37,
+        "main": 37,
+        "off": 37,
+        "r0": 41,
+        "r0_calibrated": 41
+      },
+      "ms": {
+        "fast": 137.19809999999998,
+        "main": 135.6137,
+        "off": 152.1941,
+        "r0": 105.4905,
+        "r0_calibrated": 135.7779
+      },
+      "name": "patches_125.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 18,
+        "main": 18,
+        "off": 18,
+        "r0": 24,
+        "r0_calibrated": 24
+      },
+      "ms": {
+        "fast": 149.8348,
+        "main": 166.1417,
+        "off": 145.7182,
+        "r0": 114.8642,
+        "r0_calibrated": 124.31269999999999
+      },
+      "name": "rolled-in_scale_280.jpg",
+      "order": [
+        "off",
+        "fast",
+        "main",
+        "r0",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 62,
+        "main": 62,
+        "off": 62,
+        "r0": 81,
+        "r0_calibrated": 81
+      },
+      "ms": {
+        "fast": 152.9434,
+        "main": 100.9117,
+        "off": 134.44899999999998,
+        "r0": 121.9545,
+        "r0_calibrated": 139.4539
+      },
+      "name": "crazing_203.jpg",
+      "order": [
+        "main",
+        "r0",
+        "fast",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 13,
+        "main": 13,
+        "off": 13,
+        "r0": 17,
+        "r0_calibrated": 17
+      },
+      "ms": {
+        "fast": 154.3409,
+        "main": 123.8325,
+        "off": 101.41029999999999,
+        "r0": 78.2582,
+        "r0_calibrated": 118.71409999999999
+      },
+      "name": "patches_164.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "fast",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 32,
+        "main": 32,
+        "off": 32,
+        "r0": 46,
+        "r0_calibrated": 46
+      },
+      "ms": {
+        "fast": 149.08589999999998,
+        "main": 141.356,
+        "off": 117.0153,
+        "r0": 96.3176,
+        "r0_calibrated": 136.5382
+      },
+      "name": "scratches_269.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "main",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "main": 24,
+        "off": 24,
+        "r0": 36,
+        "r0_calibrated": 36
+      },
+      "ms": {
+        "fast": 158.73409999999998,
+        "main": 137.0546,
+        "off": 115.47869999999999,
+        "r0": 88.3224,
+        "r0_calibrated": 151.3892
+      },
+      "name": "patches_30.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "fast",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 14,
+        "main": 14,
+        "off": 14,
+        "r0": 20,
+        "r0_calibrated": 20
+      },
+      "ms": {
+        "fast": 108.8275,
+        "main": 102.7782,
+        "off": 99.73209999999999,
+        "r0": 144.0641,
+        "r0_calibrated": 115.3224
+      },
+      "name": "scratches_6.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "r0",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "main": 10,
+        "off": 10,
+        "r0": 11,
+        "r0_calibrated": 11
+      },
+      "ms": {
+        "fast": 122.5097,
+        "main": 139.01749999999998,
+        "off": 106.103,
+        "r0": 83.18719999999999,
+        "r0_calibrated": 113.9395
+      },
+      "name": "patches_258.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 31,
+        "main": 31,
+        "off": 31,
+        "r0": 27,
+        "r0_calibrated": 27
+      },
+      "ms": {
+        "fast": 139.6701,
+        "main": 149.3698,
+        "off": 109.568,
+        "r0": 75.8622,
+        "r0_calibrated": 141.1988
+      },
+      "name": "inclusion_260.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "off",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 18,
+        "main": 18,
+        "off": 18,
+        "r0": 28,
+        "r0_calibrated": 28
+      },
+      "ms": {
+        "fast": 149.1255,
+        "main": 134.189,
+        "off": 94.2739,
+        "r0": 120.2813,
+        "r0_calibrated": 130.331
+      },
+      "name": "scratches_118.jpg",
+      "order": [
+        "main",
+        "off",
+        "fast",
+        "r0_calibrated",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 15,
+        "main": 15,
+        "off": 15,
+        "r0": 31,
+        "r0_calibrated": 31
+      },
+      "ms": {
+        "fast": 128.15179999999998,
+        "main": 119.9983,
+        "off": 138.0335,
+        "r0": 109.16,
+        "r0_calibrated": 132.50039999999998
+      },
+      "name": "scratches_282.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "off",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 11,
+        "main": 11,
+        "off": 11,
+        "r0": 16,
+        "r0_calibrated": 16
+      },
+      "ms": {
+        "fast": 129.09799999999998,
+        "main": 122.71,
+        "off": 87.152,
+        "r0": 76.2757,
+        "r0_calibrated": 82.9209
+      },
+      "name": "rolled-in_scale_71.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 96,
+        "main": 96,
+        "off": 96,
+        "r0": 101,
+        "r0_calibrated": 101
+      },
+      "ms": {
+        "fast": 160.5394,
+        "main": 100.3596,
+        "off": 87.70479999999999,
+        "r0": 120.6948,
+        "r0_calibrated": 118.3206
+      },
+      "name": "crazing_230.jpg",
+      "order": [
+        "main",
+        "r0",
+        "off",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "main": 10,
+        "off": 10,
+        "r0": 15,
+        "r0_calibrated": 15
+      },
+      "ms": {
+        "fast": 97.0283,
+        "main": 120.1416,
+        "off": 123.6832,
+        "r0": 117.1278,
+        "r0_calibrated": 140.5239
+      },
+      "name": "inclusion_192.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "r0",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 5,
+        "main": 5,
+        "off": 5,
+        "r0": 6,
+        "r0_calibrated": 6
+      },
+      "ms": {
+        "fast": 100.94449999999999,
+        "main": 108.6492,
+        "off": 121.6929,
+        "r0": 81.5446,
+        "r0_calibrated": 104.42389999999999
+      },
+      "name": "inclusion_138.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "main",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 65,
+        "main": 65,
+        "off": 65,
+        "r0": 85,
+        "r0_calibrated": 85
+      },
+      "ms": {
+        "fast": 97.0578,
+        "main": 106.2281,
+        "off": 97.0367,
+        "r0": 90.2408,
+        "r0_calibrated": 98.60199999999999
+      },
+      "name": "crazing_249.jpg",
+      "order": [
+        "off",
+        "main",
+        "fast",
+        "r0",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 68,
+        "main": 68,
+        "off": 68,
+        "r0": 85,
+        "r0_calibrated": 85
+      },
+      "ms": {
+        "fast": 112.26379999999999,
+        "main": 151.7869,
+        "off": 106.8372,
+        "r0": 148.90009999999998,
+        "r0_calibrated": 84.5368
+      },
+      "name": "crazing_228.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "r0",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "main": 38,
+        "off": 38,
+        "r0": 40,
+        "r0_calibrated": 40
+      },
+      "ms": {
+        "fast": 125.63759999999999,
+        "main": 124.7649,
+        "off": 103.7748,
+        "r0": 81.0456,
+        "r0_calibrated": 128.1121
+      },
+      "name": "rolled-in_scale_227.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "off",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 17,
+        "main": 17,
+        "off": 17,
+        "r0": 28,
+        "r0_calibrated": 28
+      },
+      "ms": {
+        "fast": 113.82039999999999,
+        "main": 124.8082,
+        "off": 108.87679999999999,
+        "r0": 78.3895,
+        "r0_calibrated": 95.9139
+      },
+      "name": "inclusion_198.jpg",
+      "order": [
+        "fast",
+        "off",
+        "main",
+        "r0_calibrated",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 84,
+        "main": 84,
+        "off": 84,
+        "r0": 93,
+        "r0_calibrated": 93
+      },
+      "ms": {
+        "fast": 126.26459999999999,
+        "main": 141.0122,
+        "off": 117.35709999999999,
+        "r0": 111.4365,
+        "r0_calibrated": 109.3479
+      },
+      "name": "crazing_129.jpg",
+      "order": [
+        "main",
+        "off",
+        "fast",
+        "r0",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 29,
+        "main": 29,
+        "off": 29,
+        "r0": 31,
+        "r0_calibrated": 31
+      },
+      "ms": {
+        "fast": 100.821,
+        "main": 134.15099999999998,
+        "off": 136.92419999999998,
+        "r0": 97.2635,
+        "r0_calibrated": 155.1132
+      },
+      "name": "rolled-in_scale_131.jpg",
+      "order": [
+        "off",
+        "fast",
+        "main",
+        "r0",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "main": 19,
+        "off": 19,
+        "r0": 21,
+        "r0_calibrated": 21
+      },
+      "ms": {
+        "fast": 100.9504,
+        "main": 117.6541,
+        "off": 107.83019999999999,
+        "r0": 111.7679,
+        "r0_calibrated": 91.3129
+      },
+      "name": "inclusion_114.jpg",
+      "order": [
+        "r0",
+        "main",
+        "fast",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 37,
+        "main": 37,
+        "off": 37,
+        "r0": 55,
+        "r0_calibrated": 55
+      },
+      "ms": {
+        "fast": 107.6353,
+        "main": 110.93289999999999,
+        "off": 98.71629999999999,
+        "r0": 97.618,
+        "r0_calibrated": 120.26849999999999
+      },
+      "name": "rolled-in_scale_267.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 51,
+        "main": 51,
+        "off": 51,
+        "r0": 54,
+        "r0_calibrated": 54
+      },
+      "ms": {
+        "fast": 140.2995,
+        "main": 129.6327,
+        "off": 95.51079999999999,
+        "r0": 73.6173,
+        "r0_calibrated": 116.3592
+      },
+      "name": "rolled-in_scale_181.jpg",
+      "order": [
+        "off",
+        "r0",
+        "main",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "main": 12,
+        "off": 12,
+        "r0": 13,
+        "r0_calibrated": 13
+      },
+      "ms": {
+        "fast": 114.726,
+        "main": 107.5131,
+        "off": 136.5369,
+        "r0": 116.1724,
+        "r0_calibrated": 93.5676
+      },
+      "name": "patches_107.jpg",
+      "order": [
+        "off",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 35,
+        "main": 35,
+        "off": 35,
+        "r0": 43,
+        "r0_calibrated": 43
+      },
+      "ms": {
+        "fast": 149.4786,
+        "main": 129.67849999999999,
+        "off": 122.8257,
+        "r0": 79.98479999999999,
+        "r0_calibrated": 85.6951
+      },
+      "name": "rolled-in_scale_101.jpg",
+      "order": [
+        "fast",
+        "off",
+        "r0",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "main": 10,
+        "off": 10,
+        "r0": 9,
+        "r0_calibrated": 9
+      },
+      "ms": {
+        "fast": 104.3244,
+        "main": 131.6628,
+        "off": 119.202,
+        "r0": 93.3727,
+        "r0_calibrated": 128.1507
+      },
+      "name": "scratches_299.jpg",
+      "order": [
+        "r0",
+        "off",
+        "fast",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 27,
+        "main": 27,
+        "off": 27,
+        "r0": 24,
+        "r0_calibrated": 24
+      },
+      "ms": {
+        "fast": 128.7873,
+        "main": 146.3071,
+        "off": 134.0686,
+        "r0": 79.1818,
+        "r0_calibrated": 83.19659999999999
+      },
+      "name": "pitted_surface_10.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "main": 10,
+        "off": 10,
+        "r0": 5,
+        "r0_calibrated": 5
+      },
+      "ms": {
+        "fast": 129.362,
+        "main": 146.0861,
+        "off": 138.6872,
+        "r0": 114.7842,
+        "r0_calibrated": 114.69569999999999
+      },
+      "name": "scratches_128.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0_calibrated",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 17,
+        "main": 17,
+        "off": 17,
+        "r0": 19,
+        "r0_calibrated": 19
+      },
+      "ms": {
+        "fast": 127.9285,
+        "main": 131.7582,
+        "off": 125.6314,
+        "r0": 80.005,
+        "r0_calibrated": 90.51559999999999
+      },
+      "name": "patches_95.jpg",
+      "order": [
+        "fast",
+        "main",
+        "off",
+        "r0_calibrated",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 66,
+        "main": 66,
+        "off": 66,
+        "r0": 88,
+        "r0_calibrated": 88
+      },
+      "ms": {
+        "fast": 133.00209999999998,
+        "main": 165.5895,
+        "off": 149.0909,
+        "r0": 92.07509999999999,
+        "r0_calibrated": 118.485
+      },
+      "name": "crazing_51.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "r0",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 59,
+        "main": 59,
+        "off": 59,
+        "r0": 60,
+        "r0_calibrated": 60
+      },
+      "ms": {
+        "fast": 121.6112,
+        "main": 96.8511,
+        "off": 94.91329999999999,
+        "r0": 127.40769999999999,
+        "r0_calibrated": 84.9285
+      },
+      "name": "inclusion_12.jpg",
+      "order": [
+        "r0",
+        "main",
+        "fast",
+        "off",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "main": 16,
+        "off": 16,
+        "r0": 22,
+        "r0_calibrated": 22
+      },
+      "ms": {
+        "fast": 92.50869999999999,
+        "main": 103.011,
+        "off": 125.35459999999999,
+        "r0": 127.04329999999999,
+        "r0_calibrated": 87.0465
+      },
+      "name": "pitted_surface_287.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "r0_calibrated",
+        "off",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 33,
+        "main": 33,
+        "off": 33,
+        "r0": 52,
+        "r0_calibrated": 52
+      },
+      "ms": {
+        "fast": 110.0745,
+        "main": 144.63379999999998,
+        "off": 142.8141,
+        "r0": 102.494,
+        "r0_calibrated": 103.34989999999999
+      },
+      "name": "pitted_surface_130.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 90,
+        "main": 90,
+        "off": 90,
+        "r0": 107,
+        "r0_calibrated": 107
+      },
+      "ms": {
+        "fast": 126.7302,
+        "main": 159.781,
+        "off": 140.3755,
+        "r0": 108.77409999999999,
+        "r0_calibrated": 85.2871
+      },
+      "name": "crazing_172.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "main": 38,
+        "off": 38,
+        "r0": 44,
+        "r0_calibrated": 44
+      },
+      "ms": {
+        "fast": 98.97109999999999,
+        "main": 134.3629,
+        "off": 127.01719999999999,
+        "r0": 123.36609999999999,
+        "r0_calibrated": 126.77799999999999
+      },
+      "name": "inclusion_29.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "main",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "main": 19,
+        "off": 19,
+        "r0": 22,
+        "r0_calibrated": 22
+      },
+      "ms": {
+        "fast": 144.9365,
+        "main": 131.9418,
+        "off": 130.1569,
+        "r0": 129.0804,
+        "r0_calibrated": 97.1561
+      },
+      "name": "inclusion_51.jpg",
+      "order": [
+        "fast",
+        "off",
+        "r0_calibrated",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 11,
+        "main": 11,
+        "off": 11,
+        "r0": 7,
+        "r0_calibrated": 7
+      },
+      "ms": {
+        "fast": 121.2618,
+        "main": 156.3122,
+        "off": 115.51849999999999,
+        "r0": 86.46849999999999,
+        "r0_calibrated": 92.01599999999999
+      },
+      "name": "scratches_56.jpg",
+      "order": [
+        "off",
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "main": 24,
+        "off": 24,
+        "r0": 30,
+        "r0_calibrated": 30
+      },
+      "ms": {
+        "fast": 91.8591,
+        "main": 96.2487,
+        "off": 106.85079999999999,
+        "r0": 77.1412,
+        "r0_calibrated": 80.7632
+      },
+      "name": "pitted_surface_173.jpg",
+      "order": [
+        "off",
+        "fast",
+        "r0",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 18,
+        "main": 18,
+        "off": 18,
+        "r0": 22,
+        "r0_calibrated": 22
+      },
+      "ms": {
+        "fast": 151.4116,
+        "main": 107.1537,
+        "off": 110.8693,
+        "r0": 97.67559999999999,
+        "r0_calibrated": 85.0235
+      },
+      "name": "pitted_surface_215.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0",
+        "main",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 6,
+        "main": 6,
+        "off": 6,
+        "r0": 4,
+        "r0_calibrated": 4
+      },
+      "ms": {
+        "fast": 137.4485,
+        "main": 108.4771,
+        "off": 125.1254,
+        "r0": 107.16449999999999,
+        "r0_calibrated": 89.6588
+      },
+      "name": "patches_64.jpg",
+      "order": [
+        "off",
+        "r0",
+        "fast",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 34,
+        "main": 34,
+        "off": 34,
+        "r0": 54,
+        "r0_calibrated": 54
+      },
+      "ms": {
+        "fast": 137.0991,
+        "main": 119.46209999999999,
+        "off": 126.46709999999999,
+        "r0": 74.6129,
+        "r0_calibrated": 89.7093
+      },
+      "name": "pitted_surface_239.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0_calibrated",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 68,
+        "main": 68,
+        "off": 68,
+        "r0": 83,
+        "r0_calibrated": 83
+      },
+      "ms": {
+        "fast": 103.3509,
+        "main": 126.9206,
+        "off": 147.343,
+        "r0": 114.3423,
+        "r0_calibrated": 111.21799999999999
+      },
+      "name": "crazing_273.jpg",
+      "order": [
+        "r0",
+        "off",
+        "r0_calibrated",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 9,
+        "r0_calibrated": 9
+      },
+      "ms": {
+        "fast": 102.41929999999999,
+        "main": 125.5722,
+        "off": 109.7349,
+        "r0": 99.0501,
+        "r0_calibrated": 124.61359999999999
+      },
+      "name": "inclusion_280.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 68,
+        "main": 68,
+        "off": 68,
+        "r0": 71,
+        "r0_calibrated": 71
+      },
+      "ms": {
+        "fast": 143.20499999999998,
+        "main": 105.57799999999999,
+        "off": 100.59859999999999,
+        "r0": 120.18639999999999,
+        "r0_calibrated": 87.7726
+      },
+      "name": "crazing_226.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "main",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 29,
+        "main": 29,
+        "off": 29,
+        "r0": 35,
+        "r0_calibrated": 35
+      },
+      "ms": {
+        "fast": 160.57229999999998,
+        "main": 158.3472,
+        "off": 134.9936,
+        "r0": 103.4699,
+        "r0_calibrated": 107.6412
+      },
+      "name": "inclusion_81.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "r0",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "main": 16,
+        "off": 16,
+        "r0": 19,
+        "r0_calibrated": 19
+      },
+      "ms": {
+        "fast": 96.8964,
+        "main": 132.397,
+        "off": 154.9048,
+        "r0": 83.1704,
+        "r0_calibrated": 82.82079999999999
+      },
+      "name": "scratches_167.jpg",
+      "order": [
+        "off",
+        "main",
+        "fast",
+        "r0",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 11,
+        "r0_calibrated": 11
+      },
+      "ms": {
+        "fast": 92.6199,
+        "main": 101.43379999999999,
+        "off": 93.8571,
+        "r0": 74.377,
+        "r0_calibrated": 88.7978
+      },
+      "name": "scratches_2.jpg",
+      "order": [
+        "r0",
+        "off",
+        "main",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 15,
+        "main": 15,
+        "off": 15,
+        "r0": 22,
+        "r0_calibrated": 22
+      },
+      "ms": {
+        "fast": 142.9366,
+        "main": 125.645,
+        "off": 113.13449999999999,
+        "r0": 88.3467,
+        "r0_calibrated": 133.4607
+      },
+      "name": "scratches_13.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "fast",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 92,
+        "main": 92,
+        "off": 92,
+        "r0": 102,
+        "r0_calibrated": 102
+      },
+      "ms": {
+        "fast": 96.6408,
+        "main": 100.4493,
+        "off": 111.6052,
+        "r0": 77.3682,
+        "r0_calibrated": 88.91239999999999
+      },
+      "name": "crazing_124.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "main",
+        "off",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 14,
+        "main": 14,
+        "off": 14,
+        "r0": 14,
+        "r0_calibrated": 14
+      },
+      "ms": {
+        "fast": 95.8408,
+        "main": 106.54119999999999,
+        "off": 135.9425,
+        "r0": 81.8068,
+        "r0_calibrated": 137.84529999999998
+      },
+      "name": "patches_290.jpg",
+      "order": [
+        "r0",
+        "main",
+        "off",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 57,
+        "main": 57,
+        "off": 57,
+        "r0": 75,
+        "r0_calibrated": 75
+      },
+      "ms": {
+        "fast": 118.6601,
+        "main": 146.52009999999999,
+        "off": 128.5486,
+        "r0": 113.51419999999999,
+        "r0_calibrated": 115.78659999999999
+      },
+      "name": "crazing_187.jpg",
+      "order": [
+        "off",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 13,
+        "main": 13,
+        "off": 13,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 92.4806,
+        "main": 155.3579,
+        "off": 88.3963,
+        "r0": 115.32199999999999,
+        "r0_calibrated": 84.0979
+      },
+      "name": "pitted_surface_5.jpg",
+      "order": [
+        "r0",
+        "main",
+        "fast",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 11,
+        "main": 11,
+        "off": 11,
+        "r0": 13,
+        "r0_calibrated": 13
+      },
+      "ms": {
+        "fast": 94.2545,
+        "main": 131.9538,
+        "off": 91.9442,
+        "r0": 76.7751,
+        "r0_calibrated": 115.3762
+      },
+      "name": "scratches_117.jpg",
+      "order": [
+        "off",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 18,
+        "main": 18,
+        "off": 18,
+        "r0": 30,
+        "r0_calibrated": 30
+      },
+      "ms": {
+        "fast": 115.3146,
+        "main": 131.1761,
+        "off": 113.3521,
+        "r0": 76.6492,
+        "r0_calibrated": 84.9515
+      },
+      "name": "pitted_surface_249.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "r0",
+        "fast",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 56,
+        "main": 56,
+        "off": 56,
+        "r0": 69,
+        "r0_calibrated": 69
+      },
+      "ms": {
+        "fast": 111.83279999999999,
+        "main": 119.3754,
+        "off": 110.7932,
+        "r0": 89.0384,
+        "r0_calibrated": 104.4477
+      },
+      "name": "rolled-in_scale_285.jpg",
+      "order": [
+        "main",
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "main": 24,
+        "off": 24,
+        "r0": 25,
+        "r0_calibrated": 25
+      },
+      "ms": {
+        "fast": 106.45259999999999,
+        "main": 116.9194,
+        "off": 121.731,
+        "r0": 91.13589999999999,
+        "r0_calibrated": 110.1064
+      },
+      "name": "inclusion_83.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "r0",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 15,
+        "main": 15,
+        "off": 15,
+        "r0": 23,
+        "r0_calibrated": 23
+      },
+      "ms": {
+        "fast": 133.8089,
+        "main": 113.3742,
+        "off": 98.15809999999999,
+        "r0": 84.9392,
+        "r0_calibrated": 101.03219999999999
+      },
+      "name": "scratches_97.jpg",
+      "order": [
+        "fast",
+        "main",
+        "r0_calibrated",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "main": 19,
+        "off": 19,
+        "r0": 17,
+        "r0_calibrated": 17
+      },
+      "ms": {
+        "fast": 99.0486,
+        "main": 97.68469999999999,
+        "off": 95.2183,
+        "r0": 79.9339,
+        "r0_calibrated": 88.3086
+      },
+      "name": "inclusion_49.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "r0",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 22,
+        "main": 22,
+        "off": 22,
+        "r0": 25,
+        "r0_calibrated": 25
+      },
+      "ms": {
+        "fast": 118.64399999999999,
+        "main": 122.7918,
+        "off": 118.0694,
+        "r0": 105.40469999999999,
+        "r0_calibrated": 91.37339999999999
+      },
+      "name": "pitted_surface_291.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "main",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "main": 38,
+        "off": 38,
+        "r0": 32,
+        "r0_calibrated": 32
+      },
+      "ms": {
+        "fast": 109.3057,
+        "main": 159.83769999999998,
+        "off": 109.2772,
+        "r0": 83.9456,
+        "r0_calibrated": 89.5633
+      },
+      "name": "pitted_surface_49.jpg",
+      "order": [
+        "fast",
+        "main",
+        "r0",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 67,
+        "main": 67,
+        "off": 67,
+        "r0": 79,
+        "r0_calibrated": 79
+      },
+      "ms": {
+        "fast": 140.4963,
+        "main": 128.6406,
+        "off": 131.426,
+        "r0": 127.4191,
+        "r0_calibrated": 86.0145
+      },
+      "name": "crazing_266.jpg",
+      "order": [
+        "r0",
+        "off",
+        "fast",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 61,
+        "main": 61,
+        "off": 61,
+        "r0": 75,
+        "r0_calibrated": 75
+      },
+      "ms": {
+        "fast": 94.5612,
+        "main": 100.654,
+        "off": 132.6141,
+        "r0": 76.68469999999999,
+        "r0_calibrated": 89.9266
+      },
+      "name": "rolled-in_scale_204.jpg",
+      "order": [
+        "r0",
+        "off",
+        "main",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "main": 7,
+        "off": 7,
+        "r0": 13,
+        "r0_calibrated": 13
+      },
+      "ms": {
+        "fast": 95.2978,
+        "main": 130.945,
+        "off": 100.7974,
+        "r0": 78.50229999999999,
+        "r0_calibrated": 107.11099999999999
+      },
+      "name": "patches_161.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "main",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "main": 12,
+        "off": 12,
+        "r0": 11,
+        "r0_calibrated": 11
+      },
+      "ms": {
+        "fast": 100.1676,
+        "main": 110.78259999999999,
+        "off": 115.0257,
+        "r0": 115.81779999999999,
+        "r0_calibrated": 98.68289999999999
+      },
+      "name": "scratches_223.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0_calibrated",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 29,
+        "main": 29,
+        "off": 29,
+        "r0": 28,
+        "r0_calibrated": 28
+      },
+      "ms": {
+        "fast": 164.1483,
+        "main": 153.803,
+        "off": 140.4282,
+        "r0": 86.6385,
+        "r0_calibrated": 132.6019
+      },
+      "name": "scratches_27.jpg",
+      "order": [
+        "main",
+        "r0",
+        "r0_calibrated",
+        "off",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "main": 8,
+        "off": 8,
+        "r0": 9,
+        "r0_calibrated": 9
+      },
+      "ms": {
+        "fast": 165.7096,
+        "main": 175.3332,
+        "off": 186.5215,
+        "r0": 140.81799999999998,
+        "r0_calibrated": 119.026
+      },
+      "name": "patches_116.jpg",
+      "order": [
+        "main",
+        "r0",
+        "off",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 44,
+        "main": 44,
+        "off": 44,
+        "r0": 44,
+        "r0_calibrated": 44
+      },
+      "ms": {
+        "fast": 168.7715,
+        "main": 150.5325,
+        "off": 143.1718,
+        "r0": 89.6383,
+        "r0_calibrated": 144.8979
+      },
+      "name": "inclusion_119.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "off",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 45,
+        "main": 45,
+        "off": 45,
+        "r0": 61,
+        "r0_calibrated": 61
+      },
+      "ms": {
+        "fast": 104.0329,
+        "main": 150.6558,
+        "off": 148.4599,
+        "r0": 112.6095,
+        "r0_calibrated": 107.72789999999999
+      },
+      "name": "crazing_17.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0",
+        "main",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "main": 10,
+        "off": 10,
+        "r0": 14,
+        "r0_calibrated": 14
+      },
+      "ms": {
+        "fast": 98.7098,
+        "main": 120.35379999999999,
+        "off": 120.62979999999999,
+        "r0": 97.61699999999999,
+        "r0_calibrated": 122.5804
+      },
+      "name": "patches_163.jpg",
+      "order": [
+        "fast",
+        "main",
+        "r0",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 5,
+        "main": 5,
+        "off": 5,
+        "r0": 4,
+        "r0_calibrated": 4
+      },
+      "ms": {
+        "fast": 144.4553,
+        "main": 108.8544,
+        "off": 108.2953,
+        "r0": 127.0749,
+        "r0_calibrated": 102.9691
+      },
+      "name": "patches_288.jpg",
+      "order": [
+        "fast",
+        "main",
+        "r0_calibrated",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "main": 12,
+        "off": 12,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 155.0744,
+        "main": 117.42139999999999,
+        "off": 121.6137,
+        "r0": 108.99669999999999,
+        "r0_calibrated": 99.33959999999999
+      },
+      "name": "pitted_surface_160.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "fast",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "main": 19,
+        "off": 19,
+        "r0": 29,
+        "r0_calibrated": 29
+      },
+      "ms": {
+        "fast": 154.76319999999998,
+        "main": 107.2302,
+        "off": 143.0265,
+        "r0": 105.17989999999999,
+        "r0_calibrated": 115.29979999999999
+      },
+      "name": "rolled-in_scale_43.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "off",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 32,
+        "main": 32,
+        "off": 32,
+        "r0": 41,
+        "r0_calibrated": 41
+      },
+      "ms": {
+        "fast": 117.5548,
+        "main": 99.68469999999999,
+        "off": 134.2277,
+        "r0": 111.6138,
+        "r0_calibrated": 101.0679
+      },
+      "name": "inclusion_118.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "fast",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 4,
+        "main": 4,
+        "off": 4,
+        "r0": 4,
+        "r0_calibrated": 4
+      },
+      "ms": {
+        "fast": 94.28349999999999,
+        "main": 146.3302,
+        "off": 93.2079,
+        "r0": 135.46609999999998,
+        "r0_calibrated": 81.3403
+      },
+      "name": "patches_279.jpg",
+      "order": [
+        "fast",
+        "off",
+        "r0_calibrated",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 36,
+        "main": 36,
+        "off": 36,
+        "r0": 42,
+        "r0_calibrated": 42
+      },
+      "ms": {
+        "fast": 172.5818,
+        "main": 97.75479999999999,
+        "off": 152.048,
+        "r0": 123.05189999999999,
+        "r0_calibrated": 117.08919999999999
+      },
+      "name": "pitted_surface_75.jpg",
+      "order": [
+        "off",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 57,
+        "main": 57,
+        "off": 57,
+        "r0": 79,
+        "r0_calibrated": 79
+      },
+      "ms": {
+        "fast": 183.1341,
+        "main": 140.9677,
+        "off": 172.8644,
+        "r0": 142.9171,
+        "r0_calibrated": 136.81459999999998
+      },
+      "name": "pitted_surface_101.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "off",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 100,
+        "main": 100,
+        "off": 100,
+        "r0": 127,
+        "r0_calibrated": 127
+      },
+      "ms": {
+        "fast": 137.075,
+        "main": 167.5849,
+        "off": 127.68979999999999,
+        "r0": 132.70929999999998,
+        "r0_calibrated": 151.244
+      },
+      "name": "scratches_228.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0",
+        "main",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 46,
+        "main": 46,
+        "off": 46,
+        "r0": 58,
+        "r0_calibrated": 58
+      },
+      "ms": {
+        "fast": 137.4143,
+        "main": 133.36419999999998,
+        "off": 148.2335,
+        "r0": 136.77259999999998,
+        "r0_calibrated": 98.5784
+      },
+      "name": "rolled-in_scale_284.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "off",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 17,
+        "r0_calibrated": 17
+      },
+      "ms": {
+        "fast": 98.46079999999999,
+        "main": 168.0421,
+        "off": 121.19369999999999,
+        "r0": 111.26259999999999,
+        "r0_calibrated": 138.167
+      },
+      "name": "scratches_170.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "fast",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 34,
+        "main": 34,
+        "off": 34,
+        "r0": 42,
+        "r0_calibrated": 42
+      },
+      "ms": {
+        "fast": 114.1764,
+        "main": 157.9033,
+        "off": 112.9443,
+        "r0": 126.17949999999999,
+        "r0_calibrated": 85.262
+      },
+      "name": "scratches_275.jpg",
+      "order": [
+        "off",
+        "fast",
+        "r0_calibrated",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 33,
+        "main": 33,
+        "off": 33,
+        "r0": 45,
+        "r0_calibrated": 45
+      },
+      "ms": {
+        "fast": 123.63459999999999,
+        "main": 149.964,
+        "off": 110.5389,
+        "r0": 92.29079999999999,
+        "r0_calibrated": 103.1694
+      },
+      "name": "scratches_239.jpg",
+      "order": [
+        "off",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 14,
+        "main": 14,
+        "off": 14,
+        "r0": 17,
+        "r0_calibrated": 17
+      },
+      "ms": {
+        "fast": 131.2967,
+        "main": 133.7205,
+        "off": 148.215,
+        "r0": 112.20139999999999,
+        "r0_calibrated": 104.0093
+      },
+      "name": "inclusion_187.jpg",
+      "order": [
+        "main",
+        "off",
+        "r0",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "main": 24,
+        "off": 24,
+        "r0": 28,
+        "r0_calibrated": 28
+      },
+      "ms": {
+        "fast": 97.67099999999999,
+        "main": 101.1255,
+        "off": 114.1134,
+        "r0": 79.7409,
+        "r0_calibrated": 90.083
+      },
+      "name": "pitted_surface_13.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "main": 10,
+        "off": 10,
+        "r0": 16,
+        "r0_calibrated": 16
+      },
+      "ms": {
+        "fast": 134.4529,
+        "main": 114.41789999999999,
+        "off": 134.2788,
+        "r0": 115.19279999999999,
+        "r0_calibrated": 114.1105
+      },
+      "name": "inclusion_184.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 36,
+        "main": 36,
+        "off": 36,
+        "r0": 41,
+        "r0_calibrated": 41
+      },
+      "ms": {
+        "fast": 157.30079999999998,
+        "main": 156.16809999999998,
+        "off": 146.4788,
+        "r0": 109.00529999999999,
+        "r0_calibrated": 151.6059
+      },
+      "name": "rolled-in_scale_226.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "off",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 11,
+        "main": 11,
+        "off": 11,
+        "r0": 12,
+        "r0_calibrated": 12
+      },
+      "ms": {
+        "fast": 143.1235,
+        "main": 172.791,
+        "off": 127.9242,
+        "r0": 157.0083,
+        "r0_calibrated": 166.4234
+      },
+      "name": "patches_42.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0",
+        "main",
+        "off",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "main": 7,
+        "off": 7,
+        "r0": 7,
+        "r0_calibrated": 7
+      },
+      "ms": {
+        "fast": 127.28229999999999,
+        "main": 112.8205,
+        "off": 107.567,
+        "r0": 113.9422,
+        "r0_calibrated": 99.3655
+      },
+      "name": "patches_99.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "r0_calibrated",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 53,
+        "main": 53,
+        "off": 53,
+        "r0": 56,
+        "r0_calibrated": 56
+      },
+      "ms": {
+        "fast": 105.09859999999999,
+        "main": 107.2469,
+        "off": 95.87209999999999,
+        "r0": 79.9666,
+        "r0_calibrated": 92.3121
+      },
+      "name": "rolled-in_scale_184.jpg",
+      "order": [
+        "main",
+        "r0",
+        "off",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 73,
+        "main": 73,
+        "off": 73,
+        "r0": 85,
+        "r0_calibrated": 85
+      },
+      "ms": {
+        "fast": 130.09699999999998,
+        "main": 135.5408,
+        "off": 95.51469999999999,
+        "r0": 118.823,
+        "r0_calibrated": 91.38709999999999
+      },
+      "name": "crazing_290.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "main",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 21,
+        "main": 21,
+        "off": 21,
+        "r0": 34,
+        "r0_calibrated": 34
+      },
+      "ms": {
+        "fast": 106.78989999999999,
+        "main": 158.18189999999998,
+        "off": 146.0684,
+        "r0": 95.3814,
+        "r0_calibrated": 100.70479999999999
+      },
+      "name": "patches_220.jpg",
+      "order": [
+        "off",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 95,
+        "main": 95,
+        "off": 95,
+        "r0": 117,
+        "r0_calibrated": 117
+      },
+      "ms": {
+        "fast": 148.0341,
+        "main": 140.68,
+        "off": 143.4339,
+        "r0": 110.4661,
+        "r0_calibrated": 108.0914
+      },
+      "name": "crazing_111.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "off",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "main": 12,
+        "off": 12,
+        "r0": 18,
+        "r0_calibrated": 18
+      },
+      "ms": {
+        "fast": 95.16409999999999,
+        "main": 122.9224,
+        "off": 102.3361,
+        "r0": 117.6771,
+        "r0_calibrated": 111.71839999999999
+      },
+      "name": "pitted_surface_89.jpg",
+      "order": [
+        "main",
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 28,
+        "main": 28,
+        "off": 28,
+        "r0": 37,
+        "r0_calibrated": 37
+      },
+      "ms": {
+        "fast": 124.3155,
+        "main": 123.2524,
+        "off": 96.5452,
+        "r0": 80.962,
+        "r0_calibrated": 112.5593
+      },
+      "name": "rolled-in_scale_34.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "fast",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 50,
+        "main": 50,
+        "off": 50,
+        "r0": 80,
+        "r0_calibrated": 80
+      },
+      "ms": {
+        "fast": 112.59479999999999,
+        "main": 108.2208,
+        "off": 98.9812,
+        "r0": 81.4356,
+        "r0_calibrated": 95.6313
+      },
+      "name": "crazing_250.jpg",
+      "order": [
+        "r0",
+        "main",
+        "off",
+        "r0_calibrated",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 40,
+        "main": 40,
+        "off": 40,
+        "r0": 34,
+        "r0_calibrated": 34
+      },
+      "ms": {
+        "fast": 190.3371,
+        "main": 152.6876,
+        "off": 187.1584,
+        "r0": 94.5651,
+        "r0_calibrated": 115.66449999999999
+      },
+      "name": "patches_44.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "main",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 20,
+        "main": 20,
+        "off": 20,
+        "r0": 27,
+        "r0_calibrated": 27
+      },
+      "ms": {
+        "fast": 150.8588,
+        "main": 172.8425,
+        "off": 114.3792,
+        "r0": 120.98079999999999,
+        "r0_calibrated": 106.8737
+      },
+      "name": "scratches_156.jpg",
+      "order": [
+        "main",
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 14,
+        "main": 14,
+        "off": 14,
+        "r0": 35,
+        "r0_calibrated": 35
+      },
+      "ms": {
+        "fast": 117.591,
+        "main": 110.9923,
+        "off": 171.39409999999998,
+        "r0": 129.67579999999998,
+        "r0_calibrated": 167.9034
+      },
+      "name": "pitted_surface_41.jpg",
+      "order": [
+        "fast",
+        "off",
+        "r0_calibrated",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 72,
+        "main": 72,
+        "off": 72,
+        "r0": 88,
+        "r0_calibrated": 88
+      },
+      "ms": {
+        "fast": 160.3345,
+        "main": 114.3727,
+        "off": 150.5364,
+        "r0": 125.85629999999999,
+        "r0_calibrated": 146.2526
+      },
+      "name": "crazing_61.jpg",
+      "order": [
+        "off",
+        "fast",
+        "main",
+        "r0_calibrated",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 22,
+        "main": 22,
+        "off": 22,
+        "r0": 28,
+        "r0_calibrated": 28
+      },
+      "ms": {
+        "fast": 105.8998,
+        "main": 149.38639999999998,
+        "off": 177.66809999999998,
+        "r0": 110.5452,
+        "r0_calibrated": 91.0358
+      },
+      "name": "inclusion_152.jpg",
+      "order": [
+        "fast",
+        "main",
+        "off",
+        "r0",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 42,
+        "main": 42,
+        "off": 42,
+        "r0": 49,
+        "r0_calibrated": 49
+      },
+      "ms": {
+        "fast": 142.7972,
+        "main": 127.8046,
+        "off": 139.6993,
+        "r0": 100.762,
+        "r0_calibrated": 121.9538
+      },
+      "name": "pitted_surface_151.jpg",
+      "order": [
+        "r0",
+        "fast",
+        "off",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 35,
+        "main": 35,
+        "off": 35,
+        "r0": 38,
+        "r0_calibrated": 38
+      },
+      "ms": {
+        "fast": 141.4974,
+        "main": 137.22379999999998,
+        "off": 127.00179999999999,
+        "r0": 111.11699999999999,
+        "r0_calibrated": 165.7319
+      },
+      "name": "rolled-in_scale_238.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 23,
+        "main": 23,
+        "off": 23,
+        "r0": 31,
+        "r0_calibrated": 31
+      },
+      "ms": {
+        "fast": 105.21379999999999,
+        "main": 117.5521,
+        "off": 133.6372,
+        "r0": 127.01159999999999,
+        "r0_calibrated": 108.91149999999999
+      },
+      "name": "scratches_22.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "main",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 20,
+        "main": 20,
+        "off": 20,
+        "r0": 16,
+        "r0_calibrated": 16
+      },
+      "ms": {
+        "fast": 133.83599999999998,
+        "main": 157.9615,
+        "off": 123.2585,
+        "r0": 92.4808,
+        "r0_calibrated": 129.5807
+      },
+      "name": "pitted_surface_9.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "fast",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 36,
+        "main": 36,
+        "off": 36,
+        "r0": 43,
+        "r0_calibrated": 43
+      },
+      "ms": {
+        "fast": 115.681,
+        "main": 103.7362,
+        "off": 108.99759999999999,
+        "r0": 100.53049999999999,
+        "r0_calibrated": 139.5318
+      },
+      "name": "patches_182.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "off",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 85,
+        "main": 85,
+        "off": 85,
+        "r0": 107,
+        "r0_calibrated": 107
+      },
+      "ms": {
+        "fast": 135.6046,
+        "main": 132.87109999999998,
+        "off": 138.57229999999998,
+        "r0": 115.42099999999999,
+        "r0_calibrated": 111.4827
+      },
+      "name": "crazing_190.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0_calibrated",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 51,
+        "main": 51,
+        "off": 51,
+        "r0": 77,
+        "r0_calibrated": 77
+      },
+      "ms": {
+        "fast": 157.3235,
+        "main": 101.52459999999999,
+        "off": 130.73239999999998,
+        "r0": 76.9969,
+        "r0_calibrated": 111.4065
+      },
+      "name": "crazing_135.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "r0",
+        "off",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 91,
+        "main": 91,
+        "off": 91,
+        "r0": 99,
+        "r0_calibrated": 99
+      },
+      "ms": {
+        "fast": 115.163,
+        "main": 97.45349999999999,
+        "off": 109.6206,
+        "r0": 94.50489999999999,
+        "r0_calibrated": 111.8215
+      },
+      "name": "crazing_29.jpg",
+      "order": [
+        "fast",
+        "main",
+        "off",
+        "r0_calibrated",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 78,
+        "main": 78,
+        "off": 78,
+        "r0": 100,
+        "r0_calibrated": 100
+      },
+      "ms": {
+        "fast": 129.9685,
+        "main": 99.9902,
+        "off": 154.7088,
+        "r0": 119.34519999999999,
+        "r0_calibrated": 113.9576
+      },
+      "name": "crazing_256.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "off",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "main": 9,
+        "off": 9,
+        "r0": 9,
+        "r0_calibrated": 9
+      },
+      "ms": {
+        "fast": 131.14239999999998,
+        "main": 128.2635,
+        "off": 94.18889999999999,
+        "r0": 110.8063,
+        "r0_calibrated": 123.16539999999999
+      },
+      "name": "patches_251.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "fast",
+        "main",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 64,
+        "main": 64,
+        "off": 64,
+        "r0": 83,
+        "r0_calibrated": 83
+      },
+      "ms": {
+        "fast": 103.2658,
+        "main": 102.6854,
+        "off": 123.9862,
+        "r0": 140.0173,
+        "r0_calibrated": 110.8677
+      },
+      "name": "crazing_282.jpg",
+      "order": [
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 77,
+        "main": 77,
+        "off": 77,
+        "r0": 81,
+        "r0_calibrated": 81
+      },
+      "ms": {
+        "fast": 93.2154,
+        "main": 94.5158,
+        "off": 134.8079,
+        "r0": 77.6725,
+        "r0_calibrated": 86.836
+      },
+      "name": "crazing_264.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "off",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 4,
+        "main": 4,
+        "off": 4,
+        "r0": 6,
+        "r0_calibrated": 6
+      },
+      "ms": {
+        "fast": 137.9094,
+        "main": 112.1352,
+        "off": 133.4744,
+        "r0": 103.09729999999999,
+        "r0_calibrated": 109.5612
+      },
+      "name": "patches_136.jpg",
+      "order": [
+        "fast",
+        "off",
+        "r0_calibrated",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 49,
+        "main": 49,
+        "off": 49,
+        "r0": 51,
+        "r0_calibrated": 51
+      },
+      "ms": {
+        "fast": 138.6154,
+        "main": 107.2187,
+        "off": 141.6807,
+        "r0": 86.8737,
+        "r0_calibrated": 123.0456
+      },
+      "name": "rolled-in_scale_220.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "r0",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 32,
+        "main": 32,
+        "off": 32,
+        "r0": 35,
+        "r0_calibrated": 35
+      },
+      "ms": {
+        "fast": 114.0878,
+        "main": 108.1128,
+        "off": 96.69359999999999,
+        "r0": 106.0539,
+        "r0_calibrated": 138.6027
+      },
+      "name": "rolled-in_scale_121.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "main": 8,
+        "off": 8,
+        "r0": 10,
+        "r0_calibrated": 10
+      },
+      "ms": {
+        "fast": 109.3483,
+        "main": 108.81479999999999,
+        "off": 145.5993,
+        "r0": 113.1961,
+        "r0_calibrated": 84.4211
+      },
+      "name": "pitted_surface_218.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast",
+        "r0",
+        "off",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 67,
+        "main": 67,
+        "off": 67,
+        "r0": 87,
+        "r0_calibrated": 87
+      },
+      "ms": {
+        "fast": 98.22399999999999,
+        "main": 101.5625,
+        "off": 90.84219999999999,
+        "r0": 78.99459999999999,
+        "r0_calibrated": 115.15299999999999
+      },
+      "name": "rolled-in_scale_258.jpg",
+      "order": [
+        "off",
+        "main",
+        "r0",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 70,
+        "main": 70,
+        "off": 70,
+        "r0": 76,
+        "r0_calibrated": 76
+      },
+      "ms": {
+        "fast": 155.7702,
+        "main": 97.2498,
+        "off": 122.94829999999999,
+        "r0": 88.3689,
+        "r0_calibrated": 85.75099999999999
+      },
+      "name": "crazing_294.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "r0",
+        "fast",
+        "off"
+      ]
+    }
+  ],
+  "numpy": "2.4.6",
+  "opencv": "5.0.0",
+  "precision": "FP32",
+  "random": 20261228,
+  "same_output": true,
+  "seed": 42,
+  "shape": [
+    672,
+    672
+  ],
+  "started": "2026-12-23T06:58:36+08:00",
+  "summary_ms": {
+    "fast": {
+      "mean": 124.91334027777776,
+      "median": 123.97505,
+      "n": 144,
+      "p90": 155.56146,
+      "p95": 163.6119
+    },
+    "main": {
+      "mean": 126.31068263888886,
+      "median": 124.2987,
+      "n": 144,
+      "p90": 157.94404,
+      "p95": 167.36842
+    },
+    "off": {
+      "mean": 124.83922569444445,
+      "median": 123.47085,
+      "n": 144,
+      "p90": 151.78679000000002,
+      "p95": 164.17132499999997
+    },
+    "r0": {
+      "mean": 103.13857361111111,
+      "median": 102.79565,
+      "n": 144,
+      "p90": 128.58201000000003,
+      "p95": 139.53059499999998
+    },
+    "r0_calibrated": {
+      "mean": 110.54339652777779,
+      "median": 109.20705,
+      "n": 144,
+      "p90": 139.19854,
+      "p95": 151.36741999999998
+    }
+  },
+  "threads": 2,
+  "torch": "2.7.1+cu128",
+  "training_images_only": true,
+  "warmup": 24
+}

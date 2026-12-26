@@ -1,0 +1,16 @@
+{
+  "cache_writes": false,
+  "change": "restore only the normal cache version key in memory",
+  "created": "2026-12-23T05:34:45+08:00",
+  "failure_before_inference": true,
+  "files": {
+    ".venv/Lib/site-packages/ultralytics/data/dataset.py": "31041c96064ee78feb8485fff9e3df080f714d59abe606ed983f0aed399b6e3c",
+    ".venv/Lib/site-packages/ultralytics/data/utils.py": "6e375b84c07d1cdacac15915132bc075d3655ee668a68f5dd295c64aa2216cf7",
+    "reports/contour_compare/gc10_r0_source_lock.json": "60d184b056cd125fa920536da7603645681ea89d77fe7c0bec7b0e998ca06c29",
+    "runs/contour_full_gc10_input.err": "9fa4a4ae438113ce7fc8d355a599e6ff1edd44003f37d23e80b2b3cd8e228cf5",
+    "runs/contour_full_gc10_input.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/contour_compare/gc_capture.py": "984b6583afc94cf494d989911c38e0363f02389f951d89878faab6199dfa21f9",
+    "scripts/contour_compare/snapshot.py": "bac008cb42ba4613e1238eefc83f4922afdb192188022e74196c020fd0eea0dc"
+  },
+  "version": "1.0.12"
+}

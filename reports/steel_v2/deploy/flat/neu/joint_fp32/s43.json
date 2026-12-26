@@ -1,0 +1,18 @@
+{
+  "arm": "joint_fp32",
+  "batch8_equal": 0,
+  "boxes": 5091,
+  "dataset": "neu",
+  "different_images": [],
+  "files": {
+    "reports/steel_v2/deploy/flat/neu/lock.json": "85a02759992cc8f1d3312dfa3bdcb4c221d88b4961afdf2d18c80306d0344bae",
+    "runs/steel_v2/deploy/flat/neu/joint_fp32/s43.json.gz": "83a1c3b81817a0750e5ed44c6fb7d89a672c9b91b77f3dc78a63c44c4aacdb41",
+    "runs/steel_v2/study/flat/neu/best/s43/joint.json.gz": "7a051017dd207d50ab54292aebc492b169fa47b2d81da6e0c398f806848b0ceb"
+  },
+  "frames": 144,
+  "original_xyxy_exact": true,
+  "reference_equal": 144,
+  "s": 43,
+  "same_backend_nms_exact": true,
+  "version": "flat"
+}

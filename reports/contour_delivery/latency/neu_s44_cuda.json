@@ -1,0 +1,5817 @@
+{
+  "batch": 1,
+  "code": {
+    ".venv/Lib/site-packages/ultralytics/utils/nms.py": "386cd0e3e38fddef5d434fbcfd58264bedfa37295534e9a2b7174a3436d4db62",
+    "models/contour/axis.py": "771142a0a6f01781016d8bb1bdb64bcea0009707d210242aaa07360e4cfca275",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "models/contour/features.py": "8c449b1a0d0cc18635a79de8704617d81762bd5de5e8b2cc620efe34f69f31a6",
+    "models/contour/forest.py": "2066b89b30f5976da27e18202dc30944fb32d179a4875611554b915b052576c4",
+    "models/contour/fusion.py": "718a32860d8d0c44185a5368d444856b89b73309a9ae642764c72cc3dfd2f7cf",
+    "models/contour/readout.py": "40e02a0b6c94a7ce802bf00c24b0d319ccdbe10296b7f3d0d37ee727e83f7f2e",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "models/contour_fast/native.py": "d0bd93dfb31211bc0a2bf54257313d63804dac96b41400885acb05efef849e73",
+    "models/contour_fast/runtime.py": "f2762bcc511d1bbf870446e8b369c4a1ac9abb30c43759ac354ce33d6aeabebb",
+    "models/contour_fast/scan.cpp": "ad2ec24ac9bf685ecff1a490a427a758da5c874c792110138c7458aa53044f6f",
+    "models/contour_runtime.py": "859986a6acf5f12ad04b0d0496560b872bca9b6352c2d216031d44d1e1ec144b",
+    "reports/contour_delivery/计时与部署核验.md": "a0023e88ed32aa1f99b85349cbf6f6c78e355552a63366857d9206f7bbafca3c",
+    "runs/contour_cpu/cab50f07c033509f1fef/build.json": "b3f3b1967ce7bc4ef44a4f7adeed03ffcbe05c425a9befdb3c0ea790bb531c92",
+    "runs/contour_cpu/cab50f07c033509f1fef/readout.dll": "f0718bfa82d7a04fc57426e4feeddbdba46c5b7d9bdc144f28a1621acf3c9877",
+    "scripts/contour/timing.py": "0ce8dcdd9ced71b974018b60c2d10a126032a1c4d8f693cf38ec4012c8f94328",
+    "scripts/contour_delivery/benchmark.py": "cf72bed0adfe656625add2c09c91ba4b39b03b46aed9859345a05d7a63d8027f",
+    "scripts/contour_delivery/compile_cpu.py": "0971f10e212f2c1ca87aae0bc96432d5d67075f7e8feb65daa183fbcccd7915c",
+    "scripts/contour_delivery/package.py": "3cca92bb04fbe25d49d17f1ac8705d01854c43c316d75b3a292dc33b6b8c7baf"
+  },
+  "cv_threads": 1,
+  "dataset": "neu",
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "difference_ms": {
+    "fast_graph_minus_main_graph": {
+      "mean": -2.741952083333333,
+      "median": -2.6544499999999998,
+      "n": 144,
+      "p90": -0.9196199999999979,
+      "p95": -0.14632500000000084
+    },
+    "fast_graph_minus_r0_graph": {
+      "mean": 5.046023611111111,
+      "median": 4.83625,
+      "n": 144,
+      "p90": 6.61744,
+      "p95": 7.174434999999999
+    },
+    "fast_minus_main": {
+      "mean": -2.9194840277777776,
+      "median": -2.7449000000000003,
+      "n": 144,
+      "p90": 2.106240000000006,
+      "p95": 3.538179999999998
+    },
+    "fast_minus_r0": {
+      "mean": 5.270345833333334,
+      "median": 4.887499999999999,
+      "n": 144,
+      "p90": 9.381480000000002,
+      "p95": 11.990699999999999
+    },
+    "main_graph_minus_r0_graph": {
+      "mean": 7.7879756944444445,
+      "median": 7.4978,
+      "n": 144,
+      "p90": 9.434619999999999,
+      "p95": 10.593219999999999
+    },
+    "main_minus_r0": {
+      "mean": 8.189829861111113,
+      "median": 7.9243999999999994,
+      "n": 144,
+      "p90": 12.899140000000006,
+      "p95": 14.038739999999999
+    },
+    "off_graph_minus_r0_graph": {
+      "mean": 0.4253111111111111,
+      "median": 0.4243999999999999,
+      "n": 144,
+      "p90": 1.0834500000000005,
+      "p95": 1.4241499999999994
+    },
+    "off_minus_r0": {
+      "mean": 0.7423541666666665,
+      "median": 0.7254499999999999,
+      "n": 144,
+      "p90": 4.802550000000001,
+      "p95": 5.433799999999998
+    },
+    "r0_calibrated_graph_minus_r0_graph": {
+      "mean": 7.617420833333333,
+      "median": 7.33085,
+      "n": 144,
+      "p90": 9.920940000000005,
+      "p95": 10.342184999999999
+    },
+    "r0_calibrated_minus_r0": {
+      "mean": 7.197897916666666,
+      "median": 7.041049999999999,
+      "n": 144,
+      "p90": 11.464640000000001,
+      "p95": 13.372739999999997
+    }
+  },
+  "finished": "2026-12-23T06:57:21+08:00",
+  "fused": true,
+  "inputs": {
+    "reports/contour_delivery/latency/neu_s44_best_exact.json": "fbb7b01bc1521bf69c331e9d9c453e87385e845a5d4d80bdb2557187cd21a346",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "runs/contour_packages/neu_s44_best/axis.npz": "5c1b17d0f520b432b434f772958d0ac87e3397bf0ab87104b6c2a63117590448",
+    "runs/contour_packages/neu_s44_best/detector.npz": "2c01517d425620104a611830a908410336ceb303b1cfb70c64b7cf2d44fd0670",
+    "runs/contour_packages/neu_s44_best/manifest.json": "9917459be1df89994a434c4bcb324d3cefd587cb7c8934ac59a94455e3b0f51d",
+    "runs/contour_packages/neu_s44_best/trees.npz": "4a4af0c040b82d8403238bbf782ca77a13fb217b81b847efb2ef19118a8e5c50",
+    "runs/neu_r0_s44/record.json": "e30d382b68bc5d40fa9a26c7cd23a86f57ab1177f643329b7b8a1a9c3b59288b",
+    "runs/neu_r0_s44/weights/best.pt": "a386c048695de989636f13427234f0d2f4b893584442323278e2e202de6e9f42"
+  },
+  "measurements": [
+    {
+      "counts": {
+        "fast": 84,
+        "fast_graph": 84,
+        "main": 84,
+        "main_graph": 84,
+        "off": 84,
+        "off_graph": 84,
+        "r0": 118,
+        "r0_calibrated": 118,
+        "r0_calibrated_graph": 118,
+        "r0_graph": 118
+      },
+      "ms": {
+        "fast": 20.0898,
+        "fast_graph": 10.538,
+        "main": 28.1483,
+        "main_graph": 12.427399999999999,
+        "off": 14.101199999999999,
+        "off_graph": 4.6666,
+        "r0": 14.448799999999999,
+        "r0_calibrated": 17.1024,
+        "r0_calibrated_graph": 12.585099999999999,
+        "r0_graph": 3.9381999999999997
+      },
+      "name": "crazing_221.jpg",
+      "order": [
+        "r0_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "fast_graph",
+        "off",
+        "r0",
+        "off_graph",
+        "main",
+        "r0_calibrated",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 61,
+        "fast_graph": 61,
+        "main": 61,
+        "main_graph": 61,
+        "off": 61,
+        "off_graph": 61,
+        "r0": 96,
+        "r0_calibrated": 96,
+        "r0_calibrated_graph": 96,
+        "r0_graph": 96
+      },
+      "ms": {
+        "fast": 14.5975,
+        "fast_graph": 12.6695,
+        "main": 28.068099999999998,
+        "main_graph": 11.2926,
+        "off": 8.3217,
+        "off_graph": 3.8238,
+        "r0": 10.9825,
+        "r0_calibrated": 21.369999999999997,
+        "r0_calibrated_graph": 11.752099999999999,
+        "r0_graph": 3.5282999999999998
+      },
+      "name": "rolled-in_scale_245.jpg",
+      "order": [
+        "main",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off",
+        "r0_calibrated",
+        "r0",
+        "main_graph",
+        "fast",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "fast_graph": 19,
+        "main": 19,
+        "main_graph": 19,
+        "off": 19,
+        "off_graph": 19,
+        "r0": 27,
+        "r0_calibrated": 27,
+        "r0_calibrated_graph": 27,
+        "r0_graph": 27
+      },
+      "ms": {
+        "fast": 12.421299999999999,
+        "fast_graph": 8.2998,
+        "main": 15.8887,
+        "main_graph": 10.3713,
+        "off": 8.7067,
+        "off_graph": 3.7925999999999997,
+        "r0": 12.8119,
+        "r0_calibrated": 16.0064,
+        "r0_calibrated_graph": 9.9331,
+        "r0_graph": 3.4141
+      },
+      "name": "inclusion_142.jpg",
+      "order": [
+        "main",
+        "r0_graph",
+        "fast",
+        "off",
+        "off_graph",
+        "r0_calibrated_graph",
+        "r0",
+        "fast_graph",
+        "main_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 95,
+        "fast_graph": 95,
+        "main": 95,
+        "main_graph": 95,
+        "off": 95,
+        "off_graph": 95,
+        "r0": 103,
+        "r0_calibrated": 103,
+        "r0_calibrated_graph": 103,
+        "r0_graph": 103
+      },
+      "ms": {
+        "fast": 15.9726,
+        "fast_graph": 9.637699999999999,
+        "main": 17.531499999999998,
+        "main_graph": 12.588799999999999,
+        "off": 8.5543,
+        "off_graph": 4.0191,
+        "r0": 8.342699999999999,
+        "r0_calibrated": 25.5416,
+        "r0_calibrated_graph": 15.784799999999999,
+        "r0_graph": 4.5423
+      },
+      "name": "rolled-in_scale_255.jpg",
+      "order": [
+        "r0_graph",
+        "r0",
+        "main_graph",
+        "r0_calibrated",
+        "fast",
+        "main",
+        "off_graph",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 31,
+        "fast_graph": 31,
+        "main": 31,
+        "main_graph": 31,
+        "off": 31,
+        "off_graph": 31,
+        "r0": 21,
+        "r0_calibrated": 21,
+        "r0_calibrated_graph": 21,
+        "r0_graph": 21
+      },
+      "ms": {
+        "fast": 13.535,
+        "fast_graph": 8.3904,
+        "main": 15.901399999999999,
+        "main_graph": 10.5594,
+        "off": 8.3113,
+        "off_graph": 3.9913,
+        "r0": 7.9498,
+        "r0_calibrated": 17.2191,
+        "r0_calibrated_graph": 14.5999,
+        "r0_graph": 3.4469
+      },
+      "name": "inclusion_225.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "fast_graph",
+        "fast",
+        "main_graph",
+        "main",
+        "r0",
+        "off_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 28,
+        "fast_graph": 28,
+        "main": 28,
+        "main_graph": 28,
+        "off": 28,
+        "off_graph": 28,
+        "r0": 40,
+        "r0_calibrated": 40,
+        "r0_calibrated_graph": 40,
+        "r0_graph": 40
+      },
+      "ms": {
+        "fast": 15.3851,
+        "fast_graph": 7.9536,
+        "main": 17.7795,
+        "main_graph": 11.253499999999999,
+        "off": 8.5072,
+        "off_graph": 4.085999999999999,
+        "r0": 7.932499999999999,
+        "r0_calibrated": 21.362299999999998,
+        "r0_calibrated_graph": 14.0756,
+        "r0_graph": 3.5787999999999998
+      },
+      "name": "rolled-in_scale_41.jpg",
+      "order": [
+        "off_graph",
+        "off",
+        "fast_graph",
+        "r0_graph",
+        "r0",
+        "main_graph",
+        "main",
+        "fast",
+        "r0_calibrated_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 11,
+        "fast_graph": 11,
+        "main": 11,
+        "main_graph": 11,
+        "off": 11,
+        "off_graph": 11,
+        "r0": 11,
+        "r0_calibrated": 11,
+        "r0_calibrated_graph": 11,
+        "r0_graph": 11
+      },
+      "ms": {
+        "fast": 12.1663,
+        "fast_graph": 8.3745,
+        "main": 16.6587,
+        "main_graph": 11.1007,
+        "off": 9.387599999999999,
+        "off_graph": 4.0675,
+        "r0": 8.117799999999999,
+        "r0_calibrated": 17.2988,
+        "r0_calibrated_graph": 10.5086,
+        "r0_graph": 3.3510999999999997
+      },
+      "name": "scratches_122.jpg",
+      "order": [
+        "main",
+        "off",
+        "fast",
+        "off_graph",
+        "fast_graph",
+        "r0_calibrated",
+        "r0",
+        "r0_calibrated_graph",
+        "main_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 30,
+        "fast_graph": 30,
+        "main": 30,
+        "main_graph": 30,
+        "off": 30,
+        "off_graph": 30,
+        "r0": 40,
+        "r0_calibrated": 40,
+        "r0_calibrated_graph": 40,
+        "r0_graph": 40
+      },
+      "ms": {
+        "fast": 15.020199999999999,
+        "fast_graph": 8.2016,
+        "main": 15.9056,
+        "main_graph": 10.177399999999999,
+        "off": 8.4027,
+        "off_graph": 3.8558999999999997,
+        "r0": 8.0084,
+        "r0_calibrated": 15.616499999999998,
+        "r0_calibrated_graph": 9.9651,
+        "r0_graph": 3.6227
+      },
+      "name": "rolled-in_scale_151.jpg",
+      "order": [
+        "main",
+        "r0",
+        "fast_graph",
+        "fast",
+        "r0_graph",
+        "off",
+        "main_graph",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "fast_graph": 38,
+        "main": 38,
+        "main_graph": 38,
+        "off": 38,
+        "off_graph": 38,
+        "r0": 33,
+        "r0_calibrated": 33,
+        "r0_calibrated_graph": 33,
+        "r0_graph": 33
+      },
+      "ms": {
+        "fast": 13.548399999999999,
+        "fast_graph": 8.3039,
+        "main": 15.2539,
+        "main_graph": 10.9607,
+        "off": 8.9736,
+        "off_graph": 3.8543,
+        "r0": 8.9187,
+        "r0_calibrated": 16.5228,
+        "r0_calibrated_graph": 9.9248,
+        "r0_graph": 3.3951
+      },
+      "name": "rolled-in_scale_82.jpg",
+      "order": [
+        "fast_graph",
+        "r0_calibrated_graph",
+        "main_graph",
+        "off_graph",
+        "fast",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "off",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "fast_graph": 7,
+        "main": 7,
+        "main_graph": 7,
+        "off": 7,
+        "off_graph": 7,
+        "r0": 45,
+        "r0_calibrated": 45,
+        "r0_calibrated_graph": 45,
+        "r0_graph": 45
+      },
+      "ms": {
+        "fast": 16.5121,
+        "fast_graph": 8.1989,
+        "main": 25.233,
+        "main_graph": 10.6772,
+        "off": 14.7179,
+        "off_graph": 3.8163,
+        "r0": 15.811499999999999,
+        "r0_calibrated": 18.9128,
+        "r0_calibrated_graph": 10.7262,
+        "r0_graph": 4.6646
+      },
+      "name": "pitted_surface_51.jpg",
+      "order": [
+        "off_graph",
+        "fast_graph",
+        "main_graph",
+        "r0",
+        "off",
+        "r0_graph",
+        "main",
+        "r0_calibrated_graph",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 23,
+        "fast_graph": 23,
+        "main": 23,
+        "main_graph": 23,
+        "off": 23,
+        "off_graph": 23,
+        "r0": 22,
+        "r0_calibrated": 22,
+        "r0_calibrated_graph": 22,
+        "r0_graph": 22
+      },
+      "ms": {
+        "fast": 23.7392,
+        "fast_graph": 8.3856,
+        "main": 19.6436,
+        "main_graph": 10.6366,
+        "off": 10.325199999999999,
+        "off_graph": 3.6812,
+        "r0": 8.7792,
+        "r0_calibrated": 18.702299999999997,
+        "r0_calibrated_graph": 11.6939,
+        "r0_graph": 4.0629
+      },
+      "name": "scratches_174.jpg",
+      "order": [
+        "fast",
+        "main",
+        "off",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "main_graph",
+        "r0",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 91,
+        "fast_graph": 91,
+        "main": 91,
+        "main_graph": 91,
+        "off": 91,
+        "off_graph": 91,
+        "r0": 120,
+        "r0_calibrated": 120,
+        "r0_calibrated_graph": 120,
+        "r0_graph": 120
+      },
+      "ms": {
+        "fast": 20.8478,
+        "fast_graph": 10.311399999999999,
+        "main": 17.5279,
+        "main_graph": 12.479999999999999,
+        "off": 8.2705,
+        "off_graph": 4.5816,
+        "r0": 17.3038,
+        "r0_calibrated": 17.3124,
+        "r0_calibrated_graph": 12.5422,
+        "r0_graph": 3.5827999999999998
+      },
+      "name": "crazing_281.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "fast_graph",
+        "r0_graph",
+        "main_graph",
+        "off",
+        "r0_calibrated",
+        "r0",
+        "fast",
+        "main",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 62,
+        "fast_graph": 62,
+        "main": 62,
+        "main_graph": 62,
+        "off": 62,
+        "off_graph": 62,
+        "r0": 89,
+        "r0_calibrated": 89,
+        "r0_calibrated_graph": 89,
+        "r0_graph": 89
+      },
+      "ms": {
+        "fast": 11.995,
+        "fast_graph": 8.0992,
+        "main": 16.3341,
+        "main_graph": 11.485,
+        "off": 8.5609,
+        "off_graph": 3.7811,
+        "r0": 9.015699999999999,
+        "r0_calibrated": 15.5315,
+        "r0_calibrated_graph": 10.5061,
+        "r0_graph": 3.7561
+      },
+      "name": "crazing_4.jpg",
+      "order": [
+        "fast_graph",
+        "main_graph",
+        "r0_calibrated",
+        "r0",
+        "off",
+        "fast",
+        "off_graph",
+        "r0_calibrated_graph",
+        "main",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 108,
+        "fast_graph": 108,
+        "main": 108,
+        "main_graph": 108,
+        "off": 108,
+        "off_graph": 108,
+        "r0": 140,
+        "r0_calibrated": 140,
+        "r0_calibrated_graph": 140,
+        "r0_graph": 140
+      },
+      "ms": {
+        "fast": 14.2503,
+        "fast_graph": 8.4651,
+        "main": 16.322499999999998,
+        "main_graph": 11.030299999999999,
+        "off": 13.473099999999999,
+        "off_graph": 4.0588999999999995,
+        "r0": 9.408,
+        "r0_calibrated": 17.115,
+        "r0_calibrated_graph": 11.9115,
+        "r0_graph": 3.3821
+      },
+      "name": "crazing_148.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "off",
+        "main_graph",
+        "main",
+        "off_graph",
+        "r0_graph",
+        "r0",
+        "r0_calibrated",
+        "fast_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 33,
+        "fast_graph": 33,
+        "main": 33,
+        "main_graph": 33,
+        "off": 33,
+        "off_graph": 33,
+        "r0": 39,
+        "r0_calibrated": 39,
+        "r0_calibrated_graph": 39,
+        "r0_graph": 39
+      },
+      "ms": {
+        "fast": 15.8805,
+        "fast_graph": 8.1671,
+        "main": 15.8536,
+        "main_graph": 13.4529,
+        "off": 14.6855,
+        "off_graph": 3.9415999999999998,
+        "r0": 8.729899999999999,
+        "r0_calibrated": 14.4475,
+        "r0_calibrated_graph": 13.391,
+        "r0_graph": 3.6654999999999998
+      },
+      "name": "rolled-in_scale_197.jpg",
+      "order": [
+        "off",
+        "fast_graph",
+        "r0",
+        "main_graph",
+        "fast",
+        "r0_calibrated",
+        "off_graph",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 26,
+        "fast_graph": 26,
+        "main": 26,
+        "main_graph": 26,
+        "off": 26,
+        "off_graph": 26,
+        "r0": 31,
+        "r0_calibrated": 31,
+        "r0_calibrated_graph": 31,
+        "r0_graph": 31
+      },
+      "ms": {
+        "fast": 19.9343,
+        "fast_graph": 10.751,
+        "main": 19.513199999999998,
+        "main_graph": 10.219199999999999,
+        "off": 8.6302,
+        "off_graph": 4.5525,
+        "r0": 7.9013,
+        "r0_calibrated": 15.8349,
+        "r0_calibrated_graph": 10.5855,
+        "r0_graph": 3.4778
+      },
+      "name": "pitted_surface_126.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "fast",
+        "r0",
+        "r0_graph",
+        "main_graph",
+        "main",
+        "fast_graph",
+        "off_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 80,
+        "fast_graph": 80,
+        "main": 80,
+        "main_graph": 80,
+        "off": 80,
+        "off_graph": 80,
+        "r0": 102,
+        "r0_calibrated": 102,
+        "r0_calibrated_graph": 102,
+        "r0_graph": 102
+      },
+      "ms": {
+        "fast": 14.2281,
+        "fast_graph": 8.869399999999999,
+        "main": 16.1679,
+        "main_graph": 13.3548,
+        "off": 9.503599999999999,
+        "off_graph": 3.9398999999999997,
+        "r0": 12.0968,
+        "r0_calibrated": 28.159699999999997,
+        "r0_calibrated_graph": 13.944899999999999,
+        "r0_graph": 3.9240999999999997
+      },
+      "name": "crazing_163.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0",
+        "main_graph",
+        "r0_graph",
+        "fast_graph",
+        "off",
+        "main",
+        "off_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 92,
+        "fast_graph": 92,
+        "main": 92,
+        "main_graph": 92,
+        "off": 92,
+        "off_graph": 92,
+        "r0": 113,
+        "r0_calibrated": 113,
+        "r0_calibrated_graph": 113,
+        "r0_graph": 113
+      },
+      "ms": {
+        "fast": 15.548499999999999,
+        "fast_graph": 7.755,
+        "main": 25.5601,
+        "main_graph": 14.4385,
+        "off": 8.3334,
+        "off_graph": 3.7076,
+        "r0": 7.8157,
+        "r0_calibrated": 20.0333,
+        "r0_calibrated_graph": 11.328299999999999,
+        "r0_graph": 3.7988999999999997
+      },
+      "name": "crazing_173.jpg",
+      "order": [
+        "r0_graph",
+        "main",
+        "fast",
+        "main_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "r0",
+        "off_graph",
+        "r0_calibrated_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 33,
+        "fast_graph": 33,
+        "main": 33,
+        "main_graph": 33,
+        "off": 33,
+        "off_graph": 33,
+        "r0": 34,
+        "r0_calibrated": 34,
+        "r0_calibrated_graph": 34,
+        "r0_graph": 34
+      },
+      "ms": {
+        "fast": 17.2274,
+        "fast_graph": 9.232199999999999,
+        "main": 22.6495,
+        "main_graph": 12.2801,
+        "off": 8.0045,
+        "off_graph": 3.7518,
+        "r0": 8.7896,
+        "r0_calibrated": 14.9726,
+        "r0_calibrated_graph": 9.950899999999999,
+        "r0_graph": 3.4421999999999997
+      },
+      "name": "inclusion_193.jpg",
+      "order": [
+        "main",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "r0",
+        "off",
+        "r0_graph",
+        "off_graph",
+        "fast",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 6,
+        "fast_graph": 6,
+        "main": 6,
+        "main_graph": 6,
+        "off": 6,
+        "off_graph": 6,
+        "r0": 23,
+        "r0_calibrated": 23,
+        "r0_calibrated_graph": 23,
+        "r0_graph": 23
+      },
+      "ms": {
+        "fast": 17.3998,
+        "fast_graph": 7.7623999999999995,
+        "main": 14.861699999999999,
+        "main_graph": 10.8821,
+        "off": 11.577499999999999,
+        "off_graph": 3.7386,
+        "r0": 10.0682,
+        "r0_calibrated": 14.6098,
+        "r0_calibrated_graph": 11.415,
+        "r0_graph": 3.746
+      },
+      "name": "pitted_surface_158.jpg",
+      "order": [
+        "main_graph",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "off",
+        "fast_graph",
+        "r0_graph",
+        "off_graph",
+        "fast",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "fast_graph": 12,
+        "main": 12,
+        "main_graph": 12,
+        "off": 12,
+        "off_graph": 12,
+        "r0": 18,
+        "r0_calibrated": 18,
+        "r0_calibrated_graph": 18,
+        "r0_graph": 18
+      },
+      "ms": {
+        "fast": 12.1836,
+        "fast_graph": 8.1478,
+        "main": 20.147399999999998,
+        "main_graph": 10.939,
+        "off": 8.4056,
+        "off_graph": 3.8722,
+        "r0": 11.420399999999999,
+        "r0_calibrated": 13.495999999999999,
+        "r0_calibrated_graph": 9.1794,
+        "r0_graph": 3.3045
+      },
+      "name": "rolled-in_scale_119.jpg",
+      "order": [
+        "off_graph",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "main_graph",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "off",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 89,
+        "fast_graph": 89,
+        "main": 89,
+        "main_graph": 89,
+        "off": 89,
+        "off_graph": 89,
+        "r0": 133,
+        "r0_calibrated": 133,
+        "r0_calibrated_graph": 133,
+        "r0_graph": 133
+      },
+      "ms": {
+        "fast": 20.5967,
+        "fast_graph": 9.3436,
+        "main": 15.0558,
+        "main_graph": 12.4093,
+        "off": 8.5756,
+        "off_graph": 3.8568,
+        "r0": 16.5262,
+        "r0_calibrated": 16.9274,
+        "r0_calibrated_graph": 11.1693,
+        "r0_graph": 3.3655
+      },
+      "name": "pitted_surface_53.jpg",
+      "order": [
+        "fast_graph",
+        "fast",
+        "main_graph",
+        "r0",
+        "r0_graph",
+        "off",
+        "off_graph",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 25,
+        "fast_graph": 25,
+        "main": 25,
+        "main_graph": 25,
+        "off": 25,
+        "off_graph": 25,
+        "r0": 36,
+        "r0_calibrated": 36,
+        "r0_calibrated_graph": 36,
+        "r0_graph": 36
+      },
+      "ms": {
+        "fast": 11.6792,
+        "fast_graph": 7.673,
+        "main": 14.560099999999998,
+        "main_graph": 10.3479,
+        "off": 9.049,
+        "off_graph": 4.5184999999999995,
+        "r0": 8.0766,
+        "r0_calibrated": 14.859599999999999,
+        "r0_calibrated_graph": 9.8311,
+        "r0_graph": 3.3213
+      },
+      "name": "pitted_surface_36.jpg",
+      "order": [
+        "fast",
+        "main",
+        "r0_graph",
+        "r0_calibrated",
+        "off_graph",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "r0",
+        "main_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "fast_graph": 24,
+        "main": 24,
+        "main_graph": 24,
+        "off": 24,
+        "off_graph": 24,
+        "r0": 31,
+        "r0_calibrated": 31,
+        "r0_calibrated_graph": 31,
+        "r0_graph": 31
+      },
+      "ms": {
+        "fast": 31.304499999999997,
+        "fast_graph": 8.092699999999999,
+        "main": 17.0871,
+        "main_graph": 12.6037,
+        "off": 12.607299999999999,
+        "off_graph": 4.0806,
+        "r0": 13.101799999999999,
+        "r0_calibrated": 15.9977,
+        "r0_calibrated_graph": 10.1518,
+        "r0_graph": 3.5719999999999996
+      },
+      "name": "scratches_132.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "off",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "main_graph",
+        "main",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "fast_graph": 7,
+        "main": 7,
+        "main_graph": 7,
+        "off": 7,
+        "off_graph": 7,
+        "r0": 26,
+        "r0_calibrated": 26,
+        "r0_calibrated_graph": 26,
+        "r0_graph": 26
+      },
+      "ms": {
+        "fast": 12.9965,
+        "fast_graph": 7.525099999999999,
+        "main": 25.9777,
+        "main_graph": 10.9972,
+        "off": 8.553799999999999,
+        "off_graph": 3.9879,
+        "r0": 9.0844,
+        "r0_calibrated": 14.589599999999999,
+        "r0_calibrated_graph": 10.3363,
+        "r0_graph": 3.5010999999999997
+      },
+      "name": "pitted_surface_40.jpg",
+      "order": [
+        "main",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "off",
+        "fast",
+        "main_graph",
+        "r0",
+        "fast_graph",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 70,
+        "fast_graph": 70,
+        "main": 70,
+        "main_graph": 70,
+        "off": 70,
+        "off_graph": 70,
+        "r0": 105,
+        "r0_calibrated": 105,
+        "r0_calibrated_graph": 105,
+        "r0_graph": 105
+      },
+      "ms": {
+        "fast": 13.8408,
+        "fast_graph": 8.751,
+        "main": 14.8584,
+        "main_graph": 10.5974,
+        "off": 8.5465,
+        "off_graph": 3.9433,
+        "r0": 7.5819,
+        "r0_calibrated": 15.4964,
+        "r0_calibrated_graph": 10.6107,
+        "r0_graph": 3.2731999999999997
+      },
+      "name": "pitted_surface_150.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "fast_graph",
+        "r0_calibrated",
+        "off_graph",
+        "off",
+        "main",
+        "r0",
+        "r0_graph",
+        "main_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 34,
+        "fast_graph": 34,
+        "main": 34,
+        "main_graph": 34,
+        "off": 34,
+        "off_graph": 34,
+        "r0": 33,
+        "r0_calibrated": 33,
+        "r0_calibrated_graph": 33,
+        "r0_graph": 33
+      },
+      "ms": {
+        "fast": 12.8128,
+        "fast_graph": 8.129299999999999,
+        "main": 16.2468,
+        "main_graph": 14.625,
+        "off": 9.0635,
+        "off_graph": 3.7075,
+        "r0": 8.4801,
+        "r0_calibrated": 16.1444,
+        "r0_calibrated_graph": 10.0987,
+        "r0_graph": 3.5126999999999997
+      },
+      "name": "patches_125.jpg",
+      "order": [
+        "fast_graph",
+        "r0_graph",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "off",
+        "off_graph",
+        "main",
+        "main_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 40,
+        "fast_graph": 40,
+        "main": 40,
+        "main_graph": 40,
+        "off": 40,
+        "off_graph": 40,
+        "r0": 54,
+        "r0_calibrated": 54,
+        "r0_calibrated_graph": 54,
+        "r0_graph": 54
+      },
+      "ms": {
+        "fast": 17.7653,
+        "fast_graph": 7.6633,
+        "main": 17.194599999999998,
+        "main_graph": 10.845099999999999,
+        "off": 8.222299999999999,
+        "off_graph": 3.78,
+        "r0": 8.181099999999999,
+        "r0_calibrated": 18.9875,
+        "r0_calibrated_graph": 11.509,
+        "r0_graph": 3.3686
+      },
+      "name": "rolled-in_scale_280.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated_graph",
+        "off",
+        "off_graph",
+        "main_graph",
+        "main",
+        "r0",
+        "r0_graph",
+        "r0_calibrated",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 79,
+        "fast_graph": 79,
+        "main": 79,
+        "main_graph": 79,
+        "off": 79,
+        "off_graph": 79,
+        "r0": 122,
+        "r0_calibrated": 122,
+        "r0_calibrated_graph": 122,
+        "r0_graph": 122
+      },
+      "ms": {
+        "fast": 19.3481,
+        "fast_graph": 11.072999999999999,
+        "main": 20.7635,
+        "main_graph": 13.994499999999999,
+        "off": 8.2758,
+        "off_graph": 3.7119,
+        "r0": 8.3288,
+        "r0_calibrated": 17.5793,
+        "r0_calibrated_graph": 12.1297,
+        "r0_graph": 3.6641
+      },
+      "name": "crazing_203.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "r0_graph",
+        "fast",
+        "main",
+        "r0",
+        "off_graph",
+        "r0_calibrated_graph",
+        "main_graph",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "fast_graph": 12,
+        "main": 12,
+        "main_graph": 12,
+        "off": 12,
+        "off_graph": 12,
+        "r0": 40,
+        "r0_calibrated": 40,
+        "r0_calibrated_graph": 40,
+        "r0_graph": 40
+      },
+      "ms": {
+        "fast": 11.9127,
+        "fast_graph": 9.2202,
+        "main": 14.188799999999999,
+        "main_graph": 10.2814,
+        "off": 7.9146,
+        "off_graph": 4.1147,
+        "r0": 8.925799999999999,
+        "r0_calibrated": 17.307299999999998,
+        "r0_calibrated_graph": 10.0961,
+        "r0_graph": 3.4345
+      },
+      "name": "patches_164.jpg",
+      "order": [
+        "r0_calibrated",
+        "off_graph",
+        "main",
+        "r0_graph",
+        "off",
+        "main_graph",
+        "r0",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 26,
+        "fast_graph": 26,
+        "main": 26,
+        "main_graph": 26,
+        "off": 26,
+        "off_graph": 26,
+        "r0": 34,
+        "r0_calibrated": 34,
+        "r0_calibrated_graph": 34,
+        "r0_graph": 34
+      },
+      "ms": {
+        "fast": 16.8138,
+        "fast_graph": 8.7172,
+        "main": 14.1343,
+        "main_graph": 10.368699999999999,
+        "off": 8.0292,
+        "off_graph": 3.7824,
+        "r0": 12.681099999999999,
+        "r0_calibrated": 21.496399999999998,
+        "r0_calibrated_graph": 10.262699999999999,
+        "r0_graph": 3.3815999999999997
+      },
+      "name": "scratches_269.jpg",
+      "order": [
+        "off_graph",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "main_graph",
+        "off",
+        "main",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 54,
+        "fast_graph": 54,
+        "main": 54,
+        "main_graph": 54,
+        "off": 54,
+        "off_graph": 54,
+        "r0": 68,
+        "r0_calibrated": 68,
+        "r0_calibrated_graph": 68,
+        "r0_graph": 68
+      },
+      "ms": {
+        "fast": 16.1207,
+        "fast_graph": 8.9996,
+        "main": 16.258499999999998,
+        "main_graph": 13.2432,
+        "off": 9.4505,
+        "off_graph": 3.8785,
+        "r0": 7.6235,
+        "r0_calibrated": 15.372599999999998,
+        "r0_calibrated_graph": 9.7495,
+        "r0_graph": 3.8651999999999997
+      },
+      "name": "patches_30.jpg",
+      "order": [
+        "r0_graph",
+        "off",
+        "r0",
+        "off_graph",
+        "main",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "main_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 17,
+        "fast_graph": 17,
+        "main": 17,
+        "main_graph": 17,
+        "off": 17,
+        "off_graph": 17,
+        "r0": 12,
+        "r0_calibrated": 12,
+        "r0_calibrated_graph": 12,
+        "r0_graph": 12
+      },
+      "ms": {
+        "fast": 13.0674,
+        "fast_graph": 8.295,
+        "main": 14.8849,
+        "main_graph": 10.158199999999999,
+        "off": 9.212299999999999,
+        "off_graph": 3.7199,
+        "r0": 11.1473,
+        "r0_calibrated": 14.4269,
+        "r0_calibrated_graph": 10.1123,
+        "r0_graph": 3.3541999999999996
+      },
+      "name": "scratches_6.jpg",
+      "order": [
+        "fast_graph",
+        "r0_calibrated",
+        "r0",
+        "off_graph",
+        "main",
+        "fast",
+        "r0_graph",
+        "off",
+        "r0_calibrated_graph",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 6,
+        "fast_graph": 6,
+        "main": 6,
+        "main_graph": 6,
+        "off": 6,
+        "off_graph": 6,
+        "r0": 16,
+        "r0_calibrated": 16,
+        "r0_calibrated_graph": 16,
+        "r0_graph": 16
+      },
+      "ms": {
+        "fast": 15.7225,
+        "fast_graph": 7.6118999999999994,
+        "main": 21.7141,
+        "main_graph": 10.7739,
+        "off": 15.679499999999999,
+        "off_graph": 3.7586,
+        "r0": 10.762699999999999,
+        "r0_calibrated": 16.1604,
+        "r0_calibrated_graph": 10.904399999999999,
+        "r0_graph": 4.1564
+      },
+      "name": "patches_258.jpg",
+      "order": [
+        "r0",
+        "main_graph",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "off",
+        "main",
+        "r0_graph",
+        "fast",
+        "off_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 27,
+        "fast_graph": 27,
+        "main": 27,
+        "main_graph": 27,
+        "off": 27,
+        "off_graph": 27,
+        "r0": 30,
+        "r0_calibrated": 30,
+        "r0_calibrated_graph": 30,
+        "r0_graph": 30
+      },
+      "ms": {
+        "fast": 17.3312,
+        "fast_graph": 7.9475999999999996,
+        "main": 16.0188,
+        "main_graph": 10.4488,
+        "off": 10.0084,
+        "off_graph": 3.8434,
+        "r0": 8.68,
+        "r0_calibrated": 16.8657,
+        "r0_calibrated_graph": 10.3833,
+        "r0_graph": 3.4734
+      },
+      "name": "inclusion_260.jpg",
+      "order": [
+        "off",
+        "main_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "r0_graph",
+        "off_graph",
+        "r0_calibrated_graph",
+        "r0",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 21,
+        "fast_graph": 21,
+        "main": 21,
+        "main_graph": 21,
+        "off": 21,
+        "off_graph": 21,
+        "r0": 23,
+        "r0_calibrated": 23,
+        "r0_calibrated_graph": 23,
+        "r0_graph": 23
+      },
+      "ms": {
+        "fast": 12.8256,
+        "fast_graph": 7.7123,
+        "main": 15.433,
+        "main_graph": 9.8714,
+        "off": 12.844199999999999,
+        "off_graph": 4.524,
+        "r0": 8.360899999999999,
+        "r0_calibrated": 15.8685,
+        "r0_calibrated_graph": 9.9516,
+        "r0_graph": 3.4368
+      },
+      "name": "scratches_118.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "main",
+        "r0",
+        "off_graph",
+        "fast_graph",
+        "fast",
+        "off",
+        "main_graph",
+        "r0_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 22,
+        "fast_graph": 22,
+        "main": 22,
+        "main_graph": 22,
+        "off": 22,
+        "off_graph": 22,
+        "r0": 38,
+        "r0_calibrated": 38,
+        "r0_calibrated_graph": 38,
+        "r0_graph": 38
+      },
+      "ms": {
+        "fast": 14.6436,
+        "fast_graph": 7.7821,
+        "main": 20.1467,
+        "main_graph": 10.2316,
+        "off": 11.650599999999999,
+        "off_graph": 3.6298999999999997,
+        "r0": 7.803599999999999,
+        "r0_calibrated": 15.2157,
+        "r0_calibrated_graph": 11.4415,
+        "r0_graph": 3.5866
+      },
+      "name": "scratches_282.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "main",
+        "fast_graph",
+        "off",
+        "off_graph",
+        "main_graph",
+        "fast",
+        "r0_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 26,
+        "fast_graph": 26,
+        "main": 26,
+        "main_graph": 26,
+        "off": 26,
+        "off_graph": 26,
+        "r0": 37,
+        "r0_calibrated": 37,
+        "r0_calibrated_graph": 37,
+        "r0_graph": 37
+      },
+      "ms": {
+        "fast": 14.8204,
+        "fast_graph": 9.3943,
+        "main": 21.654799999999998,
+        "main_graph": 9.649,
+        "off": 9.5739,
+        "off_graph": 4.6812,
+        "r0": 14.6897,
+        "r0_calibrated": 14.0887,
+        "r0_calibrated_graph": 9.3354,
+        "r0_graph": 3.4118
+      },
+      "name": "rolled-in_scale_71.jpg",
+      "order": [
+        "fast",
+        "off_graph",
+        "off",
+        "fast_graph",
+        "r0",
+        "main",
+        "r0_calibrated",
+        "r0_graph",
+        "main_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 99,
+        "fast_graph": 99,
+        "main": 99,
+        "main_graph": 99,
+        "off": 99,
+        "off_graph": 99,
+        "r0": 120,
+        "r0_calibrated": 120,
+        "r0_calibrated_graph": 120,
+        "r0_graph": 120
+      },
+      "ms": {
+        "fast": 14.0141,
+        "fast_graph": 9.7896,
+        "main": 15.4437,
+        "main_graph": 12.8364,
+        "off": 13.4111,
+        "off_graph": 4.0211,
+        "r0": 10.7097,
+        "r0_calibrated": 14.891,
+        "r0_calibrated_graph": 10.663599999999999,
+        "r0_graph": 3.5334999999999996
+      },
+      "name": "crazing_230.jpg",
+      "order": [
+        "off_graph",
+        "fast",
+        "off",
+        "fast_graph",
+        "main_graph",
+        "r0_graph",
+        "r0",
+        "r0_calibrated_graph",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 17,
+        "fast_graph": 17,
+        "main": 17,
+        "main_graph": 17,
+        "off": 17,
+        "off_graph": 17,
+        "r0": 13,
+        "r0_calibrated": 13,
+        "r0_calibrated_graph": 13,
+        "r0_graph": 13
+      },
+      "ms": {
+        "fast": 14.9215,
+        "fast_graph": 7.9418999999999995,
+        "main": 15.7607,
+        "main_graph": 11.748299999999999,
+        "off": 8.2191,
+        "off_graph": 3.6948,
+        "r0": 8.4885,
+        "r0_calibrated": 16.290599999999998,
+        "r0_calibrated_graph": 15.7404,
+        "r0_graph": 3.4299
+      },
+      "name": "inclusion_192.jpg",
+      "order": [
+        "r0_calibrated",
+        "fast_graph",
+        "main",
+        "r0_graph",
+        "off_graph",
+        "r0",
+        "r0_calibrated_graph",
+        "fast",
+        "main_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "fast_graph": 7,
+        "main": 7,
+        "main_graph": 7,
+        "off": 7,
+        "off_graph": 7,
+        "r0": 6,
+        "r0_calibrated": 6,
+        "r0_calibrated_graph": 6,
+        "r0_graph": 6
+      },
+      "ms": {
+        "fast": 18.881,
+        "fast_graph": 7.816,
+        "main": 20.4312,
+        "main_graph": 9.92,
+        "off": 13.6502,
+        "off_graph": 3.6822999999999997,
+        "r0": 8.8781,
+        "r0_calibrated": 15.1105,
+        "r0_calibrated_graph": 10.62,
+        "r0_graph": 3.3192
+      },
+      "name": "inclusion_138.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "off",
+        "fast",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off_graph",
+        "r0",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 89,
+        "fast_graph": 89,
+        "main": 89,
+        "main_graph": 89,
+        "off": 89,
+        "off_graph": 89,
+        "r0": 119,
+        "r0_calibrated": 119,
+        "r0_calibrated_graph": 119,
+        "r0_graph": 119
+      },
+      "ms": {
+        "fast": 15.797099999999999,
+        "fast_graph": 7.9086,
+        "main": 15.618699999999999,
+        "main_graph": 11.1062,
+        "off": 9.019,
+        "off_graph": 4.0344,
+        "r0": 8.1318,
+        "r0_calibrated": 15.8882,
+        "r0_calibrated_graph": 10.5396,
+        "r0_graph": 3.4783999999999997
+      },
+      "name": "crazing_249.jpg",
+      "order": [
+        "off",
+        "r0_graph",
+        "r0_calibrated",
+        "off_graph",
+        "main_graph",
+        "r0_calibrated_graph",
+        "main",
+        "fast_graph",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 71,
+        "fast_graph": 71,
+        "main": 71,
+        "main_graph": 71,
+        "off": 71,
+        "off_graph": 71,
+        "r0": 87,
+        "r0_calibrated": 87,
+        "r0_calibrated_graph": 87,
+        "r0_graph": 87
+      },
+      "ms": {
+        "fast": 13.114199999999999,
+        "fast_graph": 8.154399999999999,
+        "main": 17.3063,
+        "main_graph": 16.378899999999998,
+        "off": 11.9805,
+        "off_graph": 3.8973,
+        "r0": 7.8850999999999996,
+        "r0_calibrated": 15.6802,
+        "r0_calibrated_graph": 11.5567,
+        "r0_graph": 3.469
+      },
+      "name": "crazing_228.jpg",
+      "order": [
+        "fast",
+        "off_graph",
+        "r0",
+        "fast_graph",
+        "r0_calibrated",
+        "off",
+        "main",
+        "main_graph",
+        "r0_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 43,
+        "fast_graph": 43,
+        "main": 43,
+        "main_graph": 43,
+        "off": 43,
+        "off_graph": 43,
+        "r0": 49,
+        "r0_calibrated": 49,
+        "r0_calibrated_graph": 49,
+        "r0_graph": 49
+      },
+      "ms": {
+        "fast": 12.6306,
+        "fast_graph": 7.7344,
+        "main": 17.0395,
+        "main_graph": 11.7068,
+        "off": 8.777899999999999,
+        "off_graph": 4.2783,
+        "r0": 7.8438,
+        "r0_calibrated": 15.9598,
+        "r0_calibrated_graph": 10.8492,
+        "r0_graph": 3.3762999999999996
+      },
+      "name": "rolled-in_scale_227.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "main_graph",
+        "r0",
+        "fast",
+        "fast_graph",
+        "r0_graph",
+        "main",
+        "off",
+        "r0_calibrated",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 21,
+        "fast_graph": 21,
+        "main": 21,
+        "main_graph": 21,
+        "off": 21,
+        "off_graph": 21,
+        "r0": 24,
+        "r0_calibrated": 24,
+        "r0_calibrated_graph": 24,
+        "r0_graph": 24
+      },
+      "ms": {
+        "fast": 16.511,
+        "fast_graph": 8.5284,
+        "main": 15.377799999999999,
+        "main_graph": 10.8277,
+        "off": 9.2857,
+        "off_graph": 4.2542,
+        "r0": 9.7545,
+        "r0_calibrated": 15.7332,
+        "r0_calibrated_graph": 10.2098,
+        "r0_graph": 3.7094
+      },
+      "name": "inclusion_198.jpg",
+      "order": [
+        "fast_graph",
+        "main_graph",
+        "main",
+        "r0",
+        "off_graph",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 110,
+        "fast_graph": 110,
+        "main": 110,
+        "main_graph": 110,
+        "off": 110,
+        "off_graph": 110,
+        "r0": 133,
+        "r0_calibrated": 133,
+        "r0_calibrated_graph": 133,
+        "r0_graph": 133
+      },
+      "ms": {
+        "fast": 14.921199999999999,
+        "fast_graph": 8.594199999999999,
+        "main": 16.3445,
+        "main_graph": 11.656699999999999,
+        "off": 8.5223,
+        "off_graph": 3.8945,
+        "r0": 7.4342,
+        "r0_calibrated": 14.970799999999999,
+        "r0_calibrated_graph": 13.6535,
+        "r0_graph": 3.3573
+      },
+      "name": "crazing_129.jpg",
+      "order": [
+        "off_graph",
+        "main",
+        "r0_calibrated_graph",
+        "main_graph",
+        "off",
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "fast_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 35,
+        "fast_graph": 35,
+        "main": 35,
+        "main_graph": 35,
+        "off": 35,
+        "off_graph": 35,
+        "r0": 43,
+        "r0_calibrated": 43,
+        "r0_calibrated_graph": 43,
+        "r0_graph": 43
+      },
+      "ms": {
+        "fast": 14.651499999999999,
+        "fast_graph": 9.4884,
+        "main": 23.103199999999998,
+        "main_graph": 11.543099999999999,
+        "off": 11.347199999999999,
+        "off_graph": 4.5534,
+        "r0": 8.3527,
+        "r0_calibrated": 18.563599999999997,
+        "r0_calibrated_graph": 11.5682,
+        "r0_graph": 4.0735
+      },
+      "name": "rolled-in_scale_131.jpg",
+      "order": [
+        "off_graph",
+        "main",
+        "fast_graph",
+        "off",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "main_graph",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 34,
+        "fast_graph": 34,
+        "main": 34,
+        "main_graph": 34,
+        "off": 34,
+        "off_graph": 34,
+        "r0": 31,
+        "r0_calibrated": 31,
+        "r0_calibrated_graph": 31,
+        "r0_graph": 31
+      },
+      "ms": {
+        "fast": 15.002899999999999,
+        "fast_graph": 8.5063,
+        "main": 16.5291,
+        "main_graph": 15.0739,
+        "off": 13.761099999999999,
+        "off_graph": 4.0912999999999995,
+        "r0": 9.7705,
+        "r0_calibrated": 22.8199,
+        "r0_calibrated_graph": 11.633,
+        "r0_graph": 3.4152
+      },
+      "name": "inclusion_114.jpg",
+      "order": [
+        "r0_graph",
+        "main_graph",
+        "fast",
+        "off_graph",
+        "fast_graph",
+        "r0",
+        "off",
+        "main",
+        "r0_calibrated",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 51,
+        "fast_graph": 51,
+        "main": 51,
+        "main_graph": 51,
+        "off": 51,
+        "off_graph": 51,
+        "r0": 67,
+        "r0_calibrated": 67,
+        "r0_calibrated_graph": 67,
+        "r0_graph": 67
+      },
+      "ms": {
+        "fast": 13.510499999999999,
+        "fast_graph": 8.9808,
+        "main": 20.9831,
+        "main_graph": 15.055299999999999,
+        "off": 10.293899999999999,
+        "off_graph": 3.8550999999999997,
+        "r0": 7.9354,
+        "r0_calibrated": 22.113799999999998,
+        "r0_calibrated_graph": 13.497,
+        "r0_graph": 3.2066999999999997
+      },
+      "name": "rolled-in_scale_267.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "off_graph",
+        "r0_graph",
+        "r0",
+        "main_graph",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 69,
+        "fast_graph": 69,
+        "main": 69,
+        "main_graph": 69,
+        "off": 69,
+        "off_graph": 69,
+        "r0": 74,
+        "r0_calibrated": 74,
+        "r0_calibrated_graph": 74,
+        "r0_graph": 74
+      },
+      "ms": {
+        "fast": 13.668,
+        "fast_graph": 8.633899999999999,
+        "main": 22.5205,
+        "main_graph": 12.6977,
+        "off": 15.913599999999999,
+        "off_graph": 4.6573,
+        "r0": 10.3202,
+        "r0_calibrated": 18.252499999999998,
+        "r0_calibrated_graph": 10.554499999999999,
+        "r0_graph": 3.3091
+      },
+      "name": "rolled-in_scale_181.jpg",
+      "order": [
+        "fast",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "r0",
+        "off_graph",
+        "off",
+        "main_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "fast_graph": 9,
+        "main": 9,
+        "main_graph": 9,
+        "off": 9,
+        "off_graph": 9,
+        "r0": 15,
+        "r0_calibrated": 15,
+        "r0_calibrated_graph": 15,
+        "r0_graph": 15
+      },
+      "ms": {
+        "fast": 12.213799999999999,
+        "fast_graph": 9.2555,
+        "main": 15.568,
+        "main_graph": 10.2465,
+        "off": 10.9466,
+        "off_graph": 4.5008,
+        "r0": 12.486899999999999,
+        "r0_calibrated": 16.0373,
+        "r0_calibrated_graph": 9.0216,
+        "r0_graph": 4.2261
+      },
+      "name": "patches_107.jpg",
+      "order": [
+        "fast_graph",
+        "r0_calibrated_graph",
+        "main",
+        "fast",
+        "r0_calibrated",
+        "off",
+        "main_graph",
+        "r0",
+        "r0_graph",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "fast_graph": 38,
+        "main": 38,
+        "main_graph": 38,
+        "off": 38,
+        "off_graph": 38,
+        "r0": 37,
+        "r0_calibrated": 37,
+        "r0_calibrated_graph": 37,
+        "r0_graph": 37
+      },
+      "ms": {
+        "fast": 14.577499999999999,
+        "fast_graph": 8.1551,
+        "main": 17.201999999999998,
+        "main_graph": 10.8072,
+        "off": 9.2045,
+        "off_graph": 4.0931999999999995,
+        "r0": 9.7587,
+        "r0_calibrated": 16.6246,
+        "r0_calibrated_graph": 10.9915,
+        "r0_graph": 3.6393999999999997
+      },
+      "name": "rolled-in_scale_101.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "r0_graph",
+        "off_graph",
+        "main_graph",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "fast_graph": 9,
+        "main": 9,
+        "main_graph": 9,
+        "off": 9,
+        "off_graph": 9,
+        "r0": 8,
+        "r0_calibrated": 8,
+        "r0_calibrated_graph": 8,
+        "r0_graph": 8
+      },
+      "ms": {
+        "fast": 13.9367,
+        "fast_graph": 7.7013,
+        "main": 18.9636,
+        "main_graph": 10.1889,
+        "off": 12.2012,
+        "off_graph": 4.2363,
+        "r0": 8.7693,
+        "r0_calibrated": 19.7382,
+        "r0_calibrated_graph": 10.071299999999999,
+        "r0_graph": 3.5118
+      },
+      "name": "scratches_299.jpg",
+      "order": [
+        "off",
+        "fast_graph",
+        "main_graph",
+        "r0_calibrated",
+        "off_graph",
+        "r0",
+        "fast",
+        "r0_calibrated_graph",
+        "main",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 23,
+        "fast_graph": 23,
+        "main": 23,
+        "main_graph": 23,
+        "off": 23,
+        "off_graph": 23,
+        "r0": 12,
+        "r0_calibrated": 12,
+        "r0_calibrated_graph": 12,
+        "r0_graph": 12
+      },
+      "ms": {
+        "fast": 13.4735,
+        "fast_graph": 7.77,
+        "main": 21.6193,
+        "main_graph": 16.384999999999998,
+        "off": 13.854199999999999,
+        "off_graph": 5.1681,
+        "r0": 13.1322,
+        "r0_calibrated": 16.8184,
+        "r0_calibrated_graph": 10.1393,
+        "r0_graph": 3.2167999999999997
+      },
+      "name": "pitted_surface_10.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "fast",
+        "r0_calibrated",
+        "off_graph",
+        "r0_graph",
+        "main_graph",
+        "main",
+        "off",
+        "r0",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "fast_graph": 16,
+        "main": 16,
+        "main_graph": 16,
+        "off": 16,
+        "off_graph": 16,
+        "r0": 30,
+        "r0_calibrated": 30,
+        "r0_calibrated_graph": 30,
+        "r0_graph": 30
+      },
+      "ms": {
+        "fast": 12.2812,
+        "fast_graph": 8.0962,
+        "main": 18.0672,
+        "main_graph": 10.4727,
+        "off": 9.7159,
+        "off_graph": 3.9652999999999996,
+        "r0": 9.473799999999999,
+        "r0_calibrated": 16.3216,
+        "r0_calibrated_graph": 9.6777,
+        "r0_graph": 3.4711
+      },
+      "name": "scratches_128.jpg",
+      "order": [
+        "main",
+        "r0",
+        "off",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "fast",
+        "r0_graph",
+        "main_graph",
+        "off_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "fast_graph": 12,
+        "main": 12,
+        "main_graph": 12,
+        "off": 12,
+        "off_graph": 12,
+        "r0": 14,
+        "r0_calibrated": 14,
+        "r0_calibrated_graph": 14,
+        "r0_graph": 14
+      },
+      "ms": {
+        "fast": 14.722299999999999,
+        "fast_graph": 7.8408999999999995,
+        "main": 15.1676,
+        "main_graph": 10.2623,
+        "off": 9.7669,
+        "off_graph": 3.6568,
+        "r0": 8.447799999999999,
+        "r0_calibrated": 17.1771,
+        "r0_calibrated_graph": 9.8957,
+        "r0_graph": 4.7515
+      },
+      "name": "patches_95.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "main_graph",
+        "off",
+        "fast_graph",
+        "main",
+        "fast",
+        "r0",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 84,
+        "fast_graph": 84,
+        "main": 84,
+        "main_graph": 84,
+        "off": 84,
+        "off_graph": 84,
+        "r0": 99,
+        "r0_calibrated": 99,
+        "r0_calibrated_graph": 99,
+        "r0_graph": 99
+      },
+      "ms": {
+        "fast": 14.4786,
+        "fast_graph": 9.0491,
+        "main": 16.9254,
+        "main_graph": 11.481499999999999,
+        "off": 8.6866,
+        "off_graph": 4.9422,
+        "r0": 10.1058,
+        "r0_calibrated": 23.039199999999997,
+        "r0_calibrated_graph": 18.691,
+        "r0_graph": 3.5324999999999998
+      },
+      "name": "crazing_51.jpg",
+      "order": [
+        "off",
+        "main_graph",
+        "fast_graph",
+        "r0_graph",
+        "r0",
+        "fast",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "off_graph",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 56,
+        "fast_graph": 56,
+        "main": 56,
+        "main_graph": 56,
+        "off": 56,
+        "off_graph": 56,
+        "r0": 57,
+        "r0_calibrated": 57,
+        "r0_calibrated_graph": 57,
+        "r0_graph": 57
+      },
+      "ms": {
+        "fast": 21.4389,
+        "fast_graph": 8.2409,
+        "main": 17.642599999999998,
+        "main_graph": 11.2911,
+        "off": 8.436399999999999,
+        "off_graph": 3.9493,
+        "r0": 9.2484,
+        "r0_calibrated": 15.676499999999999,
+        "r0_calibrated_graph": 11.143099999999999,
+        "r0_graph": 3.6090999999999998
+      },
+      "name": "inclusion_12.jpg",
+      "order": [
+        "fast_graph",
+        "fast",
+        "r0_graph",
+        "main_graph",
+        "off",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "off_graph",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 11,
+        "fast_graph": 11,
+        "main": 11,
+        "main_graph": 11,
+        "off": 11,
+        "off_graph": 11,
+        "r0": 25,
+        "r0_calibrated": 25,
+        "r0_calibrated_graph": 25,
+        "r0_graph": 25
+      },
+      "ms": {
+        "fast": 19.2182,
+        "fast_graph": 7.0832,
+        "main": 16.7837,
+        "main_graph": 9.516,
+        "off": 9.5461,
+        "off_graph": 4.0991,
+        "r0": 9.052,
+        "r0_calibrated": 19.990299999999998,
+        "r0_calibrated_graph": 10.6312,
+        "r0_graph": 3.3055
+      },
+      "name": "pitted_surface_287.jpg",
+      "order": [
+        "r0_calibrated",
+        "off_graph",
+        "r0",
+        "off",
+        "r0_calibrated_graph",
+        "fast",
+        "r0_graph",
+        "main",
+        "fast_graph",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 35,
+        "fast_graph": 35,
+        "main": 35,
+        "main_graph": 35,
+        "off": 35,
+        "off_graph": 35,
+        "r0": 58,
+        "r0_calibrated": 58,
+        "r0_calibrated_graph": 58,
+        "r0_graph": 58
+      },
+      "ms": {
+        "fast": 20.924799999999998,
+        "fast_graph": 9.1227,
+        "main": 15.822,
+        "main_graph": 15.3205,
+        "off": 13.1893,
+        "off_graph": 4.049799999999999,
+        "r0": 8.698699999999999,
+        "r0_calibrated": 15.739799999999999,
+        "r0_calibrated_graph": 11.4383,
+        "r0_graph": 4.2162999999999995
+      },
+      "name": "pitted_surface_130.jpg",
+      "order": [
+        "r0_graph",
+        "r0",
+        "r0_calibrated",
+        "main",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "off",
+        "off_graph",
+        "main_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 87,
+        "fast_graph": 87,
+        "main": 87,
+        "main_graph": 87,
+        "off": 87,
+        "off_graph": 87,
+        "r0": 107,
+        "r0_calibrated": 107,
+        "r0_calibrated_graph": 107,
+        "r0_graph": 107
+      },
+      "ms": {
+        "fast": 15.427,
+        "fast_graph": 9.6543,
+        "main": 18.0334,
+        "main_graph": 11.3022,
+        "off": 11.4737,
+        "off_graph": 4.3828,
+        "r0": 8.1312,
+        "r0_calibrated": 15.456,
+        "r0_calibrated_graph": 12.268699999999999,
+        "r0_graph": 4.1892
+      },
+      "name": "crazing_172.jpg",
+      "order": [
+        "off",
+        "fast",
+        "off_graph",
+        "main",
+        "r0_calibrated",
+        "main_graph",
+        "r0",
+        "r0_graph",
+        "fast_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 40,
+        "fast_graph": 40,
+        "main": 40,
+        "main_graph": 40,
+        "off": 40,
+        "off_graph": 40,
+        "r0": 43,
+        "r0_calibrated": 43,
+        "r0_calibrated_graph": 43,
+        "r0_graph": 43
+      },
+      "ms": {
+        "fast": 16.2851,
+        "fast_graph": 8.1304,
+        "main": 17.1332,
+        "main_graph": 13.2014,
+        "off": 8.6547,
+        "off_graph": 3.9884,
+        "r0": 7.877,
+        "r0_calibrated": 14.0551,
+        "r0_calibrated_graph": 12.2929,
+        "r0_graph": 3.7651
+      },
+      "name": "inclusion_29.jpg",
+      "order": [
+        "fast_graph",
+        "off",
+        "r0_calibrated",
+        "main_graph",
+        "r0_graph",
+        "off_graph",
+        "r0",
+        "main",
+        "fast",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "fast_graph": 19,
+        "main": 19,
+        "main_graph": 19,
+        "off": 19,
+        "off_graph": 19,
+        "r0": 19,
+        "r0_calibrated": 19,
+        "r0_calibrated_graph": 19,
+        "r0_graph": 19
+      },
+      "ms": {
+        "fast": 14.8325,
+        "fast_graph": 7.109,
+        "main": 19.2225,
+        "main_graph": 9.9407,
+        "off": 13.559199999999999,
+        "off_graph": 3.7420999999999998,
+        "r0": 8.4162,
+        "r0_calibrated": 14.630799999999999,
+        "r0_calibrated_graph": 8.8439,
+        "r0_graph": 4.7889
+      },
+      "name": "inclusion_51.jpg",
+      "order": [
+        "off",
+        "r0_graph",
+        "main",
+        "r0_calibrated",
+        "fast_graph",
+        "r0",
+        "fast",
+        "main_graph",
+        "off_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "fast_graph": 8,
+        "main": 8,
+        "main_graph": 8,
+        "off": 8,
+        "off_graph": 8,
+        "r0": 6,
+        "r0_calibrated": 6,
+        "r0_calibrated_graph": 6,
+        "r0_graph": 6
+      },
+      "ms": {
+        "fast": 18.2046,
+        "fast_graph": 8.2336,
+        "main": 17.257099999999998,
+        "main_graph": 9.8136,
+        "off": 15.0914,
+        "off_graph": 4.4416,
+        "r0": 10.232199999999999,
+        "r0_calibrated": 16.6221,
+        "r0_calibrated_graph": 9.6747,
+        "r0_graph": 3.4044
+      },
+      "name": "scratches_56.jpg",
+      "order": [
+        "main",
+        "fast",
+        "off",
+        "main_graph",
+        "r0",
+        "r0_calibrated",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off_graph",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 22,
+        "fast_graph": 22,
+        "main": 22,
+        "main_graph": 22,
+        "off": 22,
+        "off_graph": 22,
+        "r0": 40,
+        "r0_calibrated": 40,
+        "r0_calibrated_graph": 40,
+        "r0_graph": 40
+      },
+      "ms": {
+        "fast": 13.5962,
+        "fast_graph": 9.27,
+        "main": 16.6924,
+        "main_graph": 11.1715,
+        "off": 8.9012,
+        "off_graph": 3.9314999999999998,
+        "r0": 7.7451,
+        "r0_calibrated": 14.831299999999999,
+        "r0_calibrated_graph": 9.846599999999999,
+        "r0_graph": 4.2168
+      },
+      "name": "pitted_surface_173.jpg",
+      "order": [
+        "fast",
+        "off",
+        "fast_graph",
+        "off_graph",
+        "r0_calibrated",
+        "main_graph",
+        "main",
+        "r0_graph",
+        "r0",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 17,
+        "fast_graph": 17,
+        "main": 17,
+        "main_graph": 17,
+        "off": 17,
+        "off_graph": 17,
+        "r0": 46,
+        "r0_calibrated": 46,
+        "r0_calibrated_graph": 46,
+        "r0_graph": 46
+      },
+      "ms": {
+        "fast": 13.5502,
+        "fast_graph": 10.4344,
+        "main": 17.1966,
+        "main_graph": 10.1326,
+        "off": 13.1123,
+        "off_graph": 3.7893,
+        "r0": 8.252699999999999,
+        "r0_calibrated": 14.2477,
+        "r0_calibrated_graph": 9.805,
+        "r0_graph": 3.4408999999999996
+      },
+      "name": "pitted_surface_215.jpg",
+      "order": [
+        "fast",
+        "fast_graph",
+        "r0_graph",
+        "main",
+        "off",
+        "r0_calibrated",
+        "main_graph",
+        "r0",
+        "off_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "fast_graph": 10,
+        "main": 10,
+        "main_graph": 10,
+        "off": 10,
+        "off_graph": 10,
+        "r0": 12,
+        "r0_calibrated": 12,
+        "r0_calibrated_graph": 12,
+        "r0_graph": 12
+      },
+      "ms": {
+        "fast": 17.1664,
+        "fast_graph": 8.963199999999999,
+        "main": 16.326,
+        "main_graph": 12.3205,
+        "off": 14.1939,
+        "off_graph": 4.106199999999999,
+        "r0": 14.5773,
+        "r0_calibrated": 19.8368,
+        "r0_calibrated_graph": 12.2005,
+        "r0_graph": 3.4151
+      },
+      "name": "patches_64.jpg",
+      "order": [
+        "r0_graph",
+        "main",
+        "off_graph",
+        "r0_calibrated_graph",
+        "main_graph",
+        "fast_graph",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 20,
+        "fast_graph": 20,
+        "main": 20,
+        "main_graph": 20,
+        "off": 20,
+        "off_graph": 20,
+        "r0": 45,
+        "r0_calibrated": 45,
+        "r0_calibrated_graph": 45,
+        "r0_graph": 45
+      },
+      "ms": {
+        "fast": 13.9115,
+        "fast_graph": 8.1927,
+        "main": 19.5296,
+        "main_graph": 12.2469,
+        "off": 14.9811,
+        "off_graph": 4.8355,
+        "r0": 13.9871,
+        "r0_calibrated": 18.3506,
+        "r0_calibrated_graph": 11.3622,
+        "r0_graph": 4.0262
+      },
+      "name": "pitted_surface_239.jpg",
+      "order": [
+        "main_graph",
+        "off_graph",
+        "r0_graph",
+        "off",
+        "r0",
+        "fast_graph",
+        "fast",
+        "main",
+        "r0_calibrated_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 80,
+        "fast_graph": 80,
+        "main": 80,
+        "main_graph": 80,
+        "off": 80,
+        "off_graph": 80,
+        "r0": 105,
+        "r0_calibrated": 105,
+        "r0_calibrated_graph": 105,
+        "r0_graph": 105
+      },
+      "ms": {
+        "fast": 14.501299999999999,
+        "fast_graph": 10.9749,
+        "main": 17.944599999999998,
+        "main_graph": 12.030299999999999,
+        "off": 14.307799999999999,
+        "off_graph": 4.1293999999999995,
+        "r0": 13.4689,
+        "r0_calibrated": 19.259999999999998,
+        "r0_calibrated_graph": 13.961699999999999,
+        "r0_graph": 3.6113999999999997
+      },
+      "name": "crazing_273.jpg",
+      "order": [
+        "off",
+        "main",
+        "off_graph",
+        "r0_calibrated",
+        "r0",
+        "fast",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "main_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "fast_graph": 7,
+        "main": 7,
+        "main_graph": 7,
+        "off": 7,
+        "off_graph": 7,
+        "r0": 10,
+        "r0_calibrated": 10,
+        "r0_calibrated_graph": 10,
+        "r0_graph": 10
+      },
+      "ms": {
+        "fast": 19.7613,
+        "fast_graph": 10.1235,
+        "main": 21.6905,
+        "main_graph": 10.744399999999999,
+        "off": 10.5776,
+        "off_graph": 4.553,
+        "r0": 14.8548,
+        "r0_calibrated": 14.7752,
+        "r0_calibrated_graph": 10.5372,
+        "r0_graph": 3.9646
+      },
+      "name": "inclusion_280.jpg",
+      "order": [
+        "r0_graph",
+        "fast_graph",
+        "r0",
+        "r0_calibrated_graph",
+        "fast",
+        "off_graph",
+        "main",
+        "r0_calibrated",
+        "main_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 62,
+        "fast_graph": 62,
+        "main": 62,
+        "main_graph": 62,
+        "off": 62,
+        "off_graph": 62,
+        "r0": 93,
+        "r0_calibrated": 93,
+        "r0_calibrated_graph": 93,
+        "r0_graph": 93
+      },
+      "ms": {
+        "fast": 11.996599999999999,
+        "fast_graph": 7.9395999999999995,
+        "main": 18.6567,
+        "main_graph": 12.856499999999999,
+        "off": 9.251,
+        "off_graph": 3.9505999999999997,
+        "r0": 8.548,
+        "r0_calibrated": 14.1135,
+        "r0_calibrated_graph": 12.248,
+        "r0_graph": 3.8588999999999998
+      },
+      "name": "crazing_226.jpg",
+      "order": [
+        "r0_graph",
+        "main",
+        "fast",
+        "r0",
+        "r0_calibrated",
+        "fast_graph",
+        "off",
+        "main_graph",
+        "r0_calibrated_graph",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 35,
+        "fast_graph": 35,
+        "main": 35,
+        "main_graph": 35,
+        "off": 35,
+        "off_graph": 35,
+        "r0": 38,
+        "r0_calibrated": 38,
+        "r0_calibrated_graph": 38,
+        "r0_graph": 38
+      },
+      "ms": {
+        "fast": 16.4007,
+        "fast_graph": 8.8779,
+        "main": 22.879099999999998,
+        "main_graph": 10.6988,
+        "off": 13.0916,
+        "off_graph": 5.3262,
+        "r0": 7.752999999999999,
+        "r0_calibrated": 28.051299999999998,
+        "r0_calibrated_graph": 12.8136,
+        "r0_graph": 3.3975999999999997
+      },
+      "name": "inclusion_81.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "main_graph",
+        "off_graph",
+        "fast",
+        "r0_calibrated_graph",
+        "off",
+        "r0",
+        "fast_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 15,
+        "fast_graph": 15,
+        "main": 15,
+        "main_graph": 15,
+        "off": 15,
+        "off_graph": 15,
+        "r0": 24,
+        "r0_calibrated": 24,
+        "r0_calibrated_graph": 24,
+        "r0_graph": 24
+      },
+      "ms": {
+        "fast": 13.7648,
+        "fast_graph": 7.6187,
+        "main": 20.3407,
+        "main_graph": 10.639899999999999,
+        "off": 10.7938,
+        "off_graph": 3.8297,
+        "r0": 7.6906,
+        "r0_calibrated": 14.2173,
+        "r0_calibrated_graph": 10.6227,
+        "r0_graph": 3.3998
+      },
+      "name": "scratches_167.jpg",
+      "order": [
+        "r0_graph",
+        "off_graph",
+        "off",
+        "r0",
+        "main",
+        "r0_calibrated_graph",
+        "main_graph",
+        "fast_graph",
+        "fast",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 13,
+        "fast_graph": 13,
+        "main": 13,
+        "main_graph": 13,
+        "off": 13,
+        "off_graph": 13,
+        "r0": 8,
+        "r0_calibrated": 8,
+        "r0_calibrated_graph": 8,
+        "r0_graph": 8
+      },
+      "ms": {
+        "fast": 12.0662,
+        "fast_graph": 7.6678999999999995,
+        "main": 15.660599999999999,
+        "main_graph": 10.151299999999999,
+        "off": 8.3216,
+        "off_graph": 3.7325,
+        "r0": 10.5023,
+        "r0_calibrated": 13.789299999999999,
+        "r0_calibrated_graph": 9.8766,
+        "r0_graph": 3.6568
+      },
+      "name": "scratches_2.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "fast_graph",
+        "main_graph",
+        "r0",
+        "off_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 33,
+        "fast_graph": 33,
+        "main": 33,
+        "main_graph": 33,
+        "off": 33,
+        "off_graph": 33,
+        "r0": 28,
+        "r0_calibrated": 28,
+        "r0_calibrated_graph": 28,
+        "r0_graph": 28
+      },
+      "ms": {
+        "fast": 13.7677,
+        "fast_graph": 9.9298,
+        "main": 17.058899999999998,
+        "main_graph": 10.302399999999999,
+        "off": 9.2287,
+        "off_graph": 4.0649,
+        "r0": 9.9202,
+        "r0_calibrated": 16.9375,
+        "r0_calibrated_graph": 9.7522,
+        "r0_graph": 3.9293
+      },
+      "name": "scratches_13.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "main_graph",
+        "off",
+        "main",
+        "r0",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 120,
+        "fast_graph": 120,
+        "main": 120,
+        "main_graph": 120,
+        "off": 120,
+        "off_graph": 120,
+        "r0": 156,
+        "r0_calibrated": 156,
+        "r0_calibrated_graph": 156,
+        "r0_graph": 156
+      },
+      "ms": {
+        "fast": 23.5241,
+        "fast_graph": 8.123899999999999,
+        "main": 17.4511,
+        "main_graph": 13.7723,
+        "off": 10.951699999999999,
+        "off_graph": 3.9959,
+        "r0": 9.218,
+        "r0_calibrated": 23.252,
+        "r0_calibrated_graph": 12.949,
+        "r0_graph": 3.5982
+      },
+      "name": "crazing_124.jpg",
+      "order": [
+        "main_graph",
+        "fast",
+        "r0_graph",
+        "main",
+        "r0",
+        "r0_calibrated_graph",
+        "off_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 16,
+        "fast_graph": 16,
+        "main": 16,
+        "main_graph": 16,
+        "off": 16,
+        "off_graph": 16,
+        "r0": 34,
+        "r0_calibrated": 34,
+        "r0_calibrated_graph": 34,
+        "r0_graph": 34
+      },
+      "ms": {
+        "fast": 14.1876,
+        "fast_graph": 8.1688,
+        "main": 16.9592,
+        "main_graph": 10.2479,
+        "off": 8.6428,
+        "off_graph": 3.9316,
+        "r0": 8.3474,
+        "r0_calibrated": 15.5842,
+        "r0_calibrated_graph": 10.5871,
+        "r0_graph": 3.69
+      },
+      "name": "patches_290.jpg",
+      "order": [
+        "r0",
+        "fast_graph",
+        "main",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "off",
+        "r0_calibrated",
+        "off_graph",
+        "main_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 71,
+        "fast_graph": 71,
+        "main": 71,
+        "main_graph": 71,
+        "off": 71,
+        "off_graph": 71,
+        "r0": 102,
+        "r0_calibrated": 102,
+        "r0_calibrated_graph": 102,
+        "r0_graph": 102
+      },
+      "ms": {
+        "fast": 12.7476,
+        "fast_graph": 10.2555,
+        "main": 21.5241,
+        "main_graph": 11.147599999999999,
+        "off": 13.1982,
+        "off_graph": 3.8169,
+        "r0": 10.054,
+        "r0_calibrated": 17.095,
+        "r0_calibrated_graph": 11.7913,
+        "r0_graph": 3.6304999999999996
+      },
+      "name": "crazing_187.jpg",
+      "order": [
+        "off",
+        "fast",
+        "off_graph",
+        "main_graph",
+        "fast_graph",
+        "main",
+        "r0",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 3,
+        "fast_graph": 3,
+        "main": 3,
+        "main_graph": 3,
+        "off": 3,
+        "off_graph": 3,
+        "r0": 8,
+        "r0_calibrated": 8,
+        "r0_calibrated_graph": 8,
+        "r0_graph": 8
+      },
+      "ms": {
+        "fast": 16.5669,
+        "fast_graph": 8.059099999999999,
+        "main": 15.6374,
+        "main_graph": 11.841199999999999,
+        "off": 8.2348,
+        "off_graph": 4.2372,
+        "r0": 10.8979,
+        "r0_calibrated": 17.894099999999998,
+        "r0_calibrated_graph": 14.239099999999999,
+        "r0_graph": 4.0009999999999994
+      },
+      "name": "pitted_surface_5.jpg",
+      "order": [
+        "main",
+        "fast_graph",
+        "r0",
+        "off",
+        "r0_calibrated",
+        "main_graph",
+        "fast",
+        "off_graph",
+        "r0_calibrated_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "fast_graph": 12,
+        "main": 12,
+        "main_graph": 12,
+        "off": 12,
+        "off_graph": 12,
+        "r0": 13,
+        "r0_calibrated": 13,
+        "r0_calibrated_graph": 13,
+        "r0_graph": 13
+      },
+      "ms": {
+        "fast": 17.663,
+        "fast_graph": 7.621099999999999,
+        "main": 28.100199999999997,
+        "main_graph": 10.3639,
+        "off": 14.527199999999999,
+        "off_graph": 5.438,
+        "r0": 19.0457,
+        "r0_calibrated": 18.5112,
+        "r0_calibrated_graph": 12.785499999999999,
+        "r0_graph": 3.7983
+      },
+      "name": "scratches_117.jpg",
+      "order": [
+        "main",
+        "fast",
+        "r0_calibrated_graph",
+        "off_graph",
+        "r0",
+        "r0_graph",
+        "main_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 12,
+        "fast_graph": 12,
+        "main": 12,
+        "main_graph": 12,
+        "off": 12,
+        "off_graph": 12,
+        "r0": 32,
+        "r0_calibrated": 32,
+        "r0_calibrated_graph": 32,
+        "r0_graph": 32
+      },
+      "ms": {
+        "fast": 13.6654,
+        "fast_graph": 9.6745,
+        "main": 16.52,
+        "main_graph": 10.582899999999999,
+        "off": 8.6535,
+        "off_graph": 3.961,
+        "r0": 12.8782,
+        "r0_calibrated": 15.829099999999999,
+        "r0_calibrated_graph": 9.4916,
+        "r0_graph": 3.4215999999999998
+      },
+      "name": "pitted_surface_249.jpg",
+      "order": [
+        "fast",
+        "r0_graph",
+        "off",
+        "off_graph",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "fast_graph",
+        "main_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 56,
+        "fast_graph": 56,
+        "main": 56,
+        "main_graph": 56,
+        "off": 56,
+        "off_graph": 56,
+        "r0": 71,
+        "r0_calibrated": 71,
+        "r0_calibrated_graph": 71,
+        "r0_graph": 71
+      },
+      "ms": {
+        "fast": 21.530099999999997,
+        "fast_graph": 8.6233,
+        "main": 19.325699999999998,
+        "main_graph": 12.2209,
+        "off": 9.9119,
+        "off_graph": 4.0392,
+        "r0": 12.2707,
+        "r0_calibrated": 15.654599999999999,
+        "r0_calibrated_graph": 11.9804,
+        "r0_graph": 4.0548
+      },
+      "name": "rolled-in_scale_285.jpg",
+      "order": [
+        "off_graph",
+        "off",
+        "r0",
+        "main_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "fast_graph",
+        "main",
+        "fast",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 39,
+        "fast_graph": 39,
+        "main": 39,
+        "main_graph": 39,
+        "off": 39,
+        "off_graph": 39,
+        "r0": 27,
+        "r0_calibrated": 27,
+        "r0_calibrated_graph": 27,
+        "r0_graph": 27
+      },
+      "ms": {
+        "fast": 15.916799999999999,
+        "fast_graph": 9.4017,
+        "main": 15.722299999999999,
+        "main_graph": 12.5163,
+        "off": 9.1776,
+        "off_graph": 3.6837,
+        "r0": 7.965199999999999,
+        "r0_calibrated": 15.1411,
+        "r0_calibrated_graph": 10.3631,
+        "r0_graph": 3.3139
+      },
+      "name": "inclusion_83.jpg",
+      "order": [
+        "off",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "main",
+        "main_graph",
+        "fast",
+        "r0",
+        "r0_graph",
+        "off_graph",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 29,
+        "fast_graph": 29,
+        "main": 29,
+        "main_graph": 29,
+        "off": 29,
+        "off_graph": 29,
+        "r0": 34,
+        "r0_calibrated": 34,
+        "r0_calibrated_graph": 34,
+        "r0_graph": 34
+      },
+      "ms": {
+        "fast": 12.8516,
+        "fast_graph": 10.428799999999999,
+        "main": 21.8631,
+        "main_graph": 10.556,
+        "off": 9.083,
+        "off_graph": 4.1887,
+        "r0": 8.8661,
+        "r0_calibrated": 15.1861,
+        "r0_calibrated_graph": 11.2663,
+        "r0_graph": 4.0443999999999996
+      },
+      "name": "scratches_97.jpg",
+      "order": [
+        "fast",
+        "off_graph",
+        "r0",
+        "off",
+        "main_graph",
+        "main",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "fast_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 23,
+        "fast_graph": 23,
+        "main": 23,
+        "main_graph": 23,
+        "off": 23,
+        "off_graph": 23,
+        "r0": 20,
+        "r0_calibrated": 20,
+        "r0_calibrated_graph": 20,
+        "r0_graph": 20
+      },
+      "ms": {
+        "fast": 13.2379,
+        "fast_graph": 8.0862,
+        "main": 15.641,
+        "main_graph": 12.500599999999999,
+        "off": 8.1106,
+        "off_graph": 3.8851999999999998,
+        "r0": 9.3649,
+        "r0_calibrated": 15.9489,
+        "r0_calibrated_graph": 9.6431,
+        "r0_graph": 3.1774
+      },
+      "name": "inclusion_49.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "fast",
+        "off",
+        "fast_graph",
+        "main_graph",
+        "r0_calibrated_graph",
+        "main",
+        "off_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 32,
+        "fast_graph": 32,
+        "main": 32,
+        "main_graph": 32,
+        "off": 32,
+        "off_graph": 32,
+        "r0": 41,
+        "r0_calibrated": 41,
+        "r0_calibrated_graph": 41,
+        "r0_graph": 41
+      },
+      "ms": {
+        "fast": 13.181899999999999,
+        "fast_graph": 9.443,
+        "main": 23.688399999999998,
+        "main_graph": 10.6098,
+        "off": 17.2779,
+        "off_graph": 4.2359,
+        "r0": 12.8078,
+        "r0_calibrated": 15.169599999999999,
+        "r0_calibrated_graph": 10.3125,
+        "r0_graph": 3.8565
+      },
+      "name": "pitted_surface_291.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "fast",
+        "off_graph",
+        "r0_graph",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "main_graph",
+        "off",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 30,
+        "fast_graph": 30,
+        "main": 30,
+        "main_graph": 30,
+        "off": 30,
+        "off_graph": 30,
+        "r0": 30,
+        "r0_calibrated": 30,
+        "r0_calibrated_graph": 30,
+        "r0_graph": 30
+      },
+      "ms": {
+        "fast": 15.090399999999999,
+        "fast_graph": 7.637899999999999,
+        "main": 19.284599999999998,
+        "main_graph": 9.8955,
+        "off": 13.035499999999999,
+        "off_graph": 4.1292,
+        "r0": 8.0705,
+        "r0_calibrated": 16.0506,
+        "r0_calibrated_graph": 11.677999999999999,
+        "r0_graph": 4.0802
+      },
+      "name": "pitted_surface_49.jpg",
+      "order": [
+        "fast_graph",
+        "off_graph",
+        "r0",
+        "fast",
+        "off",
+        "main",
+        "main_graph",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 78,
+        "fast_graph": 78,
+        "main": 78,
+        "main_graph": 78,
+        "off": 78,
+        "off_graph": 78,
+        "r0": 106,
+        "r0_calibrated": 106,
+        "r0_calibrated_graph": 106,
+        "r0_graph": 106
+      },
+      "ms": {
+        "fast": 13.3713,
+        "fast_graph": 8.7241,
+        "main": 16.0895,
+        "main_graph": 10.882299999999999,
+        "off": 9.2105,
+        "off_graph": 3.7432999999999996,
+        "r0": 11.1151,
+        "r0_calibrated": 16.6262,
+        "r0_calibrated_graph": 11.594999999999999,
+        "r0_graph": 3.5212999999999997
+      },
+      "name": "crazing_266.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0",
+        "off_graph",
+        "main_graph",
+        "main",
+        "off",
+        "fast",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 86,
+        "fast_graph": 86,
+        "main": 86,
+        "main_graph": 86,
+        "off": 86,
+        "off_graph": 86,
+        "r0": 95,
+        "r0_calibrated": 95,
+        "r0_calibrated_graph": 95,
+        "r0_graph": 95
+      },
+      "ms": {
+        "fast": 17.256999999999998,
+        "fast_graph": 10.073599999999999,
+        "main": 19.6622,
+        "main_graph": 12.4904,
+        "off": 8.372,
+        "off_graph": 4.6232999999999995,
+        "r0": 7.8232,
+        "r0_calibrated": 14.982299999999999,
+        "r0_calibrated_graph": 12.2844,
+        "r0_graph": 3.5765
+      },
+      "name": "rolled-in_scale_204.jpg",
+      "order": [
+        "main_graph",
+        "fast",
+        "main",
+        "off_graph",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "r0_calibrated",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 10,
+        "fast_graph": 10,
+        "main": 10,
+        "main_graph": 10,
+        "off": 10,
+        "off_graph": 10,
+        "r0": 56,
+        "r0_calibrated": 56,
+        "r0_calibrated_graph": 56,
+        "r0_graph": 56
+      },
+      "ms": {
+        "fast": 11.4473,
+        "fast_graph": 8.2418,
+        "main": 16.4783,
+        "main_graph": 10.3081,
+        "off": 8.611799999999999,
+        "off_graph": 4.7734,
+        "r0": 8.1909,
+        "r0_calibrated": 17.936999999999998,
+        "r0_calibrated_graph": 9.530899999999999,
+        "r0_graph": 3.2544
+      },
+      "name": "patches_161.jpg",
+      "order": [
+        "r0_calibrated",
+        "main_graph",
+        "r0",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off",
+        "fast_graph",
+        "off_graph",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 31,
+        "fast_graph": 31,
+        "main": 31,
+        "main_graph": 31,
+        "off": 31,
+        "off_graph": 31,
+        "r0": 26,
+        "r0_calibrated": 26,
+        "r0_calibrated_graph": 26,
+        "r0_graph": 26
+      },
+      "ms": {
+        "fast": 19.7043,
+        "fast_graph": 11.0717,
+        "main": 16.6505,
+        "main_graph": 15.1992,
+        "off": 12.874099999999999,
+        "off_graph": 3.9272,
+        "r0": 7.4235,
+        "r0_calibrated": 14.407499999999999,
+        "r0_calibrated_graph": 12.6528,
+        "r0_graph": 4.4257
+      },
+      "name": "scratches_223.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0_graph",
+        "fast",
+        "off_graph",
+        "r0",
+        "main",
+        "main_graph",
+        "off",
+        "fast_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 23,
+        "fast_graph": 23,
+        "main": 23,
+        "main_graph": 23,
+        "off": 23,
+        "off_graph": 23,
+        "r0": 28,
+        "r0_calibrated": 28,
+        "r0_calibrated_graph": 28,
+        "r0_graph": 28
+      },
+      "ms": {
+        "fast": 20.6802,
+        "fast_graph": 8.7905,
+        "main": 17.1035,
+        "main_graph": 10.7869,
+        "off": 15.216299999999999,
+        "off_graph": 4.068099999999999,
+        "r0": 8.9292,
+        "r0_calibrated": 14.353,
+        "r0_calibrated_graph": 11.3561,
+        "r0_graph": 3.3796999999999997
+      },
+      "name": "scratches_27.jpg",
+      "order": [
+        "r0",
+        "r0_calibrated",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "off_graph",
+        "off",
+        "main_graph",
+        "main",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "fast_graph": 8,
+        "main": 8,
+        "main_graph": 8,
+        "off": 8,
+        "off_graph": 8,
+        "r0": 15,
+        "r0_calibrated": 15,
+        "r0_calibrated_graph": 15,
+        "r0_graph": 15
+      },
+      "ms": {
+        "fast": 16.4651,
+        "fast_graph": 7.97,
+        "main": 22.4456,
+        "main_graph": 10.9688,
+        "off": 15.0809,
+        "off_graph": 4.8027999999999995,
+        "r0": 10.2653,
+        "r0_calibrated": 22.7101,
+        "r0_calibrated_graph": 9.2096,
+        "r0_graph": 3.2434
+      },
+      "name": "patches_116.jpg",
+      "order": [
+        "off",
+        "main_graph",
+        "r0_graph",
+        "r0",
+        "fast",
+        "main",
+        "off_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 48,
+        "fast_graph": 48,
+        "main": 48,
+        "main_graph": 48,
+        "off": 48,
+        "off_graph": 48,
+        "r0": 46,
+        "r0_calibrated": 46,
+        "r0_calibrated_graph": 46,
+        "r0_graph": 46
+      },
+      "ms": {
+        "fast": 16.5038,
+        "fast_graph": 9.9689,
+        "main": 17.3428,
+        "main_graph": 11.800799999999999,
+        "off": 14.641,
+        "off_graph": 4.6432,
+        "r0": 8.0283,
+        "r0_calibrated": 19.5089,
+        "r0_calibrated_graph": 12.6267,
+        "r0_graph": 3.7504
+      },
+      "name": "inclusion_119.jpg",
+      "order": [
+        "off",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "off_graph",
+        "fast",
+        "main",
+        "main_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 47,
+        "fast_graph": 47,
+        "main": 47,
+        "main_graph": 47,
+        "off": 47,
+        "off_graph": 47,
+        "r0": 67,
+        "r0_calibrated": 67,
+        "r0_calibrated_graph": 67,
+        "r0_graph": 67
+      },
+      "ms": {
+        "fast": 19.3581,
+        "fast_graph": 7.8187999999999995,
+        "main": 17.4809,
+        "main_graph": 12.152999999999999,
+        "off": 10.1922,
+        "off_graph": 5.3435,
+        "r0": 16.2324,
+        "r0_calibrated": 21.7868,
+        "r0_calibrated_graph": 11.963999999999999,
+        "r0_graph": 3.897
+      },
+      "name": "crazing_17.jpg",
+      "order": [
+        "off_graph",
+        "r0_calibrated",
+        "main_graph",
+        "r0_calibrated_graph",
+        "r0",
+        "main",
+        "off",
+        "fast_graph",
+        "fast",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "fast_graph": 8,
+        "main": 8,
+        "main_graph": 8,
+        "off": 8,
+        "off_graph": 8,
+        "r0": 18,
+        "r0_calibrated": 18,
+        "r0_calibrated_graph": 18,
+        "r0_graph": 18
+      },
+      "ms": {
+        "fast": 17.914199999999997,
+        "fast_graph": 7.7128,
+        "main": 15.210199999999999,
+        "main_graph": 12.4133,
+        "off": 9.1875,
+        "off_graph": 3.7508,
+        "r0": 11.060699999999999,
+        "r0_calibrated": 18.5746,
+        "r0_calibrated_graph": 9.6199,
+        "r0_graph": 4.1326
+      },
+      "name": "patches_163.jpg",
+      "order": [
+        "r0",
+        "main_graph",
+        "fast_graph",
+        "fast",
+        "r0_graph",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "off_graph",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 6,
+        "fast_graph": 6,
+        "main": 6,
+        "main_graph": 6,
+        "off": 6,
+        "off_graph": 6,
+        "r0": 8,
+        "r0_calibrated": 8,
+        "r0_calibrated_graph": 8,
+        "r0_graph": 8
+      },
+      "ms": {
+        "fast": 11.021099999999999,
+        "fast_graph": 7.6144,
+        "main": 14.253599999999999,
+        "main_graph": 11.315299999999999,
+        "off": 8.0321,
+        "off_graph": 4.7145,
+        "r0": 8.447899999999999,
+        "r0_calibrated": 16.600099999999998,
+        "r0_calibrated_graph": 9.712299999999999,
+        "r0_graph": 3.4032999999999998
+      },
+      "name": "patches_288.jpg",
+      "order": [
+        "main_graph",
+        "r0",
+        "off",
+        "fast",
+        "main",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 13,
+        "fast_graph": 13,
+        "main": 13,
+        "main_graph": 13,
+        "off": 13,
+        "off_graph": 13,
+        "r0": 36,
+        "r0_calibrated": 36,
+        "r0_calibrated_graph": 36,
+        "r0_graph": 36
+      },
+      "ms": {
+        "fast": 13.0586,
+        "fast_graph": 8.6874,
+        "main": 20.8718,
+        "main_graph": 11.5573,
+        "off": 11.9031,
+        "off_graph": 4.1474,
+        "r0": 14.466999999999999,
+        "r0_calibrated": 16.5522,
+        "r0_calibrated_graph": 11.402,
+        "r0_graph": 3.5231999999999997
+      },
+      "name": "pitted_surface_160.jpg",
+      "order": [
+        "fast",
+        "off_graph",
+        "main",
+        "r0_calibrated_graph",
+        "main_graph",
+        "r0",
+        "fast_graph",
+        "r0_graph",
+        "off",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 28,
+        "fast_graph": 28,
+        "main": 28,
+        "main_graph": 28,
+        "off": 28,
+        "off_graph": 28,
+        "r0": 43,
+        "r0_calibrated": 43,
+        "r0_calibrated_graph": 43,
+        "r0_graph": 43
+      },
+      "ms": {
+        "fast": 19.2498,
+        "fast_graph": 11.3043,
+        "main": 18.148899999999998,
+        "main_graph": 11.292499999999999,
+        "off": 11.812299999999999,
+        "off_graph": 4.7195,
+        "r0": 9.6322,
+        "r0_calibrated": 17.0858,
+        "r0_calibrated_graph": 13.600299999999999,
+        "r0_graph": 3.5955999999999997
+      },
+      "name": "rolled-in_scale_43.jpg",
+      "order": [
+        "r0_calibrated",
+        "main",
+        "main_graph",
+        "off_graph",
+        "off",
+        "fast_graph",
+        "r0_graph",
+        "r0",
+        "fast",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 39,
+        "fast_graph": 39,
+        "main": 39,
+        "main_graph": 39,
+        "off": 39,
+        "off_graph": 39,
+        "r0": 38,
+        "r0_calibrated": 38,
+        "r0_calibrated_graph": 38,
+        "r0_graph": 38
+      },
+      "ms": {
+        "fast": 12.454799999999999,
+        "fast_graph": 9.6817,
+        "main": 21.5005,
+        "main_graph": 11.765699999999999,
+        "off": 19.1727,
+        "off_graph": 3.9751,
+        "r0": 7.765899999999999,
+        "r0_calibrated": 28.8861,
+        "r0_calibrated_graph": 10.471499999999999,
+        "r0_graph": 3.5764
+      },
+      "name": "inclusion_118.jpg",
+      "order": [
+        "r0_calibrated",
+        "off",
+        "off_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "fast_graph",
+        "main_graph",
+        "r0_graph",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 3,
+        "fast_graph": 3,
+        "main": 3,
+        "main_graph": 3,
+        "off": 3,
+        "off_graph": 3,
+        "r0": 7,
+        "r0_calibrated": 7,
+        "r0_calibrated_graph": 7,
+        "r0_graph": 7
+      },
+      "ms": {
+        "fast": 18.8677,
+        "fast_graph": 8.7046,
+        "main": 19.489,
+        "main_graph": 11.766599999999999,
+        "off": 15.557599999999999,
+        "off_graph": 3.7538,
+        "r0": 14.3638,
+        "r0_calibrated": 21.0749,
+        "r0_calibrated_graph": 12.6184,
+        "r0_graph": 3.92
+      },
+      "name": "patches_279.jpg",
+      "order": [
+        "off",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "r0",
+        "r0_graph",
+        "main",
+        "fast_graph",
+        "main_graph",
+        "fast",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 49,
+        "fast_graph": 49,
+        "main": 49,
+        "main_graph": 49,
+        "off": 49,
+        "off_graph": 49,
+        "r0": 91,
+        "r0_calibrated": 91,
+        "r0_calibrated_graph": 91,
+        "r0_graph": 91
+      },
+      "ms": {
+        "fast": 13.3513,
+        "fast_graph": 8.3772,
+        "main": 19.2379,
+        "main_graph": 11.702499999999999,
+        "off": 8.5496,
+        "off_graph": 3.7102,
+        "r0": 14.5948,
+        "r0_calibrated": 19.212,
+        "r0_calibrated_graph": 11.488399999999999,
+        "r0_graph": 3.6275999999999997
+      },
+      "name": "pitted_surface_75.jpg",
+      "order": [
+        "fast",
+        "fast_graph",
+        "r0_calibrated",
+        "r0",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "main",
+        "off",
+        "off_graph",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 44,
+        "fast_graph": 44,
+        "main": 44,
+        "main_graph": 44,
+        "off": 44,
+        "off_graph": 44,
+        "r0": 103,
+        "r0_calibrated": 103,
+        "r0_calibrated_graph": 103,
+        "r0_graph": 103
+      },
+      "ms": {
+        "fast": 13.314599999999999,
+        "fast_graph": 8.2121,
+        "main": 17.575499999999998,
+        "main_graph": 11.3109,
+        "off": 11.107199999999999,
+        "off_graph": 5.736199999999999,
+        "r0": 7.9864999999999995,
+        "r0_calibrated": 18.983,
+        "r0_calibrated_graph": 15.7446,
+        "r0_graph": 4.3095
+      },
+      "name": "pitted_surface_101.jpg",
+      "order": [
+        "r0",
+        "r0_graph",
+        "fast",
+        "main",
+        "fast_graph",
+        "main_graph",
+        "off",
+        "r0_calibrated_graph",
+        "off_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 187,
+        "fast_graph": 187,
+        "main": 187,
+        "main_graph": 187,
+        "off": 187,
+        "off_graph": 187,
+        "r0": 171,
+        "r0_calibrated": 171,
+        "r0_calibrated_graph": 171,
+        "r0_graph": 171
+      },
+      "ms": {
+        "fast": 16.7262,
+        "fast_graph": 11.7701,
+        "main": 21.315199999999997,
+        "main_graph": 11.2067,
+        "off": 8.3905,
+        "off_graph": 4.124499999999999,
+        "r0": 7.7395,
+        "r0_calibrated": 19.3142,
+        "r0_calibrated_graph": 10.8386,
+        "r0_graph": 4.5802
+      },
+      "name": "scratches_228.jpg",
+      "order": [
+        "r0_graph",
+        "r0_calibrated",
+        "main",
+        "off_graph",
+        "fast_graph",
+        "fast",
+        "r0",
+        "off",
+        "r0_calibrated_graph",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 65,
+        "fast_graph": 65,
+        "main": 65,
+        "main_graph": 65,
+        "off": 65,
+        "off_graph": 65,
+        "r0": 76,
+        "r0_calibrated": 76,
+        "r0_calibrated_graph": 76,
+        "r0_graph": 76
+      },
+      "ms": {
+        "fast": 16.7548,
+        "fast_graph": 8.1669,
+        "main": 17.0013,
+        "main_graph": 11.519499999999999,
+        "off": 12.3932,
+        "off_graph": 3.7636,
+        "r0": 8.4834,
+        "r0_calibrated": 16.165699999999998,
+        "r0_calibrated_graph": 12.4839,
+        "r0_graph": 3.7729
+      },
+      "name": "rolled-in_scale_284.jpg",
+      "order": [
+        "main_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "off",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "r0",
+        "off_graph",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 13,
+        "fast_graph": 13,
+        "main": 13,
+        "main_graph": 13,
+        "off": 13,
+        "off_graph": 13,
+        "r0": 2,
+        "r0_calibrated": 2,
+        "r0_calibrated_graph": 2,
+        "r0_graph": 2
+      },
+      "ms": {
+        "fast": 11.9325,
+        "fast_graph": 7.894699999999999,
+        "main": 14.1664,
+        "main_graph": 10.335099999999999,
+        "off": 8.9499,
+        "off_graph": 3.9227999999999996,
+        "r0": 7.5112,
+        "r0_calibrated": 15.359399999999999,
+        "r0_calibrated_graph": 9.625,
+        "r0_graph": 3.7815999999999996
+      },
+      "name": "scratches_170.jpg",
+      "order": [
+        "fast_graph",
+        "off",
+        "r0",
+        "main_graph",
+        "r0_calibrated",
+        "off_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "main",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 34,
+        "fast_graph": 34,
+        "main": 34,
+        "main_graph": 34,
+        "off": 34,
+        "off_graph": 34,
+        "r0": 41,
+        "r0_calibrated": 41,
+        "r0_calibrated_graph": 41,
+        "r0_graph": 41
+      },
+      "ms": {
+        "fast": 13.101899999999999,
+        "fast_graph": 8.8272,
+        "main": 17.072699999999998,
+        "main_graph": 11.219299999999999,
+        "off": 9.7851,
+        "off_graph": 4.149,
+        "r0": 10.378499999999999,
+        "r0_calibrated": 16.2349,
+        "r0_calibrated_graph": 12.619399999999999,
+        "r0_graph": 3.5702
+      },
+      "name": "scratches_275.jpg",
+      "order": [
+        "off_graph",
+        "off",
+        "main_graph",
+        "r0_calibrated",
+        "main",
+        "r0",
+        "fast",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 37,
+        "fast_graph": 37,
+        "main": 37,
+        "main_graph": 37,
+        "off": 37,
+        "off_graph": 37,
+        "r0": 41,
+        "r0_calibrated": 41,
+        "r0_calibrated_graph": 41,
+        "r0_graph": 41
+      },
+      "ms": {
+        "fast": 12.5533,
+        "fast_graph": 7.9921999999999995,
+        "main": 16.6632,
+        "main_graph": 10.826699999999999,
+        "off": 9.6739,
+        "off_graph": 3.8705,
+        "r0": 9.0498,
+        "r0_calibrated": 15.196399999999999,
+        "r0_calibrated_graph": 10.3354,
+        "r0_graph": 4.019699999999999
+      },
+      "name": "scratches_239.jpg",
+      "order": [
+        "r0_graph",
+        "off",
+        "main",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "main_graph",
+        "fast_graph",
+        "fast",
+        "r0",
+        "off_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "fast_graph": 24,
+        "main": 24,
+        "main_graph": 24,
+        "off": 24,
+        "off_graph": 24,
+        "r0": 15,
+        "r0_calibrated": 15,
+        "r0_calibrated_graph": 15,
+        "r0_graph": 15
+      },
+      "ms": {
+        "fast": 12.8844,
+        "fast_graph": 8.0918,
+        "main": 16.100099999999998,
+        "main_graph": 10.613199999999999,
+        "off": 10.360299999999999,
+        "off_graph": 4.0017,
+        "r0": 8.368,
+        "r0_calibrated": 15.51,
+        "r0_calibrated_graph": 10.6533,
+        "r0_graph": 3.2327
+      },
+      "name": "inclusion_187.jpg",
+      "order": [
+        "off_graph",
+        "main_graph",
+        "r0_calibrated",
+        "off",
+        "fast_graph",
+        "r0",
+        "r0_graph",
+        "fast",
+        "r0_calibrated_graph",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 76,
+        "fast_graph": 76,
+        "main": 76,
+        "main_graph": 76,
+        "off": 76,
+        "off_graph": 76,
+        "r0": 58,
+        "r0_calibrated": 58,
+        "r0_calibrated_graph": 58,
+        "r0_graph": 58
+      },
+      "ms": {
+        "fast": 17.6312,
+        "fast_graph": 8.435599999999999,
+        "main": 16.7322,
+        "main_graph": 12.7777,
+        "off": 14.141599999999999,
+        "off_graph": 3.7603,
+        "r0": 8.6298,
+        "r0_calibrated": 15.4687,
+        "r0_calibrated_graph": 11.310699999999999,
+        "r0_graph": 3.638
+      },
+      "name": "pitted_surface_13.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "main",
+        "r0_graph",
+        "main_graph",
+        "off",
+        "r0",
+        "off_graph",
+        "fast_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 20,
+        "fast_graph": 20,
+        "main": 20,
+        "main_graph": 20,
+        "off": 20,
+        "off_graph": 20,
+        "r0": 19,
+        "r0_calibrated": 19,
+        "r0_calibrated_graph": 19,
+        "r0_graph": 19
+      },
+      "ms": {
+        "fast": 15.079099999999999,
+        "fast_graph": 7.3306,
+        "main": 14.8416,
+        "main_graph": 11.3944,
+        "off": 13.5285,
+        "off_graph": 3.8590999999999998,
+        "r0": 10.973899999999999,
+        "r0_calibrated": 21.7898,
+        "r0_calibrated_graph": 10.281799999999999,
+        "r0_graph": 3.2916
+      },
+      "name": "inclusion_184.jpg",
+      "order": [
+        "r0",
+        "off_graph",
+        "r0_calibrated_graph",
+        "off",
+        "r0_calibrated",
+        "main_graph",
+        "r0_graph",
+        "fast_graph",
+        "main",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 64,
+        "fast_graph": 64,
+        "main": 64,
+        "main_graph": 64,
+        "off": 64,
+        "off_graph": 64,
+        "r0": 75,
+        "r0_calibrated": 75,
+        "r0_calibrated_graph": 75,
+        "r0_graph": 75
+      },
+      "ms": {
+        "fast": 13.8906,
+        "fast_graph": 8.086599999999999,
+        "main": 18.1965,
+        "main_graph": 11.8851,
+        "off": 10.2541,
+        "off_graph": 3.8813999999999997,
+        "r0": 16.035999999999998,
+        "r0_calibrated": 18.4954,
+        "r0_calibrated_graph": 11.2022,
+        "r0_graph": 3.2020999999999997
+      },
+      "name": "rolled-in_scale_226.jpg",
+      "order": [
+        "off_graph",
+        "main_graph",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "fast",
+        "fast_graph",
+        "off",
+        "main",
+        "r0",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 7,
+        "fast_graph": 7,
+        "main": 7,
+        "main_graph": 7,
+        "off": 7,
+        "off_graph": 7,
+        "r0": 55,
+        "r0_calibrated": 55,
+        "r0_calibrated_graph": 55,
+        "r0_graph": 55
+      },
+      "ms": {
+        "fast": 11.283999999999999,
+        "fast_graph": 8.0153,
+        "main": 14.778799999999999,
+        "main_graph": 10.3241,
+        "off": 9.051499999999999,
+        "off_graph": 3.8148,
+        "r0": 8.1496,
+        "r0_calibrated": 15.083,
+        "r0_calibrated_graph": 9.6149,
+        "r0_graph": 3.5715
+      },
+      "name": "patches_42.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0",
+        "fast_graph",
+        "off",
+        "off_graph",
+        "fast",
+        "main",
+        "r0_calibrated",
+        "r0_graph",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "fast_graph": 8,
+        "main": 8,
+        "main_graph": 8,
+        "off": 8,
+        "off_graph": 8,
+        "r0": 12,
+        "r0_calibrated": 12,
+        "r0_calibrated_graph": 12,
+        "r0_graph": 12
+      },
+      "ms": {
+        "fast": 12.3726,
+        "fast_graph": 9.8309,
+        "main": 16.4129,
+        "main_graph": 10.285499999999999,
+        "off": 14.0587,
+        "off_graph": 3.8436,
+        "r0": 9.494,
+        "r0_calibrated": 15.7785,
+        "r0_calibrated_graph": 11.8627,
+        "r0_graph": 3.5362
+      },
+      "name": "patches_99.jpg",
+      "order": [
+        "r0_calibrated",
+        "r0",
+        "main",
+        "off",
+        "fast_graph",
+        "off_graph",
+        "fast",
+        "main_graph",
+        "r0_calibrated_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 69,
+        "fast_graph": 69,
+        "main": 69,
+        "main_graph": 69,
+        "off": 69,
+        "off_graph": 69,
+        "r0": 84,
+        "r0_calibrated": 84,
+        "r0_calibrated_graph": 84,
+        "r0_graph": 84
+      },
+      "ms": {
+        "fast": 13.4645,
+        "fast_graph": 8.3615,
+        "main": 18.2969,
+        "main_graph": 11.4264,
+        "off": 10.6348,
+        "off_graph": 3.6222,
+        "r0": 9.4933,
+        "r0_calibrated": 17.0198,
+        "r0_calibrated_graph": 10.796899999999999,
+        "r0_graph": 3.3638999999999997
+      },
+      "name": "rolled-in_scale_184.jpg",
+      "order": [
+        "fast_graph",
+        "fast",
+        "off",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "off_graph",
+        "main",
+        "r0",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 97,
+        "fast_graph": 97,
+        "main": 97,
+        "main_graph": 97,
+        "off": 97,
+        "off_graph": 97,
+        "r0": 142,
+        "r0_calibrated": 142,
+        "r0_calibrated_graph": 142,
+        "r0_graph": 142
+      },
+      "ms": {
+        "fast": 13.6554,
+        "fast_graph": 9.816099999999999,
+        "main": 19.9509,
+        "main_graph": 11.3032,
+        "off": 8.9153,
+        "off_graph": 3.6799999999999997,
+        "r0": 10.5708,
+        "r0_calibrated": 17.2633,
+        "r0_calibrated_graph": 11.8086,
+        "r0_graph": 3.2595
+      },
+      "name": "crazing_290.jpg",
+      "order": [
+        "fast",
+        "main",
+        "main_graph",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0",
+        "fast_graph",
+        "off",
+        "off_graph",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 24,
+        "fast_graph": 24,
+        "main": 24,
+        "main_graph": 24,
+        "off": 24,
+        "off_graph": 24,
+        "r0": 44,
+        "r0_calibrated": 44,
+        "r0_calibrated_graph": 44,
+        "r0_graph": 44
+      },
+      "ms": {
+        "fast": 12.869499999999999,
+        "fast_graph": 8.1771,
+        "main": 15.248299999999999,
+        "main_graph": 10.649,
+        "off": 9.948699999999999,
+        "off_graph": 4.2231,
+        "r0": 12.8216,
+        "r0_calibrated": 14.9089,
+        "r0_calibrated_graph": 12.565399999999999,
+        "r0_graph": 3.4785999999999997
+      },
+      "name": "patches_220.jpg",
+      "order": [
+        "main_graph",
+        "fast",
+        "r0_calibrated",
+        "main",
+        "fast_graph",
+        "off_graph",
+        "r0_graph",
+        "r0",
+        "r0_calibrated_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 126,
+        "fast_graph": 126,
+        "main": 126,
+        "main_graph": 126,
+        "off": 126,
+        "off_graph": 126,
+        "r0": 146,
+        "r0_calibrated": 146,
+        "r0_calibrated_graph": 146,
+        "r0_graph": 146
+      },
+      "ms": {
+        "fast": 12.1509,
+        "fast_graph": 8.004,
+        "main": 18.0351,
+        "main_graph": 13.1303,
+        "off": 9.176499999999999,
+        "off_graph": 4.0527,
+        "r0": 7.7052,
+        "r0_calibrated": 19.1326,
+        "r0_calibrated_graph": 10.818,
+        "r0_graph": 3.5181999999999998
+      },
+      "name": "crazing_111.jpg",
+      "order": [
+        "off_graph",
+        "main_graph",
+        "main",
+        "r0",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated",
+        "fast",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 19,
+        "fast_graph": 19,
+        "main": 19,
+        "main_graph": 19,
+        "off": 19,
+        "off_graph": 19,
+        "r0": 27,
+        "r0_calibrated": 27,
+        "r0_calibrated_graph": 27,
+        "r0_graph": 27
+      },
+      "ms": {
+        "fast": 13.2073,
+        "fast_graph": 6.8092999999999995,
+        "main": 21.5051,
+        "main_graph": 9.418099999999999,
+        "off": 8.4597,
+        "off_graph": 3.6622,
+        "r0": 7.4348,
+        "r0_calibrated": 15.043199999999999,
+        "r0_calibrated_graph": 9.1157,
+        "r0_graph": 3.554
+      },
+      "name": "pitted_surface_89.jpg",
+      "order": [
+        "fast",
+        "main",
+        "r0_calibrated_graph",
+        "off",
+        "fast_graph",
+        "off_graph",
+        "r0_calibrated",
+        "r0_graph",
+        "r0",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 44,
+        "fast_graph": 44,
+        "main": 44,
+        "main_graph": 44,
+        "off": 44,
+        "off_graph": 44,
+        "r0": 55,
+        "r0_calibrated": 55,
+        "r0_calibrated_graph": 55,
+        "r0_graph": 55
+      },
+      "ms": {
+        "fast": 13.508,
+        "fast_graph": 7.7158999999999995,
+        "main": 25.795299999999997,
+        "main_graph": 10.4451,
+        "off": 11.950299999999999,
+        "off_graph": 4.0367,
+        "r0": 7.807499999999999,
+        "r0_calibrated": 14.8723,
+        "r0_calibrated_graph": 11.106,
+        "r0_graph": 3.3480999999999996
+      },
+      "name": "rolled-in_scale_34.jpg",
+      "order": [
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off_graph",
+        "fast",
+        "off",
+        "fast_graph",
+        "main_graph",
+        "r0",
+        "r0_calibrated",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 53,
+        "fast_graph": 53,
+        "main": 53,
+        "main_graph": 53,
+        "off": 53,
+        "off_graph": 53,
+        "r0": 76,
+        "r0_calibrated": 76,
+        "r0_calibrated_graph": 76,
+        "r0_graph": 76
+      },
+      "ms": {
+        "fast": 14.582099999999999,
+        "fast_graph": 8.0963,
+        "main": 17.586,
+        "main_graph": 11.125499999999999,
+        "off": 9.038,
+        "off_graph": 3.7344999999999997,
+        "r0": 11.7872,
+        "r0_calibrated": 16.1648,
+        "r0_calibrated_graph": 9.893799999999999,
+        "r0_graph": 4.0666
+      },
+      "name": "crazing_250.jpg",
+      "order": [
+        "fast",
+        "off",
+        "fast_graph",
+        "off_graph",
+        "r0_calibrated_graph",
+        "main",
+        "r0_graph",
+        "r0",
+        "main_graph",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "fast_graph": 38,
+        "main": 38,
+        "main_graph": 38,
+        "off": 38,
+        "off_graph": 38,
+        "r0": 60,
+        "r0_calibrated": 60,
+        "r0_calibrated_graph": 60,
+        "r0_graph": 60
+      },
+      "ms": {
+        "fast": 13.0345,
+        "fast_graph": 10.368599999999999,
+        "main": 15.2317,
+        "main_graph": 10.828899999999999,
+        "off": 10.155899999999999,
+        "off_graph": 4.5378,
+        "r0": 8.166,
+        "r0_calibrated": 22.683799999999998,
+        "r0_calibrated_graph": 12.273399999999999,
+        "r0_graph": 4.6891
+      },
+      "name": "patches_44.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated_graph",
+        "off_graph",
+        "r0_graph",
+        "r0",
+        "fast_graph",
+        "main_graph",
+        "off",
+        "main",
+        "r0_calibrated"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 17,
+        "fast_graph": 17,
+        "main": 17,
+        "main_graph": 17,
+        "off": 17,
+        "off_graph": 17,
+        "r0": 30,
+        "r0_calibrated": 30,
+        "r0_calibrated_graph": 30,
+        "r0_graph": 30
+      },
+      "ms": {
+        "fast": 21.859399999999997,
+        "fast_graph": 8.9734,
+        "main": 15.6015,
+        "main_graph": 10.0734,
+        "off": 12.386899999999999,
+        "off_graph": 4.2661,
+        "r0": 8.279499999999999,
+        "r0_calibrated": 16.2964,
+        "r0_calibrated_graph": 12.553099999999999,
+        "r0_graph": 3.4175
+      },
+      "name": "scratches_156.jpg",
+      "order": [
+        "main",
+        "r0_calibrated",
+        "main_graph",
+        "r0_graph",
+        "fast_graph",
+        "off",
+        "r0_calibrated_graph",
+        "fast",
+        "off_graph",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 21,
+        "fast_graph": 21,
+        "main": 21,
+        "main_graph": 21,
+        "off": 21,
+        "off_graph": 21,
+        "r0": 44,
+        "r0_calibrated": 44,
+        "r0_calibrated_graph": 44,
+        "r0_graph": 44
+      },
+      "ms": {
+        "fast": 14.7068,
+        "fast_graph": 9.9442,
+        "main": 15.050799999999999,
+        "main_graph": 9.806099999999999,
+        "off": 10.421299999999999,
+        "off_graph": 4.8156,
+        "r0": 8.4762,
+        "r0_calibrated": 15.3994,
+        "r0_calibrated_graph": 11.903799999999999,
+        "r0_graph": 3.2266999999999997
+      },
+      "name": "pitted_surface_41.jpg",
+      "order": [
+        "off",
+        "r0_graph",
+        "r0",
+        "r0_calibrated",
+        "off_graph",
+        "main_graph",
+        "fast",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 61,
+        "fast_graph": 61,
+        "main": 61,
+        "main_graph": 61,
+        "off": 61,
+        "off_graph": 61,
+        "r0": 89,
+        "r0_calibrated": 89,
+        "r0_calibrated_graph": 89,
+        "r0_graph": 89
+      },
+      "ms": {
+        "fast": 14.0307,
+        "fast_graph": 8.075,
+        "main": 17.8803,
+        "main_graph": 11.546999999999999,
+        "off": 9.295,
+        "off_graph": 3.913,
+        "r0": 9.051599999999999,
+        "r0_calibrated": 15.4644,
+        "r0_calibrated_graph": 11.0984,
+        "r0_graph": 3.5913
+      },
+      "name": "crazing_61.jpg",
+      "order": [
+        "r0_graph",
+        "main_graph",
+        "off_graph",
+        "r0",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "r0_calibrated",
+        "fast",
+        "main",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 20,
+        "fast_graph": 20,
+        "main": 20,
+        "main_graph": 20,
+        "off": 20,
+        "off_graph": 20,
+        "r0": 25,
+        "r0_calibrated": 25,
+        "r0_calibrated_graph": 25,
+        "r0_graph": 25
+      },
+      "ms": {
+        "fast": 13.582099999999999,
+        "fast_graph": 7.690099999999999,
+        "main": 16.9533,
+        "main_graph": 10.1526,
+        "off": 8.7615,
+        "off_graph": 4.0550999999999995,
+        "r0": 8.7402,
+        "r0_calibrated": 15.1839,
+        "r0_calibrated_graph": 9.931199999999999,
+        "r0_graph": 3.3482
+      },
+      "name": "inclusion_152.jpg",
+      "order": [
+        "off_graph",
+        "main_graph",
+        "r0_calibrated",
+        "r0",
+        "r0_graph",
+        "main",
+        "r0_calibrated_graph",
+        "off",
+        "fast_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 34,
+        "fast_graph": 34,
+        "main": 34,
+        "main_graph": 34,
+        "off": 34,
+        "off_graph": 34,
+        "r0": 48,
+        "r0_calibrated": 48,
+        "r0_calibrated_graph": 48,
+        "r0_graph": 48
+      },
+      "ms": {
+        "fast": 12.2217,
+        "fast_graph": 10.2616,
+        "main": 22.5538,
+        "main_graph": 13.665799999999999,
+        "off": 7.4737,
+        "off_graph": 4.0341,
+        "r0": 9.883,
+        "r0_calibrated": 15.273299999999999,
+        "r0_calibrated_graph": 10.388499999999999,
+        "r0_graph": 3.4151
+      },
+      "name": "pitted_surface_151.jpg",
+      "order": [
+        "r0_graph",
+        "r0",
+        "fast_graph",
+        "main_graph",
+        "main",
+        "off",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "off_graph",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 38,
+        "fast_graph": 38,
+        "main": 38,
+        "main_graph": 38,
+        "off": 38,
+        "off_graph": 38,
+        "r0": 75,
+        "r0_calibrated": 75,
+        "r0_calibrated_graph": 75,
+        "r0_graph": 75
+      },
+      "ms": {
+        "fast": 13.476799999999999,
+        "fast_graph": 7.9437999999999995,
+        "main": 21.55,
+        "main_graph": 10.1588,
+        "off": 7.908099999999999,
+        "off_graph": 3.8491,
+        "r0": 8.1717,
+        "r0_calibrated": 17.5205,
+        "r0_calibrated_graph": 11.1626,
+        "r0_graph": 3.2978
+      },
+      "name": "rolled-in_scale_238.jpg",
+      "order": [
+        "off_graph",
+        "fast_graph",
+        "off",
+        "r0_calibrated_graph",
+        "fast",
+        "r0",
+        "r0_graph",
+        "main",
+        "r0_calibrated",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 30,
+        "fast_graph": 30,
+        "main": 30,
+        "main_graph": 30,
+        "off": 30,
+        "off_graph": 30,
+        "r0": 35,
+        "r0_calibrated": 35,
+        "r0_calibrated_graph": 35,
+        "r0_graph": 35
+      },
+      "ms": {
+        "fast": 12.7522,
+        "fast_graph": 8.501,
+        "main": 14.8651,
+        "main_graph": 10.723899999999999,
+        "off": 8.0099,
+        "off_graph": 3.8354999999999997,
+        "r0": 7.5626,
+        "r0_calibrated": 14.0,
+        "r0_calibrated_graph": 11.084299999999999,
+        "r0_graph": 3.2243999999999997
+      },
+      "name": "scratches_22.jpg",
+      "order": [
+        "fast",
+        "main_graph",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "off_graph",
+        "r0_graph",
+        "main",
+        "r0_calibrated",
+        "off",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 8,
+        "fast_graph": 8,
+        "main": 8,
+        "main_graph": 8,
+        "off": 8,
+        "off_graph": 8,
+        "r0": 10,
+        "r0_calibrated": 10,
+        "r0_calibrated_graph": 10,
+        "r0_graph": 10
+      },
+      "ms": {
+        "fast": 16.4618,
+        "fast_graph": 9.9808,
+        "main": 23.6433,
+        "main_graph": 10.926599999999999,
+        "off": 8.0976,
+        "off_graph": 3.9358,
+        "r0": 8.2414,
+        "r0_calibrated": 14.3279,
+        "r0_calibrated_graph": 10.3247,
+        "r0_graph": 3.4850999999999996
+      },
+      "name": "pitted_surface_9.jpg",
+      "order": [
+        "main_graph",
+        "r0",
+        "main",
+        "r0_graph",
+        "r0_calibrated_graph",
+        "off_graph",
+        "r0_calibrated",
+        "off",
+        "fast",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 30,
+        "fast_graph": 30,
+        "main": 30,
+        "main_graph": 30,
+        "off": 30,
+        "off_graph": 30,
+        "r0": 42,
+        "r0_calibrated": 42,
+        "r0_calibrated_graph": 42,
+        "r0_graph": 42
+      },
+      "ms": {
+        "fast": 12.0959,
+        "fast_graph": 8.12,
+        "main": 19.7961,
+        "main_graph": 10.788,
+        "off": 8.5166,
+        "off_graph": 3.9160999999999997,
+        "r0": 7.4253,
+        "r0_calibrated": 15.454699999999999,
+        "r0_calibrated_graph": 9.9328,
+        "r0_graph": 3.5925
+      },
+      "name": "patches_182.jpg",
+      "order": [
+        "main",
+        "fast_graph",
+        "main_graph",
+        "r0_calibrated_graph",
+        "off",
+        "r0",
+        "off_graph",
+        "fast",
+        "r0_calibrated",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 93,
+        "fast_graph": 93,
+        "main": 93,
+        "main_graph": 93,
+        "off": 93,
+        "off_graph": 93,
+        "r0": 117,
+        "r0_calibrated": 117,
+        "r0_calibrated_graph": 117,
+        "r0_graph": 117
+      },
+      "ms": {
+        "fast": 14.1821,
+        "fast_graph": 11.697899999999999,
+        "main": 18.703599999999998,
+        "main_graph": 11.6633,
+        "off": 13.176499999999999,
+        "off_graph": 3.7089999999999996,
+        "r0": 10.0831,
+        "r0_calibrated": 17.3642,
+        "r0_calibrated_graph": 15.339699999999999,
+        "r0_graph": 4.180499999999999
+      },
+      "name": "crazing_190.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated",
+        "r0_graph",
+        "off",
+        "off_graph",
+        "main",
+        "fast_graph",
+        "r0_calibrated_graph",
+        "r0",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 62,
+        "fast_graph": 62,
+        "main": 62,
+        "main_graph": 62,
+        "off": 62,
+        "off_graph": 62,
+        "r0": 103,
+        "r0_calibrated": 103,
+        "r0_calibrated_graph": 103,
+        "r0_graph": 103
+      },
+      "ms": {
+        "fast": 17.0417,
+        "fast_graph": 8.202499999999999,
+        "main": 16.7074,
+        "main_graph": 11.3461,
+        "off": 8.8299,
+        "off_graph": 3.8571999999999997,
+        "r0": 8.0261,
+        "r0_calibrated": 15.5749,
+        "r0_calibrated_graph": 10.3545,
+        "r0_graph": 4.1739
+      },
+      "name": "crazing_135.jpg",
+      "order": [
+        "off_graph",
+        "off",
+        "r0_graph",
+        "main_graph",
+        "fast_graph",
+        "main",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0",
+        "fast"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 107,
+        "fast_graph": 107,
+        "main": 107,
+        "main_graph": 107,
+        "off": 107,
+        "off_graph": 107,
+        "r0": 144,
+        "r0_calibrated": 144,
+        "r0_calibrated_graph": 144,
+        "r0_graph": 144
+      },
+      "ms": {
+        "fast": 13.1946,
+        "fast_graph": 8.0684,
+        "main": 20.0152,
+        "main_graph": 11.9622,
+        "off": 10.393699999999999,
+        "off_graph": 4.1429,
+        "r0": 8.2776,
+        "r0_calibrated": 16.3581,
+        "r0_calibrated_graph": 10.603,
+        "r0_graph": 3.4499
+      },
+      "name": "crazing_29.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "r0",
+        "main",
+        "main_graph",
+        "r0_calibrated",
+        "fast",
+        "fast_graph",
+        "r0_graph",
+        "off_graph",
+        "off"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 95,
+        "fast_graph": 95,
+        "main": 95,
+        "main_graph": 95,
+        "off": 95,
+        "off_graph": 95,
+        "r0": 129,
+        "r0_calibrated": 129,
+        "r0_calibrated_graph": 129,
+        "r0_graph": 129
+      },
+      "ms": {
+        "fast": 13.8083,
+        "fast_graph": 8.979199999999999,
+        "main": 20.7278,
+        "main_graph": 10.972,
+        "off": 16.557299999999998,
+        "off_graph": 3.9985,
+        "r0": 10.267199999999999,
+        "r0_calibrated": 15.570599999999999,
+        "r0_calibrated_graph": 13.670499999999999,
+        "r0_graph": 3.6056999999999997
+      },
+      "name": "crazing_256.jpg",
+      "order": [
+        "r0_calibrated_graph",
+        "off_graph",
+        "main_graph",
+        "r0_calibrated",
+        "fast",
+        "off",
+        "r0_graph",
+        "fast_graph",
+        "r0",
+        "main"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 13,
+        "fast_graph": 13,
+        "main": 13,
+        "main_graph": 13,
+        "off": 13,
+        "off_graph": 13,
+        "r0": 21,
+        "r0_calibrated": 21,
+        "r0_calibrated_graph": 21,
+        "r0_graph": 21
+      },
+      "ms": {
+        "fast": 13.833499999999999,
+        "fast_graph": 7.7245,
+        "main": 15.499799999999999,
+        "main_graph": 10.393699999999999,
+        "off": 13.3735,
+        "off_graph": 3.9092,
+        "r0": 8.6984,
+        "r0_calibrated": 21.6349,
+        "r0_calibrated_graph": 13.2906,
+        "r0_graph": 3.2636
+      },
+      "name": "patches_251.jpg",
+      "order": [
+        "off_graph",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "off",
+        "r0_graph",
+        "main_graph",
+        "fast_graph",
+        "main",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 93,
+        "fast_graph": 93,
+        "main": 93,
+        "main_graph": 93,
+        "off": 93,
+        "off_graph": 93,
+        "r0": 145,
+        "r0_calibrated": 145,
+        "r0_calibrated_graph": 145,
+        "r0_graph": 145
+      },
+      "ms": {
+        "fast": 20.0126,
+        "fast_graph": 12.3616,
+        "main": 19.3053,
+        "main_graph": 13.4423,
+        "off": 8.9142,
+        "off_graph": 4.1003,
+        "r0": 18.4104,
+        "r0_calibrated": 15.171,
+        "r0_calibrated_graph": 11.105699999999999,
+        "r0_graph": 4.9281
+      },
+      "name": "crazing_282.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "fast",
+        "off_graph",
+        "r0_calibrated_graph",
+        "fast_graph",
+        "main",
+        "main_graph",
+        "r0",
+        "r0_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 81,
+        "fast_graph": 81,
+        "main": 81,
+        "main_graph": 81,
+        "off": 81,
+        "off_graph": 81,
+        "r0": 101,
+        "r0_calibrated": 101,
+        "r0_calibrated_graph": 101,
+        "r0_graph": 101
+      },
+      "ms": {
+        "fast": 19.2423,
+        "fast_graph": 8.6779,
+        "main": 21.7867,
+        "main_graph": 12.908,
+        "off": 10.315999999999999,
+        "off_graph": 3.7447,
+        "r0": 12.0878,
+        "r0_calibrated": 19.8847,
+        "r0_calibrated_graph": 12.594,
+        "r0_graph": 3.4274
+      },
+      "name": "crazing_264.jpg",
+      "order": [
+        "main",
+        "off",
+        "r0_calibrated_graph",
+        "r0_calibrated",
+        "fast_graph",
+        "off_graph",
+        "main_graph",
+        "r0_graph",
+        "fast",
+        "r0"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 5,
+        "fast_graph": 5,
+        "main": 5,
+        "main_graph": 5,
+        "off": 5,
+        "off_graph": 5,
+        "r0": 9,
+        "r0_calibrated": 9,
+        "r0_calibrated_graph": 9,
+        "r0_graph": 9
+      },
+      "ms": {
+        "fast": 12.4286,
+        "fast_graph": 7.4238,
+        "main": 19.1146,
+        "main_graph": 10.2739,
+        "off": 19.4057,
+        "off_graph": 5.2146,
+        "r0": 14.856399999999999,
+        "r0_calibrated": 23.2613,
+        "r0_calibrated_graph": 11.782399999999999,
+        "r0_graph": 5.491499999999999
+      },
+      "name": "patches_136.jpg",
+      "order": [
+        "off",
+        "off_graph",
+        "r0_calibrated",
+        "r0",
+        "r0_graph",
+        "main",
+        "main_graph",
+        "r0_calibrated_graph",
+        "fast",
+        "fast_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 87,
+        "fast_graph": 87,
+        "main": 87,
+        "main_graph": 87,
+        "off": 87,
+        "off_graph": 87,
+        "r0": 94,
+        "r0_calibrated": 94,
+        "r0_calibrated_graph": 94,
+        "r0_graph": 94
+      },
+      "ms": {
+        "fast": 17.479699999999998,
+        "fast_graph": 10.341199999999999,
+        "main": 16.7593,
+        "main_graph": 11.3316,
+        "off": 12.3113,
+        "off_graph": 3.8537,
+        "r0": 13.4162,
+        "r0_calibrated": 21.282899999999998,
+        "r0_calibrated_graph": 11.316899999999999,
+        "r0_graph": 3.2544
+      },
+      "name": "rolled-in_scale_220.jpg",
+      "order": [
+        "fast",
+        "r0_calibrated_graph",
+        "main",
+        "off",
+        "fast_graph",
+        "r0",
+        "r0_calibrated",
+        "off_graph",
+        "r0_graph",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 59,
+        "fast_graph": 59,
+        "main": 59,
+        "main_graph": 59,
+        "off": 59,
+        "off_graph": 59,
+        "r0": 66,
+        "r0_calibrated": 66,
+        "r0_calibrated_graph": 66,
+        "r0_graph": 66
+      },
+      "ms": {
+        "fast": 13.1169,
+        "fast_graph": 8.2148,
+        "main": 15.301599999999999,
+        "main_graph": 9.9641,
+        "off": 11.9816,
+        "off_graph": 3.7453,
+        "r0": 9.9155,
+        "r0_calibrated": 15.427299999999999,
+        "r0_calibrated_graph": 10.4065,
+        "r0_graph": 3.9322
+      },
+      "name": "rolled-in_scale_121.jpg",
+      "order": [
+        "off",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "fast",
+        "fast_graph",
+        "off_graph",
+        "r0",
+        "r0_graph",
+        "main",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 9,
+        "fast_graph": 9,
+        "main": 9,
+        "main_graph": 9,
+        "off": 9,
+        "off_graph": 9,
+        "r0": 12,
+        "r0_calibrated": 12,
+        "r0_calibrated_graph": 12,
+        "r0_graph": 12
+      },
+      "ms": {
+        "fast": 13.082799999999999,
+        "fast_graph": 7.7626,
+        "main": 14.4833,
+        "main_graph": 10.230599999999999,
+        "off": 10.1739,
+        "off_graph": 3.9619,
+        "r0": 12.338999999999999,
+        "r0_calibrated": 14.783199999999999,
+        "r0_calibrated_graph": 9.3012,
+        "r0_graph": 3.2965999999999998
+      },
+      "name": "pitted_surface_218.jpg",
+      "order": [
+        "fast_graph",
+        "main",
+        "r0",
+        "off_graph",
+        "r0_calibrated",
+        "r0_calibrated_graph",
+        "r0_graph",
+        "fast",
+        "off",
+        "main_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 109,
+        "fast_graph": 109,
+        "main": 109,
+        "main_graph": 109,
+        "off": 109,
+        "off_graph": 109,
+        "r0": 124,
+        "r0_calibrated": 124,
+        "r0_calibrated_graph": 124,
+        "r0_graph": 124
+      },
+      "ms": {
+        "fast": 15.4819,
+        "fast_graph": 8.4688,
+        "main": 16.4789,
+        "main_graph": 12.5388,
+        "off": 8.73,
+        "off_graph": 3.6557999999999997,
+        "r0": 9.013499999999999,
+        "r0_calibrated": 15.0277,
+        "r0_calibrated_graph": 10.2645,
+        "r0_graph": 3.4087
+      },
+      "name": "rolled-in_scale_258.jpg",
+      "order": [
+        "main_graph",
+        "fast",
+        "main",
+        "r0_calibrated",
+        "off",
+        "off_graph",
+        "r0",
+        "fast_graph",
+        "r0_graph",
+        "r0_calibrated_graph"
+      ]
+    },
+    {
+      "counts": {
+        "fast": 93,
+        "fast_graph": 93,
+        "main": 93,
+        "main_graph": 93,
+        "off": 93,
+        "off_graph": 93,
+        "r0": 117,
+        "r0_calibrated": 117,
+        "r0_calibrated_graph": 117,
+        "r0_graph": 117
+      },
+      "ms": {
+        "fast": 12.1615,
+        "fast_graph": 8.3344,
+        "main": 15.7953,
+        "main_graph": 11.1334,
+        "off": 10.787799999999999,
+        "off_graph": 4.0834,
+        "r0": 9.1359,
+        "r0_calibrated": 15.386099999999999,
+        "r0_calibrated_graph": 10.4055,
+        "r0_graph": 3.5297
+      },
+      "name": "crazing_294.jpg",
+      "order": [
+        "off_graph",
+        "r0_graph",
+        "off",
+        "fast",
+        "main",
+        "r0_calibrated",
+        "r0",
+        "r0_calibrated_graph",
+        "main_graph",
+        "fast_graph"
+      ]
+    }
+  ],
+  "numpy": "2.4.6",
+  "opencv": "5.0.0",
+  "precision": "FP32",
+  "random": 20261228,
+  "same_output": true,
+  "seed": 44,
+  "shape": [
+    672,
+    672
+  ],
+  "started": "2026-12-23T06:57:01+08:00",
+  "summary_ms": {
+    "fast": {
+      "mean": 15.259201388888888,
+      "median": 14.36445,
+      "n": 144,
+      "p90": 19.600440000000006,
+      "p95": 20.82266
+    },
+    "fast_graph": {
+      "mean": 8.708145138888888,
+      "median": 8.30185,
+      "n": 144,
+      "p90": 10.29646,
+      "p95": 10.941314999999998
+    },
+    "main": {
+      "mean": 18.178685416666664,
+      "median": 17.1956,
+      "n": 144,
+      "p90": 22.27085000000001,
+      "p95": 23.681634999999996
+    },
+    "main_graph": {
+      "mean": 11.45009722222222,
+      "median": 11.129449999999999,
+      "n": 144,
+      "p90": 13.23066,
+      "p95": 14.371899999999997
+    },
+    "off": {
+      "mean": 10.731209722222223,
+      "median": 9.741399999999999,
+      "n": 144,
+      "p90": 14.461380000000002,
+      "p95": 15.197564999999997
+    },
+    "off_graph": {
+      "mean": 4.087432638888888,
+      "median": 3.9635999999999996,
+      "n": 144,
+      "p90": 4.66381,
+      "p95": 4.832515
+    },
+    "r0": {
+      "mean": 9.988855555555554,
+      "median": 8.97135,
+      "n": 144,
+      "p90": 14.250790000000006,
+      "p95": 14.85616
+    },
+    "r0_calibrated": {
+      "mean": 17.18675347222222,
+      "median": 16.162599999999998,
+      "n": 144,
+      "p90": 21.45848,
+      "p95": 22.80343
+    },
+    "r0_calibrated_graph": {
+      "mean": 11.279542361111112,
+      "median": 10.947949999999999,
+      "n": 144,
+      "p90": 13.360880000000002,
+      "p95": 14.058514999999998
+    },
+    "r0_graph": {
+      "mean": 3.662121527777777,
+      "median": 3.5348499999999996,
+      "n": 144,
+      "p90": 4.17852,
+      "p95": 4.5248099999999996
+    }
+  },
+  "threads": 2,
+  "torch": "2.7.1+cu128",
+  "training_images_only": true,
+  "warmup": 24
+}

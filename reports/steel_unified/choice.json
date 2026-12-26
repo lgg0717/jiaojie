@@ -1,0 +1,47 @@
+{
+  "chosen": "r4w50",
+  "config": {
+    "blend": 0.5,
+    "ratio": 4
+  },
+  "files": {
+    "reports/steel_unified/gc10/nested.json": "a1accb56c0d476faa9805061f3ea11b97743dd242f1e2a094c8425b3c2e1fa71",
+    "reports/steel_unified/neu/nested.json": "7599c138148fe8ca022bc1ac1e9e31f3fe5134efc49fb729a6b79dffe9871637"
+  },
+  "finalists": [
+    "r2w50",
+    "r2w75",
+    "r3w50",
+    "r3w75",
+    "r4w50",
+    "r4w75"
+  ],
+  "gates": {
+    "gc10": {
+      "r2w50": true,
+      "r2w75": true,
+      "r3w50": true,
+      "r3w75": true,
+      "r4w50": true,
+      "r4w75": true
+    },
+    "neu": {
+      "r2w50": true,
+      "r2w75": true,
+      "r3w50": true,
+      "r3w75": true,
+      "r4w50": true,
+      "r4w75": true
+    }
+  },
+  "lock": "4627d674d11e48b5e1068706681e743806b29896b0ee16557c92bf4961507ed9",
+  "only_train": true,
+  "valid": [
+    "r2w50",
+    "r2w75",
+    "r3w50",
+    "r3w75",
+    "r4w50",
+    "r4w75"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "batch": 8,
+  "boxes": 4511,
+  "ds": "gc10",
+  "exact": true,
+  "files": {
+    "reports/steel_v2/deploy/flat/gc10/lock.json": "c9cb225a95e805d3c305ff42ec5a3d74435bd51a7a5ee8d70be8f592c5c7ddef",
+    "runs/contour_compare_source/flat_gc10_recovery_s44/best/predictions.json.gz": "a7eb3e34ef9af1c9567f930a58e7239fa854fdc2f6a82d51489f04492395d5f7",
+    "runs/steel_v2/bundles/flat_gc10_s44_best/manifest.json": "b6022206d8e8291c5874d231197f9baa5cb827ca8c6fe3fe023122d3daaad9cc",
+    "runs/steel_v2/study/flat/gc10/best/s44/joint.json.gz": "1ecc789867ee01f218c111b250a2a41338bd90e9b9165e6561e9b5f597e43b30"
+  },
+  "frames": 230,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "nms_equal_images": 230,
+  "reference": true,
+  "role": "best",
+  "seed": 44,
+  "torch": "2.7.1+cu128",
+  "version": "flat"
+}

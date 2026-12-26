@@ -1,0 +1,9 @@
+{
+  "lock": "364a431f273f9f49bdaf58e0baa0db5d696f94994eed489bc5234e8ce2489b5e",
+  "reports": {
+    "reports/contour_match/gc10.json": "5ad248ffbe20ecc26869601b86df9d63f54bc33d4ada3ebcc79dba3131e1e867",
+    "reports/contour_match/neu.json": "5eba2fda4929fb9375cb57edd1f3320b33b23ca66fa49366ed67990b4e179185"
+  },
+  "status": "stop_train_only",
+  "validation_used": false
+}

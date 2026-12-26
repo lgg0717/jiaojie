@@ -1,0 +1,19 @@
+# Local data, trained artifacts, frozen references and dependencies
+/.venv/
+/data/
+/weights/
+/evidence/
+/runs/
+/archive/
+*.pt
+*.onnx
+*.engine
+*.cache
+*.pyc
+__pycache__/
+.env
+.env.*
+/reports/交接核验.json
+# Path-bound developer settings and raw device metadata
+/configs/neu.yaml
+/configs/gc10.yaml

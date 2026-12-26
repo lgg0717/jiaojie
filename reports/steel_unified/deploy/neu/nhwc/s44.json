@@ -1,0 +1,15 @@
+{
+  "after": 5748,
+  "backend": "nhwc",
+  "before": 5748,
+  "dataset": "neu",
+  "files": {
+    "runs/steel_unified/bundles/neu_s44/manifest.json": "13a6df69da2d125c1918fbf86449c3dd7443aa1f7ff6c6b11f87f56a1372d4a3",
+    "runs/steel_unified/deploy/neu/nhwc/s44.json.gz": "4343fde2f1b059d7a1c87ee59520faf39fc692465faec0016abcce7230471c76"
+  },
+  "frames": 144,
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "nms_changed": [],
+  "reference_changed": [],
+  "seed": 44
+}

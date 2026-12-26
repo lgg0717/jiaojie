@@ -1,0 +1,1083 @@
+{
+  "arm": "constant",
+  "curves": {
+    "best": "b8883392324d86817609f92f551be864116fa4115b50ddbe9173e62238b20e6b",
+    "last": "3e3e28bbc8b82ac25b464a676cd2b35d2263c9823c72f6a1e7d0b9fbd77597de"
+  },
+  "dataset": "gc10",
+  "fit": "7a57132978c70b9da0fe9d04b1327b2d0ec264e027173f339de0300fe6b3f750",
+  "groups": {
+    "best": {
+      "all": {
+        "classes": {
+          "crease": {
+            "ap": 14.63366972199815,
+            "ap50": 52.28678806943323,
+            "ap75": 7.9357911077877725,
+            "n": 8,
+            "r50": 33.33333333333333
+          },
+          "crescent_gap": {
+            "ap": 63.43759901567127,
+            "ap50": 90.27644189002247,
+            "ap75": 81.65411669982001,
+            "n": 24,
+            "r50": 95.83333333333334
+          },
+          "inclusion": {
+            "ap": 12.17087185149659,
+            "ap50": 36.98547080838949,
+            "ap75": 3.474027992866225,
+            "n": 41,
+            "r50": 3.2520325203252036
+          },
+          "oil_spot": {
+            "ap": 32.01068379134157,
+            "ap50": 68.70679599212677,
+            "ap75": 22.8635033758337,
+            "n": 63,
+            "r50": 41.269841269841265
+          },
+          "punching_hole": {
+            "ap": 57.552879341817466,
+            "ap50": 95.58838279020834,
+            "ap75": 61.94698560998765,
+            "n": 25,
+            "r50": 92.0
+          },
+          "rolled_pit": {
+            "ap": 9.51447865937245,
+            "ap50": 21.730469185046612,
+            "ap75": 8.493295019157088,
+            "n": 7,
+            "r50": 4.761904761904762
+          },
+          "silk_spot": {
+            "ap": 27.17295079151432,
+            "ap50": 65.4606025301406,
+            "ap75": 18.57654017896395,
+            "n": 79,
+            "r50": 54.430379746835435
+          },
+          "waist_folding": {
+            "ap": 36.506379059421086,
+            "ap50": 68.20706305479032,
+            "ap75": 39.561904761904756,
+            "n": 18,
+            "r50": 68.51851851851852
+          },
+          "water_spot": {
+            "ap": 52.521292124591,
+            "ap50": 82.44957578980178,
+            "ap75": 61.239866334142604,
+            "n": 39,
+            "r50": 74.35897435897436
+          },
+          "welding_line": {
+            "ap": 51.443241980755296,
+            "ap50": 89.63340425669543,
+            "ap75": 59.724817571848895,
+            "n": 45,
+            "r50": 91.11111111111111
+          }
+        },
+        "macro9_without_pit": 38.6055075198452,
+        "macro9_without_weld": 33.94675603969154,
+        "macro_ap": 35.69640463379791,
+        "macro_ap50": 67.13249943666551,
+        "macro_ap75": 36.54708486523127,
+        "n": 349,
+        "r50_at_025": 57.784145176695326,
+        "weighted_ap": 36.75566793888614,
+        "weighted_ap50": 70.54394153821029,
+        "weighted_ap75": 35.730032186372526
+      },
+      "horizontal": {
+        "classes": {
+          "crease": {
+            "ap": 6.232330829095409,
+            "ap50": 45.11479653996102,
+            "ap75": 1.3157072821891371,
+            "n": 4,
+            "r50": 25.0
+          },
+          "crescent_gap": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "inclusion": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "oil_spot": {
+            "ap": 0.2784593724949391,
+            "ap50": 0.5071016681933698,
+            "ap75": 0.4099831391332188,
+            "n": 1,
+            "r50": 0.0
+          },
+          "punching_hole": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled_pit": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "silk_spot": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "waist_folding": {
+            "ap": 0.40541787200044077,
+            "ap50": 3.4527777777777775,
+            "ap75": 0.0,
+            "n": 2,
+            "r50": 0.0
+          },
+          "water_spot": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "welding_line": {
+            "ap": 51.67391929844002,
+            "ap50": 90.00717985498503,
+            "ap75": 60.54107851560104,
+            "n": 43,
+            "r50": 92.24806201550388
+          }
+        },
+        "macro_ap": 11.718025474406163,
+        "n": 51,
+        "weighted_ap": 44.078375456192134,
+        "weighted_ap50": 79.57216817937154,
+        "weighted_ap75": 51.15567036154381
+      },
+      "other": {
+        "classes": {
+          "crease": {
+            "ap": 19.892199828146207,
+            "ap50": 50.52839331514204,
+            "ap75": 12.73181818181818,
+            "n": 4,
+            "r50": 41.66666666666667
+          },
+          "crescent_gap": {
+            "ap": 66.16367985450658,
+            "ap50": 94.08791389911593,
+            "ap75": 85.19690150902427,
+            "n": 23,
+            "r50": 100.0
+          },
+          "inclusion": {
+            "ap": 11.273576622752906,
+            "ap50": 36.3062103925738,
+            "ap75": 2.060319280232548,
+            "n": 38,
+            "r50": 2.631578947368421
+          },
+          "oil_spot": {
+            "ap": 31.56210035486516,
+            "ap50": 68.6191669058759,
+            "ap75": 21.882945469792915,
+            "n": 59,
+            "r50": 40.67796610169492
+          },
+          "punching_hole": {
+            "ap": 57.552879341817466,
+            "ap50": 95.58838279020834,
+            "ap75": 61.94698560998765,
+            "n": 25,
+            "r50": 92.0
+          },
+          "rolled_pit": {
+            "ap": 9.51447865937245,
+            "ap50": 21.730469185046612,
+            "ap75": 8.493295019157088,
+            "n": 7,
+            "r50": 4.761904761904762
+          },
+          "silk_spot": {
+            "ap": 26.8256886580855,
+            "ap50": 65.53417337247095,
+            "ap75": 17.92391514827342,
+            "n": 75,
+            "r50": 55.55555555555557
+          },
+          "waist_folding": {
+            "ap": 43.34203739108437,
+            "ap50": 79.6982323232323,
+            "ap75": 47.32619047619047,
+            "n": 15,
+            "r50": 82.22222222222223
+          },
+          "water_spot": {
+            "ap": 54.518910566256004,
+            "ap50": 85.35706278732204,
+            "ap75": 63.10097680751707,
+            "n": 35,
+            "r50": 78.0952380952381
+          },
+          "welding_line": {
+            "ap": 8.531699948731413,
+            "ap50": 20.034006734006734,
+            "ap75": 4.024353462315159,
+            "n": 2,
+            "r50": 66.66666666666666
+          }
+        },
+        "macro_ap": 32.917725122561805,
+        "macro_ap50": 61.74840117049947,
+        "macro_ap75": 32.46877009643087,
+        "n": 283,
+        "r50_at_025": 55.005889281507656,
+        "weighted_ap": 35.28126884334995,
+        "weighted_ap50": 68.81352292637223,
+        "weighted_ap75": 32.71639228493404
+      },
+      "slender": {
+        "classes": {
+          "crease": {
+            "ap": 6.232330829095409,
+            "ap50": 45.11479653996102,
+            "ap75": 1.3157072821891371,
+            "n": 4,
+            "r50": 25.0
+          },
+          "crescent_gap": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "inclusion": {
+            "ap": 12.246194098206592,
+            "ap50": 18.16216379368016,
+            "ap75": 13.679166666666667,
+            "n": 3,
+            "r50": 11.11111111111111
+          },
+          "oil_spot": {
+            "ap": 23.91816977196842,
+            "ap50": 48.08575642609242,
+            "ap75": 13.65320774067973,
+            "n": 4,
+            "r50": 50.0
+          },
+          "punching_hole": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled_pit": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "silk_spot": {
+            "ap": 12.408271649766663,
+            "ap50": 19.948462992044135,
+            "ap75": 13.69749411075798,
+            "n": 4,
+            "r50": 33.33333333333333
+          },
+          "waist_folding": {
+            "ap": 0.27437371135383365,
+            "ap50": 2.3367283950617286,
+            "ap75": 0.0,
+            "n": 3,
+            "r50": 0.0
+          },
+          "water_spot": {
+            "ap": 12.190119844739598,
+            "ap50": 21.565281320558014,
+            "ap75": 12.744047619047619,
+            "n": 4,
+            "r50": 41.66666666666667
+          },
+          "welding_line": {
+            "ap": 51.67391929844002,
+            "ap50": 90.00717985498503,
+            "ap75": 60.54107851560104,
+            "n": 43,
+            "r50": 92.24806201550388
+          }
+        },
+        "macro_ap": 14.867922400446318,
+        "macro_ap50": 30.65254616529781,
+        "macro_ap75": 14.453837741867773,
+        "n": 66,
+        "r50_at_025": 69.69696969696969,
+        "weighted_ap": 37.553572752180045,
+        "weighted_ap50": 67.73731211280611,
+        "weighted_ap75": 42.57493489669004,
+        "without_dominant": 11.15466399178094
+      },
+      "unseen_all": {
+        "macro_ap": 42.06638806598581,
+        "n": 33,
+        "r50": 62.62626262626263,
+        "weighted_ap": 42.60947264071116,
+        "without_dominant": null
+      },
+      "unseen_other": {
+        "macro_ap": 43.20111044839229,
+        "n": 23,
+        "r50": 59.42028985507246,
+        "weighted_ap": 41.704637820590015,
+        "without_dominant": null
+      },
+      "unseen_slender": {
+        "macro_ap": 23.36180422093864,
+        "n": 10,
+        "r50": 69.99999999999999,
+        "weighted_ap": 42.93273108109641,
+        "without_dominant": 9.382570749397374
+      },
+      "vertical": {
+        "classes": {
+          "crease": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "crescent_gap": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "inclusion": {
+            "ap": 12.246194098206592,
+            "ap50": 18.16216379368016,
+            "ap75": 13.679166666666667,
+            "n": 3,
+            "r50": 11.11111111111111
+          },
+          "oil_spot": {
+            "ap": 31.917024833010537,
+            "ap50": 64.03302611367128,
+            "ap75": 18.172222222222224,
+            "n": 3,
+            "r50": 66.66666666666666
+          },
+          "punching_hole": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled_pit": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "silk_spot": {
+            "ap": 12.408271649766663,
+            "ap50": 19.948462992044135,
+            "ap75": 13.69749411075798,
+            "n": 4,
+            "r50": 33.33333333333333
+          },
+          "waist_folding": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "water_spot": {
+            "ap": 12.190119844739598,
+            "ap50": 21.565281320558014,
+            "ap75": 12.744047619047619,
+            "n": 4,
+            "r50": 41.66666666666667
+          },
+          "welding_line": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          }
+        },
+        "macro_ap": 13.752322085144678,
+        "n": 15,
+        "weighted_ap": 15.392214851445093,
+        "weighted_ap50": 27.509369798164197,
+        "weighted_ap75": 13.421355572392605
+      }
+    },
+    "last": {
+      "all": {
+        "classes": {
+          "crease": {
+            "ap": 13.106105400668378,
+            "ap50": 50.114615645123905,
+            "ap75": 4.417015133412983,
+            "n": 8,
+            "r50": 33.33333333333333
+          },
+          "crescent_gap": {
+            "ap": 63.30932579949361,
+            "ap50": 91.16474372112053,
+            "ap75": 83.56267383984776,
+            "n": 24,
+            "r50": 95.83333333333334
+          },
+          "inclusion": {
+            "ap": 11.000906278433025,
+            "ap50": 36.88908617596508,
+            "ap75": 2.869822672255907,
+            "n": 41,
+            "r50": 9.75609756097561
+          },
+          "oil_spot": {
+            "ap": 31.88081085695522,
+            "ap50": 65.56285384942991,
+            "ap75": 24.319489555699693,
+            "n": 63,
+            "r50": 42.857142857142854
+          },
+          "punching_hole": {
+            "ap": 56.66742525042089,
+            "ap50": 95.54535303776683,
+            "ap75": 56.90519339195208,
+            "n": 25,
+            "r50": 92.0
+          },
+          "rolled_pit": {
+            "ap": 7.765922133560385,
+            "ap50": 17.189846143135615,
+            "ap75": 8.302107279693487,
+            "n": 7,
+            "r50": 4.761904761904762
+          },
+          "silk_spot": {
+            "ap": 27.88846963045363,
+            "ap50": 65.40381405550329,
+            "ap75": 17.313589513662254,
+            "n": 79,
+            "r50": 56.118143459915615
+          },
+          "waist_folding": {
+            "ap": 33.8615355236431,
+            "ap50": 62.702702702702695,
+            "ap75": 34.736338388387566,
+            "n": 18,
+            "r50": 64.81481481481482
+          },
+          "water_spot": {
+            "ap": 52.71326049064362,
+            "ap50": 82.57475050232719,
+            "ap75": 62.50413292698607,
+            "n": 39,
+            "r50": 76.06837606837607
+          },
+          "welding_line": {
+            "ap": 52.43740713057748,
+            "ap50": 90.84592062719078,
+            "ap75": 55.913304006789744,
+            "n": 45,
+            "r50": 94.07407407407406
+          }
+        },
+        "macro9_without_pit": 38.09613848458766,
+        "macro9_without_weld": 33.13264015158576,
+        "macro_ap": 35.063116849484935,
+        "macro_ap50": 65.7993686460266,
+        "macro_ap75": 35.08436667086875,
+        "n": 349,
+        "r50_at_025": 59.598853868194844,
+        "weighted_ap": 36.62763670554462,
+        "weighted_ap50": 69.7558094727519,
+        "weighted_ap75": 34.722530021719685
+      },
+      "horizontal": {
+        "classes": {
+          "crease": {
+            "ap": 6.391025382877263,
+            "ap50": 42.558808605027096,
+            "ap75": 0.7538746143818608,
+            "n": 4,
+            "r50": 33.33333333333333
+          },
+          "crescent_gap": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "inclusion": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "oil_spot": {
+            "ap": 0.2615024850021282,
+            "ap50": 0.47250806867967143,
+            "ap75": 0.19982790099069167,
+            "n": 1,
+            "r50": 0.0
+          },
+          "punching_hole": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled_pit": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "silk_spot": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "waist_folding": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 2,
+            "r50": 0.0
+          },
+          "water_spot": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "welding_line": {
+            "ap": 52.616374676963176,
+            "ap50": 91.12153835613029,
+            "ap75": 56.58418092643037,
+            "n": 43,
+            "r50": 93.7984496124031
+          }
+        },
+        "macro_ap": 11.853780508968512,
+        "n": 51,
+        "weighted_ap": 44.8692101005084,
+        "weighted_ap50": 80.1751743490665,
+        "weighted_ap75": 47.7712765920593
+      },
+      "other": {
+        "classes": {
+          "crease": {
+            "ap": 17.406958047753378,
+            "ap50": 49.81802150988197,
+            "ap75": 7.541666666666667,
+            "n": 4,
+            "r50": 33.33333333333333
+          },
+          "crescent_gap": {
+            "ap": 65.95866139517742,
+            "ap50": 94.9809374307925,
+            "ap75": 87.18105610170826,
+            "n": 23,
+            "r50": 100.0
+          },
+          "inclusion": {
+            "ap": 9.892903898402707,
+            "ap50": 35.878568086299076,
+            "ap75": 1.8218107683796603,
+            "n": 38,
+            "r50": 7.894736842105263
+          },
+          "oil_spot": {
+            "ap": 31.081627710340626,
+            "ap50": 65.73896466729167,
+            "ap75": 22.849823943466166,
+            "n": 59,
+            "r50": 42.37288135593221
+          },
+          "punching_hole": {
+            "ap": 56.66742525042089,
+            "ap50": 95.54535303776683,
+            "ap75": 56.90519339195208,
+            "n": 25,
+            "r50": 92.0
+          },
+          "rolled_pit": {
+            "ap": 7.765922133560385,
+            "ap50": 17.189846143135615,
+            "ap75": 8.302107279693487,
+            "n": 7,
+            "r50": 4.761904761904762
+          },
+          "silk_spot": {
+            "ap": 27.48357184077836,
+            "ap50": 65.68813468001414,
+            "ap75": 16.104721260658813,
+            "n": 75,
+            "r50": 57.777777777777786
+          },
+          "waist_folding": {
+            "ap": 40.46920864316084,
+            "ap50": 74.881435981436,
+            "ap75": 41.710955392512766,
+            "n": 15,
+            "r50": 77.77777777777777
+          },
+          "water_spot": {
+            "ap": 54.64385129760523,
+            "ap50": 85.90610323153683,
+            "ap75": 64.55037803864371,
+            "n": 35,
+            "r50": 79.04761904761907
+          },
+          "welding_line": {
+            "ap": 9.380123712395571,
+            "ap50": 23.032407407407405,
+            "ap75": 4.179002831963358,
+            "n": 2,
+            "r50": 100.0
+          }
+        },
+        "macro_ap": 32.07502539295954,
+        "macro_ap50": 60.865977217556214,
+        "macro_ap75": 31.114671567564496,
+        "n": 283,
+        "r50_at_025": 56.65488810365136,
+        "weighted_ap": 34.86597729353959,
+        "weighted_ap50": 67.97664652715424,
+        "weighted_ap75": 31.924323770597535
+      },
+      "slender": {
+        "classes": {
+          "crease": {
+            "ap": 6.391025382877263,
+            "ap50": 42.558808605027096,
+            "ap75": 0.7538746143818608,
+            "n": 4,
+            "r50": 33.33333333333333
+          },
+          "crescent_gap": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "inclusion": {
+            "ap": 14.118223384015813,
+            "ap50": 28.245928723594417,
+            "ap75": 9.491666666666667,
+            "n": 3,
+            "r50": 33.33333333333333
+          },
+          "oil_spot": {
+            "ap": 27.175300658564222,
+            "ap50": 41.71714782264949,
+            "ap75": 25.349654102876595,
+            "n": 4,
+            "r50": 50.0
+          },
+          "punching_hole": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled_pit": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "silk_spot": {
+            "ap": 15.356625908101165,
+            "ap50": 22.960495620932267,
+            "ap75": 20.486401673640167,
+            "n": 4,
+            "r50": 25.0
+          },
+          "waist_folding": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 3,
+            "r50": 0.0
+          },
+          "water_spot": {
+            "ap": 13.219836670324694,
+            "ap50": 22.020941036652893,
+            "ap75": 13.200000000000001,
+            "n": 4,
+            "r50": 50.0
+          },
+          "welding_line": {
+            "ap": 52.616374676963176,
+            "ap50": 91.12153835613029,
+            "ap75": 56.58418092643037,
+            "n": 43,
+            "r50": 93.7984496124031
+          }
+        },
+        "macro_ap": 16.109673335105793,
+        "macro_ap50": 31.078107520623306,
+        "macro_ap75": 15.733222247999459,
+        "n": 66,
+        "r50_at_025": 72.22222222222223,
+        "weighted_ap": 38.68833235971111,
+        "weighted_ap50": 68.48475011856718,
+        "weighted_ap75": 40.92052274848637,
+        "without_dominant": 12.64894889702247
+      },
+      "unseen_all": {
+        "macro_ap": 39.62286609800343,
+        "n": 33,
+        "r50": 61.61616161616163,
+        "weighted_ap": 40.89461188222032,
+        "without_dominant": null
+      },
+      "unseen_other": {
+        "macro_ap": 40.547907231508425,
+        "n": 23,
+        "r50": 57.971014492753625,
+        "weighted_ap": 38.91472340425238,
+        "without_dominant": null
+      },
+      "unseen_slender": {
+        "macro_ap": 22.717155716658286,
+        "n": 10,
+        "r50": 69.99999999999999,
+        "weighted_ap": 44.47880521172951,
+        "without_dominant": 7.173120363035982
+      },
+      "vertical": {
+        "classes": {
+          "crease": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "crescent_gap": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "inclusion": {
+            "ap": 14.118223384015813,
+            "ap50": 28.245928723594417,
+            "ap75": 9.491666666666667,
+            "n": 3,
+            "r50": 33.33333333333333
+          },
+          "oil_spot": {
+            "ap": 36.325911591742404,
+            "ap50": 55.586075345732,
+            "ap75": 34.06666666666667,
+            "n": 3,
+            "r50": 66.66666666666666
+          },
+          "punching_hole": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "rolled_pit": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          },
+          "silk_spot": {
+            "ap": 15.356625908101165,
+            "ap50": 22.960495620932267,
+            "ap75": 20.486401673640167,
+            "n": 4,
+            "r50": 25.0
+          },
+          "waist_folding": {
+            "ap": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "n": 1,
+            "r50": 0.0
+          },
+          "water_spot": {
+            "ap": 13.219836670324694,
+            "ap50": 22.020941036652893,
+            "ap75": 13.200000000000001,
+            "n": 4,
+            "r50": 50.0
+          },
+          "welding_line": {
+            "ap": null,
+            "ap50": null,
+            "ap75": null,
+            "n": 0,
+            "r50": null
+          }
+        },
+        "macro_ap": 15.804119510836815,
+        "n": 15,
+        "weighted_ap": 17.709217016065207,
+        "weighted_ap50": 28.761450589221326,
+        "weighted_ap75": 17.69470711297071
+      }
+    }
+  },
+  "logs": [
+    {
+      "absent": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "files": {
+        "runs/contour_compare_source/flat_gc10_recovery_s42/best/audit.json": "b2792886b89710494dc9a0517e9e6f71fdb3130c9d48ea3c182beed255788dca",
+        "runs/contour_constant/gc10/constant/s42/best/metrics.json": "ba15917a0d79d5837d024ffae6d84ccfa4f12ce32cbae5c7c3a183c33a99e6fa",
+        "runs/contour_constant/gc10/constant/s42/best/predictions.json.gz": "7c9748589d743164051e6ea026d8ba1c5c77fd8eb9a3ff4d174810d60201e1f2"
+      },
+      "model": "d9eb5952e383b023732977f6cff4479779a997685e98b5dea2c484c847f50b11",
+      "role": "best",
+      "seed": 42,
+      "weight": "317a18da25b4a90c068df1defd0b445570b6fba69b4c8d74643c3474f1a4c551"
+    },
+    {
+      "absent": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "files": {
+        "runs/contour_compare_source/flat_gc10_recovery_s42/last/audit.json": "15e0d6ef2bc6a0bb259966f9d6fdeaedbe3bde33cc6220caea4f5045a22e6b4c",
+        "runs/contour_constant/gc10/constant/s42/last/metrics.json": "0b30dcadb7440c09a4824ca7d1e9494debb705528c0d94150903da441fb26969",
+        "runs/contour_constant/gc10/constant/s42/last/predictions.json.gz": "adc1be7dea187521143a1c59915e11a1bd845cb35da37d6396c15948791133b4"
+      },
+      "model": "a28a5a27a8f716fd115ba718f08d88ca12cb85fd29817bc03d334c2966b561ed",
+      "role": "last",
+      "seed": 42,
+      "weight": "95f0742709d0d1657ddf51c65fa92ba2335565ecbcf03e9fc5b4982b2f8ec648"
+    },
+    {
+      "absent": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "files": {
+        "runs/contour_compare_source/flat_gc10_recovery_s43/best/audit.json": "c4e9565891ac7a641123d00045d1c62ed41d0ae50715f1852614d3cc9523e3e7",
+        "runs/contour_constant/gc10/constant/s43/best/metrics.json": "af02f31ffcc5fa7f00034fe904cef2aae1622d116ab1f9fd0249066aa72bf698",
+        "runs/contour_constant/gc10/constant/s43/best/predictions.json.gz": "d3545ef8cb91e9ca9c7f0c7a7e75fabd47938f4959da79eea6e94ac9e99c9cc3"
+      },
+      "model": "c9390438f3cc903aa80f476a340df13da80bee5dc00b4513bed1c876001b1e80",
+      "role": "best",
+      "seed": 43,
+      "weight": "e46f729b909b647fb7cc5b829c7ad529ba6f274a67898d3ba9333b3f524989f4"
+    },
+    {
+      "absent": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "files": {
+        "runs/contour_compare_source/flat_gc10_recovery_s43/last/audit.json": "f3ccc8c019d5f29917accd4556f19bf6bb6a7c9119e7da18500dad7ec4324cd3",
+        "runs/contour_constant/gc10/constant/s43/last/metrics.json": "f3124291184c1609844e1966c307fb1c58e0a8531329b7923bc346a51af0d08b",
+        "runs/contour_constant/gc10/constant/s43/last/predictions.json.gz": "8c25c30ceacc7fba43d9506f43f5c4659031dab5189d157820d3043fa190b7d1"
+      },
+      "model": "015305dec20031e0d8cfed2c70603706dbbfe25d7c9fa07ae1d27e7f8c524db1",
+      "role": "last",
+      "seed": 43,
+      "weight": "66e79e8ea46a59f210029e8662b30a887d146cf2b39bfdadecad9d0841ce8b80"
+    },
+    {
+      "absent": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "files": {
+        "runs/contour_compare_source/flat_gc10_recovery_s44/best/audit.json": "475dc1f2e64a2b8bf913848e27c807eb95fae474593a5f5f3fc6a2b878defa65",
+        "runs/contour_constant/gc10/constant/s44/best/metrics.json": "8ba867be089ac82276bbebe48434daeaaeb24e17c014c924d316a17696c99260",
+        "runs/contour_constant/gc10/constant/s44/best/predictions.json.gz": "8a6141fcf0a62e85c2d6376e536edb67c435a7078f4d465d10aa51bf957dbf4d"
+      },
+      "model": "028b7ae64d327ffe6b61e16f7172e18f30238e58b7ecb9ed1a585bd552e4ca04",
+      "role": "best",
+      "seed": 44,
+      "weight": "1cc1de834fb42d71cf20e3939f52bc74344d25037d7eff23a9eb9c9b64c9d3a6"
+    },
+    {
+      "absent": {
+        "all": {
+          "crease": 1,
+          "crescent_gap": 0,
+          "inclusion": 0,
+          "oil_spot": 0,
+          "punching_hole": 0,
+          "rolled_pit": 653,
+          "silk_spot": 0,
+          "waist_folding": 19,
+          "water_spot": 0,
+          "welding_line": 0
+        },
+        "slender": {
+          "crease": 86,
+          "crescent_gap": 1850,
+          "inclusion": 654,
+          "oil_spot": 82,
+          "silk_spot": 251,
+          "waist_folding": 1804,
+          "water_spot": 245,
+          "welding_line": 0
+        }
+      },
+      "files": {
+        "runs/contour_compare_source/flat_gc10_recovery_s44/last/audit.json": "da3ea25a42ea19abb00bb18dfd492ae364c63cab138175b8af1dff7befbc2bc0",
+        "runs/contour_constant/gc10/constant/s44/last/metrics.json": "7469cfdbfc3744f2f9744c0b52afe6023cc6621d4539d603dcdc8b1ba6724902",
+        "runs/contour_constant/gc10/constant/s44/last/predictions.json.gz": "85a2a1a0802f9f5061de55bb72a86d2b204edb92d69e9c3353fdd61c9f6ac822"
+      },
+      "model": "67a4fd764b9662047874d1920367638880f0bbb3b570f6ca385e2b6074e302b7",
+      "role": "last",
+      "seed": 44,
+      "weight": "25836055aac44c23a621a0d62bfdfc0df75a183ef48df06c3a4bbc6857a169c3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "created": "2026-12-24T17:22:05+08:00",
+  "files": {
+    "reports/steel_v3/parity/backend.json": "43106c70b30e12f627e17189b86a8a236f1c18bbcedd9da59123d2508546497c",
+    "reports/steel_v3/parity/train_lock.json": "bdeceedf3d871f839f81f4e4f6977769c9a6d84b2b526fe1e4dda1a654ac45df",
+    "reports/steel_v3/parity/后端对齐.md": "a70ae5782743aeb6640d8bdb80a03458e18a1e4b2e3471b0cfe6e96ccb31fb73",
+    "scripts/steel_v3/pair_replay.py": "aa8442991968eafa6e61ad90b710f4349e65c3592da4b44717e254cc6754e65d",
+    "scripts/steel_v3/pair_screen.py": "822b9bcd41130e306bee38f40998a5de789a954035fbfde3e71c533982024fba",
+    "scripts/steel_v3/precision_probe.py": "613eb742e154f33fd1d8f5f1224991879b22f82d53e15513f2b8338c1ec833e6"
+  },
+  "flags": {
+    "benchmark": false,
+    "deterministic": true,
+    "tf32_cudnn": true,
+    "tf32_matmul": false
+  },
+  "strict": true,
+  "train": "bdeceedf3d871f839f81f4e4f6977769c9a6d84b2b526fe1e4dda1a654ac45df"
+}

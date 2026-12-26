@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "1_fliplr": {
+      "position": 1191,
+      "usable": 4699
+    },
+    "1_original": {
+      "position": 1202,
+      "usable": 4712
+    },
+    "2_fliplr": {
+      "position": 1321,
+      "usable": 5988
+    },
+    "2_original": {
+      "position": 1268,
+      "usable": 6072
+    }
+  },
+  "dataset": "gc10",
+  "detail": {
+    "hit": {
+      "box": {
+        "bytes": 27576,
+        "constants": 4943,
+        "depth": 6,
+        "nodes": 975,
+        "trees": 65
+      },
+      "score": {
+        "bytes": 33616,
+        "constants": 6023,
+        "depth": 8,
+        "nodes": 1190,
+        "trees": 70
+      }
+    },
+    "ordinary": {
+      "box": {
+        "bytes": 27576,
+        "constants": 4943,
+        "depth": 6,
+        "nodes": 975,
+        "trees": 65
+      },
+      "score": {
+        "bytes": 33616,
+        "constants": 6023,
+        "depth": 8,
+        "nodes": 1190,
+        "trees": 70
+      }
+    }
+  },
+  "excludes": 0,
+  "files": {
+    "runs/contour_nested_candidates/gc10/inner1_on2/fliplr.npz": "49b1bfabc281fd90c69f3b88e650b4dfac867073aafaa7fa8987fce6a8148a35",
+    "runs/contour_nested_candidates/gc10/inner1_on2/original.npz": "69b073eb401cc8c06ed445643b8fcc6d3e932de26022ff001f91bb68dcbbd8f0",
+    "runs/contour_nested_candidates/gc10/inner1_on2/receipt.json": "ff878b3c6466f070c614ec623505c864ba87a11e628e29e858b5099bc9f8b455",
+    "runs/contour_nested_candidates/gc10/inner2_on1/fliplr.npz": "a1d5c64efd5134d124a22c57c2182586cfabe039c083013073406c70ef4f8f2c",
+    "runs/contour_nested_candidates/gc10/inner2_on1/original.npz": "6e27565405e5c5eb333dd500c45b2d46d106e9d97ac1fe9336e8402fe32cdf49",
+    "runs/contour_nested_candidates/gc10/inner2_on1/receipt.json": "08246e6149e04ca09e5178caed54b858b1f313e8efb9869d5d04151be316053f",
+    "runs/nested_gc10_inner1/membership.json": "3dba5b3b2c4447411e118ce027cf69cca6796c1eb48c7fad0b53c6c068c71cc0",
+    "runs/nested_gc10_inner1/record.json": "777ee20f1eca60199d879bb8f81f47a5e521e244ce01bcdb01014ac924fa69f3",
+    "runs/nested_gc10_inner1/weights/last.pt": "2917a5f91019ea1c9abdd11a6f5fcf933ac19a15e777844818cac58a9b5f285b",
+    "runs/nested_gc10_inner2/membership.json": "5a33281daf98544f5de78b0ad87657b631eff1078deae9860a33c220ca8e5072",
+    "runs/nested_gc10_inner2/record.json": "7885beb8963b109542ed1087258f0e92c9f5260f741f57e0789c12c67299cc79",
+    "runs/nested_gc10_inner2/weights/last.pt": "37025c45240db9720c271275a64cfaa7010b3320f796b172be3c06b82db31609"
+  },
+  "images": 1225,
+  "lock": "75bdc85930b1424c16961656936437c749e1e36544dae780fe6928f48f43c913",
+  "receipt": "d9ee97972415654f072d70bebd37ca24385a140f215ecb5dd2b166ed185238d1",
+  "training_only": true,
+  "trees": {
+    "hit": "80d18ce890beb24f44d1ed3bdbf03fb987664dee2ff7045cc4b3a008b717a7df",
+    "ordinary": "5e3bbb54c263e40b6d7a57850ab809ed75c91d7382f3ac85bc72becb0409d5c9"
+  }
+}

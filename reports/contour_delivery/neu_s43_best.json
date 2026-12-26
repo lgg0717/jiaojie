@@ -1,0 +1,25 @@
+{
+  "batch": 8,
+  "boxes": 5086,
+  "code": {
+    "models/contour_runtime.py": "859986a6acf5f12ad04b0d0496560b872bca9b6352c2d216031d44d1e1ec144b",
+    "scripts/contour_delivery/package.py": "3cca92bb04fbe25d49d17f1ac8705d01854c43c316d75b3a292dc33b6b8c7baf"
+  },
+  "dataset": "neu",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "exact": true,
+  "frames": 144,
+  "manifest": "102fa82ed52b4e40aa5fe19fbb10e85c451f350a783a962603b398e1b6866d82",
+  "max_error": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "precision": "FP32",
+  "reference": "c20258ade8b4b7f6f9472eece0fce27cf213b4af610a7c8a50c4be5d0ba9c9eb",
+  "role": "best",
+  "seed": 43
+}

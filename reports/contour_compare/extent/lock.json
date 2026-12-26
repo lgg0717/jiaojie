@@ -1,0 +1,27 @@
+{
+  "created": "2026-12-23T06:41:04+08:00",
+  "files": {
+    "reports/contour_compare/operating/lock.json": "87c0e5e67c12af38b6b1254de9d364c620788b328b813a192a6841395f3eb2cc",
+    "reports/contour_compare/rules/lock.json": "97aee054f63e112c5130131146c4833fdd40c06002afe9f03542e690f1b19b59",
+    "reports/contour_compare/工作阈值预设.md": "50d4f8e30e1a6f959f7fadc1b31c66e43a69bb1c7ddcd6a279fc4b076b8b09e2",
+    "reports/contour_compare/敏感性检查.md": "5df6bbb9d647cd4211bfdbb532d91c030e1550f971b4b653dff8b145410d2bcf",
+    "reports/contour_compare/画幅对照预设.md": "f6099e6966c1b29f5227be88c9f27675841a84c926c233ee97b2da3a05723c95",
+    "reports/contour_compare/跨画幅诊断预设.md": "7bc617c0ee28c9fc5895b2eba84f7f7c92223e34015af144730a1d19399a5319",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/contour_compare/effects.py": "a546292b5461ff64fb986c1207a953737e56c8cc7e28950745d833986c6ddbb6",
+    "scripts/contour_compare/extent.py": "40a540d82e44b876f12b0202fe8a0f2a32c7c7ae6be8c071a57e4046712d82cd",
+    "scripts/contour_compare/operating.py": "da04ab81ea5a93476f265353607ffebaa63d8a802c700a27efa1916b568a8f62",
+    "scripts/contour_nested/layout.py": "e052296affcdf9398f2eb4096bd81f8f049cc3337621f31718f567ad850922e5",
+    "scripts/contour_nested/score.py": "b8135d9c216497aa3c6785662606232ed98795ba67d433f0e8874ca1b00957ae",
+    "scripts/contour_nested/study.py": "efa936e86811f86260abe70dbf89c897f86c8c47b48f9b8791f0475ad45fd693",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/sensitivity/joint.py": "98be78b728e78dcb961320b6589b266414a63fa57648a17d394e47326dadd7e0"
+  },
+  "limit": 0.95,
+  "readouts": [
+    "best",
+    "last",
+    "nested"
+  ],
+  "reps": 5000
+}

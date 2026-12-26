@@ -1,0 +1,95 @@
+{
+  "archive": "23d0fdc75688bf378a1eb02a5cc3ff6d923d9fe4115d88a52ff1679706358990",
+  "files": {
+    "data/gc10/images/valid/img_01_424995500_00255.jpg": "7da604528800132cb70ca0f570de61c187e8e52eaa6adaa209733aa697b0bdf1",
+    "data/gc10/images/valid/img_01_4402116900_00003.jpg": "599db4bb08625ca9eee6696a520face5b1381cf254e76f168f8ad6bc96092106",
+    "data/gc10/images/valid/img_01_4403565100_00009.jpg": "02b1e08b3bd709231f78d988f0146bf8eaa3cbdb0747469b534db6ed8acf9b0b",
+    "data/gc10/images/valid/img_01_4403565100_00014.jpg": "36816489a14ab36482eea56fb7e800215704184e5697c82cccc1eb2158401160",
+    "data/gc10/images/valid/img_02_4402116700_00002.jpg": "aca217435365a8d9a093471e5e0fc00d53678eea3ae81232841615ac4eb0c235",
+    "data/gc10/images/valid/img_02_4402818600_00001.jpg": "41b0d1793a549b7eb5b446f63e4fc8d31542a740dc928cf25fbd349d10ede300",
+    "data/gc10/images/valid/img_02_4403465900_00043.jpg": "31f5c298a7838538cd9753bd1a518c3018e28531cc54b6ce56e9829b19927cc1",
+    "data/gc10/images/valid/img_02_4403466100_00004.jpg": "d01a269692e3bf2db815a4f8663d3b38ea903001b822c0a17e2b66b8048603f7",
+    "data/gc10/images/valid/img_02_4406783500_00004.jpg": "5ce73c2ea72ed108d984cbbd313b8d177c6c95422053e3ee88eaa29f18b43a0f",
+    "data/gc10/images/valid/img_04_425380400_00732.jpg": "3ba8b63ef1af734a8055202b17eafe9cd213ff05cf429c1ab97644b294b9b092",
+    "data/gc10/images/valid/img_04_425616200_00001.jpg": "455f7108b67c456e0ab366d541fcad37d5e61197988304e16c4c158133bda6e0",
+    "data/gc10/images/valid/img_06_3436814000_00683.jpg": "f1077b994cf59ed22cb9a3372551b42668a2d28ccba1538640e5901f5c4eaebb",
+    "data/gc10/images/valid/img_06_3436814000_00688.jpg": "9034c42cce8ba1288fa198ff72a4b6352fb447539a57938df171375b553328dd",
+    "data/gc10/images/valid/img_06_424799200_00013.jpg": "f2a5695f85ebdf7df0ef9e8a7b812f52387a64b7f927bc53634b78a4904fa5a4",
+    "data/gc10/images/valid/img_06_425237000_00528.jpg": "0afe23d988430de2e35a56013b93e79f0c7e495c61b2c628a747417a84241098",
+    "data/gc10/images/valid/img_06_425237000_00664.jpg": "247eca7235c77814c1bb3e9b691066e68550a353b6803ad5d7e69548b298fb52",
+    "data/gc10/images/valid/img_07_425008500_00314.jpg": "d357aaa12b36ae6e86f12a1c7f0d830ef08d5a8972778ce9830404667bfe3728",
+    "data/gc10/images/valid/img_07_425390900_00052.jpg": "82f62ebb6f00b4f43f07db01de05ca9470f2da7c1218d15fc09a086067b56a28",
+    "data/gc10/images/valid/img_07_427199900_01135.jpg": "ae7fa7e7fbfec7bc5ce6c2bf7e9b94ab31aeb29a5aba099cb0fa678642e34bf9",
+    "data/gc10/images/valid/img_07_4406645900_00647.jpg": "82070999bf4dc90b0f0a29de75ba2c7f45a8bc9922f8745d9b771f9d56a9f96a",
+    "data/gc10/images/valid/img_07_4406645900_00676.jpg": "6db2388a66e007281a20d5411d5656359f7b607b216fa64754f611a74696a799",
+    "data/gc10/images/valid/img_08_425508200_00359.jpg": "5a7d462893d52f073c191bb977e9678d4cd425edaffbe87b2264055cdaf1b738",
+    "data/gc10/images/valid/img_08_4403744200_01181.jpg": "b86efe5632504af616b2526f87e4c9712d4a1659663cde6383eb97be3a4925c5",
+    "data/neu/images/val/crazing_107.jpg": "e1bddbbe0200853e17a71649a61eb6867286847f6a532e270769d4f345e183ed",
+    "reports/steel_unified/非焊缝复核.html": "bb58981ece94fc588d3cd72f9e3608bf39849267f74c6c95d4394cfa14b4bde8",
+    "runs/steel_unified/deploy/gc10/spatial_mixed/s42.json.gz": "31fe37324ff64e484106368c3353e2b270ed8a7ef0c55b24c9839fbf39b668a6",
+    "runs/steel_unified/deploy/gc10/spatial_mixed/s43.json.gz": "b089f44cbeb4c51b04c0c725714a0442352c00aca58b8cca6726f0368ceef010",
+    "runs/steel_unified/deploy/gc10/spatial_mixed/s44.json.gz": "db26e3b41c858269b078b76aaa30c495cfe6ff2e45af63a58e4811374453d02f",
+    "runs/steel_unified/deploy/neu/spatial_mixed/s42.json.gz": "ecf32a1fd1500823afbd53523b224c2ee5d1875824aa22c44c52e50a0838d30e",
+    "runs/steel_unified/deploy/neu/spatial_mixed/s43.json.gz": "1646b91814e695240578420ec3a279e6052b402b396ffea5f4e7e2b5ab30dd37",
+    "runs/steel_unified/deploy/neu/spatial_mixed/s44.json.gz": "2c1ad6e2e2c73bf42dfd3ae8fb1f2c5ba0af80a33f953daa76d776706da75558",
+    "runs/steel_unified/smoke/gc10_s42/detections.json": "f274099dbd89f195f230b9d8c0293052a137d2d0d7bf8bbb19993f0e90a46873",
+    "runs/steel_unified/smoke/gc10_s42/preview.png": "e75dc235a26b4b5e05daa32dedd47f986a0af78ae086dd660fd81fd035301a3b",
+    "runs/steel_unified/smoke/gc10_s43/detections.json": "469703ccaad263d1f8eccfc90b0684ff14cf921073804f9772cef8f490784c14",
+    "runs/steel_unified/smoke/gc10_s43/preview.png": "8c4536f2706987669610cdfc46239957286b53c3050a137ffef6d269101317b3",
+    "runs/steel_unified/smoke/gc10_s44/detections.json": "4a321beb5bbf323203effdf10f7fa4eeb2e19b6b36f6202aac1b16a1cbd97e6c",
+    "runs/steel_unified/smoke/gc10_s44/preview.png": "7a8aa128265a241f16bf61ca675b51430779a192d24296208d1ebce99a314446",
+    "runs/steel_unified/smoke/neu_s42/detections.json": "fe395c801e8252bc43215ac6b46e4ceb81cf82cdb8432454587d3ca12d2f21e0",
+    "runs/steel_unified/smoke/neu_s42/preview.png": "e7b5e094d74067a278ece403ae9ff6e1ef09305ab50112924782ae725ba353a2",
+    "runs/steel_unified/smoke/neu_s43/detections.json": "08e486e2c41f268ab7ad40c0651cbe6f5d69a809f8204bf8cd48a87ecab18e60",
+    "runs/steel_unified/smoke/neu_s43/preview.png": "4f03cb2b08ce2e639a51615abd36f1c191fdd130e7433e77c961bdb871118cf5",
+    "runs/steel_unified/smoke/neu_s44/detections.json": "2d3b7b402f97c0a6ab106eb546f91ebfdfc9dee5fb53747ea98415cd7f310ca4",
+    "runs/steel_unified/smoke/neu_s44/preview.png": "63b37645265849242b3c5e6b725501952f702383b13e321ca6c7e6ff18abce36",
+    "scripts/steel_unified/accept.py": "771ce90c5d54b7f440cd1523fbc5bdeae61ddc3d1ab0c82ba8435028b5a74d5b"
+  },
+  "gallery_links": 23,
+  "isolated": true,
+  "real_frames": [
+    {
+      "dataset": "neu",
+      "exact": true,
+      "image": "crazing_107.jpg",
+      "rows": 3,
+      "seed": 42
+    },
+    {
+      "dataset": "neu",
+      "exact": true,
+      "image": "crazing_107.jpg",
+      "rows": 3,
+      "seed": 43
+    },
+    {
+      "dataset": "neu",
+      "exact": true,
+      "image": "crazing_107.jpg",
+      "rows": 3,
+      "seed": 44
+    },
+    {
+      "dataset": "gc10",
+      "exact": true,
+      "image": "img_01_424995500_00255.jpg",
+      "rows": 1,
+      "seed": 42
+    },
+    {
+      "dataset": "gc10",
+      "exact": true,
+      "image": "img_01_424995500_00255.jpg",
+      "rows": 1,
+      "seed": 43
+    },
+    {
+      "dataset": "gc10",
+      "exact": true,
+      "image": "img_01_424995500_00255.jpg",
+      "rows": 1,
+      "seed": 44
+    }
+  ]
+}

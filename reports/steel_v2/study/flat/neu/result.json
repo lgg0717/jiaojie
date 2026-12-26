@@ -1,0 +1,153 @@
+{
+  "batch": 8,
+  "budgets": {
+    "hit": {
+      "base": [
+        2591010,
+        6504960000
+      ],
+      "detector": [
+        1863714,
+        4788992000
+      ],
+      "operations": {
+        "clip_odds_sort": 153600,
+        "context_pairs": 87552,
+        "geometry": 98304,
+        "trees": 894960
+      },
+      "readout_constants": 11030,
+      "reduction": [
+        27.644277714096045,
+        26.360401662731203
+      ],
+      "total": [
+        1874744,
+        4790226416
+      ],
+      "trees": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 7,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      }
+    },
+    "ordinary": {
+      "base": [
+        2591010,
+        6504960000
+      ],
+      "detector": [
+        1863714,
+        4788992000
+      ],
+      "operations": {
+        "clip_odds_sort": 153600,
+        "context_pairs": 87552,
+        "geometry": 98304,
+        "trees": 894960
+      },
+      "readout_constants": 11030,
+      "reduction": [
+        27.644277714096045,
+        26.360401662731203
+      ],
+      "total": [
+        1874744,
+        4790226416
+      ],
+      "trees": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 7,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      }
+    },
+    "r0_adjusted": {
+      "base": [
+        2591010,
+        6504960000
+      ],
+      "detector": [
+        2591010,
+        6504960000
+      ],
+      "operations": {
+        "clip_odds_sort": 153600,
+        "context_pairs": 87552,
+        "geometry": 98304,
+        "trees": 894960
+      },
+      "readout_constants": 11030,
+      "reduction": [
+        -0.4257027182450024,
+        -0.018976534828807345
+      ],
+      "total": [
+        2602040,
+        6506194416
+      ],
+      "trees": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 7,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      }
+    }
+  },
+  "dataset": "neu",
+  "decision": {
+    "accepted": false,
+    "residual_interval_above_zero": {
+      "vs_r0": false,
+      "vs_v1": false
+    },
+    "status": "failed_development_criterion",
+    "tests": {
+      "operations": true,
+      "overall": false,
+      "positive_joint": false,
+      "slender": true,
+      "weights": true
+    }
+  },
+  "files": {
+    "reports/steel_v2/confirm/neu.json": "5de0a2c9db078dd101b341d4db7c795527f9fe93f9f433d1e764c1d5792c2e4c",
+    "reports/steel_v2/study/flat/neu/best.json": "ec2f14bf32a0548deba736d09f932e1e005d24e1320d47629eed635e3d8e8474",
+    "reports/steel_v2/study/flat/neu/last.json": "65275f2b95bdb38a74e94d6d97f659c5ebea72415de21ef3f6cb7b3dde52c26d",
+    "reports/steel_v2/study/flat/neu/lock.json": "bf6b4cd1542c70f488ee5e3d89d1bf84a1bfc28b6e0e2c6544d63d4450e444a0"
+  },
+  "precision": "FP32",
+  "primary": "best",
+  "version": "flat"
+}

@@ -1,0 +1,17 @@
+{
+  "archive": "runs/contour_release/steel_inference.zip",
+  "bytes": 21599369,
+  "index": "6ceaa6ac2aa59f1bb696295bb8f77c3c31419dae2a4b520a97c729e47565703e",
+  "interpreter_bundled": false,
+  "isolated": true,
+  "models": [
+    "neu_s42_best CPU OK",
+    "neu_s43_best CPU OK",
+    "neu_s44_best CPU OK",
+    "gc10_s42_best CPU OK",
+    "gc10_s43_best CPU OK",
+    "gc10_s44_best CPU OK"
+  ],
+  "sha256": "6dc1080e094a0dc883f0b2c746787f7f4060abddd818b3c9c6655ed6ecd57afc",
+  "source": "cfe73177f7cbd17481de687f2cc4287b9a54f58845ccf328ce7a1f913a7d9290"
+}

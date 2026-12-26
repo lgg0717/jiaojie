@@ -1,0 +1,246 @@
+{
+  "arms": [
+    "span70",
+    "template"
+  ],
+  "created": "2026-12-23T05:38:08+08:00",
+  "files": {
+    "models/contour/features.py": "8c449b1a0d0cc18635a79de8704617d81762bd5de5e8b2cc620efe34f69f31a6",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "models/contour_rules.py": "304fcea96a798104992f56217999dd07a9ff349830e66d3d647f4c4060933201",
+    "reports/contour_compare/画幅对照预设.md": "f6099e6966c1b29f5227be88c9f27675841a84c926c233ee97b2da3a05723c95",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/contour_nested/验证设计.md": "a3cbd94a193c94f4adc8547dbf03b955df70d0b925fe51697409a253c66c074a",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/contour/metrics.py": "e8d37d4fba6c9acbc7059f8f173263db4ff09ded1363d01c3526ee6dd23b2c04",
+    "scripts/contour_compare/rules.py": "bc7d152d506905ab99fba68bc8873daee1cbf2d1885e0db5466d78697a6ed8c1",
+    "scripts/contour_compare/snapshot.py": "bac008cb42ba4613e1238eefc83f4922afdb192188022e74196c020fd0eea0dc",
+    "scripts/contour_compare/study.py": "6f136aa3f02512726d1f7f6c32a41478b62f09a26219937923fd38b53ad71e20",
+    "scripts/contour_gc/partition.py": "2d33b8d63e2bfc324b0c2668f9006c3ae3dd712796bcf75b151ee03d1d320d4e",
+    "scripts/contour_gc/prior.py": "f769b12ecf74101e27c245b5e1907d9cdcb7fe2dfbe4acbb4575e8badb12f222",
+    "scripts/crossfit/folds.py": "3e9dec004ce3e25cfee142b3dea5539e1f17009c5cb27b2bd9bb6566c824df5e",
+    "scripts/crossfit/samples.py": "057c7ea945314f2a644e19e7f3dc2f55f28521551f5317ecc24555003e08ec27",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/sensitivity/joint.py": "98be78b728e78dcb961320b6589b266414a63fa57648a17d394e47326dadd7e0"
+  },
+  "roles": [
+    "best",
+    "last"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "templates": {
+    "gc10": {
+      "active": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "full": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          233,
+          0
+        ]
+      ],
+      "total": [
+        [
+          34,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          409,
+          0
+        ]
+      ]
+    },
+    "neu": {
+      "active": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "full": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          52
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          49,
+          114
+        ]
+      ],
+      "total": [
+        [
+          11,
+          2
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          172
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          97,
+          251
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batch": 1,
+  "canvas": "square",
+  "cxx_probes": [
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 0
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 1
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 2
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 3
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 4
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 5
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 6
+    },
+    {
+      "detail": null,
+      "exact": true,
+      "frame": 7
+    }
+  ],
+  "dataset": "neu",
+  "lock": "6875613bd83f6823569cbc384ee822ec56e81c9ae2a54543dd9a985622f36b84",
+  "method": "r0",
+  "n": 144,
+  "original_batch8_discrepancies": {
+    "current": 385,
+    "different_class": 0,
+    "extra": 62,
+    "frames": 144,
+    "matched": 323,
+    "max_score": 0.38096362352371216,
+    "max_xyxy_pixels": 34.931915283203125,
+    "mean_iou": 0.8881704227843151,
+    "missing": 57,
+    "reference": 380
+  },
+  "precision": "fp16",
+  "seed": 42,
+  "sha": "1e8ba420d289cdf22560e46b8ed237991cc797b58c89ec7f7d159dd8de446d4a",
+  "source": "9dd183e4d33677959ae315d687af75bbaeb534ea28d0ce3ef7af61cfb8db7d47",
+  "version": "base"
+}

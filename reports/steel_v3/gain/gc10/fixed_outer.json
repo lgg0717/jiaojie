@@ -1,0 +1,1692 @@
+{
+  "diff": "full minus each control",
+  "files": {
+    "reports/steel_v3/gain/gc10/screen.json": "138b6e6d2139d833e985d3a788c290a6566bf8713d252d450946e36025709f1b",
+    "reports/steel_v3/gain/matched_lock.json": "44b6cbef32355fb9fe338d2a8042098bc784080e33bfceaffb94e2d581f6a793",
+    "runs/contour_nested_candidates/gc10/student0_on0/original.npz": "789f7fb56d483c41a4d0c1c771d5841216b8d0d794c9b5e28c44cf840c9fbd8a",
+    "runs/contour_nested_candidates/gc10/student0_on0/receipt.json": "a6727178fb2c24424316163fdbc20a4e0b39c3a0c7c54b6f979d7293431d79c1",
+    "runs/contour_nested_candidates/gc10/student1_on1/original.npz": "1ff926c1a48893bc8a554b34d1a821485e61ff1dd8e74c964847a1ee0232e32d",
+    "runs/contour_nested_candidates/gc10/student1_on1/receipt.json": "5baee0a751c05135e3c00d1ab1f807348c735e51533223f77a874120051416f6",
+    "runs/contour_nested_candidates/gc10/student2_on2/original.npz": "eac509ae054d65c9fbf8f42b8793357ddafe30070dbe213e4e25312abe7657e9",
+    "runs/contour_nested_candidates/gc10/student2_on2/receipt.json": "91d5da153a8c998ac84e2b262d27f5f67fc18bd5bca6722ab64a043b4911b79c",
+    "runs/nested_gc10_student0/weights/last.pt": "c30f889b6a0853558f77f14abd3743cafff54775a40b96796545a1fed430356d",
+    "runs/nested_gc10_student1/weights/last.pt": "93d642aedbb0b7485a045ccca9120d81fc0316532c0d7089ef7ad61f657cbd95",
+    "runs/nested_gc10_student2/weights/last.pt": "9fbf3acc0fbc5e660154b3899cf0ab42e425b220b426572660799d3849765ccc",
+    "runs/steel_v3/gain/gc10/fixed_outer_0.json": "fd016502c91b0519a6f86246b39757a538bd22a55236d9f64078b823499f4e06",
+    "runs/steel_v3/gain/gc10/fixed_outer_1.json": "cc198e88a2e1be6c460d0ad6208744b25d8f7067899c2f4637d9da50df401e16",
+    "runs/steel_v3/gain/gc10/fixed_outer_2.json": "14e3fcd1a25dbbb33ba940a2d422baf4148734b0c8006da3b204408da5f795cc",
+    "runs/steel_v3/gain/gc10/hold0/s912/absolute.json": "cddbef8b3b359d5803afb91f81c9490c0cf508f66ada1fa55c779785f6a0c858",
+    "runs/steel_v3/gain/gc10/hold0/s912/absolute.npz": "3acd47dab2a6e6ddab5a53ed0aafe458ff66ba3cb7480753922a6a4a7c6ded62",
+    "runs/steel_v3/gain/gc10/hold0/s912/blind.json": "68bbe125b887981bd1082408605be0ec97d96c7b1b5a87d5a3c32a40683184d1",
+    "runs/steel_v3/gain/gc10/hold0/s912/blind.npz": "9b2ae8f77702229c638fd40640ab11ef213b1226bc34b831ef641d4a50889b4a",
+    "runs/steel_v3/gain/gc10/hold0/s912/direct.json": "cb635b19a9072fb9cd4b3264832b26657d57416769bf8d7c14c4f28bd83216dc",
+    "runs/steel_v3/gain/gc10/hold0/s912/direct.npz": "7734ff2d39685b398c67989cbcca1b39f91c25d06f2bb82d7947a9fecc6334fd",
+    "runs/steel_v3/gain/gc10/hold0/s912/exchange.json": "74ed104e19e2f0ccfd2c37f5673e23c8e8ccfdb68bab13b3ad67400980f3c1fd",
+    "runs/steel_v3/gain/gc10/hold0/s912/exchange.npz": "4191ae1130c8b611ccf585e5104a8ef59083cb4ebcfefc56972aeff08855ede8",
+    "runs/steel_v3/gain/gc10/hold0/s912/gain.json": "0ce16b24deb27ce32440f2c845573536b307182a14c81fb2725214d7caeff550",
+    "runs/steel_v3/gain/gc10/hold0/s912/gain.npz": "1796b255f8f134d5b0d7ec5d14be93bc5674de229f3d2dd6449896064ab18393",
+    "runs/steel_v3/gain/gc10/hold1/s913/absolute.json": "d912ab0f890328c08ce0b0f4a969de2e59e462f992bf775056cc2d487b53172a",
+    "runs/steel_v3/gain/gc10/hold1/s913/absolute.npz": "ab8586f55c96659364927baad59611b130372527ec96167303b63ecc30ac47f4",
+    "runs/steel_v3/gain/gc10/hold1/s913/blind.json": "9e29263233a14627e37f67ae431d66cb31974e564907a347a99d27a70c2c689e",
+    "runs/steel_v3/gain/gc10/hold1/s913/blind.npz": "9ae7514a907d5f1f50b20b97ba18cedeb8fc6bf93dcaef73aa5c8d4e1bd03d37",
+    "runs/steel_v3/gain/gc10/hold1/s913/direct.json": "8ce1d957f310b931a0c68fd4d8d46faf16bbcc47b9599cc3e34528a3de74e59b",
+    "runs/steel_v3/gain/gc10/hold1/s913/direct.npz": "4f6f47684c68971416ebdeec6fa3fb346f95d5b1b7269a4ea76a89e2725296bd",
+    "runs/steel_v3/gain/gc10/hold1/s913/exchange.json": "0692e895c27cc6d5e58fc078ce52163ce6027099888711eeb4c6a4bdfc7712b3",
+    "runs/steel_v3/gain/gc10/hold1/s913/exchange.npz": "6008fbf436448d5a888670e22617f4ac0dff0ea3642c73ae6fb754de53e35112",
+    "runs/steel_v3/gain/gc10/hold1/s913/gain.json": "9c79660f50a81c97ea42698da006b5fcf5c5e72471f83670d008f460b8cea250",
+    "runs/steel_v3/gain/gc10/hold1/s913/gain.npz": "0878da930698b633ec82b4eed646d9ae896393d28e94ab5ceb44dcd74f0984d6",
+    "runs/steel_v3/gain/gc10/hold2/s914/absolute.json": "65c8e604ea98a69f6ab9e3b9a1c663c07aa9ab926d464032fb8094d39fe2984e",
+    "runs/steel_v3/gain/gc10/hold2/s914/absolute.npz": "6d6a99cf4c91eb1c78b12c1225d14be2be1237badf4243f327ec37d6894d5ac5",
+    "runs/steel_v3/gain/gc10/hold2/s914/blind.json": "c2904ec6610547507e8a7399087eb67364daa75a0a4e7bdbc86307e8b3aa53ab",
+    "runs/steel_v3/gain/gc10/hold2/s914/blind.npz": "531234c24795400f7ea94f7a15a6ad1a0a6d59edb22e624c5862dd6e96492e05",
+    "runs/steel_v3/gain/gc10/hold2/s914/direct.json": "37b407b873642d9c353099e2d86d4d86a99e1dffd49c6f5994510a224ec6117e",
+    "runs/steel_v3/gain/gc10/hold2/s914/direct.npz": "c6102598c369ed3472e57bb7e9d5f1e22a5f1da8981530e690da6a231bb7265b",
+    "runs/steel_v3/gain/gc10/hold2/s914/exchange.json": "38a64c2da06709ffad9794eaa9336581a74d4f0ab2a4613783ed408492f4e093",
+    "runs/steel_v3/gain/gc10/hold2/s914/exchange.npz": "fb8c803607de156acf3f07594e8956055e51bdc9a4403b1fbaea0c7c80deaf71",
+    "runs/steel_v3/gain/gc10/hold2/s914/gain.json": "ce0f5a6dcb48d1d26242418884a54c479ae2c1eda60de031f3c81abc2b463db8",
+    "runs/steel_v3/gain/gc10/hold2/s914/gain.npz": "c32784ae20eaf2a6436ddc1e01b11ee28440be6103ebf45d147786d4d7b85a4c",
+    "runs/steel_v3/gain/gc10/outer/full_0.npz": "6231a29af29846c1737e9d557d8831ab96050bfdd219736119a87ad7da5ba121",
+    "runs/steel_v3/gain/gc10/outer/full_1.npz": "538d0f776f36407e8fd5041d5e498264d22c345c513f77dcdc8c81bba18b0809",
+    "runs/steel_v3/gain/gc10/outer/full_2.npz": "068403ac7b69d0f8f8f6bb3584ee5f621bcdde030b9fabbb88bfdce2fd7d135b"
+  },
+  "group": {
+    "dominant": {
+      "comparisons": {
+        "absolute": {
+          "damage": 138,
+          "full_minus_control": {
+            "hit_fraction": 0.0027295285359801857,
+            "iou": 0.001459007301638171,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.001226592724519221,
+            "short_span": -0.002541999980614329
+          },
+          "gain": 164,
+          "interval": {
+            "hit_fraction": [
+              -0.0021740446362773862,
+              0.007692786069651712
+            ],
+            "iou": [
+              -0.0005156225166585787,
+              0.003541153347124731
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.002631470489506724,
+              -1.0508954589780474e-05
+            ],
+            "short_span": [
+              -0.006060797668408735,
+              0.001031792738955565
+            ]
+          },
+          "unchanged": 101,
+          "valid": 5000
+        },
+        "additive": {
+          "damage": 91,
+          "full_minus_control": {
+            "hit_fraction": 0.0004962779156326702,
+            "iou": 8.430648086676928e-05,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -4.047198600484747e-05,
+            "short_span": -0.0003562308376103551
+          },
+          "gain": 108,
+          "interval": {
+            "hit_fraction": [
+              -0.00046631016042772975,
+              0.0014999999999999486
+            ],
+            "iou": [
+              -6.384390898434011e-06,
+              0.0001802530726466744
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -7.318941125901146e-05,
+              -9.361628874098405e-06
+            ],
+            "short_span": [
+              -0.0005433054068006586,
+              -0.00018562347961631478
+            ]
+          },
+          "unchanged": 204,
+          "valid": 5000
+        },
+        "blind": {
+          "damage": 93,
+          "full_minus_control": {
+            "hit_fraction": 0.0054590570719602605,
+            "iou": 0.002443560669499023,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0014964931084268107,
+            "short_span": -0.0021713402454634767
+          },
+          "gain": 145,
+          "interval": {
+            "hit_fraction": [
+              0.0009925558312655596,
+              0.010101075522059931
+            ],
+            "iou": [
+              0.0006611321173481205,
+              0.004287668968063862
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.002770239638994682,
+              -0.0004504465912423056
+            ],
+            "short_span": [
+              -0.005417530426275741,
+              0.001193407473966793
+            ]
+          },
+          "unchanged": 165,
+          "valid": 5000
+        },
+        "clip": {
+          "damage": 74,
+          "full_minus_control": {
+            "hit_fraction": 0.007940446650124056,
+            "iou": 0.003247746906564486,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0014350514333982545,
+            "short_span": -0.003204715289963328
+          },
+          "gain": 146,
+          "interval": {
+            "hit_fraction": [
+              0.0034965034965035446,
+              0.012439737092176007
+            ],
+            "iou": [
+              0.001471859376115256,
+              0.005121352046367977
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0027002216745134516,
+              -0.0003947033268367714
+            ],
+            "short_span": [
+              -0.006518056702122495,
+              0.0002380559284183728
+            ]
+          },
+          "unchanged": 183,
+          "valid": 5000
+        },
+        "direct": {
+          "damage": 220,
+          "full_minus_control": {
+            "hit_fraction": -0.004714640198511311,
+            "iou": -0.003496185129984397,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": 0.00011664944565276114,
+            "short_span": 0.006476630953814344
+          },
+          "gain": 183,
+          "interval": {
+            "hit_fraction": [
+              -0.012616935849741445,
+              0.0029127501223250706
+            ],
+            "iou": [
+              -0.006580242089505242,
+              -0.00041152452701803866
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.001649745750365039,
+              0.0019325285263434293
+            ],
+            "short_span": [
+              0.001367941920118898,
+              0.011461251872521774
+            ]
+          },
+          "unchanged": 0,
+          "valid": 5000
+        },
+        "exchange": {
+          "damage": 122,
+          "full_minus_control": {
+            "hit_fraction": 0.004218362282878418,
+            "iou": 0.0012617750883694434,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0014160049776080347,
+            "short_span": -0.000394316028009295
+          },
+          "gain": 150,
+          "interval": {
+            "hit_fraction": [
+              -0.0008220310200383689,
+              0.009382732598550358
+            ],
+            "iou": [
+              -0.0006577453701484797,
+              0.003280304903692582
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0027778587896245275,
+              -0.00027812433935659717
+            ],
+            "short_span": [
+              -0.0038219154172932706,
+              0.0029981349235560888
+            ]
+          },
+          "unchanged": 131,
+          "valid": 5000
+        },
+        "no_guard": {
+          "damage": 161,
+          "full_minus_control": {
+            "hit_fraction": -0.00521091811414387,
+            "iou": -0.001674752007642999,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": 0.00038293136826657304,
+            "short_span": 0.0034244750138099356
+          },
+          "gain": 149,
+          "interval": {
+            "hit_fraction": [
+              -0.011666666666666497,
+              0.0010849217735874085
+            ],
+            "iou": [
+              -0.004164334210792567,
+              0.000902103989122082
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0012701175056777307,
+              0.0021224659751403717
+            ],
+            "short_span": [
+              -0.0007130741057879579,
+              0.007679823687466624
+            ]
+          },
+          "unchanged": 93,
+          "valid": 5000
+        },
+        "student": {
+          "damage": 50,
+          "full_minus_control": {
+            "hit_fraction": 0.02133995037220837,
+            "iou": 0.01065544292293763,
+            "long_center": -0.0005959662111595689,
+            "long_span": -0.00409652389392072,
+            "short_center": -0.001883109778330852,
+            "short_span": -0.010813299010097477
+          },
+          "gain": 259,
+          "interval": {
+            "hit_fraction": [
+              0.014620838177279013,
+              0.028671370099095365
+            ],
+            "iou": [
+              0.0075312945784865,
+              0.01418652722546747
+            ],
+            "long_center": [
+              -0.0009259702831120187,
+              -0.0002397085770657291
+            ],
+            "long_span": [
+              -0.00524202812794808,
+              -0.0030933412404669535
+            ],
+            "short_center": [
+              -0.004627041146680945,
+              0.0006850176840439064
+            ],
+            "short_span": [
+              -0.018307526345573054,
+              -0.00410650025968704
+            ]
+          },
+          "unchanged": 94,
+          "valid": 5000
+        }
+      },
+      "means": {
+        "absolute": {
+          "hit_fraction": 0.6245657568238213,
+          "iou": 0.7866523139382119,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.07101837690682433,
+          "short_span": 0.19268903268312834
+        },
+        "additive": {
+          "hit_fraction": 0.6267990074441688,
+          "iou": 0.7880270147589833,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.06983225616830996,
+          "short_span": 0.19050326354012437
+        },
+        "blind": {
+          "hit_fraction": 0.6218362282878412,
+          "iou": 0.785667760570351,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.07128827729073192,
+          "short_span": 0.1923183729479775
+        },
+        "clip": {
+          "hit_fraction": 0.6193548387096774,
+          "iou": 0.7848635743332856,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.07122683561570337,
+          "short_span": 0.19335174799247734
+        },
+        "direct": {
+          "hit_fraction": 0.6320099255583128,
+          "iou": 0.7916075063698345,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.06967513473665235,
+          "short_span": 0.18367040174869967
+        },
+        "exchange": {
+          "hit_fraction": 0.6230769230769231,
+          "iou": 0.7868495461514806,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.07120778915991315,
+          "short_span": 0.1905413487305233
+        },
+        "full": {
+          "hit_fraction": 0.6272952853598015,
+          "iou": 0.7881113212398501,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.06979178418230511,
+          "short_span": 0.190147032702514
+        },
+        "no_guard": {
+          "hit_fraction": 0.6325062034739454,
+          "iou": 0.7897860732474931,
+          "long_center": 0.010526786627237925,
+          "long_span": 0.022415573518984155,
+          "short_center": 0.06940885281403854,
+          "short_span": 0.18672255768870408
+        },
+        "student": {
+          "hit_fraction": 0.6059553349875931,
+          "iou": 0.7774558783169124,
+          "long_center": 0.011122752838397493,
+          "long_span": 0.026512097412904875,
+          "short_center": 0.07167489396063596,
+          "short_span": 0.2009603317126115
+        }
+      },
+      "per_run": {
+        "labels": [
+          409
+        ],
+        "matched": [
+          403
+        ],
+        "peak64": [
+          403
+        ]
+      }
+    },
+    "other": {
+      "comparisons": {
+        "absolute": {
+          "damage": 235,
+          "full_minus_control": {
+            "hit_fraction": 0.00045248868778285933,
+            "iou": 0.0002949580540562158,
+            "long_center": 2.1753967772222826e-06,
+            "long_span": 2.115057194904124e-05,
+            "short_center": -1.4275233676669385e-05,
+            "short_span": -0.0003749416865703181
+          },
+          "gain": 260,
+          "interval": {
+            "hit_fraction": [
+              -0.0014427233832851132,
+              0.0022855130778860785
+            ],
+            "iou": [
+              -0.00042273949181722,
+              0.001064546806869472
+            ],
+            "long_center": [
+              -5.147950771708376e-08,
+              6.254348968463477e-06
+            ],
+            "long_span": [
+              -1.2604665287580668e-05,
+              8.066845275596783e-05
+            ],
+            "short_center": [
+              -0.000687377753147906,
+              0.0006015526437418732
+            ],
+            "short_span": [
+              -0.0012307801148214947,
+              0.0004777745386996694
+            ]
+          },
+          "unchanged": 1052,
+          "valid": 5000
+        },
+        "additive": {
+          "damage": 140,
+          "full_minus_control": {
+            "hit_fraction": 0.0,
+            "iou": 2.194745508254936e-05,
+            "long_center": 4.331267233759206e-08,
+            "long_span": 2.059472385157468e-06,
+            "short_center": -1.606013140531548e-06,
+            "short_span": -8.87017219481645e-05
+          },
+          "gain": 146,
+          "interval": {
+            "hit_fraction": [
+              -0.0001661384058708623,
+              0.00019935549502547
+            ],
+            "iou": [
+              -1.0641027580601814e-05,
+              6.824437743475628e-05
+            ],
+            "long_center": [
+              -6.854128366019785e-08,
+              1.7323410333360682e-07
+            ],
+            "long_span": [
+              6.918310420586659e-08,
+              5.195295888717892e-06
+            ],
+            "short_center": [
+              -7.239101593104619e-06,
+              3.5673404237490655e-06
+            ],
+            "short_span": [
+              -0.00019506265518884832,
+              -1.3582713232576684e-05
+            ]
+          },
+          "unchanged": 1261,
+          "valid": 5000
+        },
+        "blind": {
+          "damage": 170,
+          "full_minus_control": {
+            "hit_fraction": -6.464124111182912e-05,
+            "iou": -6.435899173506954e-05,
+            "long_center": 1.4311799539021286e-06,
+            "long_span": 1.6139879676413393e-05,
+            "short_center": 0.00018529612333174905,
+            "short_span": -0.0002147092545070617
+          },
+          "gain": 204,
+          "interval": {
+            "hit_fraction": [
+              -0.0020886161247397573,
+              0.0014240416312606737
+            ],
+            "iou": [
+              -0.00113682088187734,
+              0.0006981496107357625
+            ],
+            "long_center": [
+              -1.1029831027548065e-06,
+              5.5403888079785756e-06
+            ],
+            "long_span": [
+              -3.73639902357982e-05,
+              8.039225881478063e-05
+            ],
+            "short_center": [
+              -0.00021867922505803584,
+              0.0007541473445375728
+            ],
+            "short_span": [
+              -0.0010911538919429766,
+              0.0006585364685147884
+            ]
+          },
+          "unchanged": 1173,
+          "valid": 5000
+        },
+        "clip": {
+          "damage": 164,
+          "full_minus_control": {
+            "hit_fraction": -6.464124111182912e-05,
+            "iou": -0.00011005111486583896,
+            "long_center": 1.3991589283071648e-06,
+            "long_span": 9.793198102209244e-06,
+            "short_center": 0.00018885999351549165,
+            "short_span": -7.661336281661324e-06
+          },
+          "gain": 199,
+          "interval": {
+            "hit_fraction": [
+              -0.0020886161247397573,
+              0.0014240416312606737
+            ],
+            "iou": [
+              -0.0011718839500994421,
+              0.000637203975338934
+            ],
+            "long_center": [
+              -1.1492323880335843e-06,
+              5.497166831020143e-06
+            ],
+            "long_span": [
+              -4.299731962787434e-05,
+              7.45351051433236e-05
+            ],
+            "short_center": [
+              -0.00021450699616398192,
+              0.0007576016552674987
+            ],
+            "short_span": [
+              -0.0007337133813730759,
+              0.0007959367848670926
+            ]
+          },
+          "unchanged": 1184,
+          "valid": 5000
+        },
+        "direct": {
+          "damage": 413,
+          "full_minus_control": {
+            "hit_fraction": 0.0006464124111182912,
+            "iou": -6.840505673944008e-05,
+            "long_center": -8.65759944815997e-06,
+            "long_span": 6.3749664560297514e-06,
+            "short_center": 0.00032636268284626235,
+            "short_span": -0.0005862368202056156
+          },
+          "gain": 376,
+          "interval": {
+            "hit_fraction": [
+              -0.0008488577717061962,
+              0.002049244307629231
+            ],
+            "iou": [
+              -0.0005948933713187526,
+              0.0004000112096312319
+            ],
+            "long_center": [
+              -3.402836964208622e-05,
+              7.100593961702894e-06
+            ],
+            "long_span": [
+              -2.3935462451597084e-05,
+              3.740283401452015e-05
+            ],
+            "short_center": [
+              -2.5607888336009672e-05,
+              0.0006777182579645199
+            ],
+            "short_span": [
+              -0.001533581606506109,
+              0.0002605910440963889
+            ]
+          },
+          "unchanged": 758,
+          "valid": 5000
+        },
+        "exchange": {
+          "damage": 209,
+          "full_minus_control": {
+            "hit_fraction": -0.0004524886877828038,
+            "iou": -0.00016262753593898616,
+            "long_center": 1.8485822455976963e-06,
+            "long_span": 3.0220184542767425e-05,
+            "short_center": 0.00021854899906902092,
+            "short_span": -0.00013501596907122826
+          },
+          "gain": 227,
+          "interval": {
+            "hit_fraction": [
+              -0.00271812840048965,
+              0.0011979985403098897
+            ],
+            "iou": [
+              -0.0012058183267863482,
+              0.0005608621320441708
+            ],
+            "long_center": [
+              -9.433698193263284e-07,
+              5.568703709570887e-06
+            ],
+            "long_span": [
+              -3.35665195971585e-05,
+              0.00010430416874181715
+            ],
+            "short_center": [
+              -0.00020545384314002609,
+              0.0008353766796832967
+            ],
+            "short_span": [
+              -0.0008811994677966644,
+              0.0006720035738422551
+            ]
+          },
+          "unchanged": 1111,
+          "valid": 5000
+        },
+        "no_guard": {
+          "damage": 275,
+          "full_minus_control": {
+            "hit_fraction": 0.0003878474466709192,
+            "iou": 9.413434369531792e-05,
+            "long_center": -1.1161851041503745e-05,
+            "long_span": 9.77923288195126e-06,
+            "short_center": 0.00023053905328332402,
+            "short_span": -0.0006500930537234884
+          },
+          "gain": 256,
+          "interval": {
+            "hit_fraction": [
+              -0.0015754135556655697,
+              0.002293342425751374
+            ],
+            "iou": [
+              -0.0005440982987037435,
+              0.0007531064729486098
+            ],
+            "long_center": [
+              -2.7729311196006066e-05,
+              -2.376844718205223e-07
+            ],
+            "long_span": [
+              -9.936913207900242e-07,
+              2.4282398634183045e-05
+            ],
+            "short_center": [
+              -6.684418587066913e-05,
+              0.0005816251664039796
+            ],
+            "short_span": [
+              -0.00189161658167116,
+              0.00028387504141442126
+            ]
+          },
+          "unchanged": 1016,
+          "valid": 5000
+        },
+        "student": {
+          "damage": 151,
+          "full_minus_control": {
+            "hit_fraction": 0.0021978021978022455,
+            "iou": 0.001089213313637205,
+            "long_center": -5.56289879046698e-05,
+            "long_span": -0.00024496252710951016,
+            "short_center": 9.039243415480402e-05,
+            "short_span": -0.00037692397344171735
+          },
+          "gain": 312,
+          "interval": {
+            "hit_fraction": [
+              -0.00020723969812329177,
+              0.00428487369600828
+            ],
+            "iou": [
+              -0.00014663962936112547,
+              0.0021556501156129696
+            ],
+            "long_center": [
+              -0.00016722454702226968,
+              4.14710920832504e-05
+            ],
+            "long_span": [
+              -0.0005003987993276316,
+              -3.8080997816565005e-05
+            ],
+            "short_center": [
+              -0.00042165567827025864,
+              0.0006962464285983865
+            ],
+            "short_span": [
+              -0.0012792062011756824,
+              0.0005659714514438052
+            ]
+          },
+          "unchanged": 1084,
+          "valid": 5000
+        }
+      },
+      "means": {
+        "absolute": {
+          "hit_fraction": 0.4586296056884292,
+          "iou": 0.6942613910650082,
+          "long_center": 0.059314785687018805,
+          "long_span": 0.1476420024787493,
+          "short_center": 0.08791771528640341,
+          "short_span": 0.1925330020338745
+        },
+        "additive": {
+          "hit_fraction": 0.45908209437621206,
+          "iou": 0.6945344016639818,
+          "long_center": 0.05931691777112369,
+          "long_span": 0.1476610935783132,
+          "short_center": 0.08790504606586727,
+          "short_span": 0.19224676206925234
+        },
+        "blind": {
+          "hit_fraction": 0.4591467356173239,
+          "iou": 0.6946207081107995,
+          "long_center": 0.059315529903842125,
+          "long_span": 0.14764701317102194,
+          "short_center": 0.08771814392939499,
+          "short_span": 0.19237276960181124
+        },
+        "clip": {
+          "hit_fraction": 0.4591467356173239,
+          "iou": 0.6946664002339302,
+          "long_center": 0.05931556192486772,
+          "long_span": 0.14765335985259614,
+          "short_center": 0.08771458005921125,
+          "short_span": 0.19216572168358584
+        },
+        "direct": {
+          "hit_fraction": 0.45843568196509377,
+          "iou": 0.6946247541758038,
+          "long_center": 0.05932561868324419,
+          "long_span": 0.14765677808424232,
+          "short_center": 0.08757707736988048,
+          "short_span": 0.1927442971675098
+        },
+        "exchange": {
+          "hit_fraction": 0.45953458306399486,
+          "iou": 0.6947189766550034,
+          "long_center": 0.05931511250155043,
+          "long_span": 0.1476329328661556,
+          "short_center": 0.08768489105365772,
+          "short_span": 0.1922930763163754
+        },
+        "full": {
+          "hit_fraction": 0.45908209437621206,
+          "iou": 0.6945563491190644,
+          "long_center": 0.05931696108379603,
+          "long_span": 0.14766315305069835,
+          "short_center": 0.08790344005272674,
+          "short_span": 0.19215806034730418
+        },
+        "no_guard": {
+          "hit_fraction": 0.45869424692954114,
+          "iou": 0.6944622147753691,
+          "long_center": 0.05932812293483753,
+          "long_span": 0.1476533738178164,
+          "short_center": 0.08767290099944341,
+          "short_span": 0.19280815340102767
+        },
+        "student": {
+          "hit_fraction": 0.4568842921784098,
+          "iou": 0.6934671358054272,
+          "long_center": 0.0593725900717007,
+          "long_span": 0.14790811557780786,
+          "short_center": 0.08781304761857193,
+          "short_span": 0.1925349843207459
+        }
+      },
+      "per_run": {
+        "labels": [
+          2287
+        ],
+        "matched": [
+          1547
+        ],
+        "peak64": [
+          1547
+        ]
+      }
+    },
+    "residual": {
+      "comparisons": {
+        "absolute": {
+          "damage": 17,
+          "full_minus_control": {
+            "hit_fraction": 0.004545454545454519,
+            "iou": 0.006105080246925354,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.00031178990064020806,
+            "short_span": 0.0004023475723777259
+          },
+          "gain": 26,
+          "interval": {
+            "hit_fraction": [
+              -0.007550798258345479,
+              0.018604651162790697
+            ],
+            "iou": [
+              -0.0006038367405141826,
+              0.01236025492590602
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.003959140136402936,
+              0.004284355844541225
+            ],
+            "short_span": [
+              -0.015433459522159349,
+              0.016213892866355942
+            ]
+          },
+          "unchanged": 1,
+          "valid": 5000
+        },
+        "additive": {
+          "damage": 19,
+          "full_minus_control": {
+            "hit_fraction": 0.0,
+            "iou": 2.781708132137961e-05,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -9.704584775171998e-06,
+            "short_span": -0.0006114658099199421
+          },
+          "gain": 16,
+          "interval": {
+            "hit_fraction": [
+              0.0,
+              0.0
+            ],
+            "iou": [
+              -0.0004244108127909846,
+              0.0005290072646226745
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0001889208686815122,
+              0.0002510325671757799
+            ],
+            "short_span": [
+              -0.0019759983978605497,
+              0.0007747974605152512
+            ]
+          },
+          "unchanged": 9,
+          "valid": 5000
+        },
+        "blind": {
+          "damage": 15,
+          "full_minus_control": {
+            "hit_fraction": 0.004545454545454575,
+            "iou": 0.006149055605584874,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.001229250465398346,
+            "short_span": -0.012585451038246653
+          },
+          "gain": 22,
+          "interval": {
+            "hit_fraction": [
+              -0.008064516129032251,
+              0.021621621621621567
+            ],
+            "iou": [
+              -0.003316596362930843,
+              0.01827362438911801
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.011113795640034023,
+              0.007515872170394335
+            ],
+            "short_span": [
+              -0.03687264025966704,
+              0.004699249159099944
+            ]
+          },
+          "unchanged": 7,
+          "valid": 5000
+        },
+        "clip": {
+          "damage": 15,
+          "full_minus_control": {
+            "hit_fraction": 0.004545454545454519,
+            "iou": 0.006190552630207735,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0018324936073833842,
+            "short_span": -0.00539269703718781
+          },
+          "gain": 22,
+          "interval": {
+            "hit_fraction": [
+              -0.008164101706256314,
+              0.021874999999999978
+            ],
+            "iou": [
+              -0.00278261513262987,
+              0.01706322520090048
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.011860383543135629,
+              0.007068052480467243
+            ],
+            "short_span": [
+              -0.029394086254665944,
+              0.011390376210779958
+            ]
+          },
+          "unchanged": 7,
+          "valid": 5000
+        },
+        "direct": {
+          "damage": 19,
+          "full_minus_control": {
+            "hit_fraction": 0.015909090909090873,
+            "iou": 0.005558691918849945,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.006551380517367061,
+            "short_span": -0.011257488567265661
+          },
+          "gain": 25,
+          "interval": {
+            "hit_fraction": [
+              -0.0034482758620689724,
+              0.030910173160173176
+            ],
+            "iou": [
+              -0.005544004644716862,
+              0.014984374076888827
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.020237265128841306,
+              0.007339619428117731
+            ],
+            "short_span": [
+              -0.02453497968887245,
+              0.005472955000481912
+            ]
+          },
+          "unchanged": 0,
+          "valid": 5000
+        },
+        "exchange": {
+          "damage": 17,
+          "full_minus_control": {
+            "hit_fraction": 0.009090909090909038,
+            "iou": 0.006887759674679139,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.004918960784659504,
+            "short_span": -0.01713605537956392
+          },
+          "gain": 23,
+          "interval": {
+            "hit_fraction": [
+              -0.00833333333333325,
+              0.029411764705882304
+            ],
+            "iou": [
+              -0.002918778729281957,
+              0.018910128982767175
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.015334908855370035,
+              0.004058344443319055
+            ],
+            "short_span": [
+              -0.03888917013033286,
+              0.0005266087590930532
+            ]
+          },
+          "unchanged": 4,
+          "valid": 5000
+        },
+        "no_guard": {
+          "damage": 18,
+          "full_minus_control": {
+            "hit_fraction": -0.004545454545454575,
+            "iou": 0.0017595832998101857,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0024192330408358553,
+            "short_span": -0.007343485863045118
+          },
+          "gain": 22,
+          "interval": {
+            "hit_fraction": [
+              -0.02340738423028781,
+              0.011365259740259813
+            ],
+            "iou": [
+              -0.0075385435488426415,
+              0.009165442865796188
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.011380318743616226,
+              0.007882100750605482
+            ],
+            "short_span": [
+              -0.018217035805734062,
+              0.005798111889101387
+            ]
+          },
+          "unchanged": 4,
+          "valid": 5000
+        },
+        "student": {
+          "damage": 13,
+          "full_minus_control": {
+            "hit_fraction": 0.02272727272727265,
+            "iou": 0.015670219605619207,
+            "long_center": -0.0009016417519744635,
+            "long_span": -0.00661182189760659,
+            "short_center": -0.004734278749393167,
+            "short_span": -0.014785150956022008
+          },
+          "gain": 24,
+          "interval": {
+            "hit_fraction": [
+              -2.7755575615628914e-17,
+              0.05517241379310345
+            ],
+            "iou": [
+              0.0018023656910019115,
+              0.033376159700187445
+            ],
+            "long_center": [
+              -0.0021913839574113176,
+              4.961276853119447e-05
+            ],
+            "long_span": [
+              -0.024711765898693196,
+              0.002719280670146036
+            ],
+            "short_center": [
+              -0.019449834220405186,
+              0.00640088013039802
+            ],
+            "short_span": [
+              -0.0433504767150513,
+              0.007116507087533958
+            ]
+          },
+          "unchanged": 7,
+          "valid": 5000
+        }
+      },
+      "means": {
+        "absolute": {
+          "hit_fraction": 0.2886363636363636,
+          "iou": 0.5914273546500639,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.13528885549439207,
+          "short_span": 0.29552774054099656
+        },
+        "additive": {
+          "hit_fraction": 0.2931818181818181,
+          "iou": 0.5975046178156679,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.13498677017852703,
+          "short_span": 0.29654155392329423
+        },
+        "blind": {
+          "hit_fraction": 0.2886363636363635,
+          "iou": 0.5913833792914044,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.1362063160591502,
+          "short_span": 0.30851553915162094
+        },
+        "clip": {
+          "hit_fraction": 0.2886363636363636,
+          "iou": 0.5913418822667815,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.13680955920113524,
+          "short_span": 0.3013227851505621
+        },
+        "direct": {
+          "hit_fraction": 0.2772727272727272,
+          "iou": 0.5919737429781393,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.14152844611111892,
+          "short_span": 0.30718757668063995
+        },
+        "exchange": {
+          "hit_fraction": 0.28409090909090906,
+          "iou": 0.5906446752223101,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.13989602637841136,
+          "short_span": 0.3130661434929382
+        },
+        "full": {
+          "hit_fraction": 0.2931818181818181,
+          "iou": 0.5975324348969893,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.13497706559375186,
+          "short_span": 0.2959300881133743
+        },
+        "no_guard": {
+          "hit_fraction": 0.2977272727272727,
+          "iou": 0.5957728515971791,
+          "long_center": 0.08738747893521895,
+          "long_span": 0.21378621241974835,
+          "short_center": 0.13739629863458772,
+          "short_span": 0.3032735739764194
+        },
+        "student": {
+          "hit_fraction": 0.27045454545454545,
+          "iou": 0.58186221529137,
+          "long_center": 0.08828912068719341,
+          "long_span": 0.22039803431735494,
+          "short_center": 0.13971134434314503,
+          "short_span": 0.3107152390693963
+        }
+      },
+      "per_run": {
+        "labels": [
+          152
+        ],
+        "matched": [
+          44
+        ],
+        "peak64": [
+          44
+        ]
+      }
+    },
+    "slender": {
+      "comparisons": {
+        "absolute": {
+          "damage": 155,
+          "full_minus_control": {
+            "hit_fraction": 0.002908277404921833,
+            "iou": 0.001916338866722378,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0011365450192603876,
+            "short_span": -0.0022521760604092556
+          },
+          "gain": 190,
+          "interval": {
+            "hit_fraction": [
+              -0.001602014782082603,
+              0.007551487414187546
+            ],
+            "iou": [
+              3.104121366087621e-05,
+              0.0038785226763877237
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0024521516248069476,
+              3.32906583289278e-05
+            ],
+            "short_span": [
+              -0.005890244926766355,
+              0.0013244403124565525
+            ]
+          },
+          "unchanged": 102,
+          "valid": 5000
+        },
+        "additive": {
+          "damage": 110,
+          "full_minus_control": {
+            "hit_fraction": 0.0004474272930649059,
+            "iou": 7.874600305923796e-05,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -3.7443427494524006e-05,
+            "short_span": -0.00038135463801669545
+          },
+          "gain": 124,
+          "interval": {
+            "hit_fraction": [
+              -0.000421074838996266,
+              0.0013574660633484115
+            ],
+            "iou": [
+              -1.315833259374899e-05,
+              0.0001775614350288029
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -7.191516017604205e-05,
+              -2.0038650327438027e-06
+            ],
+            "short_span": [
+              -0.0005959776247989664,
+              -0.00018037653306336512
+            ]
+          },
+          "unchanged": 213,
+          "valid": 5000
+        },
+        "blind": {
+          "damage": 108,
+          "full_minus_control": {
+            "hit_fraction": 0.005369127516778649,
+            "iou": 0.002808307374617125,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.0014701873449071978,
+            "short_span": -0.003196442873835803
+          },
+          "gain": 167,
+          "interval": {
+            "hit_fraction": [
+              0.0011133399214344171,
+              0.009890441683919907
+            ],
+            "iou": [
+              0.0009719753132683113,
+              0.004831665293153932
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0029319805389952562,
+              -4.83682853730413e-05
+            ],
+            "short_span": [
+              -0.006952444696957589,
+              0.0003865744649736105
+            ]
+          },
+          "unchanged": 172,
+          "valid": 5000
+        },
+        "clip": {
+          "damage": 89,
+          "full_minus_control": {
+            "hit_fraction": 0.0076062639821028455,
+            "iou": 0.0035374190583324916,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.00147417325813054,
+            "short_span": -0.0034200870950592266
+          },
+          "gain": 168,
+          "interval": {
+            "hit_fraction": [
+              0.0034721845625452856,
+              0.012149997932346291
+            ],
+            "iou": [
+              0.001705413491801222,
+              0.005528816020691978
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0029010245299369475,
+              -6.592381452197455e-05
+            ],
+            "short_span": [
+              -0.007116989852517262,
+              0.0002887675777590263
+            ]
+          },
+          "unchanged": 190,
+          "valid": 5000
+        },
+        "direct": {
+          "damage": 239,
+          "full_minus_control": {
+            "hit_fraction": -0.0026845637583892135,
+            "iou": -0.002604877322045507,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.000539711445561683,
+            "short_span": 0.004730990553529046
+          },
+          "gain": 208,
+          "interval": {
+            "hit_fraction": [
+              -0.010478359908883798,
+              0.004740686659288453
+            ],
+            "iou": [
+              -0.005719074346030484,
+              0.0005076884204634821
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0028665913172711372,
+              0.0016115022543707798
+            ],
+            "short_span": [
+              -0.0001835403710871194,
+              0.009636901302295858
+            ]
+          },
+          "unchanged": 0,
+          "valid": 5000
+        },
+        "exchange": {
+          "damage": 139,
+          "full_minus_control": {
+            "hit_fraction": 0.004697986577181235,
+            "iou": 0.001815563280310406,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": -0.001760814945192521,
+            "short_span": -0.0020422724742473475
+          },
+          "gain": 173,
+          "interval": {
+            "hit_fraction": [
+              -0.0002079548035430062,
+              0.009859154929577452
+            ],
+            "iou": [
+              -0.00021624343136177336,
+              0.003956101832735475
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.0032928910780318206,
+              -0.00035818685838969616
+            ],
+            "short_span": [
+              -0.005737227856302512,
+              0.0016064222750490798
+            ]
+          },
+          "unchanged": 135,
+          "valid": 5000
+        },
+        "no_guard": {
+          "damage": 179,
+          "full_minus_control": {
+            "hit_fraction": -0.0051454138702461405,
+            "iou": -0.0013366966306229688,
+            "long_center": 0.0,
+            "long_span": 0.0,
+            "short_center": 0.00010710310428335701,
+            "short_span": 0.0023645415046788243
+          },
+          "gain": 171,
+          "interval": {
+            "hit_fraction": [
+              -0.011398791303665072,
+              0.0008869179600886623
+            ],
+            "iou": [
+              -0.0037411941735590705,
+              0.0010434965923700548
+            ],
+            "long_center": [
+              0.0,
+              0.0
+            ],
+            "long_span": [
+              0.0,
+              0.0
+            ],
+            "short_center": [
+              -0.001693292068434163,
+              0.0019173098129276075
+            ],
+            "short_span": [
+              -0.001611644516862181,
+              0.006402538302442476
+            ]
+          },
+          "unchanged": 97,
+          "valid": 5000
+        },
+        "student": {
+          "damage": 63,
+          "full_minus_control": {
+            "hit_fraction": 0.021476510067114263,
+            "iou": 0.011149067473358198,
+            "long_center": -0.0006260550787118152,
+            "long_span": -0.004344114748869671,
+            "short_center": -0.0021637617575852586,
+            "short_span": -0.011204264302313804
+          },
+          "gain": 283,
+          "interval": {
+            "hit_fraction": [
+              0.014969519723439673,
+              0.028638615613277685
+            ],
+            "iou": [
+              0.007976862628898861,
+              0.01465605188725656
+            ],
+            "long_center": [
+              -0.0009343210894479776,
+              -0.0002838431992649205
+            ],
+            "long_span": [
+              -0.006315593033803255,
+              -0.002843949682774532
+            ],
+            "short_center": [
+              -0.004888347435619298,
+              0.00043030484831644075
+            ],
+            "short_span": [
+              -0.01841670764485217,
+              -0.004750836705009225
+            ]
+          },
+          "unchanged": 101,
+          "valid": 5000
+        }
+      },
+      "means": {
+        "absolute": {
+          "hit_fraction": 0.5914988814317673,
+          "iou": 0.7674355394221526,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07734477748367662,
+          "short_span": 0.20281185851253816
+        },
+        "additive": {
+          "hit_fraction": 0.5939597315436242,
+          "iou": 0.7692731322858157,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07624567589191075,
+          "short_span": 0.2009410370901456
+        },
+        "blind": {
+          "hit_fraction": 0.5890380313199105,
+          "iou": 0.7665435709142578,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07767841980932343,
+          "short_span": 0.2037561253259647
+        },
+        "clip": {
+          "hit_fraction": 0.5868008948545863,
+          "iou": 0.7658144592305425,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07768240572254677,
+          "short_span": 0.20397976954718813
+        },
+        "direct": {
+          "hit_fraction": 0.5970917225950784,
+          "iou": 0.7719567556109205,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07674794390997791,
+          "short_span": 0.19582869189859986
+        },
+        "exchange": {
+          "hit_fraction": 0.5897091722595079,
+          "iou": 0.7675363150085646,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07796904740960875,
+          "short_span": 0.20260195492637625
+        },
+        "full": {
+          "hit_fraction": 0.5944071588366892,
+          "iou": 0.769351878288875,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07620823246441623,
+          "short_span": 0.2005596824521289
+        },
+        "no_guard": {
+          "hit_fraction": 0.5995525727069353,
+          "iou": 0.7706885749194979,
+          "long_center": 0.018092492357777448,
+          "long_span": 0.04125295184478645,
+          "short_center": 0.07610112936013287,
+          "short_span": 0.19819514094745008
+        },
+        "student": {
+          "hit_fraction": 0.5729306487695749,
+          "iou": 0.7582028108155168,
+          "long_center": 0.018718547436489263,
+          "long_span": 0.04559706659365612,
+          "short_center": 0.07837199422200149,
+          "short_span": 0.2117639467544427
+        }
+      },
+      "per_run": {
+        "labels": [
+          561
+        ],
+        "matched": [
+          447
+        ],
+        "peak64": [
+          447
+        ]
+      }
+    }
+  },
+  "mode": "outer",
+  "paired": true
+}

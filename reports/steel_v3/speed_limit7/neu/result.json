@@ -1,0 +1,203 @@
+{
+  "chosen": 24,
+  "dataset": "neu",
+  "development_only": true,
+  "eligible": [],
+  "files": {
+    "reports/steel_v3/speed_limit7/neu/lock.json": "ae4f44b39513acf0d8d0f33efd8244daca7f920d50fb3e7c8a20650c5f71ecf9",
+    "reports/steel_v3/speed_limit7/neu/s42/limit12.json": "c3fc9964afe51bfccbdd91e22ca8f5fd5b0cafdeba96d39e8deea820f61443d8",
+    "reports/steel_v3/speed_limit7/neu/s42/limit16.json": "c1c45160bfac4861a7b3134a6244bfd3586756883d99d64868efa553cdd089e2",
+    "reports/steel_v3/speed_limit7/neu/s42/limit20.json": "d10344dc21ab4d38194eaa3bde743d3b081bec9faca806abd6395911f368ebb4",
+    "reports/steel_v3/speed_limit7/neu/s42/limit24.json": "bdc0d1052f1f826bd4c771103f4992003a7d51c6c170282d49dd36df4ae238af",
+    "reports/steel_v3/speed_limit7/neu/s42/limit8.json": "433a7a70f554568eac58a8306a2b6e82cce23ef76e0ce7849002dd7f62700336",
+    "reports/steel_v3/speed_limit7/neu/s43/limit12.json": "f052090fc8ae0862f002c682715c0bfb9e44d0598a54bc2eac7ce37b8a0dafdf",
+    "reports/steel_v3/speed_limit7/neu/s43/limit16.json": "be1f7e7695a1de25b9c48b448d8076d38a9503bcbda949478c5e9d0d9be834d3",
+    "reports/steel_v3/speed_limit7/neu/s43/limit20.json": "9e485c3092ba07657b672921db1f49f9d5254f5475c31202c5802b6b07347ed6",
+    "reports/steel_v3/speed_limit7/neu/s43/limit24.json": "f563dbf988677c583c2c4e857f7d54ad10be884bb282acae5e9f4d10efabb918",
+    "reports/steel_v3/speed_limit7/neu/s43/limit8.json": "d1e019ec024a8eb06fdda97c9ad372c9665d6cb017a6d56c556a2946554df3ae",
+    "reports/steel_v3/speed_limit7/neu/s44/limit12.json": "2097565b228e5cb3fc807d491751c5fdc96b0420c6717770fdea3a94aa4e825e",
+    "reports/steel_v3/speed_limit7/neu/s44/limit16.json": "cadd71e15408a5680f71310fdff1efa9f9337a345fbc02c025dd3b5f13268332",
+    "reports/steel_v3/speed_limit7/neu/s44/limit20.json": "b1a4743f59ae26728040d265c26f170a034e51014df7b860cf422027197cf883",
+    "reports/steel_v3/speed_limit7/neu/s44/limit24.json": "ffe23fb55a83177e3aca06c9081623d7613820d544170016c65f8bcebcc7f539",
+    "reports/steel_v3/speed_limit7/neu/s44/limit8.json": "e2855862b202e26a4cfec4d5ee4ffe1d11fab60acbd81a42b3a5654b0b12f996",
+    "runs/steel_v3/speed_limit7/neu/s42/limit12.json.gz": "79abba270f3bd4a13d6f54162c49129ce194d7921bd31ea0ce7389a38e71f40e",
+    "runs/steel_v3/speed_limit7/neu/s42/limit16.json.gz": "50a9bed803c91b6be272f6c4e0ad80fee730e9400deb7f9c0c57c87e8a91b7a5",
+    "runs/steel_v3/speed_limit7/neu/s42/limit20.json.gz": "4e8cbf4d69520fae40ef95ad37a1194d253cef40d3008aa2ae83b2d0e08424bb",
+    "runs/steel_v3/speed_limit7/neu/s42/limit24.json.gz": "f36c3e70016b1fa85f1d0244f872bd1cd34f46a1a5b42121d9320b75186e0126",
+    "runs/steel_v3/speed_limit7/neu/s42/limit8.json.gz": "68e033c184a984c0c297be9e0a3c32ab7ca7e3c187c4a8d998e5027e66b6d863",
+    "runs/steel_v3/speed_limit7/neu/s43/limit12.json.gz": "6417f4e1d3f93cd408113af3ff9ccfa0f0ed76addc45b792b00df5e6798e25a8",
+    "runs/steel_v3/speed_limit7/neu/s43/limit16.json.gz": "43bb15971865fad04fc618c226c50b18cd05fee79efa3c80e12c9dea91264be0",
+    "runs/steel_v3/speed_limit7/neu/s43/limit20.json.gz": "9c7b1b0ef53d584a6d4364051772f79df83edabe01145c8b61b0a94f3f961edb",
+    "runs/steel_v3/speed_limit7/neu/s43/limit24.json.gz": "966dfcd43fd7583eb897153d970da21e794c8f5f747c1a989d9dd02a31724ba7",
+    "runs/steel_v3/speed_limit7/neu/s43/limit8.json.gz": "ee85784804470b8207b38e9ce3b68c90792612bce3dd05dc99640319ae1e066e",
+    "runs/steel_v3/speed_limit7/neu/s44/limit12.json.gz": "856a293875246ebed1357a70e78a217bf609ef936ff2752e6aedb3e8773e1002",
+    "runs/steel_v3/speed_limit7/neu/s44/limit16.json.gz": "4274c2ce1192c624e3b32da4a3537625fa9c1be5ee5102b5ce845c459fef41e7",
+    "runs/steel_v3/speed_limit7/neu/s44/limit20.json.gz": "ef7d768e5d4f4137b56c7bfe33327c175dbca06f3783b1410aff22b493920bbf",
+    "runs/steel_v3/speed_limit7/neu/s44/limit24.json.gz": "03c9a8b906f68d89484fc2ad5e8965af1f50aa5dcddc2001d521405bc3222b8e",
+    "runs/steel_v3/speed_limit7/neu/s44/limit8.json.gz": "0a901f3a8798d9c8d1e2d5bf7a30c1d91400685d36e89fabd773898af3cb7471"
+  },
+  "limits": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "policy": {
+    "all": 0.5,
+    "residual": 0.2,
+    "slender": 0.2
+  },
+  "reference": {
+    "all": 51.36744044222638,
+    "residual": 42.813009393864206,
+    "slender": 56.5900496846295
+  },
+  "values": {
+    "12": {
+      "delta_vs_limit24": {
+        "all": -9.291384392620678,
+        "residual": -4.906426686411358,
+        "slender": -8.587159656030714
+      },
+      "individual": [
+        {
+          "all": 43.405558181000956,
+          "residual": 37.23156399868808,
+          "slender": 47.977188204068945
+        },
+        {
+          "all": 44.892602582591614,
+          "residual": 38.737022087886544,
+          "slender": 49.895488880205434
+        },
+        {
+          "all": 37.930007385224535,
+          "residual": 37.75116203578392,
+          "slender": 46.13599300152197
+        }
+      ],
+      "mean": {
+        "all": 42.076056049605704,
+        "residual": 37.90658270745285,
+        "slender": 48.002890028598785
+      }
+    },
+    "16": {
+      "delta_vs_limit24": {
+        "all": -9.316263049140439,
+        "residual": -4.909982241966922,
+        "slender": -8.584839184168487
+      },
+      "individual": [
+        {
+          "all": 43.41383101845732,
+          "residual": 37.23156399868808,
+          "slender": 48.01615626725576
+        },
+        {
+          "all": 44.82201517489352,
+          "residual": 38.737022087886544,
+          "slender": 49.868482232605324
+        },
+        {
+          "all": 37.91768598590697,
+          "residual": 37.74049536911725,
+          "slender": 46.130993001521965
+        }
+      ],
+      "mean": {
+        "all": 42.05117739308594,
+        "residual": 37.903027151897284,
+        "slender": 48.00521050046101
+      }
+    },
+    "20": {
+      "delta_vs_limit24": {
+        "all": -9.309840110099657,
+        "residual": -4.909982241966922,
+        "slender": -8.584839184168487
+      },
+      "individual": [
+        {
+          "all": 43.40995476427672,
+          "residual": 37.23156399868808,
+          "slender": 48.01615626725576
+        },
+        {
+          "all": 44.82201517489352,
+          "residual": 38.737022087886544,
+          "slender": 49.868482232605324
+        },
+        {
+          "all": 37.94083105720994,
+          "residual": 37.74049536911725,
+          "slender": 46.130993001521965
+        }
+      ],
+      "mean": {
+        "all": 42.057600332126725,
+        "residual": 37.903027151897284,
+        "slender": 48.00521050046101
+      }
+    },
+    "24": {
+      "delta_vs_limit24": {
+        "all": -9.301349188244139,
+        "residual": -4.789982241966918,
+        "slender": -8.528589184168489
+      },
+      "individual": [
+        {
+          "all": 43.4113757336862,
+          "residual": 37.23156399868808,
+          "slender": 48.01615626725576
+        },
+        {
+          "all": 44.84606697105058,
+          "residual": 39.09702208788654,
+          "slender": 50.03723223260531
+        },
+        {
+          "all": 37.94083105720994,
+          "residual": 37.74049536911725,
+          "slender": 46.130993001521965
+        }
+      ],
+      "mean": {
+        "all": 42.06609125398224,
+        "residual": 38.02302715189729,
+        "slender": 48.06146050046101
+      }
+    },
+    "8": {
+      "delta_vs_limit24": {
+        "all": -9.288653306777178,
+        "residual": -4.906497975745808,
+        "slender": -8.570394502210668
+      },
+      "individual": [
+        {
+          "all": 43.404706428550895,
+          "residual": 37.19092907805316,
+          "slender": 47.95814058502133
+        },
+        {
+          "all": 44.9069663801614,
+          "residual": 38.737022087886544,
+          "slender": 49.94228333027291
+        },
+        {
+          "all": 37.92468859763532,
+          "residual": 37.79158308841549,
+          "slender": 46.15854163196226
+        }
+      ],
+      "mean": {
+        "all": 42.078787135449204,
+        "residual": 37.9065114181184,
+        "slender": 48.01965518241883
+      }
+    }
+  }
+}

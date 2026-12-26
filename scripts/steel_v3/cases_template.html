@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开发验证 · 130 个细长框</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1360px;color:#182f42;background:#f3f5f5;font:15px/1.6 "Microsoft YaHei",sans-serif;padding:30px 3%}
+h1{margin:4px 0 6px;font-size:clamp(24px,3vw,38px)}header b{font-size:12px;letter-spacing:.14em;color:#0c6268}
+p{margin:5px 0 12px}section,article,nav{border:1px solid #d1dbdf;background:white;border-radius:12px;padding:16px}
+nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 12px}label{display:flex;gap:6px;align-items:center}
+select,button{border:1px solid #b4c2cb;border-radius:6px;font:inherit;color:#173347;padding:5px;background:#fafcfe;cursor:pointer}
+button:hover{background:#e0f4f3}select#jump{max-width:100%}button:disabled{opacity:.45}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0}article{padding:13px}
+h2{font-size:19px;margin:0 0 8px}h2 span{float:right;font-size:15px;color:#007066}h2 span.bad{color:#ac4a21}
+.cardimg{display:block;width:100%;background:#182732;min-height:120px}
+rect{vector-effect:non-scaling-stroke;stroke-width:2.4;fill:none;stroke:#fcda52}rect.good{stroke:#2ceacd}rect.bad{stroke:#ff795e;stroke-dasharray:5 3}
+#info{font-weight:600}small{font-size:13px;color:#506371}#navline{display:flex;gap:12px;align-items:center;margin-top:8px;flex-wrap:wrap}
+#jump{min-width:200px;flex-grow:1}a{color:#0a637a}table{border-collapse:collapse;width:100%;text-align:center}td,th{border-bottom:1px solid #d9e2e6;padding:5px}
+@media(max-width:780px){#cards{grid-template-columns:1fr}nav{gap:6px}body{padding:14px}}
+</style></head><body>
+<header><b>钢材表面检测　/　开发验证</b><h1>逐框核验细长缺陷</h1>
+<p>全部 130 个标注按文件名和标注编号排序。固定置信度 0.25，全部类别先做同类一对一匹配。三个编号共用同一个标注，不能把它当成三个独立样本。</p></header>
+<nav>
+<label>范围<select id="ds"><option value="gc10">GC10</option><option value="neu">NEU</option></select></label>
+<label>分组<select id="grp"><option value="rest">去主导类</option><option value="all">全部细长</option><option value="main">仅主导类</option><option value="new">未见卷材·非焊缝</option></select></label>
+<label>种子<select id="seed"><option>42</option><option>43</option><option>44</option></select></label>
+<label>IoU<select id="iou"><option value="50">0.50</option><option value="75">0.75</option></select></label>
+<label>对照<select id="ref"><option>R0</option><option>S</option></select></label>
+<label>结果<select id="filter"><option value="all">全部</option><option value="win">D3 新增命中</option><option value="loss">D3 丢失命中</option><option value="no">均未命中</option><option value="yes">均命中</option></select></label>
+<label><input type="checkbox" id="zoom">局部放大</label>
+</nav><section><span id="counts"></span><div id="navline"><button id="prev">上一框</button><select id="jump" aria-label="目标"></select><button id="next">下一框</button></div>
+<div id="info"></div></section>
+<div id="cards"></div>
+<section><h2>同一目标的三个编号</h2><div id="marks"></div>
+<p><small>黄色实线为真值。青色实线为已分配的命中框。若漏检，橙红虚线只显示该阈值下有重叠且 IoU 最高的同类候选，可能已被其他标注占用。无符合条件的候选时只画真值。图中坐标由检测画幅映回原始图像，分数与 IoU 以原始预测记录为准。</small></p>
+<small>R0 是原版，S 是轻量学生，D3 是完整方法。NEU 主导类为划痕，GC10 主导类为焊缝线。页面按相同编号比较。NEU 正式原版均值另含 45 和 46。图像从项目内开发集相对路径读取，移动页面后需保留目录关系。</small>
+<p><a href="dev_objects.csv">下载逐框表</a>　<a href="dev_object_counts.csv">下载汇总表</a></p></section>
+<script>
+const cases=/*RAW*/[];
+const $=id=>document.getElementById(id), val=id=>$(id).value, methods=["R0","S","D3"];
+const row=(el,a,s)=>el.models[a][s][val('iou')];
+function outcome(el){
+ const x=+row(el,val('ref'),val('seed')).hit,y=+row(el,'D3',val('seed')).hit;
+ return ['no','win','loss','yes'][2*x+y];
+}
+function chosen(el){
+ const q=val('grp');
+ return el.ds===val('ds')&&(q==='all'||(q==='rest'&&!el.dominant)||(q==='main'&&el.dominant)||(q==='new'&&!el.dominant&&el.unseen));
+}
+let showing=[];
+function filter(){
+ $('grp').options[3].disabled=val('ds')==='neu';
+ if(val('ds')==='neu'&&val('grp')==='new')$('grp').value='rest';
+ const base=cases.filter(chosen),n=k=>base.filter(el=>outcome(el)===k).length;
+ showing=base.filter(el=>val('filter')==='all'||val('filter')===outcome(el));
+ $('counts').textContent='相对 '+val('ref')+'　新增 '+n('win')+'　丢失 '+n('loss')+'　均命中 '+n('yes')+'　均未命中 '+n('no')+'　｜　当前展示 '+showing.length+' / '+base.length+' 框';
+ let prev=val('jump');
+ $('jump').innerHTML=showing.map((x,i)=>'<option value="'+x.id+'">'+(i+1)+' · '+x.id+' · '+x.name+'</option>').join('');
+ if(showing.some(x=>x.id===prev))$('jump').value=prev;
+ draw();
+}
+function draw(){
+ let k=$('jump').selectedIndex;
+ $('prev').disabled=k<=0;$('next').disabled=k<0||k>=showing.length-1;
+ $('cards').innerHTML='';$('marks').innerHTML='';$('info').textContent='';
+ if(!showing.length){$('info').textContent='当前条件没有标注。';return;}
+ const el=showing[k],w=el.ds==='neu'?200:2048,h=el.ds==='neu'?200:1000;
+ $('info').textContent=el.name+'　长短比 '+el.ar+'　来源 '+el.source+(el.unseen==null?'':el.unseen?'（训练未见）':'（训练已有）');
+ const map=b=>b.map((v,i)=>v*(i%2?h:w)/100),[x,y,r,b]=map(el.truth);
+ const size=$('zoom').checked?Math.min(1,Math.max(.18,1.3*(r-x)/w,1.3*(b-y)/h)):1;
+ const start=(c,t)=>Math.max(0,Math.min(t*(1-size),c-size*t/2));
+ const vb=[start((x+r)/2,w),start((y+b)/2,h),w*size,h*size].join(' ');
+ function rect(q,kind){if(!q)return '';let [l,t,r,b]=map(q);return '<rect class="'+kind+'" x="'+l+'" y="'+t+'" width="'+(r-l)+'" height="'+(b-t)+'"/>';}
+ for(const a of methods){
+  const z=row(el,a,val('seed')),co=z.hit?'good':'bad';
+  $('cards').innerHTML+='<article><h2>'+a+'<span class="'+co+'">'+(z.hit?'命中':'未命中')+'</span></h2><svg class="cardimg" viewBox="'+vb+'" style="aspect-ratio:'+w+'/'+h+'"><image href="'+el.url+'" width="'+w+'" height="'+h+'"/>'+rect(el.truth,'truth')+rect(z.box,co)+'</svg><small>'+(z.box?'IoU '+z.iou.toFixed(3)+'　分数 '+z.conf.toFixed(3):'无重叠同类框')+'</small></article>';
+ }
+ $('marks').innerHTML='<table><tr><th>方法</th><th>42</th><th>43</th><th>44</th></tr>'+methods.map(a=>'<tr><td>'+a+'</td>'+[42,43,44].map(s=>'<td>'+(row(el,a,s).hit?'命中':'—')+'</td>').join('')+'</tr>').join('')+'</table>';
+}
+for(const id of ['ds','grp','seed','iou','ref','filter'])$(id).onchange=filter;
+$('jump').onchange=draw;$('zoom').onchange=draw;
+$('prev').onclick=()=>{$('jump').selectedIndex--;draw()};$('next').onclick=()=>{$('jump').selectedIndex++;draw()};filter();
+</script></body></html>

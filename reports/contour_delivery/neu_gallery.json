@@ -1,0 +1,152 @@
+{
+  "dataset": "neu",
+  "files": {
+    "reports/contour_compare/敏感性检查.md": "5df6bbb9d647cd4211bfdbb532d91c030e1550f971b4b653dff8b145410d2bcf",
+    "runs/contour_neu_main_s42/best/predictions.json.gz": "6c3df82a66f25efbac4f7c9dcc2cb0c036553c8621f545ca59b309638cd26faf",
+    "runs/contour_neu_off_s42/best/predictions.json.gz": "6c3e0cb58505132acb461f73a4ae5e296dfe56e7a546d1fe4896c3efe9edd91c",
+    "runs/neu_r0_s42/validation/predictions.json.gz": "e72f14e2b0573e79fc40013cd09227f12d1d364b7557f7e5099e24255fa34b98",
+    "scripts/contour_compare/effects.py": "a546292b5461ff64fb986c1207a953737e56c8cc7e28950745d833986c6ddbb6",
+    "scripts/contour_delivery/gallery.html": "7d9a53a17809c29586f1c38780c59815d81551b14a2f6442902acd4a43eace8f",
+    "scripts/contour_delivery/gallery.py": "5e80e4544b8b34b474cf2b0dc50aed6fbf8cd66e028a86ccea3d0a7c6a3aa354",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48"
+  },
+  "images": 44,
+  "metrics": {
+    "0.5": {
+      "changes": {
+        "base": {
+          "both": 53,
+          "gain": 1,
+          "lost": 3,
+          "neither": 7
+        },
+        "off": {
+          "both": 54,
+          "gain": 0,
+          "lost": 2,
+          "neither": 8
+        }
+      },
+      "total": {
+        "base": 56,
+        "main": 54,
+        "off": 56
+      }
+    },
+    "0.75": {
+      "changes": {
+        "base": {
+          "both": 39,
+          "gain": 3,
+          "lost": 2,
+          "neither": 20
+        },
+        "off": {
+          "both": 38,
+          "gain": 4,
+          "lost": 2,
+          "neither": 20
+        }
+      },
+      "total": {
+        "base": 41,
+        "main": 42,
+        "off": 40
+      }
+    },
+    "0.9": {
+      "changes": {
+        "base": {
+          "both": 7,
+          "gain": 8,
+          "lost": 3,
+          "neither": 46
+        },
+        "off": {
+          "both": 8,
+          "gain": 7,
+          "lost": 3,
+          "neither": 46
+        }
+      },
+      "total": {
+        "base": 10,
+        "main": 15,
+        "off": 11
+      }
+    },
+    "0.95": {
+      "changes": {
+        "base": {
+          "both": 2,
+          "gain": 2,
+          "lost": 1,
+          "neither": 59
+        },
+        "off": {
+          "both": 2,
+          "gain": 2,
+          "lost": 0,
+          "neither": 60
+        }
+      },
+      "total": {
+        "base": 3,
+        "main": 4,
+        "off": 2
+      }
+    }
+  },
+  "output": "runs/contour_gallery/neu/index.html",
+  "pictures": {
+    "crazing_217.jpg": "dd0e2f8a2c6901cc540c53aa7194af40fa2e8ed38a0825608e1b56c846fcf01e",
+    "crazing_286.jpg": "590a7b94145bc859adbf27001833c28dcdc58d8bc67e5f0dd1e3eb978d99b571",
+    "crazing_6.jpg": "34646d48f4e27f58a044ddac5e893c3208e855676e724a33f9d8e588bc78b2bd",
+    "inclusion_132.jpg": "a999cd13bff0c4a30a879391da70c8f0a39894ae18ce905e3df58a28ae99468a",
+    "inclusion_146.jpg": "a6df6483c6af20b75a4833e3727863820153949d6c9a9a85903846571925ca00",
+    "inclusion_16.jpg": "1ff85f67c5d902bf00a37895e4ea86ca2a49bb1c452fa9fc44d0431f154a3940",
+    "inclusion_173.jpg": "709e3ad3e08c8b75d794df22678327ed67c1683eb2d66d88342621cb6df3a871",
+    "inclusion_181.jpg": "0aaf882e14c80680751a9dee49bc7120a1e78bd270b797535275dd4f40d0e075",
+    "inclusion_191.jpg": "e9ecee694c4e4f78c234679f04f199bf2711599a59a22efc4b87af4ce7962e7c",
+    "inclusion_20.jpg": "ded73e4967cc83fb26ceb01b84eeb6cd27157029a82cec6ac96014ed802167d8",
+    "inclusion_214.jpg": "900b3af488116eb8dc24da60180598a497c4338fd72d1b0065b8ce8194ef5988",
+    "inclusion_23.jpg": "0488dd21d5ea64366bf55529ed2cf05ede3b19821d82c6903f3a1bfc863792df",
+    "inclusion_258.jpg": "207faafef30696c821b5e605cf299f4a75d8d9f0adc8d03c3de9140c04a6da08",
+    "inclusion_261.jpg": "efe10fb4f77ce8af5093e941097b9473201b7b797bbdd40a96ee8fba4f715724",
+    "inclusion_275.jpg": "6c466e7953b1c97b20163b6d69b1e895b92f050219e7d1653ac30b86230f1d1f",
+    "inclusion_55.jpg": "4c209b20eb9a0cf81dd831e226daa7521b348412956749b0859267b021b46508",
+    "inclusion_76.jpg": "e17afff1b887a22390e1f348be5bec04655313549a76cbbae5bebb06a8d79fba",
+    "inclusion_8.jpg": "f31ffb71c6f63d083e12971694a3fad2ca07a457cece221b681c665a0f4ce44c",
+    "pitted_surface_100.jpg": "df878735886705a5cf3e8d4024cd8d2729fd16cbb8696a289a7252b1854e7f0a",
+    "rolled-in_scale_69.jpg": "7ea5f2851a73a14e51eb1a2b25298e25aad2ad01c61e92b1642a152d44c1551d",
+    "scratches_104.jpg": "a4b3fd60a8d48f44c1be792321014d13fa9032c3e54d1cafb13d4ebb8301839a",
+    "scratches_120.jpg": "127ec91a3f350a9dde1521aa8bae0d7db6df29370141e74ea90876960b617b8b",
+    "scratches_145.jpg": "b5767351bb25860ccd2ff1de030a77c19d5f1fd721a7a01dbb289cba1f744d41",
+    "scratches_162.jpg": "da16a35094a01dffc8d66eaca235072417f9720656be808710acd5b5024206ae",
+    "scratches_19.jpg": "fa6b1b100fae3b3fb5b5dfb81a60043a3990bfe83db9a199d5491c4b5532caa2",
+    "scratches_193.jpg": "d201e7c39a88ced01e99e541d0f6ba4c7c24ccd5091a8c86973187459146fe88",
+    "scratches_20.jpg": "a9f3ed313d7494096d51b11a7bc6c5165cca735903f3d581f4d0df639572c294",
+    "scratches_215.jpg": "b5856bc3695fba2b9ace3caced3b1c783930b3c24380e8fea8ab079895f75c46",
+    "scratches_222.jpg": "bae054099edcb65dd3b0e71dcd271349a9670fbfddf07742dbc2a439ac3ce9f7",
+    "scratches_234.jpg": "cf652825b3c7cbea8ebf2b258989a4a915c5798fc29406294d458edb92fec80b",
+    "scratches_238.jpg": "84c074a67e8c075c794d045a27bed9fff93745b6c052df72196104c3329c0db1",
+    "scratches_249.jpg": "815ac678ef7915d03d57f55c4c737df487a41d95f3cc5291742561d57768554b",
+    "scratches_276.jpg": "5425066031254b9a916291955733134e6aa6f0af5d7d59686de98d165226fe3e",
+    "scratches_280.jpg": "3f14a2b13cd4a4fd99666fae2c83eaea7c00d8373c3ae764697eef527df9b729",
+    "scratches_286.jpg": "5c6854da13a98037918d0b476bb0eb2b505478e878fb0c2f3ebaea30d9bb8cf8",
+    "scratches_288.jpg": "0ffe135744b30b96bb0ced670e532d08473f2462177d8437aa6678b4910457e2",
+    "scratches_293.jpg": "94b9655b1f1d32e520618aeb2ff2ddc930c1d2b11aa35074604d6a294ec4d240",
+    "scratches_295.jpg": "68afd07195ce3186bec3c02447d2f284ed40e7d616144040a18335b27daa9d14",
+    "scratches_300.jpg": "16419bc0544ffe145aa39c786be8af7d45c1b740b144e4366429fb8c7912713e",
+    "scratches_38.jpg": "888229a1bd266a7cc25bcb8944bae5ac0450dddb8b308b32dda3eb52be77a432",
+    "scratches_42.jpg": "e1b749959308e24dd64947abb166f1762ed86ec3e5bde99998631cd44936b7c0",
+    "scratches_54.jpg": "f5d65ef7d240395e5a5d421abe66da227dd4047891a81c276acf1cc7ab34a0bb",
+    "scratches_64.jpg": "7d99c9e9cbaf265ce716c689bbab80e30ea79134559190126afdf2695165619c",
+    "scratches_96.jpg": "f1901ab02ee93901ed9f372eb0060c5ba09fabaec1e9a18faa56652eff8ed9f2"
+  },
+  "seed": 42,
+  "sha256": "6ffcef0c96af81011eec401a66ec8a41f8779a30ee7d7aa21f351b0625164839",
+  "split": "val",
+  "targets": 64,
+  "threshold": 0.25
+}

@@ -1,0 +1,28 @@
+{
+  "code": "eab77dac481ac374dfdb14699f2a0311c3b27a58481b4fa725e13ea22c4f7532",
+  "commit": "65ba215610355a087673967cba9b36c48cad0aad",
+  "development_overlap_bytes": 0,
+  "development_overlap_gray": 0,
+  "manifest": "d21ddd0118230fe3fb5bd49b731cc7d9a66803e0383c64492bd0db08c5a761f1",
+  "metadata_sha": "3216311766923a19790a1258deed7dc50a83f2eab3599996b400b5bae00f30c1",
+  "observations": {
+    "box_duplicates": 0,
+    "boxes_class_1": 2599,
+    "boxes_class_2": 297,
+    "boxes_class_3": 13692,
+    "boxes_class_4": 1907,
+    "class_disagreement_frames": 427,
+    "components": 19958,
+    "exact_component_boxes": 18495,
+    "exact_frames": 6239,
+    "gt": 18495,
+    "positive": 6666,
+    "thin_fp32": 7611,
+    "thin_integer": 7615,
+    "unique_grayscale": 6666
+  },
+  "selected_folder": "train",
+  "selection_by_csv": "identical to all positive IDs in train.csv",
+  "sha256": "89daa2016d3990f60e45980a795ef1cafa010613374ada0c8588e270d9656872",
+  "validation_folder_images": 5902
+}

@@ -1,0 +1,33 @@
+{
+  "arms": [
+    "teacher_u",
+    "geometry",
+    "priority"
+  ],
+  "created": "2026-12-24T00:27:06+08:00",
+  "explanatory": true,
+  "files": {
+    "reports/steel_unified/gc10/best.json": "631c2bc47a34c0184870f466c47065aea4791a8b9b8090b512828180e6359988",
+    "reports/steel_unified/neu/best.json": "86ad04971158128c6915af3d793767b2f2ec01ea184034f2c8578105842a3c0e",
+    "reports/steel_unified/study_lock.json": "167ccadcded22962e552d1f29ba4075714ef5c1ca620b562d1f3ea4c10e727ca",
+    "reports/steel_unified/补充对照预设.md": "c37849424770a7cb8a862d7a49d0377b10d451b3e2ec27ce3582a50e43494fff",
+    "runs/gc10_r0_s42/validation/predictions.json.gz": "026778bf98c17b7e0235d7f4f874251517cc1bf45d0741e1f1a0c096312f06e6",
+    "runs/gc10_r0_s43/validation/predictions.json.gz": "2481f1abaf3708873807df6e9aa4c5953fec62781db157b1436eea51eb149fb9",
+    "runs/gc10_r0_s44/validation/predictions.json.gz": "8705d8d35fb1b3bec920a5d7142f4e623fbf876e7f759bca2c042a2261f065fc",
+    "runs/neu_r0_s42/validation/predictions.json.gz": "e72f14e2b0573e79fc40013cd09227f12d1d364b7557f7e5099e24255fa34b98",
+    "runs/neu_r0_s43/validation/predictions.json.gz": "b62e1f94bc2eeeadb0e541a03df2bef0e91b016cde68a2d1949bfb6be7d980b0",
+    "runs/neu_r0_s44/validation/predictions.json.gz": "e5857404c1595080475169b917315dec19a23af50526325558d2d27cd1643fe7",
+    "runs/steel_unified/gc10/best/curves.npz": "e4c7f86e4c342d69497d40da0cd56d09589ec3962c6c6837d97ce936f25cee63",
+    "runs/steel_unified/neu/best/curves.npz": "5425f15738a88413f54a541bfa69fd3649834ae20417af5d8c292fcbb23ce6b8",
+    "runs/steel_v2/fit/gc10/full/ordinary.npz": "6096d0fcf425db472af0c22eb6cb2d83f3f5e73e900449f88d5a50a4d9f26458",
+    "runs/steel_v2/fit/neu/full/ordinary.npz": "a2c206afbbd641aaddbc03d28aaa5029d45372108a69d7d34c521428e5f0dd8b",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_unified/controls.py": "51468df79a5a0b3367dffddd50f2bcfb157816aa0aa6025d6f2bf56dafcd3dc5"
+  },
+  "role": "best",
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

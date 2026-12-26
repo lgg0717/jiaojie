@@ -1,0 +1,10 @@
+{
+  "arms": [
+    "main"
+  ],
+  "signatures": {
+    "main": "a6658e14ab0039af5fb63cd49ceae6803e9e4a3728a531d8abe601b635c1ee8c"
+  },
+  "status": "reference_control",
+  "study": "7bffecd542b0f2991522d018cd39272b506199ff93231754ff911f504ea9660b"
+}

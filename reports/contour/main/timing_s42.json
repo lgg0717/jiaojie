@@ -1,0 +1,1925 @@
+{
+  "batch": 1,
+  "data": "NEU train",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "difference_ms": {
+    "mean": 7.382581249999999,
+    "median": 7.399100000000001,
+    "n": 144,
+    "p90": 10.616940000000003,
+    "p95": 11.080875
+  },
+  "finish": "2026-12-23T01:15:30+08:00",
+  "fused": true,
+  "hw": [
+    672,
+    672
+  ],
+  "measurements": [
+    {
+      "ms": {
+        "adjusted": 15.2434,
+        "r0": 9.04,
+        "student": 9.2487
+      },
+      "name": "crazing_221.jpg",
+      "predictions": {
+        "adjusted": 71,
+        "r0": 83,
+        "student": 71
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.0116,
+        "r0": 12.8673,
+        "student": 9.0811
+      },
+      "name": "rolled-in_scale_245.jpg",
+      "predictions": {
+        "adjusted": 57,
+        "r0": 51,
+        "student": 57
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.6198,
+        "r0": 7.836,
+        "student": 11.5486
+      },
+      "name": "inclusion_142.jpg",
+      "predictions": {
+        "adjusted": 15,
+        "r0": 8,
+        "student": 15
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.6934,
+        "r0": 8.8013,
+        "student": 8.4195
+      },
+      "name": "rolled-in_scale_255.jpg",
+      "predictions": {
+        "adjusted": 48,
+        "r0": 64,
+        "student": 48
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.6708,
+        "r0": 7.5765,
+        "student": 10.5148
+      },
+      "name": "inclusion_225.jpg",
+      "predictions": {
+        "adjusted": 23,
+        "r0": 23,
+        "student": 23
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.7454,
+        "r0": 9.2527,
+        "student": 8.9478
+      },
+      "name": "rolled-in_scale_41.jpg",
+      "predictions": {
+        "adjusted": 22,
+        "r0": 27,
+        "student": 22
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.9012,
+        "r0": 8.2287,
+        "student": 8.9295
+      },
+      "name": "scratches_122.jpg",
+      "predictions": {
+        "adjusted": 19,
+        "r0": 18,
+        "student": 19
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.9652,
+        "r0": 7.7749,
+        "student": 7.9395
+      },
+      "name": "rolled-in_scale_151.jpg",
+      "predictions": {
+        "adjusted": 24,
+        "r0": 39,
+        "student": 24
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.6503,
+        "r0": 8.7538,
+        "student": 10.1326
+      },
+      "name": "rolled-in_scale_82.jpg",
+      "predictions": {
+        "adjusted": 19,
+        "r0": 23,
+        "student": 19
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.4772,
+        "r0": 11.3574,
+        "student": 10.0937
+      },
+      "name": "pitted_surface_51.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 18,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.2312,
+        "r0": 9.73,
+        "student": 9.5425
+      },
+      "name": "scratches_174.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 13,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.1496,
+        "r0": 8.6183,
+        "student": 9.3171
+      },
+      "name": "crazing_281.jpg",
+      "predictions": {
+        "adjusted": 80,
+        "r0": 98,
+        "student": 80
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.6558,
+        "r0": 8.7232,
+        "student": 9.1418
+      },
+      "name": "crazing_4.jpg",
+      "predictions": {
+        "adjusted": 62,
+        "r0": 79,
+        "student": 62
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.898,
+        "r0": 8.9833,
+        "student": 12.2834
+      },
+      "name": "crazing_148.jpg",
+      "predictions": {
+        "adjusted": 92,
+        "r0": 93,
+        "student": 92
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.0186,
+        "r0": 10.1409,
+        "student": 10.8379
+      },
+      "name": "rolled-in_scale_197.jpg",
+      "predictions": {
+        "adjusted": 27,
+        "r0": 35,
+        "student": 27
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.044,
+        "r0": 11.1477,
+        "student": 10.5249
+      },
+      "name": "pitted_surface_126.jpg",
+      "predictions": {
+        "adjusted": 20,
+        "r0": 37,
+        "student": 20
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.5278,
+        "r0": 7.3646,
+        "student": 8.6394
+      },
+      "name": "crazing_163.jpg",
+      "predictions": {
+        "adjusted": 59,
+        "r0": 66,
+        "student": 59
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9348,
+        "r0": 8.8219,
+        "student": 8.921
+      },
+      "name": "crazing_173.jpg",
+      "predictions": {
+        "adjusted": 90,
+        "r0": 98,
+        "student": 90
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.4726,
+        "r0": 10.9619,
+        "student": 9.4806
+      },
+      "name": "inclusion_193.jpg",
+      "predictions": {
+        "adjusted": 16,
+        "r0": 17,
+        "student": 16
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.2777,
+        "r0": 9.0624,
+        "student": 13.7763
+      },
+      "name": "pitted_surface_158.jpg",
+      "predictions": {
+        "adjusted": 16,
+        "r0": 18,
+        "student": 16
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.7539,
+        "r0": 8.3598,
+        "student": 9.7401
+      },
+      "name": "rolled-in_scale_119.jpg",
+      "predictions": {
+        "adjusted": 6,
+        "r0": 10,
+        "student": 6
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.8111,
+        "r0": 9.2915,
+        "student": 10.0121
+      },
+      "name": "pitted_surface_53.jpg",
+      "predictions": {
+        "adjusted": 37,
+        "r0": 39,
+        "student": 37
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9814,
+        "r0": 8.1557,
+        "student": 10.8532
+      },
+      "name": "pitted_surface_36.jpg",
+      "predictions": {
+        "adjusted": 16,
+        "r0": 18,
+        "student": 16
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.3525,
+        "r0": 10.5959,
+        "student": 10.5205
+      },
+      "name": "scratches_132.jpg",
+      "predictions": {
+        "adjusted": 21,
+        "r0": 21,
+        "student": 21
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.154,
+        "r0": 10.3713,
+        "student": 8.8747
+      },
+      "name": "pitted_surface_40.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 17,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.2655,
+        "r0": 10.4085,
+        "student": 9.67
+      },
+      "name": "pitted_surface_150.jpg",
+      "predictions": {
+        "adjusted": 50,
+        "r0": 112,
+        "student": 50
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.6964,
+        "r0": 13.7765,
+        "student": 8.9341
+      },
+      "name": "patches_125.jpg",
+      "predictions": {
+        "adjusted": 37,
+        "r0": 41,
+        "student": 37
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.4112,
+        "r0": 9.1133,
+        "student": 10.8152
+      },
+      "name": "rolled-in_scale_280.jpg",
+      "predictions": {
+        "adjusted": 18,
+        "r0": 24,
+        "student": 18
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 20.6041,
+        "r0": 9.2583,
+        "student": 9.4479
+      },
+      "name": "crazing_203.jpg",
+      "predictions": {
+        "adjusted": 62,
+        "r0": 81,
+        "student": 62
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.5218,
+        "r0": 8.2194,
+        "student": 12.4346
+      },
+      "name": "patches_164.jpg",
+      "predictions": {
+        "adjusted": 13,
+        "r0": 17,
+        "student": 13
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 13.96,
+        "r0": 8.3118,
+        "student": 12.7387
+      },
+      "name": "scratches_269.jpg",
+      "predictions": {
+        "adjusted": 32,
+        "r0": 46,
+        "student": 32
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.1259,
+        "r0": 8.6055,
+        "student": 8.3105
+      },
+      "name": "patches_30.jpg",
+      "predictions": {
+        "adjusted": 24,
+        "r0": 36,
+        "student": 24
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.8717,
+        "r0": 12.7704,
+        "student": 8.4542
+      },
+      "name": "scratches_6.jpg",
+      "predictions": {
+        "adjusted": 14,
+        "r0": 20,
+        "student": 14
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 22.2166,
+        "r0": 11.4107,
+        "student": 8.4746
+      },
+      "name": "patches_258.jpg",
+      "predictions": {
+        "adjusted": 10,
+        "r0": 11,
+        "student": 10
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.2318,
+        "r0": 8.0741,
+        "student": 8.1754
+      },
+      "name": "inclusion_260.jpg",
+      "predictions": {
+        "adjusted": 31,
+        "r0": 27,
+        "student": 31
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.1971,
+        "r0": 12.1484,
+        "student": 8.5979
+      },
+      "name": "scratches_118.jpg",
+      "predictions": {
+        "adjusted": 18,
+        "r0": 28,
+        "student": 18
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.5055,
+        "r0": 8.2638,
+        "student": 9.1046
+      },
+      "name": "scratches_282.jpg",
+      "predictions": {
+        "adjusted": 15,
+        "r0": 31,
+        "student": 15
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.3203,
+        "r0": 8.0158,
+        "student": 7.9871
+      },
+      "name": "rolled-in_scale_71.jpg",
+      "predictions": {
+        "adjusted": 11,
+        "r0": 16,
+        "student": 11
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.3627,
+        "r0": 8.2913,
+        "student": 7.9483
+      },
+      "name": "crazing_230.jpg",
+      "predictions": {
+        "adjusted": 96,
+        "r0": 101,
+        "student": 96
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.2407,
+        "r0": 9.2002,
+        "student": 8.0004
+      },
+      "name": "inclusion_192.jpg",
+      "predictions": {
+        "adjusted": 10,
+        "r0": 15,
+        "student": 10
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.4329,
+        "r0": 8.4504,
+        "student": 8.2763
+      },
+      "name": "inclusion_138.jpg",
+      "predictions": {
+        "adjusted": 5,
+        "r0": 5,
+        "student": 5
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.4183,
+        "r0": 13.2358,
+        "student": 9.6522
+      },
+      "name": "crazing_249.jpg",
+      "predictions": {
+        "adjusted": 65,
+        "r0": 85,
+        "student": 65
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.3528,
+        "r0": 8.369,
+        "student": 10.3387
+      },
+      "name": "crazing_228.jpg",
+      "predictions": {
+        "adjusted": 68,
+        "r0": 84,
+        "student": 68
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.3402,
+        "r0": 8.6686,
+        "student": 7.8132
+      },
+      "name": "rolled-in_scale_227.jpg",
+      "predictions": {
+        "adjusted": 38,
+        "r0": 40,
+        "student": 38
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.668,
+        "r0": 8.7941,
+        "student": 8.9125
+      },
+      "name": "inclusion_198.jpg",
+      "predictions": {
+        "adjusted": 17,
+        "r0": 28,
+        "student": 17
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.1381,
+        "r0": 9.5536,
+        "student": 10.1485
+      },
+      "name": "crazing_129.jpg",
+      "predictions": {
+        "adjusted": 84,
+        "r0": 93,
+        "student": 84
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.9514,
+        "r0": 8.5208,
+        "student": 8.1956
+      },
+      "name": "rolled-in_scale_131.jpg",
+      "predictions": {
+        "adjusted": 29,
+        "r0": 31,
+        "student": 29
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.7238,
+        "r0": 10.0486,
+        "student": 15.2089
+      },
+      "name": "inclusion_114.jpg",
+      "predictions": {
+        "adjusted": 19,
+        "r0": 22,
+        "student": 19
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.0294,
+        "r0": 8.1024,
+        "student": 8.5386
+      },
+      "name": "rolled-in_scale_267.jpg",
+      "predictions": {
+        "adjusted": 37,
+        "r0": 56,
+        "student": 37
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.5775,
+        "r0": 6.9898,
+        "student": 8.8256
+      },
+      "name": "rolled-in_scale_181.jpg",
+      "predictions": {
+        "adjusted": 51,
+        "r0": 54,
+        "student": 51
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.396,
+        "r0": 8.366,
+        "student": 7.9932
+      },
+      "name": "patches_107.jpg",
+      "predictions": {
+        "adjusted": 12,
+        "r0": 13,
+        "student": 12
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 20.9671,
+        "r0": 9.5512,
+        "student": 9.0702
+      },
+      "name": "rolled-in_scale_101.jpg",
+      "predictions": {
+        "adjusted": 35,
+        "r0": 43,
+        "student": 35
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.1406,
+        "r0": 9.7591,
+        "student": 11.2838
+      },
+      "name": "scratches_299.jpg",
+      "predictions": {
+        "adjusted": 10,
+        "r0": 9,
+        "student": 10
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.6459,
+        "r0": 10.8028,
+        "student": 11.1876
+      },
+      "name": "pitted_surface_10.jpg",
+      "predictions": {
+        "adjusted": 28,
+        "r0": 24,
+        "student": 28
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.1462,
+        "r0": 12.0434,
+        "student": 10.1595
+      },
+      "name": "scratches_128.jpg",
+      "predictions": {
+        "adjusted": 10,
+        "r0": 5,
+        "student": 10
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.8974,
+        "r0": 9.5998,
+        "student": 10.346
+      },
+      "name": "patches_95.jpg",
+      "predictions": {
+        "adjusted": 17,
+        "r0": 19,
+        "student": 17
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.893,
+        "r0": 9.4022,
+        "student": 14.3771
+      },
+      "name": "crazing_51.jpg",
+      "predictions": {
+        "adjusted": 66,
+        "r0": 88,
+        "student": 66
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.0957,
+        "r0": 11.2143,
+        "student": 8.3157
+      },
+      "name": "inclusion_12.jpg",
+      "predictions": {
+        "adjusted": 59,
+        "r0": 60,
+        "student": 59
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.5769,
+        "r0": 8.4868,
+        "student": 8.571
+      },
+      "name": "pitted_surface_287.jpg",
+      "predictions": {
+        "adjusted": 16,
+        "r0": 22,
+        "student": 16
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.9834,
+        "r0": 9.6347,
+        "student": 11.6356
+      },
+      "name": "pitted_surface_130.jpg",
+      "predictions": {
+        "adjusted": 33,
+        "r0": 52,
+        "student": 33
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.0419,
+        "r0": 8.0804,
+        "student": 9.1277
+      },
+      "name": "crazing_172.jpg",
+      "predictions": {
+        "adjusted": 90,
+        "r0": 107,
+        "student": 90
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.9217,
+        "r0": 9.1236,
+        "student": 9.4954
+      },
+      "name": "inclusion_29.jpg",
+      "predictions": {
+        "adjusted": 38,
+        "r0": 44,
+        "student": 38
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.4639,
+        "r0": 7.9796,
+        "student": 8.1081
+      },
+      "name": "inclusion_51.jpg",
+      "predictions": {
+        "adjusted": 19,
+        "r0": 22,
+        "student": 19
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.2344,
+        "r0": 13.7739,
+        "student": 12.5574
+      },
+      "name": "scratches_56.jpg",
+      "predictions": {
+        "adjusted": 11,
+        "r0": 7,
+        "student": 11
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.912,
+        "r0": 10.923,
+        "student": 12.5219
+      },
+      "name": "pitted_surface_173.jpg",
+      "predictions": {
+        "adjusted": 24,
+        "r0": 30,
+        "student": 24
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 28.8949,
+        "r0": 10.466,
+        "student": 14.4112
+      },
+      "name": "pitted_surface_215.jpg",
+      "predictions": {
+        "adjusted": 18,
+        "r0": 22,
+        "student": 18
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.5451,
+        "r0": 9.4583,
+        "student": 8.4844
+      },
+      "name": "patches_64.jpg",
+      "predictions": {
+        "adjusted": 6,
+        "r0": 4,
+        "student": 6
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.8899,
+        "r0": 15.667,
+        "student": 10.2657
+      },
+      "name": "pitted_surface_239.jpg",
+      "predictions": {
+        "adjusted": 34,
+        "r0": 54,
+        "student": 34
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 22.5463,
+        "r0": 15.6272,
+        "student": 9.1701
+      },
+      "name": "crazing_273.jpg",
+      "predictions": {
+        "adjusted": 68,
+        "r0": 83,
+        "student": 68
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.7151,
+        "r0": 9.4571,
+        "student": 13.3613
+      },
+      "name": "inclusion_280.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 9,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 20.1911,
+        "r0": 10.6924,
+        "student": 9.9555
+      },
+      "name": "crazing_226.jpg",
+      "predictions": {
+        "adjusted": 68,
+        "r0": 71,
+        "student": 68
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.856,
+        "r0": 9.3027,
+        "student": 10.1677
+      },
+      "name": "inclusion_81.jpg",
+      "predictions": {
+        "adjusted": 29,
+        "r0": 35,
+        "student": 29
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.8888,
+        "r0": 13.5587,
+        "student": 19.3421
+      },
+      "name": "scratches_167.jpg",
+      "predictions": {
+        "adjusted": 16,
+        "r0": 19,
+        "student": 16
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.114,
+        "r0": 11.0802,
+        "student": 10.116
+      },
+      "name": "scratches_2.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 11,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.5415,
+        "r0": 9.4766,
+        "student": 14.7972
+      },
+      "name": "scratches_13.jpg",
+      "predictions": {
+        "adjusted": 15,
+        "r0": 22,
+        "student": 15
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.119,
+        "r0": 12.8741,
+        "student": 11.0975
+      },
+      "name": "crazing_124.jpg",
+      "predictions": {
+        "adjusted": 92,
+        "r0": 102,
+        "student": 92
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 22.1832,
+        "r0": 12.3643,
+        "student": 10.1862
+      },
+      "name": "patches_290.jpg",
+      "predictions": {
+        "adjusted": 14,
+        "r0": 14,
+        "student": 14
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 21.0548,
+        "r0": 9.0024,
+        "student": 10.4086
+      },
+      "name": "crazing_187.jpg",
+      "predictions": {
+        "adjusted": 59,
+        "r0": 75,
+        "student": 59
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.655,
+        "r0": 9.2383,
+        "student": 9.6726
+      },
+      "name": "pitted_surface_5.jpg",
+      "predictions": {
+        "adjusted": 13,
+        "r0": 18,
+        "student": 13
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.9401,
+        "r0": 8.6644,
+        "student": 9.1263
+      },
+      "name": "scratches_117.jpg",
+      "predictions": {
+        "adjusted": 11,
+        "r0": 13,
+        "student": 11
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.3481,
+        "r0": 8.5737,
+        "student": 13.1047
+      },
+      "name": "pitted_surface_249.jpg",
+      "predictions": {
+        "adjusted": 18,
+        "r0": 30,
+        "student": 18
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.3506,
+        "r0": 10.7499,
+        "student": 9.4257
+      },
+      "name": "rolled-in_scale_285.jpg",
+      "predictions": {
+        "adjusted": 56,
+        "r0": 69,
+        "student": 56
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.2784,
+        "r0": 8.976,
+        "student": 9.47
+      },
+      "name": "inclusion_83.jpg",
+      "predictions": {
+        "adjusted": 24,
+        "r0": 25,
+        "student": 24
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.3667,
+        "r0": 8.4375,
+        "student": 12.3107
+      },
+      "name": "scratches_97.jpg",
+      "predictions": {
+        "adjusted": 15,
+        "r0": 23,
+        "student": 15
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.8624,
+        "r0": 10.5334,
+        "student": 11.8133
+      },
+      "name": "inclusion_49.jpg",
+      "predictions": {
+        "adjusted": 19,
+        "r0": 17,
+        "student": 19
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 20.9401,
+        "r0": 8.4802,
+        "student": 10.2634
+      },
+      "name": "pitted_surface_291.jpg",
+      "predictions": {
+        "adjusted": 22,
+        "r0": 25,
+        "student": 22
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 21.2999,
+        "r0": 10.2951,
+        "student": 13.207
+      },
+      "name": "pitted_surface_49.jpg",
+      "predictions": {
+        "adjusted": 38,
+        "r0": 32,
+        "student": 38
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.0333,
+        "r0": 8.0739,
+        "student": 8.2645
+      },
+      "name": "crazing_266.jpg",
+      "predictions": {
+        "adjusted": 67,
+        "r0": 79,
+        "student": 67
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 21.9298,
+        "r0": 10.1554,
+        "student": 8.806
+      },
+      "name": "rolled-in_scale_204.jpg",
+      "predictions": {
+        "adjusted": 61,
+        "r0": 75,
+        "student": 61
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.2632,
+        "r0": 13.3923,
+        "student": 9.812
+      },
+      "name": "patches_161.jpg",
+      "predictions": {
+        "adjusted": 7,
+        "r0": 13,
+        "student": 7
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.2867,
+        "r0": 8.9263,
+        "student": 10.2386
+      },
+      "name": "scratches_223.jpg",
+      "predictions": {
+        "adjusted": 12,
+        "r0": 11,
+        "student": 12
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.6155,
+        "r0": 11.8455,
+        "student": 10.2284
+      },
+      "name": "scratches_27.jpg",
+      "predictions": {
+        "adjusted": 29,
+        "r0": 28,
+        "student": 29
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.5879,
+        "r0": 10.4471,
+        "student": 9.5945
+      },
+      "name": "patches_116.jpg",
+      "predictions": {
+        "adjusted": 8,
+        "r0": 9,
+        "student": 8
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.5339,
+        "r0": 8.5878,
+        "student": 8.5818
+      },
+      "name": "inclusion_119.jpg",
+      "predictions": {
+        "adjusted": 44,
+        "r0": 44,
+        "student": 44
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.5859,
+        "r0": 8.801,
+        "student": 9.2943
+      },
+      "name": "crazing_17.jpg",
+      "predictions": {
+        "adjusted": 45,
+        "r0": 61,
+        "student": 45
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.5782,
+        "r0": 8.821,
+        "student": 8.8698
+      },
+      "name": "patches_163.jpg",
+      "predictions": {
+        "adjusted": 10,
+        "r0": 14,
+        "student": 10
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.0927,
+        "r0": 8.7112,
+        "student": 9.2861
+      },
+      "name": "patches_288.jpg",
+      "predictions": {
+        "adjusted": 5,
+        "r0": 4,
+        "student": 5
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.3494,
+        "r0": 8.7704,
+        "student": 9.5471
+      },
+      "name": "pitted_surface_160.jpg",
+      "predictions": {
+        "adjusted": 12,
+        "r0": 18,
+        "student": 12
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 20.8932,
+        "r0": 13.9362,
+        "student": 8.7088
+      },
+      "name": "rolled-in_scale_43.jpg",
+      "predictions": {
+        "adjusted": 19,
+        "r0": 29,
+        "student": 19
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.7324,
+        "r0": 10.0565,
+        "student": 9.5911
+      },
+      "name": "inclusion_118.jpg",
+      "predictions": {
+        "adjusted": 32,
+        "r0": 41,
+        "student": 32
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.7616,
+        "r0": 9.0688,
+        "student": 8.6845
+      },
+      "name": "patches_279.jpg",
+      "predictions": {
+        "adjusted": 4,
+        "r0": 4,
+        "student": 4
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.2683,
+        "r0": 8.7807,
+        "student": 8.8827
+      },
+      "name": "pitted_surface_75.jpg",
+      "predictions": {
+        "adjusted": 36,
+        "r0": 42,
+        "student": 36
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 20.6355,
+        "r0": 16.405,
+        "student": 11.6051
+      },
+      "name": "pitted_surface_101.jpg",
+      "predictions": {
+        "adjusted": 57,
+        "r0": 79,
+        "student": 57
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9495,
+        "r0": 7.6708,
+        "student": 7.8411
+      },
+      "name": "scratches_228.jpg",
+      "predictions": {
+        "adjusted": 100,
+        "r0": 127,
+        "student": 100
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.5011,
+        "r0": 7.984,
+        "student": 7.8962
+      },
+      "name": "rolled-in_scale_284.jpg",
+      "predictions": {
+        "adjusted": 46,
+        "r0": 58,
+        "student": 46
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.378,
+        "r0": 7.9581,
+        "student": 8.7447
+      },
+      "name": "scratches_170.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 18,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.5882,
+        "r0": 8.1506,
+        "student": 8.8416
+      },
+      "name": "scratches_275.jpg",
+      "predictions": {
+        "adjusted": 34,
+        "r0": 42,
+        "student": 34
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.5949,
+        "r0": 16.5076,
+        "student": 9.277
+      },
+      "name": "scratches_239.jpg",
+      "predictions": {
+        "adjusted": 34,
+        "r0": 45,
+        "student": 34
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.814,
+        "r0": 9.7885,
+        "student": 8.0304
+      },
+      "name": "inclusion_187.jpg",
+      "predictions": {
+        "adjusted": 14,
+        "r0": 17,
+        "student": 14
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.5553,
+        "r0": 11.3169,
+        "student": 8.5196
+      },
+      "name": "pitted_surface_13.jpg",
+      "predictions": {
+        "adjusted": 24,
+        "r0": 28,
+        "student": 24
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.1012,
+        "r0": 8.4367,
+        "student": 10.0969
+      },
+      "name": "inclusion_184.jpg",
+      "predictions": {
+        "adjusted": 10,
+        "r0": 16,
+        "student": 10
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.745,
+        "r0": 8.074,
+        "student": 8.5459
+      },
+      "name": "rolled-in_scale_226.jpg",
+      "predictions": {
+        "adjusted": 36,
+        "r0": 41,
+        "student": 36
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.0436,
+        "r0": 8.9655,
+        "student": 8.1973
+      },
+      "name": "patches_42.jpg",
+      "predictions": {
+        "adjusted": 11,
+        "r0": 12,
+        "student": 11
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.3183,
+        "r0": 7.5563,
+        "student": 11.1583
+      },
+      "name": "patches_99.jpg",
+      "predictions": {
+        "adjusted": 7,
+        "r0": 7,
+        "student": 7
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.5932,
+        "r0": 7.8599,
+        "student": 7.6546
+      },
+      "name": "rolled-in_scale_184.jpg",
+      "predictions": {
+        "adjusted": 53,
+        "r0": 56,
+        "student": 53
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.8184,
+        "r0": 8.5424,
+        "student": 8.0892
+      },
+      "name": "crazing_290.jpg",
+      "predictions": {
+        "adjusted": 73,
+        "r0": 85,
+        "student": 73
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9511,
+        "r0": 8.2636,
+        "student": 8.7698
+      },
+      "name": "patches_220.jpg",
+      "predictions": {
+        "adjusted": 21,
+        "r0": 34,
+        "student": 21
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.4754,
+        "r0": 7.4892,
+        "student": 8.385
+      },
+      "name": "crazing_111.jpg",
+      "predictions": {
+        "adjusted": 95,
+        "r0": 117,
+        "student": 95
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.279,
+        "r0": 13.4432,
+        "student": 10.6534
+      },
+      "name": "pitted_surface_89.jpg",
+      "predictions": {
+        "adjusted": 12,
+        "r0": 18,
+        "student": 12
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.8893,
+        "r0": 8.1433,
+        "student": 8.7676
+      },
+      "name": "rolled-in_scale_34.jpg",
+      "predictions": {
+        "adjusted": 28,
+        "r0": 37,
+        "student": 28
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.5689,
+        "r0": 8.1211,
+        "student": 8.6172
+      },
+      "name": "crazing_250.jpg",
+      "predictions": {
+        "adjusted": 50,
+        "r0": 80,
+        "student": 50
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.2198,
+        "r0": 8.3874,
+        "student": 9.1481
+      },
+      "name": "patches_44.jpg",
+      "predictions": {
+        "adjusted": 40,
+        "r0": 34,
+        "student": 40
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.3638,
+        "r0": 7.5901,
+        "student": 9.4243
+      },
+      "name": "scratches_156.jpg",
+      "predictions": {
+        "adjusted": 20,
+        "r0": 27,
+        "student": 20
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.4878,
+        "r0": 9.3059,
+        "student": 9.2712
+      },
+      "name": "pitted_surface_41.jpg",
+      "predictions": {
+        "adjusted": 14,
+        "r0": 34,
+        "student": 14
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.9081,
+        "r0": 11.1299,
+        "student": 9.1988
+      },
+      "name": "crazing_61.jpg",
+      "predictions": {
+        "adjusted": 72,
+        "r0": 88,
+        "student": 72
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.5095,
+        "r0": 11.6841,
+        "student": 9.0422
+      },
+      "name": "inclusion_152.jpg",
+      "predictions": {
+        "adjusted": 22,
+        "r0": 28,
+        "student": 22
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.4219,
+        "r0": 10.9383,
+        "student": 13.3064
+      },
+      "name": "pitted_surface_151.jpg",
+      "predictions": {
+        "adjusted": 42,
+        "r0": 49,
+        "student": 42
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.9118,
+        "r0": 8.268,
+        "student": 9.4224
+      },
+      "name": "rolled-in_scale_238.jpg",
+      "predictions": {
+        "adjusted": 35,
+        "r0": 38,
+        "student": 35
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.419,
+        "r0": 7.9905,
+        "student": 10.2175
+      },
+      "name": "scratches_22.jpg",
+      "predictions": {
+        "adjusted": 23,
+        "r0": 31,
+        "student": 23
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9799,
+        "r0": 11.426,
+        "student": 9.3893
+      },
+      "name": "pitted_surface_9.jpg",
+      "predictions": {
+        "adjusted": 20,
+        "r0": 16,
+        "student": 20
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 16.0592,
+        "r0": 8.6069,
+        "student": 9.8726
+      },
+      "name": "patches_182.jpg",
+      "predictions": {
+        "adjusted": 37,
+        "r0": 43,
+        "student": 37
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.5712,
+        "r0": 7.629,
+        "student": 10.0733
+      },
+      "name": "crazing_190.jpg",
+      "predictions": {
+        "adjusted": 85,
+        "r0": 107,
+        "student": 85
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.6343,
+        "r0": 8.0744,
+        "student": 9.1596
+      },
+      "name": "crazing_135.jpg",
+      "predictions": {
+        "adjusted": 51,
+        "r0": 77,
+        "student": 51
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.479,
+        "r0": 9.7523,
+        "student": 12.4713
+      },
+      "name": "crazing_29.jpg",
+      "predictions": {
+        "adjusted": 91,
+        "r0": 99,
+        "student": 91
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 17.9297,
+        "r0": 9.2876,
+        "student": 7.7529
+      },
+      "name": "crazing_256.jpg",
+      "predictions": {
+        "adjusted": 78,
+        "r0": 101,
+        "student": 78
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 19.8267,
+        "r0": 8.3722,
+        "student": 8.3183
+      },
+      "name": "patches_251.jpg",
+      "predictions": {
+        "adjusted": 9,
+        "r0": 9,
+        "student": 9
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 18.8143,
+        "r0": 7.9494,
+        "student": 10.4857
+      },
+      "name": "crazing_282.jpg",
+      "predictions": {
+        "adjusted": 64,
+        "r0": 84,
+        "student": 64
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.7613,
+        "r0": 7.3354,
+        "student": 9.1188
+      },
+      "name": "crazing_264.jpg",
+      "predictions": {
+        "adjusted": 77,
+        "r0": 81,
+        "student": 77
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.5371,
+        "r0": 7.5749,
+        "student": 8.9602
+      },
+      "name": "patches_136.jpg",
+      "predictions": {
+        "adjusted": 4,
+        "r0": 6,
+        "student": 4
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9409,
+        "r0": 8.1498,
+        "student": 8.3757
+      },
+      "name": "rolled-in_scale_220.jpg",
+      "predictions": {
+        "adjusted": 49,
+        "r0": 51,
+        "student": 49
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 14.6332,
+        "r0": 8.9461,
+        "student": 8.7715
+      },
+      "name": "rolled-in_scale_121.jpg",
+      "predictions": {
+        "adjusted": 32,
+        "r0": 35,
+        "student": 32
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.1659,
+        "r0": 7.963,
+        "student": 9.0472
+      },
+      "name": "pitted_surface_218.jpg",
+      "predictions": {
+        "adjusted": 8,
+        "r0": 10,
+        "student": 8
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.9219,
+        "r0": 8.4596,
+        "student": 8.2973
+      },
+      "name": "rolled-in_scale_258.jpg",
+      "predictions": {
+        "adjusted": 67,
+        "r0": 87,
+        "student": 67
+      }
+    },
+    {
+      "ms": {
+        "adjusted": 15.4527,
+        "r0": 10.4653,
+        "student": 8.2498
+      },
+      "name": "crazing_294.jpg",
+      "predictions": {
+        "adjusted": 70,
+        "r0": 76,
+        "student": 70
+      }
+    }
+  ],
+  "method": "main",
+  "precision": "FP32",
+  "scope": "preprocessed GPU tensor through NMS to CPU arrays, including calibration; no file IO or H2D",
+  "seed": 42,
+  "study": "fee8b6d61bf90e90830b29b19f91367f5fb9ab6cafae607b7129f3b0fcfba787",
+  "summary_ms": {
+    "adjusted": {
+      "mean": 16.99696527777778,
+      "median": 16.40895,
+      "n": 144,
+      "p90": 19.89207,
+      "p95": 20.96305
+    },
+    "r0": {
+      "mean": 9.614384027777778,
+      "median": 8.97965,
+      "n": 144,
+      "p90": 12.299530000000004,
+      "p95": 13.541374999999999
+    },
+    "student": {
+      "mean": 9.810331944444446,
+      "median": 9.290199999999999,
+      "n": 144,
+      "p90": 12.397430000000002,
+      "p95": 13.29149
+    }
+  },
+  "threads": 2,
+  "timing_code": "0ce8dcdd9ced71b974018b60c2d10a126032a1c4d8f693cf38ec4012c8f94328",
+  "torch": "2.7.1+cu128",
+  "training_only": true,
+  "warmup": 24
+}

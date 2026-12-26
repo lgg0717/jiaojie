@@ -1,0 +1,17 @@
+{
+  "bytes": 3644864,
+  "config": {
+    "limit": 24,
+    "method": "geometry",
+    "min_score": 0.008,
+    "ratio": 2,
+    "weight": 0.5
+  },
+  "inputs": {
+    "runs/flat_gc10_recovery_s42/record.json": "f0fe8a2e0899bf92acb4d6a353e12e90327173b1484242af61339f4bc58ba2d8",
+    "runs/flat_gc10_recovery_s42/weights/best.pt": "317a18da25b4a90c068df1defd0b445570b6fba69b4c8d74643c3474f1a4c551",
+    "runs/steel_v2/fit/gc10/full/fit.json": "821e283ca72e18e7c7efd8b54fb4ad383641aef8abfcd4824afbabdaf74bc768",
+    "runs/steel_v2/fit/gc10/full/hit.npz": "8fcda12df8a8a4b59c3a702183830f2c9ac3f783480b14a97002adf9cc5f7cc2"
+  },
+  "manifest": "9f6fb40e14e68d5819012dc07f1b2a55b79dc3190f547ae541d90f4efdbef7b0"
+}

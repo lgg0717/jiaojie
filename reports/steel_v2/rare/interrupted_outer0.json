@@ -1,0 +1,10 @@
+{
+  "training_only": true,
+  "status": "interrupted_external_process_absent",
+  "run": "runs/nested_gc10_rare_outer0",
+  "record_sha256": "dd17eee7701a6dc43a25ec4d3d0961802afdee958c90ccbd3935e095ba951948",
+  "coverage_epochs": 13,
+  "last_coverage": "epoch013.json",
+  "observed": "2026-12-23T20:58:38.408338+08:00",
+  "no_validation_read": true
+}

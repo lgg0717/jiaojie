@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "off",
+    "main",
+    "transposed",
+    "blind",
+    "move",
+    "quality",
+    "short",
+    "long",
+    "candidate",
+    "clip",
+    "vote"
+  ],
+  "signatures": {
+    "blind": "b17f5348413770c30a2e6fc38ca8a5633ecf60fea48e08616dedf7a7ac367002",
+    "candidate": "7a5827d1ffdbd1e00301fc97a015fa7b99018829246ba7fbe838b07b8f638856",
+    "clip": "2a0ae5a964e8435ec18ea6aab8c4dea7db4faf361d03f97d5b64d2f4002d1ff6",
+    "long": "ff95733426a5fd86f553c5496fcc47c5aa5103dcf5efb2159c198af208991bfe",
+    "main": "4230046804c79efe3ceb86ee78837f9b5211d71beb2e7f80a0c92050bf13c62e",
+    "move": "e5feaabc649d4c31ed5b2f710688478e04bd8716b47b76f7f0668e1e1aff318d",
+    "off": "e1cc3d57a983341459e3dfffb90d43b117efdbb7bba70f36f368291f496f0e67",
+    "quality": "5cb5ead36a2587529f3642db47c1d724bd2ac0572d1d81e862e37b246fd1d9b2",
+    "short": "403e062223819d53f6636d6e95772183849e25080dbb160e3f5977f1ea7f4834",
+    "transposed": "48e5cbf1f6b51b71b7be5e126f5250a1e82a847d61ad45c906c8e277100399b0",
+    "vote": "2fe48abbadee2a28546f107802666f5bf9cab63ba41b7c60a8e0bbbd9da908bd"
+  },
+  "status": "gc10_supported",
+  "study": "d94be3219336684d95abc5fee80247dba1483c6d48bb37075129242b339c5695"
+}

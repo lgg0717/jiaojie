@@ -1,0 +1,277 @@
+{
+  "arms": {
+    "0": {
+      "pooled": {
+        "all": 41.09595455042505,
+        "ap75": 45.046357829102014,
+        "dominant": 54.335064408669034,
+        "false_per_image": 0.9351851851851852,
+        "other": 37.61922109051831,
+        "recall": 76.37508283631544,
+        "residual": 31.664644243853996,
+        "residual_false": 1054,
+        "residual_recall": 81.51658767772511,
+        "slender": 45.77789329100182
+      }
+    },
+    "1": {
+      "pooled": {
+        "all": 41.11137796456042,
+        "ap75": 45.160943358549176,
+        "dominant": 54.35644950861701,
+        "false_per_image": 0.9351851851851852,
+        "other": 37.629241380663494,
+        "recall": 76.37508283631544,
+        "residual": 31.70670751626865,
+        "residual_false": 1054,
+        "residual_recall": 81.51658767772511,
+        "slender": 45.80708356875028
+      }
+    },
+    "16": {
+      "pooled": {
+        "all": 39.42198185962439,
+        "ap75": 52.814155429791874,
+        "dominant": 55.617908261091166,
+        "false_per_image": 2.0108024691358026,
+        "other": 34.41983923330865,
+        "recall": 80.35122597746852,
+        "residual": 45.26436093424074,
+        "residual_false": 1891,
+        "residual_recall": 90.04739336492891,
+        "slender": 51.709860880115436
+      }
+    },
+    "2": {
+      "pooled": {
+        "all": 41.21432446559681,
+        "ap75": 49.009119950131414,
+        "dominant": 55.12523658358261,
+        "false_per_image": 1.0532407407407407,
+        "other": 37.25836962356992,
+        "recall": 77.00463883366467,
+        "residual": 38.22168158469193,
+        "residual_false": 1116,
+        "residual_recall": 84.36018957345972,
+        "slender": 48.74482494714981
+      }
+    },
+    "32": {
+      "pooled": {
+        "all": 38.082195519572245,
+        "ap75": 53.08194850454336,
+        "dominant": 55.64444823469519,
+        "false_per_image": 2.7924382716049383,
+        "other": 32.732483355789306,
+        "recall": 82.10735586481114,
+        "residual": 45.75432131061176,
+        "residual_false": 2657,
+        "residual_recall": 91.4691943127962,
+        "slender": 51.91132340288552
+      }
+    },
+    "4": {
+      "pooled": {
+        "all": 41.02931335865101,
+        "ap75": 51.13428832835682,
+        "dominant": 55.49494514532108,
+        "false_per_image": 1.2654320987654322,
+        "other": 36.76746034167102,
+        "recall": 77.70046388336647,
+        "residual": 42.06684413158778,
+        "residual_false": 1253,
+        "residual_recall": 85.78199052132702,
+        "slender": 50.42637749970799
+      }
+    },
+    "64": {
+      "pooled": {
+        "all": 36.536716737361225,
+        "ap75": 53.19340701381354,
+        "dominant": 55.64510809217097,
+        "false_per_image": 3.9729938271604937,
+        "other": 30.97901524464176,
+        "recall": 83.96288933068257,
+        "residual": 46.032234775570025,
+        "residual_false": 3820,
+        "residual_recall": 93.36492890995261,
+        "slender": 52.01663533760426
+      }
+    },
+    "8": {
+      "pooled": {
+        "all": 40.40281026896701,
+        "ap75": 52.27485912041509,
+        "dominant": 55.58474799654365,
+        "false_per_image": 1.5439814814814814,
+        "other": 35.79442594766189,
+        "recall": 78.79390324718356,
+        "residual": 44.289736800112,
+        "residual_false": 1478,
+        "residual_recall": 88.15165876777252,
+        "slender": 51.321335899142795
+      }
+    }
+  },
+  "coverage": {
+    "crazing": {
+      "above_025": 3,
+      "has_50": 12,
+      "horizontal": 11,
+      "not_slender_ar_hist": [
+        283,
+        160,
+        32,
+        3,
+        0
+      ],
+      "positive": 13,
+      "predicted_ar_hist": [
+        0,
+        4,
+        5,
+        3,
+        0
+      ],
+      "total": 495
+    },
+    "inclusion": {
+      "above_025": 158,
+      "has_50": 171,
+      "horizontal": 3,
+      "not_slender_ar_hist": [
+        156,
+        268,
+        91,
+        39,
+        1
+      ],
+      "positive": 175,
+      "predicted_ar_hist": [
+        0,
+        7,
+        29,
+        107,
+        28
+      ],
+      "total": 738
+    },
+    "patches": {
+      "above_025": 7,
+      "has_50": 8,
+      "horizontal": 0,
+      "not_slender_ar_hist": [
+        453,
+        126,
+        23,
+        2,
+        0
+      ],
+      "positive": 8,
+      "predicted_ar_hist": [
+        0,
+        1,
+        1,
+        6,
+        0
+      ],
+      "total": 621
+    },
+    "pitted_surface": {
+      "above_025": 4,
+      "has_50": 14,
+      "horizontal": 0,
+      "not_slender_ar_hist": [
+        229,
+        45,
+        14,
+        4,
+        0
+      ],
+      "positive": 14,
+      "predicted_ar_hist": [
+        0,
+        2,
+        3,
+        6,
+        3
+      ],
+      "total": 314
+    },
+    "rolled-in_scale": {
+      "above_025": 0,
+      "has_50": 1,
+      "horizontal": 1,
+      "not_slender_ar_hist": [
+        360,
+        75,
+        12,
+        1,
+        0
+      ],
+      "positive": 1,
+      "predicted_ar_hist": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "total": 456
+    },
+    "scratches": {
+      "above_025": 331,
+      "has_50": 345,
+      "horizontal": 97,
+      "not_slender_ar_hist": [
+        6,
+        15,
+        17,
+        7,
+        0
+      ],
+      "positive": 348,
+      "predicted_ar_hist": [
+        0,
+        0,
+        2,
+        72,
+        271
+      ],
+      "total": 394
+    },
+    "without_dominant": {
+      "above_025": 172,
+      "has_50": 206,
+      "horizontal": 15,
+      "not_slender_ar_hist": [
+        1481,
+        674,
+        172,
+        49,
+        1
+      ],
+      "positive": 211,
+      "predicted_ar_hist": [
+        0,
+        15,
+        38,
+        122,
+        31
+      ],
+      "total": 2624
+    }
+  },
+  "files": {
+    "models/steel_v2/priority.py": "be99ae13128777370a0a7c530db5782ff7c732edb69dce96475ee4645efe01c0",
+    "reports/crossfit/neu_folds.json": "1071aae50f42925c1761ff99dbc6903f6d1bf793973e93b016675e345208a018",
+    "reports/steel_v2/研究约定.md": "89864030d7e1287c66155944e4fb28342f85a13e97436858797071259b3b60a6",
+    "runs/cf_candidates/fold0_original.npz": "a1ceac02db31497e1804587196ae311f26b578cc33373bb21e86034c14de467d",
+    "runs/cf_candidates/fold1_original.npz": "a36e233bb76fea4e88eaf88b05ba12768df670a746083302bd98b5845cd312af",
+    "runs/cf_candidates/fold2_original.npz": "4620d27bf6fc8cc271e2441cc6b692a485e28d064f3c8e95af5755526168b349",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+    "scripts/steel_v2/diagnose.py": "5dbd71ec3236882e0bca023175f379496f40de0902233cbc8fa435654dcbae22"
+  },
+  "training_only": true
+}

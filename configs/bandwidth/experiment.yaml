@@ -1,0 +1,16 @@
+dataset: neu
+seeds: [42, 43, 44]
+baseline_seeds: [42, 43, 44, 45, 46]
+protocol: configs/protocol/r0_five_seed.yaml
+source_epochs: 100
+source_selection: standard_best
+recovery_epochs: 60
+test_access: false
+allow_external: false
+minimum_aspect: 4
+readout: uniform_epoch
+order: [tied, span, fixed]
+versions:
+  tied: {parent: r0, loss: tied, compression: depthwise, objective: tied}
+  span: {parent: r0, loss: span, compression: depthwise, objective: span}
+  fixed: {parent: r0, loss: fixed, compression: depthwise, objective: fixed}

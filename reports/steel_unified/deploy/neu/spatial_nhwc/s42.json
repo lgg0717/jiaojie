@@ -1,0 +1,17 @@
+{
+  "after": 4745,
+  "backend": "spatial_nhwc",
+  "before": 4745,
+  "dataset": "neu",
+  "files": {
+    "runs/steel_unified/bundles/neu_s42/manifest.json": "1eb0342b08364f72e273f950754c4715a99b2deb3e1dd3e80dee422f3a2e9795",
+    "runs/steel_unified/deploy/neu/spatial_nhwc/s42.json.gz": "7de2803b4a5099bbeaab80be7824663b24a8b67d2fc540c36f51b5373a674b23"
+  },
+  "frames": 144,
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "nms_changed": [],
+  "reference_changed": [
+    "crazing_73.jpg"
+  ],
+  "seed": 42
+}

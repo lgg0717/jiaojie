@@ -1,0 +1,50 @@
+{
+  "lock": "5ddc5a8b1b5c25b8895a5e280f9be91cafb26a7409e4cd8375f337fae676de5e",
+  "models": {
+    "aligned_s42": {
+      "receipt": "a7a3f493b9f562b10ce3c58b27d0b69b14f76e07c74beed8ebb1716b8bb678ba",
+      "seconds": 27.920235699974,
+      "sha256": "78541143ba776f32fd4a0932ff89b6746257aac6ea9330a19238559cd223006d"
+    },
+    "aligned_s43": {
+      "receipt": "dbba3b40b3daac221d2c40d1e505f17cac58a30d9ca2d9c2e60c6ac99c98fbd0",
+      "seconds": 31.261208799958695,
+      "sha256": "009450f2805d2228a1ea607ce88f042d629e9fcffba81a7c8654b4ef7e74f7e9"
+    },
+    "aligned_s44": {
+      "receipt": "b170ee7e92d4589f7cf6d7d02ccc55390aae0c94d25d8c6130d18fb6c9df10d9",
+      "seconds": 30.84107949997997,
+      "sha256": "4e308e6e8baa0f5b2f860d25170e65ad3bdee80c98c2d4fa434753a4cfd99b69"
+    },
+    "blind_s42": {
+      "receipt": "a3be5e6dbfb6904a21acf2faf68334586898f30e519de129834056c99f657d17",
+      "seconds": 31.914188499969896,
+      "sha256": "f6aab45c3475c0f5d70bd4ebfec26ed2fc85f17d28daac20d7fb3f6f6459da26"
+    },
+    "blind_s43": {
+      "receipt": "4e0a38ae60d562eda33f02df2b704f27e1a96309e11fa9cde73ef310be9edcab",
+      "seconds": 32.585459600028116,
+      "sha256": "6c4ee6023a4fb6053a04af7b68cfba5c1183cecabfcca233223a376fc9375e16"
+    },
+    "blind_s44": {
+      "receipt": "d5b1fc79826b6433f8bcceaa54ff36957db463756160c8d57ffeed9339b7ebef",
+      "seconds": 30.864875800034497,
+      "sha256": "f126e63932b6671b39d8d1951e4d1e500c02bd8be41e9fa53a5733755db86565"
+    },
+    "transposed_s42": {
+      "receipt": "a13ea4984f39fe77cffeaa184cc09772aae5276efac649fb3a4558fcf41ebe9d",
+      "seconds": 32.08960579999257,
+      "sha256": "9506eab5585ebc8d997d245a5aae3bd23fa830dc5375d4dbbd93b2747216fdbf"
+    },
+    "transposed_s43": {
+      "receipt": "081dac61db7551c7bf44d20e739b16b1660873a80b0b92d10591df14972b1f48",
+      "seconds": 31.189882099977694,
+      "sha256": "4e7dcf94ef24dc75d231c8c69f0c33b2bff7bd79850cf92cf52aabfd2729c9d8"
+    },
+    "transposed_s44": {
+      "receipt": "13779ac5af01c1e618d9039efdd9f9b22116f1adb2e07f25b9871262b287c285",
+      "seconds": 29.815432299976237,
+      "sha256": "68575abcd92e39f8a9a401b54782690db274a023e52456f4b1519e0eb1fca4d7"
+    }
+  }
+}

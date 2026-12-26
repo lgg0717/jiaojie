@@ -1,0 +1,26 @@
+{
+  "backend": "spatial",
+  "batch": 1,
+  "created": "2026-12-24T17:54:17+08:00",
+  "dataset": "neu",
+  "files": {
+    ".venv/Lib/site-packages/torch/utils/_contextlib.py": "9f04d5a16b6eb89148b89addfe8475eed4cb331431cbec8048eb5db9a07ed8b6",
+    "reports/steel_v3/devices/预设.md": "51bcc478a1b6d19d725b15835738fa8548fca108a7e7f186c417e5a6e6688682",
+    "reports/steel_v3/speed_limit9/neu/lock.json": "ee402e86e8982e4211221f540eca518cba33f1bc01fe4fee18af6ad1ace53cdd",
+    "reports/steel_v3/speed_limit9/neu/result.json": "d4c7a1efe053190377c7c1b3d1f140fca295e3fa751e802908f5005a27a2a79f",
+    "runs/steel_v3/devices/base/neu_s42/manifest.json": "9dd183e4d33677959ae315d687af75bbaeb534ea28d0ce3ef7af61cfb8db7d47",
+    "runs/steel_v3/devices/base/neu_s43/manifest.json": "1b9ac7e0267ee76e6a843f773bc4426a8cdd2e8c35d9a93722d878a2a0fd7229",
+    "runs/steel_v3/devices/base/neu_s44/manifest.json": "a7092cbb4bf1ec580a19861ac8ff7415e3cc580605ee872e3c76a78d61039bdb",
+    "scripts/steel_v3/device_check.py": "c42c103d1cf5c91949e7124008f57967bb41a4a7bd385755d176e5a0c4d25b04",
+    "scripts/steel_v3/speed_timing.py": "a986f7efb4845586645f20c6421c00ade093011d4cba62ddc4a94ffc1c903a25"
+  },
+  "limits": [
+    20,
+    24
+  ],
+  "measurements": 144,
+  "precision": "fp16",
+  "shape": "original",
+  "train_only_inputs": true,
+  "warmup": 24
+}

@@ -1,0 +1,38 @@
+{
+  "already_saved": [
+    "r0_s42.json.gz",
+    "r0_s42_smoke20.json.gz",
+    "student_s42_smoke100.json.gz"
+  ],
+  "at": "2026-12-25T04:36:48.815948+00:00",
+  "files": {
+    "models/peer/network.py": "836c8d668c5e75536e218805b8e50408ca07385351c13222c9de0ba3e3a69ee5",
+    "models/steel_v2/runtime.py": "3b397ffb523f863af799560bc19407787c756d8977d73081b2ef3d4c58a82e25",
+    "models/steel_v3/deploy.py": "9be5c8823cbcb8f81a6133eacc0a193d0df2ac9e3fe0445126156097c2b681cf",
+    "models/steel_v3/gain.py": "e7fbb575e2400022c2d2550c5b0798ecd71d93009e7f62de8a1651cf32fdb2bc",
+    "reports/steel_v3/independent/核验口径.md": "add0842ea000c0cf86c6ec8252ef3e532eef0b5747ac293d2128b521140921d6",
+    "reports/steel_v3/独立评估预设.md": "04b4f09cc4409b0d1429fbeeb0557a809bbc169b79fc29a05591bf17842ac27a",
+    "reports/steel_v3/独立评估预设勘误.md": "5d8ac4a4e0cdf8e90bccbac28140373bc8cc8fe336ca71fee1c3dc90400ac4e9",
+    "runs/steel_v3/devices/gain/gc10_s42/axis.npz": "78541143ba776f32fd4a0932ff89b6746257aac6ea9330a19238559cd223006d",
+    "runs/steel_v3/devices/gain/gc10_s42/detector.npz": "5b4ce741d96be97e4b8a6c6cc9adee5541e02ccef024551e60a01ba66af304cc",
+    "runs/steel_v3/devices/gain/gc10_s42/gain.npz": "a224ef7f483e422d04d3c985ce4b1c2d78978a242d5f934811e6fe016027bd16",
+    "runs/steel_v3/devices/gain/gc10_s42/manifest.json": "15d8127ed7aed63044fb9f1b191a11a20e196490ea29d6488ca4eb5acf0ed0a9",
+    "runs/steel_v3/devices/gain/gc10_s42/r0.npz": "4fdf1e33daad66321d54ced3001553669b02066f5c0c5757a6b62424195e5676",
+    "runs/steel_v3/devices/gain/gc10_s42/trees.npz": "c3b939546032c092fc442fb007e6ece91fe625ace256524ad78b8555fa8dc661",
+    "runs/steel_v3/devices/gain/gc10_s43/axis.npz": "009450f2805d2228a1ea607ce88f042d629e9fcffba81a7c8654b4ef7e74f7e9",
+    "runs/steel_v3/devices/gain/gc10_s43/detector.npz": "dbfdf3793c664ba68157fa5ae2b30c982529d91240c68d18afb1e9106cc28750",
+    "runs/steel_v3/devices/gain/gc10_s43/gain.npz": "fb70fefd1785e0fb0e2efca9f9b27942c34f5494ea40fe57c0859cc382419e61",
+    "runs/steel_v3/devices/gain/gc10_s43/manifest.json": "02674d9cc07ba6b6a1d7be1c262177e5257c628949001ffb467ee3f9aaef6fc5",
+    "runs/steel_v3/devices/gain/gc10_s43/r0.npz": "bda81271674754271bf023675aa2b1261b4271ee16a4bb6975dc885a6c7076a4",
+    "runs/steel_v3/devices/gain/gc10_s43/trees.npz": "12d1367762439baf861aabb815664cc30d20d887732271b386f1a8ab5cd6b19f",
+    "runs/steel_v3/devices/gain/gc10_s44/axis.npz": "4e308e6e8baa0f5b2f860d25170e65ad3bdee80c98c2d4fa434753a4cfd99b69",
+    "runs/steel_v3/devices/gain/gc10_s44/detector.npz": "cc3c76c3f78caa0e0e01b0e6c848f5cbe77997c2bd222918fbeda6c861adc5be",
+    "runs/steel_v3/devices/gain/gc10_s44/gain.npz": "00bd8f51741c93031a8bc7816a91772492cf5e9459b688ba54dbafb723dd6990",
+    "runs/steel_v3/devices/gain/gc10_s44/manifest.json": "909b71fb6857da3c0161def1f6878d52103d21ba0388d1eb8a112cc99b23dbf0",
+    "runs/steel_v3/devices/gain/gc10_s44/r0.npz": "7d8371f9260b91b94492afae296cedaec0329d327412cef5e0ef347ffee715bb",
+    "runs/steel_v3/devices/gain/gc10_s44/trees.npz": "c575755b1873ae5fdcf4c1b41de3cc6f81b7aa070969a108619558c4eea8f081",
+    "runs/steel_v3/external/severstal_v1/manifest.json": "d21ddd0118230fe3fb5bd49b731cc7d9a66803e0383c64492bd0db08c5a761f1",
+    "scripts/steel_v3/external_eval.py": "12c5b86e3dfa91219d4d9f957edc3511685ac884a961bf727101316f163c1a2d",
+    "scripts/steel_v3/external_report.py": "e0fbb4564f82ceac1f5d7e592740050dfa60cad14c00290defa31ab9965fa90c"
+  }
+}

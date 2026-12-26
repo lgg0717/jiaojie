@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>钢材细长缺陷检测 · 双库实测</title>
+<style>
+:root{--ink:#102b3d;--navy:#0d2b3a;--soft:#526976;--rule:#d6dfe1;--page:#f3f5f3;--green:#036956;--pale:#dcf2e9;--rust:#9f3a21;--gold:#ffc875;--orange:#a15c0c;--gray:#7c8b93;--blue:#365b9e;--mono:"Cascadia Mono","Consolas",monospace;}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei UI","Noto Sans SC",sans-serif;font-variant-numeric:tabular-nums}
+button,select{color:inherit;font:inherit;cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #c6700e;outline-offset:3px}
+h1,h2,h3,p{margin:0}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--blue)}.frame{margin:auto;width:min(1250px,94%)}
+header{background:var(--navy);color:white}header>.frame{padding:32px 0 30px;display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.kicker{font:600 12px/1.7 var(--mono);letter-spacing:.15em;color:#a8d8cb}.kicker span{color:var(--gold);padding-right:10px}
+h1{font-size:clamp(26px,3vw,39px);line-height:1.28;letter-spacing:.025em;font-weight:650;margin:6px 0 9px}header p{font-size:14px;color:#cddde1}
+header a{border:1px solid #84b8b1;border-radius:6px;text-decoration:none;color:white;padding:9px 16px;white-space:nowrap}header a:hover{color:#d1f5e9}
+nav{position:sticky;top:0;z-index:10;background:#fffefffa;box-shadow:0 1px 4px #17304719;border-bottom:1px solid var(--rule)}
+.bar,.row,.split,.choice,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bar,.split{justify-content:space-between}.bar{padding:12px 0}
+.choice{border:1px solid var(--rule);background:var(--page);gap:1px;border-radius:7px;padding:3px}.choice button{background:transparent;line-height:1.4;border:none;min-height:32px;padding:6px 15px;border-radius:5px;font-weight:550;font-size:14px}
+.choice button[aria-pressed=true]{background:var(--navy);color:white}.choice button[aria-pressed=false]:hover{background:#deeae9}
+.muted,.small,small{font-size:13px;color:var(--soft)}.small,small{line-height:1.65}strong,b{font-weight:650}#summary{margin:22px 0 14px}
+.tags{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.tag{background:var(--pale);color:var(--green);font-weight:600;padding:3px 10px;font-size:13px;border-radius:4px}
+.cards{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr;gap:12px}.card,section{border:1px solid var(--rule);border-radius:11px;background:white;min-width:0}
+.card{padding:16px clamp(12px,1.7vw,22px);display:flex;flex-direction:column;justify-content:space-between;gap:4px}.card.focus{border-color:var(--green);box-shadow:inset 0 3px var(--green)}
+.card h3{color:var(--soft);font-size:14px;font-weight:600}.big{font-size:clamp(25px,2.5vw,34px);line-height:1.5;font-weight:640;letter-spacing:-.03em;white-space:nowrap}
+.unit{font-size:16px;font-weight:500;margin-left:3px}.delta{margin-left:10px;font-size:17px;font-weight:600;letter-spacing:0}.up{color:var(--green)}.down{color:var(--rust)}
+.callout{padding:13px 18px;border-left:4px solid #d69b3d;background:#fff7e5;margin:14px 0;color:#69461e;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(345px,1fr);gap:15px;margin:15px 0}
+section{margin:15px 0;padding:22px 24px}.two section{margin:0}h2{font-size:19px;line-height:1.5;font-weight:650}h2 i{font:500 14px var(--mono);color:var(--green);display:inline-block;margin-right:10px}
+section p{font-size:14px;line-height:1.7;color:var(--soft);margin-top:8px}section small{display:block;margin-top:9px}
+.legend{font-size:13px;column-gap:17px;margin-top:13px}.legend span:before{content:"";display:inline-block;width:18px;vertical-align:middle;margin-right:6px;border-top:3px solid var(--color)}
+svg{display:block;width:100%;overflow:visible}svg text{font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;fill:var(--soft);font-size:13px}
+#curves{margin:10px 0 0}#curves svg{touch-action:pan-y}#readout{min-height:32px;background:#f1f5f5;padding:7px 10px;border-radius:4px;font-size:13px;display:flex;gap:5px 16px;flex-wrap:wrap}
+#mark{width:100%;margin:9px 0 3px;accent-color:var(--green);cursor:pointer}.strip{display:flex;gap:14px;align-items:center;margin:15px 0;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.strip>div{flex:1}.strip strong{display:block;font-size:22px}.strip span{font-size:13px;color:var(--soft)}
+.scroll{overflow:auto;max-width:100%}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;margin:10px 0 3px}
+td,th{text-align:right;padding:8px 10px;border-bottom:1px solid #e5eaeb;font-variant-numeric:tabular-nums}
+td:first-child,th:first-child{text-align:left;padding-left:2px}td:last-child,th:last-child{padding-right:2px}th{font-size:13px;color:var(--soft);font-weight:600;background:white}
+tr:last-child td{border:none}tr:hover td{background:#f4f9f8}.faint td{color:#7f8991}.primary td{background:#edf8f4;font-weight:600}.track{position:relative;height:24px;min-width:135px;background:linear-gradient(90deg,transparent calc(50% - .6px),#9aaeb5 50%,transparent calc(50% + .6px))}
+.track span{position:absolute;top:7px;height:10px;border-radius:2px}.track .ci{top:10.5px;height:3px}.track .dot{width:9px;height:9px;transform:translateX(-4.5px);top:7.5px;border-radius:50%;outline:1px solid white}
+.forest td:nth-child(3){width:40%}.data td:nth-child(6){width:25%}details{margin-top:12px}summary{color:var(--green);cursor:pointer;font-size:14px;font-weight:600}
+select{background:white;border:1px solid #bbcdce;padding:5px 10px;border-radius:5px;font-size:14px}#subtable td{padding:6px 6px;font-size:13px}
+nav .row{gap:14px}.files{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}footer{padding-bottom:32px;overflow-wrap:anywhere}footer small{font:12px var(--mono)}
+[hidden]{display:none!important}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}nav{position:static}.two section{min-width:0}.choice button{padding:5px 12px}}
+@media(max-width:650px){body{font-size:14px}.frame{width:94%}.bar{gap:6px;justify-content:flex-start}nav .row{gap:6px}.choice{gap:0;padding:2px}.choice button{padding:5px 9px;font-size:13px}header>.frame{padding:22px 0 18px}header a{padding:5px 9px}.cards{gap:7px}.card{padding:12px 10px;justify-content:start}.card h3{font-size:13px}.big{white-space:normal;line-height:1.3}.delta{display:block;margin-left:0;font-size:16px}.card small{font-size:12px}.tag{font-size:12px}section{padding:15px 12px}h2{font-size:17px}.scroll{padding-bottom:2px}td,th{padding:7px 8px}.legend{gap:6px 10px}svg text{font-size:16px}.small{font-size:12px}.callout{font-size:13px}.strip strong{font-size:19px}}
+@media print{body,header,nav{background:white;color:#183345}header p,header a,.kicker{color:#234b50}header a,nav,#mark,select{display:none}section,.card{break-inside:avoid}.frame{width:100%}.two{display:block}section,.two section{margin-top:12px}.cards{grid-template-columns:repeat(2,1fr)}.scroll{overflow:visible}table,th{font-size:10px}td,th{padding:4px}h1{font-size:24px}*{print-color-adjust:exact}}
+</style>
+</head><body>
+<header><div class="frame"><div><div class="kicker"><span>◆</span> STEEL SURFACE &nbsp; / &nbsp; YOLO11n</div>
+<h1>钢材细长缺陷检测</h1><p>压缩检测器与四侧位置、质量标定 · 开发验证与训练内核验</p></div>
+<a id="gallery" href="#">查看全部细长样例 ↗</a></div></header>
+<nav><div class="frame bar">
+<div class="choice" id="db" aria-label="数据集"></div>
+<div class="row">
+<div class="choice" id="checkpoint" aria-label="权重"><button data-key="best">全类最佳</button><button data-key="last">末轮</button></div>
+<div class="choice" id="group" aria-label="指标"><button data-key="slender">细长框</button><button data-key="all">全部类别</button></div>
+</div></div></nav>
+<main class="frame">
+<div id="summary" class="split"></div>
+<div id="cards" class="cards" aria-live="polite"></div>
+<div class="callout" id="boundary"></div>
+<div class="two">
+<section>
+<h2><i>01</i>定位要求越严，差异如何变化</h2>
+<p id="metric"></p>
+<div class="legend"><span style="--color:#647983">原版</span><span style="--color:#365b9e">裸学生</span><span style="--color:#036956">完整方法</span></div>
+<div id="curves"></div>
+<input type="range" min="0" max="9" value="5" id="mark" step="1" aria-label="交并比阈值">
+<div id="readout" aria-live="polite"></div>
+<small>拖动滑条或在曲线上移动鼠标。单点展示该 IoU 下的 AP，主表对十个定位阈值取平均。</small>
+</section>
+<section>
+<h2><i>02</i>移除主导类别后</h2>
+<div id="exclude"></div>
+<div class="scroll" id="subtable"></div>
+<small id="caution"></small>
+</section></div>
+<section><div class="split"><h2><i>03</i>哪些类别贡献了增量</h2>
+<select id="sort" aria-label="类别排序"><option value="c">按贡献从高到低</option><option value="d">按 AP 涨幅</option><option value="n">按框数</option><option value="s">按英文类名</option></select></div>
+<p id="how"></p><div id="classes" class="scroll"></div><small>无标注的类别以横线表示。逐类成绩仅供诊断，未校正多重比较，小样本波动可能很大。</small></section>
+<section>
+<div class="split"><h2><i>04</i>完整方法与各项对照</h2><select id="testset" aria-label="对照范围"><option value="core">主要对照</option><option value="every">全部对照</option></select></div>
+<p>差值为完整方法减去对应对照，单位为百分点。横线是来源和训练编号联合 95% 区间，点是均差。区间包含零时，改善方向仍有不确定性。</p>
+<div id="controls" class="scroll"></div>
+<small id="breakdown"></small>
+<details><summary>对照定义与统计限制</summary><p>关闭、换轴、清空、位移和分值等方案使用同一学生及同一次检测结果。简单补齐规则只调整跨越画面的大框。原版加标定使用完整宽度检测器，取对应三次训练。各组用同一批图像来源，独立抽取两侧训练编号，重复 5,000 次。三个标定器复用训练内候选。区间没有覆盖所有共享训练、反复开发和方法筛选的不确定性。</p></details>
+</section>
+<section id="factorPanel" hidden><h2><i>05</i>同等恢复训练下的对照</h2>
+<p>四组各用同编号教师和 60 轮恢复。每组只有一次前向，分别关闭和开启既定标定器。区间是开启相对关闭的均差，不用这些结果重选主方案。</p>
+<div class="scroll" id="factor"></div><small>原版主参照为单独训练 100 轮的检测器。下表的全宽模型多了恢复阶段，两者的训练成本不同。压缩还改变了初始化方式。</small></section>
+<section id="opPanel" hidden>
+<div class="split"><h2><i>06</i>显示阈值下的漏检与误报</h2><div class="choice" id="match" aria-label="命中条件"><button data-key="50">IoU ≥ 0.50</button><button data-key="75">IoU ≥ 0.75</button></div></div>
+<p id="opcontext"></p><div id="points" class="scroll"></div><small>精确率和召回率按编号分别计算后取均值。细长分组按同类匹配规则忽略属于组外真值的检测。显示阈值不改变主表 AP。</small>
+</section>
+<div class="two" id="supplement" hidden>
+<section><h2><i>07</i>隔离来源后的训练内核验</h2><p id="nestinfo"></p><div class="scroll" id="nest"></div>
+<small>仅报告来源重采样区间。三折训练数据部分重叠，超参数开发曾参考训练图，不能作为三个独立种子或独立测试。</small></section>
+<section>
+<div class="split"><h2><i>08</i>单图实测</h2><select id="device" aria-label="推理方式"><option value="cuda">GPU 常规</option><option value="cuda_graph">GPU 静态图</option><option value="cpu">CPU 双线程</option></select></div>
+<p id="timing"></p><div id="latency" class="scroll"></div>
+<small>三组权重分别测 144 张训练图，表中是三次分位数的中位数。含 NMS、读出与回传。排除读盘、前处理和输入传输。</small>
+</section>
+</div>
+<section><h2>记录与复核</h2><p id="evidence"></p><div id="files" class="files"></div></section>
+</main><footer class="frame"><small id="signature"></small></footer>
+<script id="data" type="application/json">__REPORT__</script>
+<script>
+'use strict';
+const payload=JSON.parse(document.getElementById("data").textContent);
+let ds=Object.keys(payload)[0],role="best",key="slender",iou="50";
+const id=k=>document.getElementById(k),put=(k,s)=>id(k).innerHTML=s,
+num=(n,d=2)=>n==null?"—":n.toFixed(d),sg=(n,d=2)=>n==null?"—":(n>0?"+":n<0?"−":"")+num(Math.abs(n),d),
+ink=n=>n>0?"up":n<0?"down":"",delta=n=>'<b class="'+ink(n)+'">'+sg(n)+'</b>',
+ci=x=>"["+sg(x[1])+", "+sg(x[2])+"]",
+table=(head,rows,cl="")=>'<table class="'+cl+'"><thead><tr>'+head.map(t=>'<th scope="col">'+t+'</th>').join("")+'</tr></thead><tbody>'+rows.join("")+'</tbody></table>',
+tr=(cells,cl="")=>'<tr class="'+cl+'">'+cells.map(t=>'<td>'+t+'</td>').join("")+'</tr>',
+cn={crazing:"裂纹",inclusion:"夹杂",patches:"斑块",pitted_surface:"麻点", "rolled-in_scale":"氧化铁皮",scratches:"划痕",welding_line:"焊缝线",punching_hole:"冲孔",crescent_gap:"月牙缺口",water_spot:"水斑",oil_spot:"油斑",silk_spot:"丝状斑",rolled_pit:"轧制凹坑",crease:"折痕",waist_folding:"腰折"},
+title={neu:"NEU-DET",gc10:"GC10-DET"},
+armNames={off:"关闭标定",r0_main:"原版加同一标定",transposed:"交换长短方向",blind:"清空像素",move:"只改位置",quality:"只改分值",short:"只移短向",long:"只移长向",candidate:"纯候选树",clip:"仅裁边",vote:"仅候选投票",span70:"按画幅补齐",template:"按类别模板补齐",constant:"无图像 · 同质量监督",anonymous:"再去显式类别",interior:"再去画幅输入"},
+selected=()=>payload[ds].roles[role].metrics[key];
+put("db",Object.keys(payload).map(k=>'<button data-key="'+k+'">'+title[k]+'</button>').join(""));
+function toggle(container,val){for(const el of id(container).querySelectorAll("button"))el.setAttribute("aria-pressed",String(el.dataset.key===val))}
+for(const container of ["db","checkpoint","group","match"])id(container).onclick=e=>{
+ const k=e.target.dataset.key;if(!k)return;
+ if(container==="db")ds=k;else if(container==="group")key=k;else if(container==="match")iou=k;else role=k;
+ render();
+};
+function bar(v,bound,range=false){
+ const pos=n=>50+48*n/bound;
+ const color=range?(v[1]<=0&&v[2]>=0?"#63788a":v[0]>0?"#036956":"#ae4a27"):v>0?"#177d69":"#ba553b";
+ const part=(a,b,c)=>'<span class="'+c+'" style="background:'+color+';left:'+pos(a)+'%;width:'+(pos(b)-pos(a))+'%"></span>';
+ return '<div class="track">'+(range?part(v[1],v[2],"ci")+'<span class="dot" style="background:'+color+';left:'+pos(v[0])+'%"></span>':part(Math.min(v,0),Math.max(v,0),""))+"</div>";
+}
+function cards(){
+ const x=payload[ds],r=x.roles[role],m=selected();
+ put("summary",'<div class="tags"><span class="tag">'+title[ds]+'</span><b>'+(role==="best"?"按全部类别选轮":"原版 100 轮 · 学生 60 轮")+'</b> <span class="muted">'+x.images+' 张验证图 · '+r.metrics.all.n+' 个框 · '+r.metrics.slender.n+' 个细长框</span></div><span class="muted">原版 '+(ds==="neu"?5:3)+' 次，候选 3 次 · 独立均值差</span>');
+ const ap=["slender","all"].map(k=>{
+ const q=r.metrics[k];
+ return '<article class="card '+(key===k?"focus":"")+'"><h3>'+(k==="all"?(ds==="neu"?"六类":"十类")+" mAP50–95":"细长 AP50–95")+'</h3><div class="big">'+num(q.measured)+'<span class="unit">%</span><span class="delta '+ink(q.diff[0])+'">'+sg(q.diff[0])+' 点</span></div><small>原版 '+num(q.ref)+'%<br>联合 95% '+ci(q.diff)+'</small></article>'});
+ const other=[0,1].map(i=>'<article class="card"><h3>'+(i?"估算运算量":"参数等价量")+'</h3><div class="big">'+num(x.after[i]/(i?1e9:1e6),3)+'<span class="unit">'+(i?"G":"M")+'</span></div><small>原版 '+num(x.before[i]/(i?1e9:1e6),3)+(i?" G":" M")+'<br><b class="up">减少 '+num(x.reductions[i])+'%</b> · 要求 ≥ 25%</small></article>');
+ put("cards",ap.concat(other).join(""));
+ const caut=ds==="neu"?"划痕占 64 个细长标注中的 34 个。":"焊缝线属于工艺标记，占 66 个细长标注中的 43 个。验证集中 "+x.overlap+" 张与训练图同卷。";
+ put("boundary","<b>证据边界</b>　"+caut+" 两库验证集都经过反复开发，结果不能直接外推至新产线。参数与运算量下降也不保证推理更快。");
+ put("metric",(key==="all"?"按全部类别宏平均。":"按原图长短比 ≥ 4 分组，按各类细长标注数加权。")+"当前样本共 "+m.n+" 个框。");
+ id("gallery").href=x.gallery;
+ id("gallery").textContent="查看 "+r.metrics.slender.n+" 个细长样例 · s42 最佳 ↗";
+}
+function draw(){
+ const m=selected(),curves=m.traces,idx=+id("mark").value;
+ const names=["base","off","main"],colors=["#647983","#365b9e","#036956"];
+ const w=640,h=274,l=44,r=617,t=18,b=240,X=j=>l+(r-l)*j/9,Y=v=>b-(b-t)*v/100;
+ let svg='<svg role="img" aria-label="各 IoU 阈值下原版、裸学生和标定学生的 AP" viewBox="0 0 '+w+' '+h+'">';
+ for(let y=0;y<=100;y+=20)svg+='<path d="M '+l+" "+Y(y)+" H "+r+'" stroke="#dae3e3" /><text x="'+(l-8)+'" y="'+(Y(y)+4)+'" text-anchor="end">'+y+'</text>';
+ for(let j=0;j<10;j++)svg+='<text x="'+X(j)+'" y="263" text-anchor="middle">'+num(.5+.05*j)+'</text>';
+ svg+='<path d="M '+X(idx)+' '+t+' V '+b+'" stroke="#829a9b" stroke-dasharray="4 4" />';
+ names.forEach((k,i)=>{
+ const path=curves[k].map((v,j)=>X(j)+","+Y(v)).join(" ");
+ svg+='<polyline points="'+path+'" stroke="'+colors[i]+'" fill="none" stroke-width="'+(i===2?3.5:2.3)+'" '+(i===1?'stroke-dasharray="5 3"':"")+'/>';
+ curves[k].forEach((v,j)=>{svg+='<circle cx="'+X(j)+'" cy="'+Y(v)+'" r="'+(idx===j?5.3:2.6)+'" stroke="white" stroke-width="1" fill="'+colors[i]+'"/>'});
+ });
+ put("curves",svg+"</svg>");
+ put("readout",["<b>IoU "+num(.5+.05*idx)+"</b>","原版 "+num(curves.base[idx]),"裸学生 "+num(curves.off[idx]),"完整 "+num(curves.main[idx]),delta(curves.main[idx]-curves.base[idx])+" 点"].map(s=>"<span>"+s+"</span>").join(""));
+}
+id("curves").onpointermove=e=>{
+ if(e.pointerType!=="mouse")return;
+ const rect=id("curves").getBoundingClientRect();
+ const j=Math.max(0,Math.min(9,Math.round(((e.clientX-rect.left)*640/rect.width-44)*9/(617-44))));
+ if(+id("mark").value!==j){id("mark").value=j;draw()}
+};
+id("mark").oninput=draw;
+function exclusion(){
+ const r=payload[ds].roles[role],m=selected(),q=m.drop;
+ put("exclude",'<p>去掉'+cn[m.dominant]+"后，"+(key==="all"?"剩余类取宏平均":"按剩余框数重新加权")+"，共 "+m.nDrop+' 个标注。</p><div class="strip"><div><span>原版</span><strong>'+num(m.noMain[0])+'%</strong></div><div><span>完整方法</span><strong>'+num(m.noMain[1])+'%</strong></div><div><span>均差 / 点</span><strong class="'+ink(q[0])+'">'+sg(q[0])+'</strong></div></div><b>联合 95% '+ci(q)+'</b><p>'+(q[1]<=0&&q[2]>=0?"区间跨零，尚不能确认去掉主导类后有稳定改善。":"这项分析用于判断收益是否集中在少数类别。")+'</p>');
+ const labels={other:"非细长",horizontal:"水平细长",vertical:"竖直细长",unseen_slender:"未见卷材细长"};
+ put("subtable",table(["补充分组","框数","原版","完整","差值"],Object.entries(r.aux).map(([k,a])=>tr([labels[k],a[0],num(a[1]),num(a[2]),a[1]==null||a[2]==null?"—":delta(a[2]-a[1])]))));
+ put("caution","分组表始终按各组标注数加权。单独分组重新匹配，不能把水平与竖直两个分数直接加权还原主表。");
+}
+function classes(){
+ const a=[...selected().classes],sort=id("sort").value;
+ function rank(z){if(sort==="n")return z[1];if(!z[1])return -Infinity;return sort==="c"?z[4]:z[3]-z[2]}
+ a.sort((p,q)=>sort==="s"?p[0].localeCompare(q[0]):rank(q)-rank(p));
+ const vmax=Math.max(.001,...a.map(row=>Math.abs(row[4])));
+ put("how",(key==="slender"?"类内 AP 的变化乘以该类在细长框中的占比。":"类内 AP 的变化除以全部类别数。")+"最后一列相加为当前指标的均差，舍入后可能略有差异。");
+ put("classes",table(["类别","标注框","原版 AP","完整 AP","变化 / 点","贡献方向","贡献 / 点"],a.map(([k,n,x,y,w])=>tr([cn[k]+"　<small style='display:inline'>"+k+"</small>",n,num(x),num(y),n?delta(y-x):"—",bar(w,vmax),n?sg(w,3):"—"],n?"":"faint")),"data"));
+}
+function controls(){
+ const m=selected(),sel=id("testset").value;
+ const list=sel==="core"?["off","r0_main","transposed","blind","move","quality","span70","constant"]:Object.keys(armNames);
+ const data=list.filter(k=>Object.hasOwn(m.tests,k)).map(k=>[armNames[k],m.tests[k]]);
+ data.unshift(["原版 YOLO11n",m.diff]);
+ const bound=Math.max(.01,...data.flatMap(z=>z[1].map(Math.abs)));
+ put("controls",table(["对照","对照 AP","← 对照更高　　　0　　　完整更高 →","均差 / 点","联合 95% 区间"],data.map(([name,x],i)=>tr([name,num(m.measured-x[0]),bar(x,bound,true),delta(x[0]),ci(x)],i===0?"primary":"")),"forest"));
+ const c=m.contribution;
+ put("breakdown","相对裸学生的 "+sg(c.combined,3)+" 点均差中，位置修正分得 "+sg(c.position,3)+" 点，排序变化分得 "+sg(c.ranking,3)+" 点。对两种加入顺序取平均，分解的是指标变化，不能用来推断单个模块的因果作用。");
+}
+function extras(){
+ const x=payload[ds],r=x.roles[role],m=selected(),full=!!m.factor;
+ for(const k of ["factorPanel","opPanel","supplement"])id(k).hidden=!full;
+ if(!full)return;
+ const config={dense:"全宽 · 普通距离",dense_span:"全宽 · P4 跨度",compact:"压缩 · 普通距离",compact_span:"压缩 · P4 跨度"};
+ put("factor",table(["结构与编码","关闭标定","开启标定","均差 / 点","联合 95% 区间"],Object.entries(m.factor).map(([k,[a,b,z]])=>tr([config[k],num(a),num(b),delta(z[0]),ci(z)],k==="compact_span"?"primary":""))));
+ const tags={base:"原版",off:"裸学生",main:"完整方法"};
+ let list=[];
+ for(const when of ["original","estimated"])for(const k of ["base","off","main"]){
+ const a=m.operating[iou][k+"_"+when];
+ list.push(tr([tags[k],when==="original"?"0.250":num(r.threshold,3),num(a[0])+"%",num(a[1])+"%",num(a[2],3),num(a[3])+"%"],k==="main"?"primary":""));
+ }
+ put("opcontext","原显示阈值为 0.250。另在来源隔离的训练图上按命中数确定 "+num(r.threshold,3)+"，固定后应用于三次训练和两种权重。下表使用"+(key==="all"?"全部类别":"细长组")+"的检测。");
+ put("points",table(["模型","分值下限","精确率","召回率","误报 / 图","去主导类召回率"],list));
+ const lab={slender:"细长框",all:"全部类别",slender_without_dominant:"去主导类细长",all_without_dominant:"去主导类整体"};
+ put("nestinfo","只使用 "+title[ds]+" 的训练图。每张图由没见过其来源的检测器、学生和标定器预测。合并三折重新排序计算，均取末轮。");
+ put("nest",table(["指标","原版","完整","均差","来源 95% 区间"],Object.entries(x.nested).map(([k,[a,b,z]])=>tr([lab[k],num(a),num(b),delta(z[0]),ci(z)],k===key?"primary":""))));
+ const dev=id("device").value,methods={r0:"原版",off:"裸学生",main:"完整 · 常规",fast:"完整 · 优化",r0_calibrated:"原版加标定"};
+ put("timing",(dev==="cpu"?"CPU":"RTX 5060 Laptop")+" · FP32 · "+(ds==="neu"?"672 × 672":"352 × 672")+" · 毫秒");
+ put("latency",table(["实现","中位数","P95"],Object.entries(x.latency[dev]).map(([k,[a,b]])=>tr([methods[k],num(a),num(b)],k==="fast"?"primary":""))));
+}
+function foot(){
+ const x=payload[ds],m=selected(),q=x.roles.best.metrics.slender;
+ put("evidence","完整方法按 42、43、44 排列的当前分数为 "+m.scores.map(v=>num(v,3)+"%").join("、")+"。任一侧删去一次训练后，均差范围为 "+sg(m.deletion[0])+" 至 "+sg(m.deletion[1])+" 点。删一只作诊断。正式门槛以全类最佳权重判定，细长均值要求至少 "+num(q.ref+q.dispersion,4)+"%，整体均值不降，两项成本均减少至少 25%，细长联合区间下界大于零。成本按未融合 640 输入的两倍 MAC 加解码和附加操作估算。");
+ const targets=[["主表原值","../"+x.folder+"/main/decision.json"],["按类别和方向","../"+x.folder+"/main/secondary.json"],["十项对照","../"+x.folder+"/controls.json"],["成本明细","../"+x.folder+"/main/budget.json"],["增量分解","../contour_compare/"+ds+"/components_"+role+".json"],["全部细长实例",x.gallery]];
+ if(x.nested)targets.push(["训练内核验","../contour_nested/"+ds+"/results.json"],["同训练消融","../contour_factor/"+ds+"/summary.json"],["工作阈值","../contour_compare/operating/"+ds+"/"+role+".json"],["推理包","../../runs/contour_release/steel_inference.zip"]);
+ put("files",targets.map(([name,href])=>'<a href="'+href+'">'+name+' ↗</a>').join(""));
+ id("signature").textContent=title[ds]+" · 预设 SHA-256  "+x.lock;
+}
+function render(){
+ toggle("db",ds);toggle("checkpoint",role);toggle("group",key);toggle("match",iou);
+ cards();draw();exclusion();classes();controls();extras();foot();
+}
+id("sort").onchange=classes;id("testset").onchange=controls;id("device").onchange=extras;render();
+</script></body></html>

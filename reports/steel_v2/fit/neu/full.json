@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "0_fliplr": {
+      "position": 1807,
+      "usable": 5782
+    },
+    "0_original": {
+      "position": 1826,
+      "usable": 5820
+    },
+    "1_fliplr": {
+      "position": 1956,
+      "usable": 5972
+    },
+    "1_original": {
+      "position": 1936,
+      "usable": 5927
+    },
+    "2_fliplr": {
+      "position": 1988,
+      "usable": 6051
+    },
+    "2_original": {
+      "position": 1944,
+      "usable": 6094
+    }
+  },
+  "dataset": "neu",
+  "detail": {
+    "hit": {
+      "box": {
+        "bytes": 27576,
+        "constants": 4943,
+        "depth": 7,
+        "nodes": 975,
+        "trees": 65
+      },
+      "score": {
+        "bytes": 33616,
+        "constants": 6023,
+        "depth": 8,
+        "nodes": 1190,
+        "trees": 70
+      }
+    },
+    "ordinary": {
+      "box": {
+        "bytes": 27576,
+        "constants": 4943,
+        "depth": 7,
+        "nodes": 975,
+        "trees": 65
+      },
+      "score": {
+        "bytes": 33616,
+        "constants": 6023,
+        "depth": 8,
+        "nodes": 1190,
+        "trees": 70
+      }
+    }
+  },
+  "excludes": null,
+  "files": {
+    "runs/cf_candidates/fold0_fliplr.npz": "3ef496336cd94728eae7a797e5a4a109c8cf616a3b73b519f630bc4826949005",
+    "runs/cf_candidates/fold0_original.npz": "a1ceac02db31497e1804587196ae311f26b578cc33373bb21e86034c14de467d",
+    "runs/cf_candidates/fold1_fliplr.npz": "5a74d043a0f02df3c6c93da12573ec7f5b1b16c9bde2bd4ed22cbc1fa782b8b9",
+    "runs/cf_candidates/fold1_original.npz": "a36e233bb76fea4e88eaf88b05ba12768df670a746083302bd98b5845cd312af",
+    "runs/cf_candidates/fold2_fliplr.npz": "43b2b34c80ff02a6d45d72becc4f3db4cf1c1d245dc740f0e89444398fb7bb26",
+    "runs/cf_candidates/fold2_original.npz": "4620d27bf6fc8cc271e2441cc6b692a485e28d064f3c8e95af5755526168b349"
+  },
+  "images": 1296,
+  "lock": "75bdc85930b1424c16961656936437c749e1e36544dae780fe6928f48f43c913",
+  "receipt": "152fa2df5589000b7fb8bc4089b8266a0fc254eb162fc6948f9e50b64c8d31c2",
+  "training_only": true,
+  "trees": {
+    "hit": "e1606e6fca576a942a070ea191654a5398c1cbea73a22d08e2366c315a4f6df8",
+    "ordinary": "a2c206afbbd641aaddbc03d28aaa5029d45372108a69d7d34c521428e5f0dd8b"
+  }
+}

@@ -1,0 +1,1228 @@
+{
+ "query": "https://api.openalex.org/works?filter=cites%3AW2804574147%7CW2997278100%7CW3092572785%7CW3096166514%7CW3101798041%7CW3130632624%7CW4226057709%7CW4283774201%7CW4386743161%7CW4416929388%7CW7164886024%7CW7172326583%7CW7203607065%7CW7252539070%2Cto_publication_date%3A2026-12-24&sort=publication_date%3Adesc&per_page=100&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cabstract_inverted_index%2Creferenced_works",
+ "utc": "2026-12-24T03:02:42.986972+00:00",
+ "response_sha256": "d0030e624f39bbff7ab773dda6000004d0edd6cff46b0c01ee41ecd5fc2d5174",
+ "total": 374,
+ "rows": [
+  {
+   "doi": "10.23939/cds2026.02.195",
+   "title": "AUTOMATED DETECTION AND SEGMENTATION OF MILITARY VEHICLES IN STREAMING IMAGES USING YOLO ARCHITECTURES",
+   "url": "https://openalex.org/W7252581831",
+   "date": "2026-12-16",
+   "citations": [
+    "S05"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "nms",
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.3390/rs18244338",
+   "title": "Frame-Level Error Diagnosis and Exploratory Score Rescaling for Tiny-Animal Detection in Tibetan Plateau Aerial Surveys",
+   "url": "https://openalex.org/W7252422245",
+   "date": "2026-12-15",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "nms",
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.48550/arxiv.2612.19701",
+   "title": "Looking Again at Monocular 3D Detection: A Controlled Study of Test-Time Augmentation",
+   "url": "https://openalex.org/W7252307024",
+   "date": "2026-12-12",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post",
+    "quality"
+   ]
+  },
+  {
+   "doi": "10.1016/j.neunet.2026.110028",
+   "title": "DA3Net: Dual-axis aggregation attention network for efficient object detection",
+   "url": "https://openalex.org/W7250352151",
+   "date": "2026-12-11",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1038/s41598-026-83533-z",
+   "title": "Cross-view agreement rescoring improves tiled small-object detection without retraining",
+   "url": "https://openalex.org/W7214780317",
+   "date": "2026-12-07",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post",
+    "quality",
+    "protocol"
+   ]
+  },
+  {
+   "doi": "10.1016/j.asoc.2026.117020",
+   "title": "Synergistic multiview contrastive learning network with graph regularization for fault diagnosis under missing views",
+   "url": "https://openalex.org/W7243184965",
+   "date": "2026-12-05",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2612.01706",
+   "title": "Confidence Calibration Across Tiling Configurations in Sliced Object Detection",
+   "url": "https://openalex.org/W7242123525",
+   "date": "2026-12-01",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post",
+    "quality"
+   ]
+  },
+  {
+   "doi": "10.1016/j.dsp.2026.106691",
+   "title": "Style-Transfer Augmentation and Multi-Scale Edge-Aware Spatial Attention for Adverse Weather Object Detection in Autonomous Driving",
+   "url": "https://openalex.org/W7253987901",
+   "date": "2026-12-01",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.5281/zenodo.24627358",
+   "title": "Recovering versus certifying detector rankings under annotation correction: a KITTI case study",
+   "url": "https://openalex.org/W7240546140",
+   "date": "2026-11-28",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2611.24003",
+   "title": "Choosing Supervised Post-Processing for Frozen Person Detectors: Information, Object Changes, and Complete Cost",
+   "url": "https://openalex.org/W7236651495",
+   "date": "2026-11-18",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post"
+   ]
+  },
+  {
+   "doi": "10.7717/peerj-cs.4150",
+   "title": "Long object correlation-based analysis and localisation system: optimized, real-time object detection for long, slender objects",
+   "url": "https://openalex.org/W7235074018",
+   "date": "2026-11-17",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated",
+    "quality"
+   ]
+  },
+  {
+   "doi": "10.1016/j.measurement.2026.123945",
+   "title": "LAA-D-FINE: A surface defect detection method for shaft-hole parts based on large-kernel context consolidation and anti-aliased feature fusion",
+   "url": "https://openalex.org/W7160265577",
+   "date": "2026-11-16",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "defect"
+   ]
+  },
+  {
+   "doi": "10.48550/arxiv.2611.19836",
+   "title": "AGPF: Dynamic Source Selection for Feature Pyramid Fusion",
+   "url": "https://openalex.org/W7235181389",
+   "date": "2026-11-15",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2611.18519",
+   "title": "Box-conditional Hypothesis Testing for Out-of-Distribution Object Detection",
+   "url": "https://openalex.org/W7233880949",
+   "date": "2026-11-13",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post"
+   ]
+  },
+  {
+   "doi": "10.1080/23307706.2026.2748559",
+   "title": "Efficient multi-scale representation learning via global-local collaborative network for object detection",
+   "url": "https://openalex.org/W7225452361",
+   "date": "2026-11-06",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.5755/j01.itc.55.3.42479",
+   "title": "YOLO-DMSA: Improved Low-Light Object Detection via Adaptive Feature Extraction and Attention Fusion",
+   "url": "https://openalex.org/W7225247059",
+   "date": "2026-11-04",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1016/j.bspc.2026.111778",
+   "title": "Nodule-DETR: a novel DETR architecture with frequency-channel attention for thyroid nodule detection and benign-malignant classification in ultrasound images",
+   "url": "https://openalex.org/W7119000623",
+   "date": "2026-11-02",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2607.26921",
+   "title": "From Keypoints to Predictive Distributions: Post-Hoc Uncertainty for YOLO-Pose Models",
+   "url": "https://openalex.org/W7171872486",
+   "date": "2026-11-01",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post"
+   ]
+  },
+  {
+   "doi": "10.1016/j.aei.2026.105432",
+   "title": "Denoising and boundary guidance for Multi-Scale feature learning for transmission line defect detection in aerial inspection",
+   "url": "https://openalex.org/W7225009439",
+   "date": "2026-10-31",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "defect",
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.1016/j.phycom.2026.103432",
+   "title": "Narrowband-aware signal recognition and time-frequency localization in wideband spectrograms",
+   "url": "https://openalex.org/W7224128981",
+   "date": "2026-10-28",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated",
+    "direction",
+    "box"
+   ]
+  },
+  {
+   "doi": "10.26599/air.2026.9150010",
+   "title": "Underwater small object detection: A survey",
+   "url": "https://openalex.org/W7204992344",
+   "date": "2026-10-14",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.3389/fpls.2026.1958019",
+   "title": "LT-YO-AN: lightweight YOLOv12 with asymmetric neck for apple fruitlet detection in complex orchard environments",
+   "url": "https://openalex.org/W7221755258",
+   "date": "2026-10-14",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.3390/rs18193434",
+   "title": "A Weakly Supervised Slender Object Detection Network for Fishing Rods in UAV Inspection Images",
+   "url": "https://openalex.org/W7220903741",
+   "date": "2026-10-08",
+   "citations": [
+    "Q02"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated"
+   ]
+  },
+  {
+   "doi": "10.3390/technologies14100644",
+   "title": "A Review of Steel Surface Defect Detection for Industrial Applications: Evaluation Frameworks, Data Challenges, and Model Mechanisms",
+   "url": "https://openalex.org/W7221127133",
+   "date": "2026-10-08",
+   "citations": [
+    "S05"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "steel",
+    "defect",
+    "post",
+    "protocol"
+   ]
+  },
+  {
+   "doi": "10.1016/j.measurement.2026.123117",
+   "title": "Deep learning-driven road crack segmentation and real-time tracing for automated repair: Survey and benchmarks",
+   "url": "https://openalex.org/W7220912700",
+   "date": "2026-10-07",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2610.01409",
+   "title": "Localisation-Aware Uncertainty for Pretrained Object Detection",
+   "url": "https://openalex.org/W7216059708",
+   "date": "2026-10-01",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post",
+    "box",
+    "quality"
+   ]
+  },
+  {
+   "doi": "10.1109/smc63593.2026.11788209",
+   "title": "Detecting Defects on Slender Structures in High-Speed Railway Catenary: A Deformable Geometry-Aware Detection Framework",
+   "url": "https://openalex.org/W7239868054",
+   "date": "2026-10-01",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "defect",
+    "elongated"
+   ]
+  },
+  {
+   "doi": "10.48550/arxiv.2609.35449",
+   "title": "From internal representations to model improvement through prediction errors",
+   "url": "https://openalex.org/W7214736222",
+   "date": "2026-09-28",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.62836/iaet.v5i1.0008",
+   "title": "Deep Learning for Industrial Visual Inspection: A Review of Small-Target Detection, Lighting Robustness, and Imbalance-Aware Learning",
+   "url": "https://openalex.org/W7225660123",
+   "date": "2026-09-28",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "steel",
+    "defect",
+    "protocol"
+   ]
+  },
+  {
+   "doi": "10.3390/rs18183239",
+   "title": "ProG-Net: Prompted Guidance Network for Visible–Thermal Tiny-Object Detection",
+   "url": "https://openalex.org/W7213886455",
+   "date": "2026-09-20",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1016/j.rsase.2026.102266",
+   "title": "DCPNet: Enhancing small object detection in remote sensing with Dual-Stream complementary perception",
+   "url": "https://openalex.org/W7213625345",
+   "date": "2026-09-19",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2609.21822",
+   "title": "Object Detection Benchmarks are Incomplete: The Role of Label Errors and Annotation Uncertainty",
+   "url": "https://openalex.org/W7213933511",
+   "date": "2026-09-18",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.3390/electronics15184183",
+   "title": "Star-IBR: Star-Shaped Iterative Box Refinement for Insulator Defect Localization",
+   "url": "https://openalex.org/W7213311135",
+   "date": "2026-09-15",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "defect",
+    "box",
+    "quality",
+    "edge",
+    "protocol"
+   ]
+  },
+  {
+   "doi": "10.1109/sibgrapi72550.2026.11799194",
+   "title": "Cross-Domain in-the-Wild Crack Segmentation with Spatial and Topological Priors",
+   "url": "https://openalex.org/W7241956939",
+   "date": "2026-09-01",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1088/1361-6501/ae96cd",
+   "title": "An improved real-time detection model for small targets in UAV aerial photography based on YOLOv11s",
+   "url": "https://openalex.org/W7201831194",
+   "date": "2026-08-19",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "box"
+   ]
+  },
+  {
+   "doi": "10.3390/electronics15163634",
+   "title": "Multi-Dimensional Collaborative Enhancement Method for Small-Object Detection in Complex Underwater Scenarios",
+   "url": "https://openalex.org/W7203457233",
+   "date": "2026-08-14",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.1016/j.knosys.2026.116853",
+   "title": "FDHNet: Frequency-aware decomposition with hypergraph modeling network for real-time surface defect segmentation",
+   "url": "https://openalex.org/W7203458905",
+   "date": "2026-08-14",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "defect"
+   ]
+  },
+  {
+   "doi": "10.1016/j.engappai.2026.115995",
+   "title": "Context-detail dual-path fusion network for pavement uneven object detection via scale-adaptive attention and dynamic channel allocation",
+   "url": "https://openalex.org/W7202344854",
+   "date": "2026-08-13",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2608.11607",
+   "title": "Topology-Aware Query Selection for Surgical Instrument Instance Segmentation",
+   "url": "https://openalex.org/W7202368579",
+   "date": "2026-08-12",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1016/j.eswa.2026.133761",
+   "title": "One size doesn’t fit all: Divide-and-conquer detector for UAV images",
+   "url": "https://openalex.org/W7171627510",
+   "date": "2026-07-29",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/978-981-92-3504-9_13",
+   "title": "AD-Net: Towards Slender Object Detection",
+   "url": "https://openalex.org/W7168183329",
+   "date": "2026-07-14",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "elongated"
+   ]
+  },
+  {
+   "doi": "10.1016/j.comnet.2026.112532",
+   "title": "HICID: A hierarchical classification framework for intrusion detection under extreme class imbalance",
+   "url": "https://openalex.org/W7166875257",
+   "date": "2026-07-01",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/s42452-026-08496-2",
+   "title": "An enhanced YOLOv12 framework for accurate and efficient small object detection in aerial images",
+   "url": "https://openalex.org/W7165538717",
+   "date": "2026-06-22",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2606.23825",
+   "title": "From Spatial to Spectral: An Efficient, Frequency-Guided Feature Representation Learner for Small Object Detection",
+   "url": "https://openalex.org/W7165809129",
+   "date": "2026-06-22",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.48550/arxiv.2606.21764",
+   "title": "Motion-Aware Reinforcement Learning For Object Localization",
+   "url": "https://openalex.org/W7165616934",
+   "date": "2026-06-19",
+   "citations": [
+    "B03"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "box"
+   ]
+  },
+  {
+   "doi": "10.3390/bios16060320",
+   "title": "CNN-Based Classification of Ziziphus Seeds with Focal Loss for Overcoming Size-Based Shortcut Learning",
+   "url": "https://openalex.org/W7163215800",
+   "date": "2026-06-02",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/s11760-026-05386-3",
+   "title": "RBF Weighted Hyper-Involution for RGB-D Object Detection",
+   "url": "https://openalex.org/W4387323441",
+   "date": "2026-06-01",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1088/2631-8695/ae79f1",
+   "title": "High-precision adaptive convolution kernel YOLO-HACK algorithm and experiments for tire defect detection",
+   "url": "https://openalex.org/W7163907170",
+   "date": "2026-06-01",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "defect",
+    "box",
+    "protocol"
+   ]
+  },
+  {
+   "doi": "10.1121/10.0044187",
+   "title": "Automated detection and annotation of toothed-whale whistles using transformer-based instance segmentation",
+   "url": "https://openalex.org/W7165734476",
+   "date": "2026-06-01",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.1016/j.measurement.2026.121948",
+   "title": "Knowledge-informed deep network with label propagation for semi-supervised fault diagnosis under varying conditions",
+   "url": "https://openalex.org/W7161851607",
+   "date": "2026-05-20",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/icstw72326.2026.00034",
+   "title": "Early Warning of Performance Degradation in Object Detection Models via Explainable AI",
+   "url": "https://openalex.org/W7168482017",
+   "date": "2026-05-18",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post"
+   ]
+  },
+  {
+   "doi": "10.1007/s10032-026-00592-8",
+   "title": "EMBFN: an efficient multi-scale bidirectional parallel fusion network for answer sheet text analysis",
+   "url": "https://openalex.org/W7155695523",
+   "date": "2026-04-27",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "direction"
+   ]
+  },
+  {
+   "doi": "10.48550/arxiv.2510.18229",
+   "title": "Unbiased Object Detection Beyond Frequency with Visually Prompted Image Synthesis",
+   "url": "https://openalex.org/W4416055507",
+   "date": "2026-04-20",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/icgmrs70230.2026.11542276",
+   "title": "Bounding Box Discrepancy-Driven Building Height Reconstruction from Optical and SAR Imagery",
+   "url": "https://openalex.org/W7163875448",
+   "date": "2026-04-17",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "box"
+   ]
+  },
+  {
+   "doi": "10.1109/ispp69262.2026.11542919",
+   "title": "Robust Detection of Aggregated Small Objects in Degraded Underwater Environments via Adaptive Receptive Field Learning",
+   "url": "https://openalex.org/W7164942080",
+   "date": "2026-04-10",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1177/14750902261423406",
+   "title": "A review of underwater object detection methods based on deep learning",
+   "url": "https://openalex.org/W7152533644",
+   "date": "2026-04-08",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1088/2631-8695/ae55fd",
+   "title": "ADD-YOLO: a cotton leaf disease recognition algorithm integrating cross-attention and graph augmentation",
+   "url": "https://openalex.org/W7140125182",
+   "date": "2026-04-01",
+   "citations": [
+    "S05"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/s00521-026-12030-1",
+   "title": "Holi-DETR: holistic fashion item detection leveraging contextual information",
+   "url": "https://openalex.org/W7153580084",
+   "date": "2026-04-01",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.15662/ijeetr.2026.0802196",
+   "title": "Statistical Machine Learning Methods for Condition Monitoring of Electric Drive Trains",
+   "url": "https://openalex.org/W7163406894",
+   "date": "2026-03-28",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "defect"
+   ]
+  },
+  {
+   "doi": "10.1145/3813822.3813834",
+   "title": "Research on Traffic Sign Recognition Algorithm Based on Improved YOLO",
+   "url": "https://openalex.org/W7204907661",
+   "date": "2026-03-20",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1088/1361-6501/ae4ac6",
+   "title": "Effective selective residual fusion method for occlusion-aware object detection in traffic investigations",
+   "url": "https://openalex.org/W7131640536",
+   "date": "2026-03-13",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/wacv61042.2026.00079",
+   "title": "Can We Challenge Open-Vocabulary Object Detectors with Generated Content in Street Scenes?",
+   "url": "https://openalex.org/W7160251786",
+   "date": "2026-03-06",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.1016/j.eswa.2026.131885",
+   "title": "A lightweight granular perception feature pyramid network with context-awareness for small traffic sign detection",
+   "url": "https://openalex.org/W7133515339",
+   "date": "2026-03-05",
+   "citations": [
+    "S04"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1016/j.plaphe.2026.100182",
+   "title": "Leaf-DETR: Progressive adaptive network with lower matching cost for dense leaves detection",
+   "url": "https://openalex.org/W7129473414",
+   "date": "2026-02-17",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.3390/s26041284",
+   "title": "Young White Pine Detection Using UAV Imagery and Deep Learning Object Detection Models",
+   "url": "https://openalex.org/W7129047359",
+   "date": "2026-02-16",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/978-981-95-6786-7_16",
+   "title": "Fusing Deep Object Detectors via Spatial Heatmap-Based Relevance Modelling",
+   "url": "https://openalex.org/W7128675070",
+   "date": "2026-02-13",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/tgrs.2026.3653106",
+   "title": "GPSDet: Geometric Parallelism Embedded Structure-Aware Slender Object Detection in Remote Sensing Images",
+   "url": "https://openalex.org/W7123347193",
+   "date": "2026-01-01",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated",
+    "box",
+    "geometry",
+    "edge"
+   ]
+  },
+  {
+   "doi": "10.1109/tgrs.2026.3674761",
+   "title": "AuxDet: Auxiliary Metadata Matters for Omni-Domain Infrared Small Target Detection",
+   "url": "https://openalex.org/W7137801906",
+   "date": "2026-01-01",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.5220/0014281200004084",
+   "title": "From Label Error Detection to Correction: A Modular Framework and Benchmark for Object Detection Datasets",
+   "url": "https://openalex.org/W7138851123",
+   "date": "2026-01-01",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "defect"
+   ]
+  },
+  {
+   "doi": "10.1109/tgrs.2026.3676397",
+   "title": "From Fuzzy Global to Clear Local: A Focus and Super-Resolution-Guided Tiny Target Detection Method for Full-Scene Images",
+   "url": "https://openalex.org/W7143489893",
+   "date": "2026-01-01",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/jstars.2026.3683185",
+   "title": "A UAV-Based Image Dataset and a Novel Morphological Feature Extraction Framework for Identifying Ground Fissures Caused by Coal Mining Activities",
+   "url": "https://openalex.org/W7154183434",
+   "date": "2026-01-01",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.2139/ssrn.7022849",
+   "title": "AdvETC: Adversarial Electrothermal Clothes for Attacking Infrared Object Detectors",
+   "url": "https://openalex.org/W7166534439",
+   "date": "2026-01-01",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.2139/ssrn.7274509",
+   "title": "Stolon-DETR: A Multi-Development Stage Detection Method for Strawberry Stolons with Slender and Weak Features",
+   "url": "https://openalex.org/W7202288689",
+   "date": "2026-01-01",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "elongated"
+   ]
+  },
+  {
+   "doi": "10.1109/jstars.2026.3729713",
+   "title": "CG-DINO: Improved Network for Small Object Detection in Uncrewed Aerial Vehicle Imagery Based on DINO",
+   "url": "https://openalex.org/W7204941294",
+   "date": "2026-01-01",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.2139/ssrn.7506857",
+   "title": "Unified Cross-Model Credibility Modeling for Heterogeneous Object Detector Fusion",
+   "url": "https://openalex.org/W7214050374",
+   "date": "2026-01-01",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.14279/depositonce-25935",
+   "title": "Uncertainty quantification in deep learning with high-dimensional sequential data",
+   "url": "https://openalex.org/W7214994306",
+   "date": "2026-01-01",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "post"
+   ]
+  },
+  {
+   "doi": "10.2139/ssrn.7650132",
+   "title": "WDM-DETR: Frequency-selective detail enhancement and scale-robust matching forsmall object detection in UAV imagery",
+   "url": "https://openalex.org/W7223109976",
+   "date": "2026-01-01",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/jsen.2025.3645818",
+   "title": "An Intelligent Framework for Micro-LED Defect Detection With Deep Learning",
+   "url": "https://openalex.org/W7117109267",
+   "date": "2025-12-24",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "defect",
+    "elongated"
+   ]
+  },
+  {
+   "doi": "10.70675/524149d7zff64z41f2z98e5z1408b4b43772",
+   "title": "Conformal prediction for trustworthy computer vision : applications to railway signaling detection and train tracking",
+   "url": "https://openalex.org/W7152584925",
+   "date": "2025-12-17",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.3390/app152413063",
+   "title": "Lightweight YOLO-SR: A Method for Small Object Detection in UAV Aerial Images",
+   "url": "https://openalex.org/W4417241247",
+   "date": "2025-12-11",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/s12206-025-1135-z",
+   "title": "Study on 3D pallet recognition and localization based on a depth camera",
+   "url": "https://openalex.org/W4417180422",
+   "date": "2025-12-01",
+   "citations": [
+    "S05"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1016/j.neucom.2025.132027",
+   "title": "Neuro-inspired dynamic dual-processing framework for object detection",
+   "url": "https://openalex.org/W4416497949",
+   "date": "2025-11-15",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/s10506-025-09485-3",
+   "title": "Causal-GNN for ethical AI in financial services: ensuring fairness, compliance, and transparency in automated decision-making",
+   "url": "https://openalex.org/W4416024634",
+   "date": "2025-11-08",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/tpami.2025.3630505",
+   "title": "Large-Scale Logo Detection",
+   "url": "https://openalex.org/W4416011390",
+   "date": "2025-11-07",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/978-981-95-3729-7_36",
+   "title": "Tower Anomaly Detection Model Based on Improved MobileNetv3 and BRA",
+   "url": "https://openalex.org/W4415742665",
+   "date": "2025-11-01",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "",
+   "title": "Research on interpretable methods for detecting elongated objects in power operations",
+   "url": "https://openalex.org/W7238712119",
+   "date": "2025-10-27",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated"
+   ]
+  },
+  {
+   "doi": "10.1007/s12530-025-09749-y",
+   "title": "Scale-invariant object detection by adaptive convolution with unified global-local context",
+   "url": "https://openalex.org/W4415185837",
+   "date": "2025-10-15",
+   "citations": [
+    "Q10"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1016/j.engappai.2025.112565",
+   "title": "Dual-head detector with point-driven transformer and semantic-spatial gating for liquid crystal display defects",
+   "url": "https://openalex.org/W4414904883",
+   "date": "2025-10-07",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 0,
+   "flags": [
+    "defect"
+   ]
+  },
+  {
+   "doi": "10.1109/smc58881.2025.11343074",
+   "title": "SIEP-YOLO: Small Target Cluster Detection in Aerial Images",
+   "url": "https://openalex.org/W7125939784",
+   "date": "2025-10-05",
+   "citations": [
+    "Q03"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/978-3-032-06109-6_2",
+   "title": "ECD: Efficient Contrastive Decoding with Probabilistic Hallucination Detection",
+   "url": "https://openalex.org/W4414664775",
+   "date": "2025-10-01",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/s10694-025-01810-1",
+   "title": "Automatic Flame Detection: Evaluation of Deep Learning Algorithms Using a Custom Thermal Image Dataset",
+   "url": "https://openalex.org/W4414548368",
+   "date": "2025-09-26",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/aiim67611.2025.11233100",
+   "title": "DETR-Serpent: Dynamic Serpentine Spatial Enhancement Module for Fine-Grained Slender Object Detection",
+   "url": "https://openalex.org/W7105916086",
+   "date": "2025-09-19",
+   "citations": [
+    "Q01"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated",
+    "geometry",
+    "protocol"
+   ]
+  },
+  {
+   "doi": "10.1109/elmar66948.2025.11193995",
+   "title": "Effect of Post-Processing Methods on CPU-based 3D Object Detection from Camera and LiDAR Data",
+   "url": "https://openalex.org/W4415222761",
+   "date": "2025-09-15",
+   "citations": [
+    "B02"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "elongated",
+    "post",
+    "box"
+   ]
+  },
+  {
+   "doi": "10.1016/j.knosys.2025.114395",
+   "title": "PADetBench: Towards benchmarking texture- and patch-based physical attacks against object detection",
+   "url": "https://openalex.org/W4414030733",
+   "date": "2025-09-05",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "",
+   "title": "Towards Reliable Object Detection: Uncertainty Quantification, Open-Vocabulary Detection and Motion-Based Error Correction",
+   "url": "https://openalex.org/W7250780517",
+   "date": "2025-09-01",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": []
+  },
+  {
+   "doi": "10.1109/avss65446.2025.11149884",
+   "title": "Demystifying IoU score prediction in 3D LIDAR-based object detectors",
+   "url": "https://openalex.org/W4414169770",
+   "date": "2025-08-11",
+   "citations": [
+    "Q04"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "box",
+    "quality"
+   ]
+  },
+  {
+   "doi": "10.1007/s11760-025-04529-2",
+   "title": "HolisticNet: remote sensing small object detection algorithm based on neighborhood regression and dynamic adjustment",
+   "url": "https://openalex.org/W4412749297",
+   "date": "2025-07-30",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/978-3-031-93697-5_11",
+   "title": "Plant Leaf Diseases Classification Using Knowledge Distillation Methodologies",
+   "url": "https://openalex.org/W4412612862",
+   "date": "2025-07-24",
+   "citations": [
+    "S05"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1007/978-981-96-9952-0_33",
+   "title": "MST-YOLO: A Low-Light Target Detection Algorithm with Temporal Multi-scale Feature Reconstruction and Adaptive Task Alignment",
+   "url": "https://openalex.org/W4412374086",
+   "date": "2025-07-14",
+   "citations": [
+    "B01"
+   ],
+   "has_abstract": 0,
+   "flags": []
+  },
+  {
+   "doi": "10.1080/10589759.2025.2524604",
+   "title": "EN-YOLO: a featured-enhanced model for precise hot rolled steel surface defect detection",
+   "url": "https://openalex.org/W4411633537",
+   "date": "2025-06-25",
+   "citations": [
+    "S05"
+   ],
+   "has_abstract": 1,
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "direction"
+   ]
+  }
+ ]
+}

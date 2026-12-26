@@ -1,0 +1,15 @@
+datasets: [neu, gc10]
+seeds: [42, 43, 44]
+source_epochs: 100
+source_selection: standard_best
+recovery_epochs: 60
+test_access: false
+allow_external: false
+minimum_aspect: 4
+readout: uniform_epoch
+order: [cross, "off", along, both]
+versions:
+  cross: {parent: r0, loss: span, compression: depthwise, objective: cross}
+  "off": {parent: r0, loss: span, compression: depthwise, objective: "off"}
+  along: {parent: r0, loss: span, compression: depthwise, objective: along}
+  both: {parent: r0, loss: span, compression: depthwise, objective: both}

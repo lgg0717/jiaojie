@@ -1,0 +1,15 @@
+{
+  "files": {
+    "runs/contour_fit/candidate.npz": "6e4b7c3a8e8ff8a0edfc379c4152abb04bc6202bff66dded33773d04c45ac61d",
+    "runs/contour_fit/fusion_aligned_s42.npz": "6d39dd8962dbd61040d6c26f6f0cf7ea9e56c2d4d35907047ba196f30090b5d1",
+    "runs/contour_fit/fusion_aligned_s43.npz": "57fce6ed7e250c0d38ba7efb5413d256055c73669b77b74900f6f7512e1a862f",
+    "runs/contour_fit/fusion_aligned_s44.npz": "4a4af0c040b82d8403238bbf782ca77a13fb217b81b847efb2ef19118a8e5c50",
+    "runs/contour_fit/fusion_blind_s42.npz": "5fd16518dad297af150adaab415863bd293995cbce0e2a63a6573273aea0ead9",
+    "runs/contour_fit/fusion_blind_s43.npz": "820d53ed611ee888f911bb27f5cedc1aea2b2f383b980db3c71b742b076fd65f",
+    "runs/contour_fit/fusion_blind_s44.npz": "3a12cce9a0a3787bc150456c564a62f9475d2501a916314eb48acd274ac5da0e",
+    "runs/contour_fit/fusion_transposed_s42.npz": "0f95ce9ca103bcf97a75269df5d631410869b35eff7c34f6c039a0cc2cf4d1b6",
+    "runs/contour_fit/fusion_transposed_s43.npz": "1e8cae75efd0a5b3ba16c7c2e66fbabd6afd5a64ef4b10e7effd68853e81f221",
+    "runs/contour_fit/fusion_transposed_s44.npz": "9f8cd1cd3cc6945270d0d74c775df58c42f89f83317ab78d6c22ac793e6e5c63"
+  },
+  "plan": "65c1d4be2e71707e9062923a466d33d60e42578af0d5b92b2f9ec25f084dba53"
+}

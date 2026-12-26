@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "0_fliplr": {
+      "box": 1104,
+      "images": 615,
+      "nms": 15406,
+      "quality": 4486,
+      "thin_box": 285,
+      "truth": 939
+    },
+    "0_original": {
+      "box": 1106,
+      "images": 615,
+      "nms": 15534,
+      "quality": 4578,
+      "thin_box": 282,
+      "truth": 939
+    },
+    "1_fliplr": {
+      "box": 1098,
+      "images": 612,
+      "nms": 12598,
+      "quality": 3899,
+      "thin_box": 296,
+      "truth": 954
+    },
+    "1_original": {
+      "box": 1090,
+      "images": 612,
+      "nms": 13064,
+      "quality": 3952,
+      "thin_box": 280,
+      "truth": 954
+    },
+    "2_fliplr": {
+      "box": 1482,
+      "images": 613,
+      "nms": 18215,
+      "quality": 5484,
+      "thin_box": 333,
+      "truth": 955
+    },
+    "2_original": {
+      "box": 1483,
+      "images": 613,
+      "nms": 18892,
+      "quality": 5724,
+      "thin_box": 338,
+      "truth": 955
+    }
+  },
+  "lock": "d54663f5a04e97c89d5647877c2bcf7864614f0dc31bb43d0c5d663ea3f4c3c4"
+}

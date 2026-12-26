@@ -1,0 +1,31 @@
+version: 2
+dataset: neu
+baseline: neu_r0
+baseline_seeds: [42, 43, 44, 45, 46]
+minimum_candidate_seeds: 3
+reference_file: reports/protocol/r0_stats.json
+effect: candidate_seed_mean_minus_baseline_seed_mean
+pair_training_seeds: false
+source_sampling: shared_across_models_and_seeds
+training_seed_sampling: independently_with_replacement
+source_rng: 20261214
+seed_rng: 20261222
+bootstrap_replicates: 5000
+quantiles: [0.025, 0.975]
+primary_checkpoint: best
+selection_reports: [best, last]
+leave_one_seed_out: robustness_only
+aspect_ratio_min: 4
+slender: group_gt_weighted_ap50_95
+overall: macro_ap50_95
+threshold:
+  basis: baseline_best_slender_sample_sd
+  ddof: 1
+  multiplier: 1.0
+  overall_delta_min: 0
+  directional_support: slender_joint_lower_gt_zero
+lightweight:
+  parameters_reduction_min: 0.25
+  gflops640_unfused_reduction_min: 0.25
+test_access: false
+cr7_access: false

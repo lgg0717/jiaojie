@@ -1,0 +1,320 @@
+{
+ "request": "https://api.openalex.org/works?filter=doi%3A10.1109%2Faccess.2025.3650430%7C10.1007%2Fs10489-021-02540-x%7C10.1109%2Fcvpr.2019.00300%7C10.1109%2Ficcv51070.2023.00353%7C10.1109%2Fcvprw50498.2020.00171%7C10.1016%2Fj.neucom.2016.09.045%7C10.1016%2Fj.neunet.2021.03.024%7C10.1109%2Fccdc58219.2023.10327141%7C10.1109%2Fijcnn52387.2021.9534289%7C10.1109%2Firos58592.2024.10802847%7C10.1109%2Ftgrs.2026.3653106%7C10.1088%2F1742-6596%2F2770%2F1%2F012026%7C10.1088%2F1361-6501%2Fae9976%7C10.1088%2F1361-6501%2Fae8bce%7C10.1038%2Fs41598-026-60355-7%7C10.1038%2Fs41598-025-29751-3&per_page=40&select=id%2Ctitle%2Cpublication_date%2Cdoi%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index%2Ctype",
+ "access_utc": "2026-12-24T02:44:30.257142+00:00",
+ "response_sha256": "c9ad7346eb9d05a9156eb10d615bacd342743215e8646c25f30f6e80fb0be0d0",
+ "results": {
+  "10.1109/cvpr.2019.00300": {
+   "id": "https://openalex.org/W2962677013",
+   "title": "Bounding Box Regression With Uncertainty for Accurate Object Detection",
+   "year": "2019-06-01",
+   "type": "conference-paper",
+   "authors": [
+    "Yihui He",
+    "Chenchen Zhu",
+    "Jianren Wang",
+    "Marios Savvides",
+    "Xiangyu Zhang"
+   ],
+   "abstract": true,
+   "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+   "flags": [
+    "nms",
+    "box"
+   ],
+   "source_url": "https://doi.org/10.1109/cvpr.2019.00300"
+  },
+  "10.1109/cvprw50498.2020.00171": {
+   "id": "https://openalex.org/W3021332602",
+   "title": "Multivariate Confidence Calibration for Object Detection",
+   "year": "2020-06-01",
+   "type": "conference-paper",
+   "authors": [
+    "Fabian Küppers",
+    "Jan Kronenberger",
+    "Amirhossein Shantia",
+    "Anselm Haselhoff"
+   ],
+   "abstract": true,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+   "flags": [
+    "quality"
+   ],
+   "source_url": "https://doi.org/10.1109/cvprw50498.2020.00171"
+  },
+  "10.1109/access.2025.3650430": {
+   "id": "https://openalex.org/W7117871533",
+   "title": "WECI-YOLO: Multi-Module Enhanced Steel Surface Quality Defect Detection",
+   "year": "2026-01-01",
+   "type": "article",
+   "authors": [
+    "Huixiang Zhou",
+    "Jian Wang",
+    "Tianxing Jiang"
+   ],
+   "abstract": true,
+   "venue": "IEEE Access",
+   "flags": [
+    "steel",
+    "defect",
+    "gc",
+    "elongated"
+   ],
+   "source_url": "https://doi.org/10.1109/access.2025.3650430"
+  },
+  "10.1038/s41598-026-60355-7": {
+   "id": "https://openalex.org/W7166673158",
+   "title": "WSO-YOLO11: a wavelet–strip-oriented YOLO11 framework for hot-rolled steel strip surface defect detection",
+   "year": "2026-06-30",
+   "type": "article",
+   "authors": [
+    "Junwu Lin",
+    "Linxuan Chen",
+    "Cunhan Guo",
+    "Xiaofang Wu",
+    "Huilin Xu",
+    "Na Song"
+   ],
+   "abstract": true,
+   "venue": "Scientific Reports",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "gc",
+    "elongated"
+   ],
+   "source_url": "https://doi.org/10.1038/s41598-026-60355-7"
+  },
+  "10.1109/ijcnn52387.2021.9534289": {
+   "id": "https://openalex.org/W3092572785",
+   "title": "MetaDetect: Uncertainty Quantification and Prediction Quality Estimates for Object Detection",
+   "year": "2021-07-18",
+   "type": "conference-paper",
+   "authors": [
+    "Marius Schubert",
+    "Karsten Kahl",
+    "Matthias Rottmann"
+   ],
+   "abstract": true,
+   "venue": "International Joint Conference on Neural Networks (IJCNN)",
+   "flags": [
+    "post",
+    "box"
+   ],
+   "source_url": "https://doi.org/10.1109/ijcnn52387.2021.9534289"
+  },
+  "10.1109/tgrs.2026.3653106": {
+   "id": "https://openalex.org/W7123347193",
+   "title": "GPSDet: Geometric Parallelism Embedded Structure-Aware Slender Object Detection in Remote Sensing Images",
+   "year": "2026-01-01",
+   "type": "article",
+   "authors": [
+    "Jinyue Zhang",
+    "Xiangrong Zhang",
+    "Zhongjian Huang",
+    "Tianyang Zhang",
+    "Xiao Han",
+    "Licheng Jiao"
+   ],
+   "abstract": true,
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "flags": [
+    "elongated",
+    "box",
+    "geometry",
+    "edge"
+   ],
+   "source_url": "https://doi.org/10.1109/tgrs.2026.3653106"
+  },
+  "10.1109/iccv51070.2023.00353": {
+   "id": "https://openalex.org/W4390874476",
+   "title": "Not Every Side Is Equal: Localization Uncertainty Estimation for Semi-Supervised 3D Object Detection",
+   "year": "2023-10-01",
+   "type": "conference-paper",
+   "authors": [
+    "Chuxin Wang",
+    "Wenfei Yang",
+    "Tianzhu Zhang"
+   ],
+   "abstract": true,
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "flags": [
+    "box",
+    "quality"
+   ],
+   "source_url": "https://doi.org/10.1109/iccv51070.2023.00353"
+  },
+  "10.1016/j.neunet.2021.03.024": {
+   "id": "https://openalex.org/W3139593471",
+   "title": "Detecting slender objects with uncertainty based on keypoint-displacement representation",
+   "year": "2021-03-27",
+   "type": "article",
+   "authors": [
+    "Zelong Kong",
+    "Nian Zhang",
+    "Xinping Guan",
+    "Xinyi Le"
+   ],
+   "abstract": false,
+   "venue": "Neural Networks",
+   "flags": [],
+   "source_url": "https://doi.org/10.1016/j.neunet.2021.03.024"
+  },
+  "10.1016/j.neucom.2016.09.045": {
+   "id": "https://openalex.org/W2523335270",
+   "title": "Boundary-aware box refinement for object proposal generation",
+   "year": "2016-09-23",
+   "type": "article",
+   "authors": [
+    "Xiaozhi Chen",
+    "Huimin Ma",
+    "Chenzhuo Zhu",
+    "Xiang Wang",
+    "Zhichen Zhao"
+   ],
+   "abstract": false,
+   "venue": "Neurocomputing",
+   "flags": [],
+   "source_url": "https://doi.org/10.1016/j.neucom.2016.09.045"
+  },
+  "10.1038/s41598-025-29751-3": {
+   "id": "https://openalex.org/W4416752528",
+   "title": "Rethinking multi-stage calibration fusion network and loss function for steel surface defect detection",
+   "year": "2025-11-27",
+   "type": "article",
+   "authors": [
+    "Xue Li",
+    "Shilong Zhao",
+    "Yuting Wang"
+   ],
+   "abstract": true,
+   "venue": "Scientific Reports",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "gc",
+    "elongated",
+    "direction",
+    "box",
+    "geometry"
+   ],
+   "source_url": "https://doi.org/10.1038/s41598-025-29751-3"
+  },
+  "10.1109/iros58592.2024.10802847": {
+   "id": "https://openalex.org/W4405786116",
+   "title": "R2SNet: Scalable Domain Adaptation for Object Detection in Cloud–Based Robotic Ecosystems via Proposal Refinement",
+   "year": "2024-10-14",
+   "type": "conference-paper",
+   "authors": [
+    "Michele Antonazzi",
+    "Matteo Luperto",
+    "Nunzio Alberto Borghese",
+    "Nicola Basilico"
+   ],
+   "abstract": true,
+   "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "flags": [
+    "post",
+    "quality"
+   ],
+   "source_url": "https://doi.org/10.1109/iros58592.2024.10802847"
+  },
+  "10.1088/1742-6596/2770/1/012026": {
+   "id": "https://openalex.org/W4399056474",
+   "title": "An adaptive label assignment scheme for slender object detection",
+   "year": "2024-05-01",
+   "type": "conference-paper",
+   "authors": [
+    "Zongyu Yin",
+    "Yiheng Yu",
+    "Bowen Hou",
+    "Penghui Shang",
+    "Yifan Hong",
+    "Yutian Yu",
+    "Ke Liu"
+   ],
+   "abstract": true,
+   "venue": "Journal of Physics: Conference Series",
+   "flags": [
+    "elongated",
+    "geometry"
+   ],
+   "source_url": "https://doi.org/10.1088/1742-6596/2770/1/012026"
+  },
+  "10.1007/s10489-021-02540-x": {
+   "id": "https://openalex.org/W3176230936",
+   "title": "PBDE: an effective post-processing method based on box density for object detection",
+   "year": "2021-06-25",
+   "type": "article",
+   "authors": [
+    "Zhishan Li",
+    "Baozhi Jia",
+    "Yifan He",
+    "Lei Xie"
+   ],
+   "abstract": false,
+   "venue": "Applied Intelligence",
+   "flags": [],
+   "source_url": "https://doi.org/10.1007/s10489-021-02540-x"
+  },
+  "10.1109/ccdc58219.2023.10327141": {
+   "id": "https://openalex.org/W4389251147",
+   "title": "Single-Shot Cascade Bounding Box Refinement Neural Network for High Quality Object Detection",
+   "year": "2023-05-20",
+   "type": "conference-paper",
+   "authors": [
+    "Qiong Wu",
+    "Yi Qiu Fang",
+    "Fei Long",
+    "Qiang Ling"
+   ],
+   "abstract": true,
+   "venue": "Chinese Control and Decision Conference (CCDC)",
+   "flags": [
+    "box"
+   ],
+   "source_url": "https://doi.org/10.1109/ccdc58219.2023.10327141"
+  },
+  "10.1088/1361-6501/ae8bce": {
+   "id": "https://openalex.org/W7168940727",
+   "title": "RT-DETR-HR: a real-time high-resolution detector with asymmetric heterogeneous fusion for optical inspection of steel surface defects",
+   "year": "2026-08-03",
+   "type": "article",
+   "authors": [
+    "Yi Yang",
+    "Nan Li"
+   ],
+   "abstract": true,
+   "venue": "Measurement Science and Technology",
+   "flags": [
+    "defect",
+    "gc",
+    "elongated"
+   ],
+   "source_url": "https://doi.org/10.1088/1361-6501/ae8bce"
+  },
+  "10.1088/1361-6501/ae9976": {
+   "id": "https://openalex.org/W7202347798",
+   "title": "GSLA-YOLOV11: lightweight steel surface defect detector with gated multi-branch aggregation",
+   "year": "2026-08-27",
+   "type": "article",
+   "authors": [
+    "Long Chen",
+    "Yu Wang"
+   ],
+   "abstract": true,
+   "venue": "Measurement Science and Technology",
+   "flags": [
+    "steel",
+    "defect",
+    "neu",
+    "gc",
+    "elongated",
+    "direction"
+   ],
+   "source_url": "https://doi.org/10.1088/1361-6501/ae9976"
+  }
+ },
+ "missing": []
+}

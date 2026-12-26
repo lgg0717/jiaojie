@@ -1,0 +1,19 @@
+{
+  "boxes": 94980,
+  "eligible": 28508,
+  "exact": true,
+  "files": {
+    "models/steel_v2/fast.cpp": "9e305916177cc360ff3f736f95a6f6f19074c38fdfca30789afdfd2443bf3467",
+    "models/steel_v2/native.py": "3b9d6ceeab943316df6e8e89bd3dfddb81da5b407cbc09499145713e537ccd1c",
+    "runs/contour_gc_candidates/fold0_original.npz": "d3f38fa184667423674a2247bdc2268e6edbb5002f81e2fa9d8258f535df0990",
+    "runs/contour_gc_candidates/fold1_original.npz": "a300de3d92e7d0b80b9c63114b363276a7a7d3ac1462827a8c97b2bda8344a7e",
+    "runs/contour_gc_candidates/fold2_original.npz": "097ab86bd41d55ebb0c6c5138892bce9af0192c518c9eaa83157d030e506e6e0",
+    "runs/steel_v2/fit/gc10/full/hit.npz": "8fcda12df8a8a4b59c3a702183830f2c9ac3f783480b14a97002adf9cc5f7cc2",
+    "runs/steel_v2/fit/gc10/full/ordinary.npz": "6096d0fcf425db472af0c22eb6cb2d83f3f5e73e900449f88d5a50a4d9f26458",
+    "runs/steel_v2/kernels/9420d675cb9bec557c0b/build.json": "92dbd4b252811ef3be16027a640eafd6b8b4055e3975cf854dbc015a3769f810",
+    "runs/steel_v2/kernels/9420d675cb9bec557c0b/steel.dll": "749c167fb5bbb674e3e2b328cd03b25a6b1ce67991c130ab25a1f2690cb3acbe"
+  },
+  "images": 3680,
+  "lock": "75bdc85930b1424c16961656936437c749e1e36544dae780fe6928f48f43c913",
+  "two_targets": true
+}

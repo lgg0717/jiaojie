@@ -1,0 +1,172 @@
+{
+  "advance_gc10": false,
+  "cost": {
+    "base": [
+      2591790,
+      6509260800
+    ],
+    "charged_constants": 4952,
+    "compact": [
+      1864494,
+      4793292800
+    ],
+    "extra": [
+      54719,
+      17961576
+    ],
+    "new_trainable": 49767,
+    "operator_counts": {
+      "abs": 239040,
+      "add": 192260,
+      "addmm": 12712832,
+      "amax": 84128,
+      "amin": 256,
+      "bitwise_not": 128,
+      "clamp": 384,
+      "clamp_min": 2752,
+      "div": 10176,
+      "exp": 64,
+      "grid_sampler_2d": 1931264,
+      "gt": 192,
+      "log": 320,
+      "maximum": 120960,
+      "mean": 476032,
+      "minimum": 120960,
+      "mm": 650496,
+      "mul": 363200,
+      "pow": 138880,
+      "relu": 7744,
+      "rsqrt": 2944,
+      "sigmoid": 5632,
+      "silu": 122880,
+      "sqrt": 5312,
+      "sub": 368068,
+      "sum": 7744,
+      "tanh": 6400,
+      "topk": 268800,
+      "where": 121728
+    },
+    "reduction": [
+      25.95028918237975,
+      26.086010012073878
+    ],
+    "total": [
+      1919213,
+      4811254376
+    ]
+  },
+  "dataset": "gc10",
+  "decision": {
+    "accepted": true,
+    "all_risk": false,
+    "components": {
+      "absolute": {
+        "joint95": [
+          -1.391654001259975,
+          2.6911581373821925
+        ],
+        "vs_control": 0.6362202151237568
+      },
+      "additive": {
+        "joint95": [
+          -1.8191360800437402,
+          1.8740646874866904
+        ],
+        "vs_control": 0.013890922541499151
+      },
+      "aspect": {
+        "joint95": [
+          -2.0658711417108786,
+          3.2646663495312382
+        ],
+        "vs_control": 0.8004454997255763
+      },
+      "blind": {
+        "joint95": [
+          -1.3142002450198627,
+          3.7086646559266634
+        ],
+        "vs_control": 1.267988821004316
+      },
+      "clip": {
+        "joint95": [
+          -0.47241537629650027,
+          5.011114464054216
+        ],
+        "vs_control": 2.5961273209199547
+      },
+      "direct": {
+        "joint95": [
+          -2.4751648852117216,
+          1.7599406001845816
+        ],
+        "vs_control": -0.4349236760798689
+      },
+      "exchange": {
+        "joint95": [
+          -2.8709408907223337,
+          2.4095745843599623
+        ],
+        "vs_control": -0.17364971112795047
+      },
+      "no_cost": {
+        "joint95": [
+          -0.7037806742763001,
+          4.151051216257194
+        ],
+        "vs_control": 1.8376512371546383
+      },
+      "no_guard": {
+        "joint95": [
+          -2.213461714064067,
+          2.0178125571971415
+        ],
+        "vs_control": -0.028717031006841864
+      },
+      "no_quality": {
+        "joint95": [
+          -2.133845498329279,
+          2.838634526061073
+        ],
+        "vs_control": 0.6010325525726117
+      },
+      "position": {
+        "joint95": [
+          -1.11450348335425,
+          4.324872371058529
+        ],
+        "vs_control": 1.96698827458669
+      },
+      "score": {
+        "joint95": [
+          -0.9291830354663939,
+          3.098285200510594
+        ],
+        "vs_control": 0.8815024966577809
+      }
+    },
+    "independent": {
+      "lower": true,
+      "overall": true,
+      "slender": true
+    },
+    "primary": {
+      "lower": true,
+      "non_weld": true,
+      "operations": true,
+      "overall": true,
+      "parameters": true,
+      "slender": true
+    },
+    "r0_sd": 1.347959271289407,
+    "residual_uncertain": true,
+    "vs_u1_descriptive": true
+  },
+  "development_only": true,
+  "files": {
+    "reports/steel_v3/gain/gc10/best.json": "79e01d1a5314ac2fd2218ddcf88dc3582089fcb9d795eccbceb4b62d0b875846",
+    "reports/steel_v3/gain/gc10/last.json": "cb5c9a16c7eee0a8150ce931928c6adfa2a57cebc6afb4fcfaf165f33fc6e8eb"
+  },
+  "lock": "7eb90ea44195241101b6812cc9240cdc433a17a3c84788bb6d6d9518ffcdc742",
+  "train": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e"
+}

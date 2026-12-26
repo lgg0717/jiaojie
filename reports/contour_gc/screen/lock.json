@@ -1,0 +1,50 @@
+{
+  "arms": [
+    "off",
+    "clip",
+    "vote",
+    "candidate",
+    "aligned",
+    "transposed",
+    "blind",
+    "quality",
+    "move",
+    "short",
+    "long"
+  ],
+  "created": "2026-12-23T05:28:34+08:00",
+  "files": {
+    "configs/gc10.yaml": "af4f391c306b752b15d11c7abbb2354207e9efe2fd85546e0a1da05bbbf3e1b2",
+    "models/contour/axis.py": "771142a0a6f01781016d8bb1bdb64bcea0009707d210242aaa07360e4cfca275",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "models/contour/features.py": "8c449b1a0d0cc18635a79de8704617d81762bd5de5e8b2cc620efe34f69f31a6",
+    "models/contour/forest.py": "2066b89b30f5976da27e18202dc30944fb32d179a4875611554b915b052576c4",
+    "models/contour/fusion.py": "718a32860d8d0c44185a5368d444856b89b73309a9ae642764c72cc3dfd2f7cf",
+    "models/contour/readout.py": "40e02a0b6c94a7ce802bf00c24b0d319ccdbe10296b7f3d0d37ee727e83f7f2e",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "reports/contour_gc/capture_lock.json": "8b933b6a5a709b2664636def1769c5d6958e9ae5c406c500be70e30d1d995908",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/contour_gc/prior_lock.json": "5ddc5a8b1b5c25b8895a5e280f9be91cafb26a7409e4cd8375f337fae676de5e",
+    "reports/contour_gc/训练内诊断预设.md": "e07fed935472acd590de1054d53138f260ba6e8fae092d38d1d190c16af0987e",
+    "reports/contour_gc/跨库预设.md": "45386878506a4ae1010ad195886f14ad660b952acdd60422a825ec82e4acb64d",
+    "runs/contour_gc_candidates/fold0.json": "005cda1780e8f887516cb33223fe02a232a9f15711aec0b18492608efacdf1b1",
+    "runs/contour_gc_candidates/fold1.json": "b1819156e0cf78ec4b9c16e6d119ec29b20b98723d35e4931ffd9841cf09af9c",
+    "runs/contour_gc_candidates/fold2.json": "22f7661a8946aefbc15f4088ef74978c806ea058a1ab71bb9bad15782778d206",
+    "scripts/contour_gc/candidates.py": "35fbb5c23df7a71f4d3ef2c66a82fe04db8e48d43d937732e13933abc248cd86",
+    "scripts/contour_gc/diagnostic.py": "a7dac4dd07c92d6e7500fa5e188b77185cb68a44a03828f5bb1958d4ef0a4bd7",
+    "scripts/contour_gc/fit.py": "672c7079c13be3d3a4ad529594ea6765eaa5c3774ebcb83fbbd9dedeea7e9b7a",
+    "scripts/contour_gc/partition.py": "2d33b8d63e2bfc324b0c2668f9006c3ae3dd712796bcf75b151ee03d1d320d4e",
+    "scripts/contour_gc/prior.py": "f769b12ecf74101e27c245b5e1907d9cdcb7fe2dfbe4acbb4575e8badb12f222",
+    "scripts/crossfit/axis_screen.py": "498c5d63ec1722da2b28ab20149c4baa5e657556f5bd2b8b4b428059763e1020",
+    "scripts/crossfit/axis_train.py": "8d5a3a7fb4591c66dd0066d4515feeb88a734327a7302756c959b8a5791dd85f",
+    "scripts/crossfit/fusion.py": "88096b59b6bc1fa13750aedc12371e03c8f4bfa2ec5400c9407517560b599fa4",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48"
+  },
+  "folds": [
+    0,
+    1,
+    2
+  ],
+  "seed": 20261225,
+  "train_only": true
+}

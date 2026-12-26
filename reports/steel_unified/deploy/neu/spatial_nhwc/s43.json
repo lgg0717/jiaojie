@@ -1,0 +1,15 @@
+{
+  "after": 5084,
+  "backend": "spatial_nhwc",
+  "before": 5084,
+  "dataset": "neu",
+  "files": {
+    "runs/steel_unified/bundles/neu_s43/manifest.json": "6ebd86df7bee9d62931ce05b01296c6a8a1fe6ba4b61853397c17d32d7b898f6",
+    "runs/steel_unified/deploy/neu/spatial_nhwc/s43.json.gz": "67520c188145e604252f68b2a37030845880d434a52ecaeb946e0105a14b4169"
+  },
+  "frames": 144,
+  "lock": "feae3ee317df302f0d3d65cf5063801c1a16c5d68b428a1341e51978bd41ebe9",
+  "nms_changed": [],
+  "reference_changed": [],
+  "seed": 43
+}

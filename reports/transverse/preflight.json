@@ -1,0 +1,575 @@
+{
+  "code": {
+    "models/transverse/__init__.py": "0395c7d74248e69bf1641f544ab5925ee2d6ed721515c18a01913e42763b9d30",
+    "models/transverse/projection.py": "36dec8bea96088a73983a788ceb225d58a9ffce93d0c2740b75353ed5e829709",
+    "models/transverse/loss.py": "d91020a2d6df0f87ba69cc891c11eac2a683cbf9c8ad880ea117e65b68efec27",
+    "scripts/transverse/__init__.py": "414781b2778ad8e96f40f2b85b00786c52c9bfdd016c181395f1f961a34b44a7",
+    "scripts/transverse/gate.py": "dc9dd1b386e562365981d928758493d9b1cd6ab9b32379abe0459f4a8caabbe1",
+    "scripts/transverse/prepare.py": "33d5f4a1bcd9e0324c272f91e1e76b087d3318334099d1eb5360ada1ab106dab",
+    "scripts/transverse/trial.py": "d240552a4ef3875366ff011a25404903ba5dbd880bb7aa0e7b3abc88debc8a06",
+    "scripts/transverse/series.py": "80809d880722e837618e7381c2f84a407cbc1ba37f0a8559bea691e3f3d01b02",
+    "scripts/transverse/audit.py": "a65f49f0e75e5f6281f9eaeda8697060602b82ed95afd19f5c69aa265c9ce7e4",
+    "scripts/transverse/check.py": "bbb06690b41e5de531a8478357b42f0cf438db7b597513bb56e10ec47621530c",
+    "scripts/transverse/verify_events.py": "e436289eea9da5b71db94ca2d0e64adf7604322bb4f911d763cc622f4be4e443",
+    "scripts/transverse/initialize.py": "5d747303d5a3ef1142117bd3cf9569589dcbefd133affe14fe470cb6a6ac2cde",
+    "scripts/transverse/observe.py": "b88d2b798b6d3da41ce10b36d295b548169119b7b437c3a351f2ef5b24ce1edd",
+    "scripts/transverse/readout.py": "d29fc527bdb57e8d358ce15e0fd0a5dc18aa6632bd4de506ed592e742af493d0",
+    "configs/transverse/experiment.yaml": "7315d07e2d768a68e46e41cfea55b1afa2a801f5baba74c2e2ebae2614330b86",
+    "scripts/interval/gate.py": "3b063327690da16cd562b67945207dc99c6b5164fd58910051a56ce3fc87b4a3",
+    "scripts/interval/check.py": "5c74ab632bfa584d58eb8df1dc7892e0a689fa2799b5e9368d7bab43c9d9be54",
+    "scripts/chord/pilot.py": "f482716c99e5587ad4628095ae7d30a2d487de86a87db3c7a958cc87ad9a1a84",
+    "scripts/continuity/parts.py": "bdf8c105a1e15e96bae9cfd06b5165e925807f5668aa6869d7abebe9f49b0c3d",
+    "scripts/order/gate.py": "7494a47a59402059b558f55412264f4ab1d3d59e0b3ee6d7c4ebbab29dcedec9",
+    "scripts/phase/gate.py": "f5aee39808d7980e1b21afe34a057b88629fc2be094e15324e8684fad0fd35da",
+    "scripts/stripe/gate.py": "89168eb66d7feb8695321d6de343f84260705475a6f848832b82e03fc325dd15",
+    "scripts/peer/gate.py": "886bcfa8cfd8c201ffdecec8f95e474442b2459d10f852dc7cf14782e7f23e5f",
+    "scripts/peer/prepare.py": "f519c1ebce782de4fd19509d212f1fce76a7501a8021f08484aa10dbf87f1108",
+    "models/peer/network.py": "836c8d668c5e75536e218805b8e50408ca07385351c13222c9de0ba3e3a69ee5",
+    "models/section/filters.py": "41d4b58ac5fdc0e97774de382ce63da6c48b4eb6bb80b7e68c2845653b6cfc1a",
+    "models/subspace/operators.py": "4ac253dc2f5db3375576816f8d3be5174883d7aeaaa326abb4eb4e8b71b3c96a",
+    "scripts/section/sampling.py": "48498965ad75a2c03bc10537ef82377e5060f19b5e749daf514998a0b18816de",
+    "scripts/subspace/gate.py": "4bc1d9f95e6fcc16354c650e78ee6127a8b7149ad6be56c239ee02ae3860f3d3",
+    "scripts/retention/gate.py": "effbf04dbe5660282ec5e395d99b7071b26e04c6c2bf196a1b35a4aa22d23a28",
+    "scripts/subspace/diagnose.py": "ca4e5aa6a6c604adfcc101963997c198f25fab7b145929da6f15f18f26919d31",
+    "scripts/visibility/gate.py": "b3ff20cb0ad8b81f0680fe398b76a7e9c56c57bcae8205d2facbea69f0f6bfab",
+    "scripts/visibility/statistics.py": "704752b527598a7b626f607c4c5ce84d4cbe58815f2d01637c3604d7425d2b9e",
+    "scripts/train.py": "437f0fca686952e790c283152e11933101697b18e98c47951baa722da13764c1",
+    "scripts/status.py": "4af29e4d2fdc0d468ad4f0a4d024feac853336d06f0ab88455fc16a08b35fac3",
+    "scripts/evaluate.py": "29c599e8b83716a5969ac3d1149302a2d62bffcd5509e9bab6268aecc6b4ce6f",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/gray_cache.py": "3ffb2c69ef6a49669f7715c1fe866204a10f3225ba8032871a86a654232b902d",
+    "scripts/pack_gc10.py": "7372e3a5bad33e7518945380efebeae9eed72ac0758708ef9382287ab98e129b",
+    "scripts/trace_train.py": "a1487a567247931c7ca8d289497fc5d64ed19c56303c458a955ff195a7a35b36",
+    "scripts/guided_train.py": "9e25c2a0d39ee8545ed4a5ba086a720eedd9f402105a66f29e4de96d956c044b",
+    "scripts/guard_mass.py": "455add35fc0993ba3e57dc31f9ea3c2309e5f1a827a65bdfc4ba7219fda3a9c0",
+    "scripts/series.py": "495580493402410501f4064bf2c08d47ff66832bca002942139591db813f1e40",
+    "scripts/audit_checkpoints.py": "3750db69b86572651dfc9e9eb6fe5c75e11ae3b72b2f7e0bf36b3cfc7cf1a001",
+    "models/regression.py": "0f87ccf6d1bab65932fb9e4070ffafc87bb913892bdfc3a212cd09a78c18fffe",
+    "models/steel.py": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+    "configs/transfer.yaml": "2deddd4dc29cba6adcc2b65e8d27352a71f8599ed6121cbfad83283c7ac01674",
+    "configs/steel.yaml": "95430b752e780a7f2d9fb009bdc3cec1bec2e72c19072d2c04da2cccb986ce67",
+    "configs/neu.yaml": "14924f10422e195dc2e91337d0ec42fa1b91fbc0059c758cbddeb9912f1bfe3b",
+    "configs/gc10.yaml": "a86873768254b28d236cb6ec9f048d656e1ea7135b68e88a3bcc1742fbaa9214",
+    "scripts/edge_init.py": "2f32e0150fc10615e749d079f4d301a0c5c591ef471b6df555ee3354ff3d25a9",
+    "scripts/subspace/sample.py": "1f545604db292ec83da5e212d8bd1c2fdd4151fa441cf8bb0da86b7dc125b864"
+  },
+  "values": {
+    "neu_joint": {
+      "parameters": 1863714,
+      "ops": 4788992000,
+      "initial": "dbeb2b104033c4f1bfb77dae931802aa5e8b75f378ca537a3aee3990b999cd81",
+      "cases": {
+        "native": {
+          "loss": [
+            15.307279586791992,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "base": [
+            15.307279586791992,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.913409948348999,
+            "full": 0.47843581438064575,
+            "short": 0.08527237176895142,
+            "along": 0.09179559350013733,
+            "added": 0.0,
+            "max_error": 1.0591272347658463e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.0
+        },
+        "float": {
+          "loss": [
+            19.816944122314453,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "base": [
+            15.307279586791992,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.913409948348999,
+            "full": 0.47843581438064575,
+            "short": 0.08527237176895142,
+            "along": 0.09179559350013733,
+            "added": 0.5637081861495972,
+            "max_error": 1.0591272347658463e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.08588545769453049
+        },
+        "amp": {
+          "loss": [
+            20.178974151611328,
+            13.75793170928955,
+            16.381528854370117
+          ],
+          "base": [
+            15.527320861816406,
+            13.75793170928955,
+            16.381528854370117
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.9409151077270508,
+            "full": 0.49438992142677307,
+            "short": 0.08706682175397873,
+            "along": 0.09205913543701172,
+            "added": 0.58145672082901,
+            "max_error": 1.2326128720569485e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.09396984428167343
+        }
+      },
+      "peak_MB": 2472.07936
+    },
+    "neu_ordinary": {
+      "parameters": 1863714,
+      "ops": 4788940800,
+      "initial": "e3cfcea686f9a80be0cad50e2aa2c432de411913f726ad38989144ed160f038b",
+      "cases": {
+        "native": {
+          "loss": [
+            13.061319351196289,
+            11.677927017211914,
+            12.719733238220215
+          ],
+          "base": [
+            13.061319351196289,
+            11.677927017211914,
+            12.719733238220215
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.6326649188995361,
+            "full": 0.40447574853897095,
+            "short": 0.077517569065094,
+            "along": 0.08481992781162262,
+            "added": 0.0,
+            "max_error": 1.227483707869329e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.0
+        },
+        "float": {
+          "loss": [
+            16.917266845703125,
+            11.677927017211914,
+            12.719733238220215
+          ],
+          "base": [
+            13.061319351196289,
+            11.677927017211914,
+            12.719733238220215
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.6326649188995361,
+            "full": 0.40447574853897095,
+            "short": 0.077517569065094,
+            "along": 0.08481992781162262,
+            "added": 0.48199331760406494,
+            "max_error": 1.5431354816186627e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.10023264586925507
+        },
+        "amp": {
+          "loss": [
+            17.082134246826172,
+            11.618870735168457,
+            12.82356071472168
+          ],
+          "base": [
+            13.265449523925781,
+            11.618870735168457,
+            12.82356071472168
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.6581811904907227,
+            "full": 0.40032121539115906,
+            "short": 0.07676450908184052,
+            "along": 0.08114440739154816,
+            "added": 0.4770857095718384,
+            "max_error": 1.431031142473671e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.10104671120643616
+        }
+      },
+      "peak_MB": 2472.298496
+    },
+    "neu_along": {
+      "parameters": 1863714,
+      "ops": 4788992000,
+      "initial": "dbeb2b104033c4f1bfb77dae931802aa5e8b75f378ca537a3aee3990b999cd81",
+      "cases": {
+        "native": {
+          "loss": [
+            15.307279586791992,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "base": [
+            15.307279586791992,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.913409948348999,
+            "full": 0.47843581438064575,
+            "short": 0.08527237176895142,
+            "along": 0.09179559350013733,
+            "added": 0.0,
+            "max_error": 1.0591272347658463e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.0
+        },
+        "float": {
+          "loss": [
+            19.869131088256836,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "base": [
+            15.307279586791992,
+            13.683233261108398,
+            16.146682739257812
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.913409948348999,
+            "full": 0.47843581438064575,
+            "short": 0.08527237176895142,
+            "along": 0.09179559350013733,
+            "added": 0.5702314376831055,
+            "max_error": 1.0591272347658463e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.08529724180698395
+        },
+        "amp": {
+          "loss": [
+            20.218914031982422,
+            13.75793170928955,
+            16.381528854370117
+          ],
+          "base": [
+            15.527320861816406,
+            13.75793170928955,
+            16.381528854370117
+          ],
+          "events": {
+            "cells": 160,
+            "thin": 100,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.9409151077270508,
+            "full": 0.49438992142677307,
+            "short": 0.08706682175397873,
+            "along": 0.09205913543701172,
+            "added": 0.5864490270614624,
+            "max_error": 1.2326128720569485e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.09293191879987717
+        }
+      },
+      "peak_MB": 2475.79648
+    },
+    "gc10_joint": {
+      "parameters": 1864494,
+      "ops": 4793292800,
+      "initial": "83d74d057c0eff25c559c21155645218317c8f1b925fed01b63cbc6cbcdd5591",
+      "cases": {
+        "native": {
+          "loss": [
+            16.416879653930664,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "base": [
+            16.416879653930664,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "events": {
+            "cells": 138,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.052109956741333,
+            "full": 0.13113561272621155,
+            "short": 0.04926951974630356,
+            "along": 0.040985606610774994,
+            "added": 0.0,
+            "max_error": 1.1699266725901291e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.0
+        },
+        "float": {
+          "loss": [
+            17.86012077331543,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "base": [
+            16.416879653930664,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "events": {
+            "cells": 138,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.052109956741333,
+            "full": 0.13113561272621155,
+            "short": 0.04926951974630356,
+            "along": 0.040985606610774994,
+            "added": 0.1804051399230957,
+            "max_error": 1.1699266725901291e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.052118007093667984
+        },
+        "amp": {
+          "loss": [
+            17.408849716186523,
+            8.703539848327637,
+            10.31977367401123
+          ],
+          "base": [
+            15.944402694702148,
+            8.703539848327637,
+            10.31977367401123
+          ],
+          "events": {
+            "cells": 138,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.9930503368377686,
+            "full": 0.13321998715400696,
+            "short": 0.049835968762636185,
+            "along": 0.042079858481884,
+            "added": 0.18305595219135284,
+            "max_error": 7.23794157324797e-08,
+            "patches": 1
+          },
+          "gradient_ratio": 0.051266901195049286
+        }
+      },
+      "peak_MB": 2484.589568
+    },
+    "gc10_ordinary": {
+      "parameters": 1864494,
+      "ops": 4793241600,
+      "initial": "57009fb12270e688b3f5f7e32ecfd19dbdcebbe6eece5bd365cfb810ec9abef6",
+      "cases": {
+        "native": {
+          "loss": [
+            17.556150436401367,
+            8.949774742126465,
+            7.411579132080078
+          ],
+          "base": [
+            17.556150436401367,
+            8.949774742126465,
+            7.411579132080078
+          ],
+          "events": {
+            "cells": 136,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.194518804550171,
+            "full": 0.11534185707569122,
+            "short": 0.02476913295686245,
+            "along": 0.027219485491514206,
+            "added": 0.0,
+            "max_error": 1.0622060917582824e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.0
+        },
+        "float": {
+          "loss": [
+            18.677038192749023,
+            8.949774742126465,
+            7.411579132080078
+          ],
+          "base": [
+            17.556150436401367,
+            8.949774742126465,
+            7.411579132080078
+          ],
+          "events": {
+            "cells": 136,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.194518804550171,
+            "full": 0.11534185707569122,
+            "short": 0.02476913295686245,
+            "along": 0.027219485491514206,
+            "added": 0.14011098444461823,
+            "max_error": 1.0622060917582824e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.05527454987168312
+        },
+        "amp": {
+          "loss": [
+            18.138996124267578,
+            9.596288681030273,
+            7.513524055480957
+          ],
+          "base": [
+            17.01453399658203,
+            9.596288681030273,
+            7.513524055480957
+          ],
+          "events": {
+            "cells": 136,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.126816749572754,
+            "full": 0.11574297398328781,
+            "short": 0.02481478825211525,
+            "along": 0.0277259461581707,
+            "added": 0.14055776596069336,
+            "max_error": 1.2431503434395732e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.051929984241724014
+        }
+      },
+      "peak_MB": 2481.09056
+    },
+    "gc10_along": {
+      "parameters": 1864494,
+      "ops": 4793292800,
+      "initial": "83d74d057c0eff25c559c21155645218317c8f1b925fed01b63cbc6cbcdd5591",
+      "cases": {
+        "native": {
+          "loss": [
+            16.416879653930664,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "base": [
+            16.416879653930664,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "events": {
+            "cells": 138,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.052109956741333,
+            "full": 0.13113561272621155,
+            "short": 0.04926951974630356,
+            "along": 0.040985606610774994,
+            "added": 0.0,
+            "max_error": 1.1699266725901291e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.0
+        },
+        "float": {
+          "loss": [
+            17.79384994506836,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "base": [
+            16.416879653930664,
+            8.586057662963867,
+            10.245116233825684
+          ],
+          "events": {
+            "cells": 138,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 2.052109956741333,
+            "full": 0.13113561272621155,
+            "short": 0.04926951974630356,
+            "along": 0.040985606610774994,
+            "added": 0.17212122678756714,
+            "max_error": 1.1699266725901291e-07,
+            "patches": 1
+          },
+          "gradient_ratio": 0.05194729566574097
+        },
+        "amp": {
+          "loss": [
+            17.3468017578125,
+            8.703539848327637,
+            10.31977367401123
+          ],
+          "base": [
+            15.944402694702148,
+            8.703539848327637,
+            10.31977367401123
+          ],
+          "events": {
+            "cells": 138,
+            "thin": 80,
+            "batches": 1,
+            "positive_batches": 1,
+            "base": 1.9930503368377686,
+            "full": 0.13321998715400696,
+            "short": 0.049835968762636185,
+            "along": 0.042079858481884,
+            "added": 0.17529985308647156,
+            "max_error": 7.23794157324797e-08,
+            "patches": 1
+          },
+          "gradient_ratio": 0.05156632140278816
+        }
+      },
+      "peak_MB": 2484.589568
+    }
+  }
+}

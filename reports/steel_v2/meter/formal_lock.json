@@ -1,0 +1,125 @@
+{
+  "created": "2026-12-23T12:39:49+08:00",
+  "dataset": "gc10",
+  "files": {
+    "models/steel_v2/meter.py": "ed2abf59a9297643bdafdef6d05803b5ccd761ddef95e7fe5de272538179b09b",
+    "reports/contour_gc/folds.json": "6c240e024cdb3ff17c14a16fb15d0f52bbeceb1a6bc643ee0fc16d5724563970",
+    "reports/steel_v2/alarms/gc10.json": "41c29a769d859ffcff5264f18349ca8f72ff17f36972b0b3715e7bbcf88c161f",
+    "reports/steel_v2/fit/lock.json": "75bdc85930b1424c16961656936437c749e1e36544dae780fe6928f48f43c913",
+    "reports/steel_v2/meter/screen.json": "2ab0807d93b07fe620d4e2ade4b1b5098cf9da936d3d397cf114ec16c75d1339",
+    "reports/steel_v2/meter/screen_lock.json": "fb5f77843c4686ba7a71a0d00b937ef2283a2a18d0d76eba2f98453befa1877f",
+    "reports/steel_v2/命中质量联合监督.md": "84182257c0f6ab49fe9b90c68bfe5bb9410290acc35240fef6b87ee37cff0f57",
+    "reports/steel_v2/报警预算预设.md": "f7315fc65b8cda4e2906ae485174ae3817140f5a00d3c0e8e2eae51371f7dd33",
+    "reports/steel_v2/研究约定.md": "89864030d7e1287c66155944e4fb28342f85a13e97436858797071259b3b60a6",
+    "runs/contour_compare_source/flat_gc10_recovery_s42/best/predictions.json.gz": "4a70548ccfd40f73ccb9f4c29fa1aed23258579112c8a8e8a86eb02e0cc8b91e",
+    "runs/contour_compare_source/flat_gc10_recovery_s43/best/predictions.json.gz": "096ca4b104d7e7496641a5f60e79d626fe3c4089bc73da4637ebd9bc94bad321",
+    "runs/contour_compare_source/flat_gc10_recovery_s44/best/predictions.json.gz": "a7eb3e34ef9af1c9567f930a58e7239fa854fdc2f6a82d51489f04492395d5f7",
+    "runs/steel_v2/fit/gc10/full/fit.json": "821e283ca72e18e7c7efd8b54fb4ad383641aef8abfcd4824afbabdaf74bc768",
+    "runs/steel_v2/fit/gc10/full/hit.npz": "8fcda12df8a8a4b59c3a702183830f2c9ac3f783480b14a97002adf9cc5f7cc2",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/contour/metrics.py": "e8d37d4fba6c9acbc7059f8f173263db4ff09ded1363d01c3526ee6dd23b2c04",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/sensitivity/joint.py": "98be78b728e78dcb961320b6589b266414a63fa57648a17d394e47326dadd7e0",
+    "scripts/steel_v2/alarms.py": "957db991cdfdadb05fb6d389948b1ea4a03431a5953b43a6af5d5eaa3cef5681",
+    "scripts/steel_v2/meter_eval.py": "69f06ff3de643795300c0724f86a96aecd2e2db8e48d636990b55b0a23e6a0e9",
+    "scripts/steel_v2/meter_fit.py": "5172be265e30f11b1b501fcc05ae7d82a25bbc7b668a9485c21a7344de339c5d",
+    "scripts/steel_v2/statistics.py": "08de3e43b8ff44d9c0baa06b8e974e4bede65585b8edd19c5b5daa6334c8224c"
+  },
+  "fit": {
+    "alerts": 2776,
+    "calibrated": 2427,
+    "counts": [
+      [
+        21,
+        34
+      ],
+      [
+        199,
+        8
+      ],
+      [
+        245,
+        31
+      ],
+      [
+        432,
+        21
+      ],
+      [
+        262,
+        1
+      ],
+      [
+        70,
+        7
+      ],
+      [
+        664,
+        34
+      ],
+      [
+        115,
+        0
+      ],
+      [
+        270,
+        16
+      ],
+      [
+        9,
+        409
+      ]
+    ],
+    "limit": 2863,
+    "limit_reached": true,
+    "matched": 2490,
+    "n_images": 1840,
+    "over_at_zero": false,
+    "spec": {
+      "gain": 15.0,
+      "slope": 8.092162094401829,
+      "weights": [
+        0.6212607441973955,
+        0.978231976089037,
+        0.9406870288948048,
+        0.9755246545568962,
+        0.9962192681275941,
+        0.9480159161191282,
+        0.9746794344808963,
+        0.9957173250742358,
+        0.9700372272352347,
+        0.1543033499620919
+      ]
+    },
+    "thin_hits": 521
+  },
+  "formula": "class rarity plus local overlap attenuation",
+  "gain": 1.0,
+  "roles": [
+    "student"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source": "crossfit teacher candidates",
+  "spec": {
+    "gain": 1.0,
+    "slope": 8.092162094401829,
+    "weights": [
+      0.6212607441973955,
+      0.978231976089037,
+      0.9406870288948048,
+      0.9755246545568962,
+      0.9962192681275941,
+      0.9480159161191282,
+      0.9746794344808963,
+      0.9957173250742358,
+      0.9700372272352347,
+      0.1543033499620919
+    ]
+  },
+  "threshold": 0.25,
+  "training_only": true
+}

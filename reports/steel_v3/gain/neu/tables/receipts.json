@@ -1,0 +1,20 @@
+{
+  "generated": {
+    "reports/steel_v3/gain/neu/tables/aspect.csv": "e0466ac0430cc896997935167d076e270e6a039762d6ba4185a3b0e52c5722d7",
+    "reports/steel_v3/gain/neu/tables/classes.csv": "6ea239be3d3502985e8a44d3a1dc970cbb289ba8116682a7875ec59322136c4f",
+    "reports/steel_v3/gain/neu/tables/differences.csv": "642e06f0419829ef3d08fa8f9382fc5289783437d370196d3153a1bc763f6471",
+    "reports/steel_v3/gain/neu/tables/geometry.csv": "8857d8b4587f5ec34bf4faf463a952ebc6fcb2bba01a2fb5c21f24359c82f76e",
+    "reports/steel_v3/gain/neu/tables/groups.csv": "82d7e07457944b309f8143616660783612f1a9a1bde55c83414cb9ac98a14e80",
+    "reports/steel_v3/gain/neu/tables/no_major_macro.csv": "0871bd227793447256109a90abc7b44df68c51963407eeee10888ba4ce85df78",
+    "reports/steel_v3/gain/neu/tables/runs.csv": "2dd32fa150759e285b0c5b48ecc10463baae3b752204aa9a12f81b66c2ede8a2",
+    "reports/steel_v3/gain/neu/tables/working_points.csv": "6fe3246d88c8d48c6cbbfbc6f2fd7f34b4391d513ecc567a34f42b03dc520ea8"
+  },
+  "source": {
+    "reports/steel_v3/gain/neu/best.json": "59984bdd4e8025c254c8e9293f41377395a38498582ba8da6e91224094f3bc52",
+    "reports/steel_v3/gain/neu/formal.json": "b00971fa43c8042f93c8b6fabce77ac7db16a47e18801dd85101dbf2de57635e",
+    "reports/steel_v3/gain/neu/last.json": "f2c38402e2e2ac4e694d3a5ec7dadd6b3245d94cae35150c7e5e09053cdea428",
+    "reports/steel_v3/gain/neu/supplement.json": "edd8010411a43c4329d3e76a6891e8c8c679ac60d7bd151bac286653121f0590",
+    "scripts/steel_v2/common.py": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+    "scripts/steel_v3/export_tables.py": "bcaa7ee933bdfa3c1d8696e1a6e9b09014631a1ee293d5b65141837e9f181f8e"
+  }
+}

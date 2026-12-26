@@ -1,0 +1,40 @@
+{
+  "created": "2026-12-23T01:09:49+08:00",
+  "modes": [
+    "aligned",
+    "transposed",
+    "blind",
+    "candidate"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "sources": {
+    "models/contour/forest.py": "2066b89b30f5976da27e18202dc30944fb32d179a4875611554b915b052576c4",
+    "models/contour/fusion.py": "718a32860d8d0c44185a5368d444856b89b73309a9ae642764c72cc3dfd2f7cf",
+    "models/contour/tabular.py": "591a3319136788645ad1259398daf7fe8a72e3e9c2139bbeb0a96ec3ed7a7dc4",
+    "reports/contour/priors.json": "5532d476f1c1e6ea3a728a84ca16469d050eed3474bb6f6ea27f53bd885b24cd",
+    "reports/contour/附加拟合预设.md": "ff34b0a34865c3cc1c79bc7ae7340d65630e926e840a28d4347044fe42601db0",
+    "reports/crossfit/diagnostics/pooled.json": "ceb2658e7a104ddf7d8f73c17b8b1bb37e94c724bef32e4318f2e88d4ea38704",
+    "reports/crossfit/screen_lock.json": "b601303adb179a2ff9e78ad9a50309e08802301c48facd754bf820f9656169af",
+    "reports/crossfit/transverse_diagnostic_lock.json": "db62bd6c6fcba516fd437293778d367f3e5f299b76f6941111cd5b07fb9b040f",
+    "runs/cf_train_evidence/f0_fliplr/evidence.npz": "faa9d547bedbbcd6cc1d3e51b0f4af29adc1095e7391491172e8615ccb314660",
+    "runs/cf_train_evidence/f0_fliplr/features.json": "e25d32ab2ee70e85bfc7b918514999a32c6092691c29da253a7a2c0210e9766a",
+    "runs/cf_train_evidence/f0_original/evidence.npz": "ea799ede66c72018d438298d33904abd35077860123f2b3c04f9377ab1ebb29e",
+    "runs/cf_train_evidence/f0_original/features.json": "8dca44010b8263e8cca696f347bcdbd3dcdc5dd0b9f3d6f0d3c3c1be8487cffd",
+    "runs/cf_train_evidence/f1_fliplr/evidence.npz": "cadd432aea632ebefed4520530fd59078273a81645c4a130499931024d1dce4a",
+    "runs/cf_train_evidence/f1_fliplr/features.json": "8582254de27c547168deb78a814c604766df2b07c2021df3d5470a01b5b71cd8",
+    "runs/cf_train_evidence/f1_original/evidence.npz": "e2fbbcfd5fc47312426ee602bcdba5fccd747d94af569ebf367575f0dd3d9153",
+    "runs/cf_train_evidence/f1_original/features.json": "10d78b9600a1e47f5a9489b091485fdced5306edfa7cc2de71274e57b242fd3a",
+    "runs/cf_train_evidence/f2_fliplr/evidence.npz": "9db831794293db849334cbcb8c7d6a2d698c8da920ffbffc5173f626dabe306e",
+    "runs/cf_train_evidence/f2_fliplr/features.json": "ea9f09e4525d1de602a0223e6a8591743789f3ad6229bbc109937e766976fa80",
+    "runs/cf_train_evidence/f2_original/evidence.npz": "245076ba30f27c94312d36b5e4a4e7d14fd0d1e7b85b5780de1479f47c6f15b8",
+    "runs/cf_train_evidence/f2_original/features.json": "707c5a264ab279e85e4d4c557ee427311ee214916881eb0926b4eb4c5d938d2b",
+    "scripts/contour/additional.py": "eafaa907c2467c2612655d78d95307f250e8255b1454c6e4e8257d2e72753510",
+    "scripts/crossfit/bank.py": "b95182e75299eb38449c780a87bbe1cbd90ecb6f09c3be9737d19a60dbb7944e",
+    "scripts/crossfit/fusion.py": "88096b59b6bc1fa13750aedc12371e03c8f4bfa2ec5400c9407517560b599fa4",
+    "scripts/crossfit/screen.py": "9ccca7bfd74efbb696b55cdcdee8354e2b751d7b2d1bab80cc15f1e76aca433a"
+  }
+}

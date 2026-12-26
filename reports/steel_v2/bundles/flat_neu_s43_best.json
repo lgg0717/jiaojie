@@ -1,0 +1,17 @@
+{
+  "bytes": 3643900,
+  "config": {
+    "limit": 24,
+    "method": "geometry",
+    "min_score": 0.008,
+    "ratio": 2,
+    "weight": 0.5
+  },
+  "inputs": {
+    "runs/steel_v2/fit/neu/full/fit.json": "152fa2df5589000b7fb8bc4089b8266a0fc254eb162fc6948f9e50b64c8d31c2",
+    "runs/steel_v2/fit/neu/full/hit.npz": "e1606e6fca576a942a070ea191654a5398c1cbea73a22d08e2366c315a4f6df8",
+    "runs/xr_neu_flat_s43/record.json": "c60d0b0a81f971e5d8d5d87f70577cbfe3d97ce4513da09b9130886d59360719",
+    "runs/xr_neu_flat_s43/weights/best.pt": "cd231debcfd44a1c94dac8600c61a7c1e5e5d25e8f7ac92d0387abd734d573c1"
+  },
+  "manifest": "8f06e8eb0f2b8804dd03d1bbb2ea58c3aebac019e7bfb0228787ad897e686821"
+}

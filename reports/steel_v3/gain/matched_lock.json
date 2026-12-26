@@ -1,0 +1,40 @@
+{
+  "arms": [
+    "student",
+    "clip",
+    "full",
+    "absolute",
+    "direct",
+    "blind",
+    "exchange",
+    "additive",
+    "no_guard"
+  ],
+  "best": true,
+  "confidence": 0.25,
+  "created": "2026-12-24T22:56:07+08:00",
+  "files": {
+    "reports/steel_v3/gain/train_lock.json": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e",
+    "reports/steel_v3/gain/同框核验约定.md": "a7935d8ded59b598442c866d5577c08e8ac1b87b5147431a07a1c909c9f625a7",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/contour_nested/score.py": "b8135d9c216497aa3c6785662606232ed98795ba67d433f0e8874ca1b00957ae",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/steel_v3/gain_formal.py": "102b47794453cc86eee5c77d7f2e1322ee504ba4460938890023d4ce9f1dfbcf",
+    "scripts/steel_v3/gain_matched.py": "628483a3690eb267bceb911ef28f4b950862d31226580cbfe29c71eb7436c675",
+    "scripts/steel_v3/gain_screen.py": "c92523159c16980359d0daaffec9ac8aff01f8c32609cfe2abd62de485ef6510"
+  },
+  "keys": [
+    "iou",
+    "short_center",
+    "short_span",
+    "long_center",
+    "long_span",
+    "hit_fraction"
+  ],
+  "matching": 0.3,
+  "paired_only": true,
+  "primary_pair": [
+    "full",
+    "clip"
+  ]
+}

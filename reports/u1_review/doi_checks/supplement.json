@@ -1,0 +1,89 @@
+{
+ "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2F978-3-032-31335-5_20%2Cdoi%3A10.1109%2Ftip.2022.3216771%2Cdoi%3A10.3969%2Fj.issn.1004-132x.2024.09.013%2Cdoi%3A10.12052%2Fgdutxb.230027%2Cdoi%3A10.12068%2Fj.issn.1005-3026.2026.20259062&rows=5",
+ "time": "2026-12-24T03:03:33.722017+00:00",
+ "raw_sha256": "415e04a8407e8c0f8fc055b30f8ba9094da8bee7b366394633c4e681e2db0496",
+ "works": [
+  {
+   "doi": "10.1007/978-3-032-31335-5_20",
+   "title": "Efficient Post-hoc Calibration in Object Detection Without Held-Out Data",
+   "kind": "book-chapter",
+   "date": [
+    2026,
+    8,
+    4
+   ],
+   "online": [
+    2026,
+    8,
+    4
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "290-304",
+   "number": null,
+   "authors": [
+    [
+     "Nikolas",
+     "Ebert"
+    ],
+    [
+     "Didier",
+     "Stricker"
+    ],
+    [
+     "Oliver",
+     "Wasenmüller"
+    ]
+   ],
+   "journal": "Lecture Notes in Computer Science"
+  },
+  {
+   "doi": "10.1109/tip.2022.3216771",
+   "title": "CBNet: A Composite Backbone Network Architecture for Object Detection",
+   "kind": "journal-article",
+   "date": [
+    2022
+   ],
+   "online": [],
+   "volume": "31",
+   "issue": null,
+   "page": "6893-6906",
+   "number": null,
+   "authors": [
+    [
+     "Tingting",
+     "Liang"
+    ],
+    [
+     "Xiaojie",
+     "Chu"
+    ],
+    [
+     "Yudong",
+     "Liu"
+    ],
+    [
+     "Yongtao",
+     "Wang"
+    ],
+    [
+     "Zhi",
+     "Tang"
+    ],
+    [
+     "Wei",
+     "Chu"
+    ],
+    [
+     "Jingdong",
+     "Chen"
+    ],
+    [
+     "Haibin",
+     "Ling"
+    ]
+   ],
+   "journal": "IEEE Transactions on Image Processing"
+  }
+ ]
+}

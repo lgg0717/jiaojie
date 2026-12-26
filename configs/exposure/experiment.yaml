@@ -1,0 +1,12 @@
+datasets: [neu, gc10]
+seeds: [42, 43, 44]
+source_epochs: 100
+source_selection: standard_best
+recovery_epochs: 60
+test_access: false
+allow_external: false
+minimum_aspect: 4
+order: [excess]
+shadows: [flat, length, native]
+versions:
+  excess: {parent: r0, loss: span, compression: depthwise, objective: excess}

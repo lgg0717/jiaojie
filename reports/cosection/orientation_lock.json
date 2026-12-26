@@ -1,0 +1,35 @@
+{
+  "files": {
+    "models/cosection/__init__.py": "c1e6f6468e233fa0498260c4422dce67362ab6ab7380c4b2842effeb7d6652f6",
+    "models/cosection/detail.py": "41604d43e04cb1643e777e783cdefb1c4ea86a057396b05be39b0d2dfc95c2b4",
+    "reports/cosection/共同差分推导.md": "33d38cc408b4d754119f4fbb99d3c8e21ba70574812634d29f2730f5b3415e09",
+    "reports/cosection/训练图预设.md": "ea875f573f72e73a7d980d4ee89b8c1fd794c7000f89438525d3aecb73c527de",
+    "runs/continuity/gc10.npz": "c1cd5be00a5500eeec5702cc4848a5b5ef1a2455885362fced3db38cea8d1cf4",
+    "runs/continuity/neu.npz": "4cf1db532daebb705a6d290776f171a61b028a870a38ec9e52d7c1b13fda508c",
+    "runs/transverse/initial/tv_gc10_ordinary_s42/initial.pt": "796f869b283989d9dccb31f70eec8938f64eea24dbffb402c62612ac79f8da31",
+    "runs/transverse/initial/tv_gc10_ordinary_s42/summary.json": "a9b6579534c01192b74ea95074912d8e1d8e940f0eae801004a043c963ee7f6e",
+    "runs/transverse/initial/tv_gc10_ordinary_s43/initial.pt": "61e69d047d78c222621e25b0af252d8836f880443af497b243fc4957e80604a2",
+    "runs/transverse/initial/tv_gc10_ordinary_s43/summary.json": "a213b83dfa9ebbec820db2e2aafdec80bf4effcfa26915ba9e6bdaf8d0c96759",
+    "runs/transverse/initial/tv_gc10_ordinary_s44/initial.pt": "77b13d351c3cdbdb62c6b2acd9ec4a424cd1c42fe751a74497857a897e8577f4",
+    "runs/transverse/initial/tv_gc10_ordinary_s44/summary.json": "cc2ef102bbbef6a8f497489628bd8b05c35a55a500014b7798d54e2da4afa2c8",
+    "runs/transverse/initial/tv_neu_ordinary_s42/initial.pt": "b927c74221ad6972ed383d6d46be2776be7e2e431811545979235deea2b72701",
+    "runs/transverse/initial/tv_neu_ordinary_s42/summary.json": "ac7c66f71ba4e766d289634cb759ce774f98ffeda34a2deabf62f5a69997b8a1",
+    "runs/transverse/initial/tv_neu_ordinary_s43/initial.pt": "fe3bdea8f57f4692467aaa61b6aa691be0f22cb945171c2451c96cd8f64ef5fc",
+    "runs/transverse/initial/tv_neu_ordinary_s43/summary.json": "62875f9b85d52882e8ad09ef9c0ee7ac4b7450df9579d2095fde33a9e527772f",
+    "runs/transverse/initial/tv_neu_ordinary_s44/initial.pt": "f5d876e5958b2129a1bc741f4ef725dc11109b1c38e215dfd13af2219225c4a4",
+    "runs/transverse/initial/tv_neu_ordinary_s44/summary.json": "a75c6723e15ff1f630e6f38329ab3a03f806166c3b3f0c23fba32836dcaab6f7",
+    "scripts/continuity/parts.py": "bdf8c105a1e15e96bae9cfd06b5165e925807f5668aa6869d7abebe9f49b0c3d",
+    "scripts/cosection/__init__.py": "ecf21b8cf03940f7403e060281d7aa795455205489429a3e9ae5d70c6c237e09",
+    "scripts/cosection/observe.py": "a969dcfc04fd3e5ec07ea3eb40397b5c869b3104a47d6affccb18aac7d9cd46b",
+    "scripts/cosection/sanity.py": "9e1e02ee7327fc0f7fd3e36ccc824c81eafa7efc6a5254cfc5b47c7b05ddbe77",
+    "scripts/rankstep/gradients.py": "3dfb6361d6c1471cd38f8ca88dad2a5a748033ef5bff4995acee95d09835e46f",
+    "scripts/rim/extract.py": "d215cb4623d9e64e9b1495a6d0462fd05e9379d66cdd67de4673dd4a88f51ac0",
+    "scripts/subspace/sample.py": "1f545604db292ec83da5e212d8bd1c2fdd4151fa441cf8bb0da86b7dc125b864"
+  },
+  "numeric": {
+    "gradient": true,
+    "kernel_max": 8.881784197001252e-16,
+    "pairs": 441
+  },
+  "time": "2026-12-22T11:58:56+08:00"
+}

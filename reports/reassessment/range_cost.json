@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "dataset": "neu",
+      "mode": "base",
+      "bins": 16,
+      "width": 64,
+      "p4_limit": 480,
+      "parameters": 2591010,
+      "ops": 6504960000,
+      "parameters_pct": 0.0,
+      "ops_pct": 0.0
+    },
+    {
+      "dataset": "neu",
+      "mode": "standard",
+      "bins": 32,
+      "width": 128,
+      "p4_limit": 992,
+      "parameters": 3218674,
+      "ops": 9404774400,
+      "parameters_pct": 24.22468458246012,
+      "ops_pct": 44.578512396694215
+    },
+    {
+      "dataset": "neu",
+      "mode": "same_width",
+      "bins": 32,
+      "width": 64,
+      "p4_limit": 992,
+      "parameters": 2603506,
+      "ops": 6574848000,
+      "parameters_pct": 0.4822829707334275,
+      "ops_pct": 1.074380165289246
+    },
+    {
+      "dataset": "gc10",
+      "mode": "base",
+      "bins": 16,
+      "width": 64,
+      "p4_limit": 480,
+      "parameters": 2591790,
+      "ops": 6509260800,
+      "parameters_pct": 0.0,
+      "ops_pct": 0.0
+    },
+    {
+      "dataset": "gc10",
+      "mode": "standard",
+      "bins": 32,
+      "width": 128,
+      "p4_limit": 992,
+      "parameters": 3219454,
+      "ops": 9409075200,
+      "parameters_pct": 24.217394156162353,
+      "ops_pct": 44.54905847373638
+    },
+    {
+      "dataset": "gc10",
+      "mode": "same_width",
+      "bins": 32,
+      "width": 64,
+      "p4_limit": 992,
+      "parameters": 2604286,
+      "ops": 6579148800,
+      "parameters_pct": 0.482137827524598,
+      "ops_pct": 1.0736703006276826
+    }
+  ],
+  "inputs": {
+    "scripts/reassessment/range_cost.py": "8c574221b0d8d1a02296d6898bdc83d7cd13553d38e29549373475b20baa70da",
+    "models/steel.py": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+    "scripts/subspace/diagnose.py": "ca4e5aa6a6c604adfcc101963997c198f25fab7b145929da6f15f18f26919d31",
+    ".venv/Lib/site-packages/ultralytics/nn/modules/head.py": "667a5dc59e89d7a6f042fb94f50cf36456eae4b8e044a867dac9bfb41a5f62ad"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batch": 8,
+  "created": "2026-12-22T23:59:28+08:00",
+  "device": "cuda:0",
+  "last_epoch": 100,
+  "nms": [
+    0.001,
+    0.7,
+    300
+  ],
+  "precision": "FP32",
+  "sources": {
+    ".venv/Lib/site-packages/ultralytics/nn/tasks.py": "95a246f49aedee0f738904fc11b050c43019249e6f08716c1bef0b263e18a922",
+    ".venv/Lib/site-packages/ultralytics/utils/nms.py": "386cd0e3e38fddef5d434fbcfd58264bedfa37295534e9a2b7174a3436d4db62",
+    "models/contour/__init__.py": "0e8dec8c0ec40958910ca0f20f8c3c99b8d293524235fd06eeb9ae53080daa11",
+    "models/contour/evidence.py": "3bac7f68df79a65f7482c38a6507f1155a2ffd1881f2b6dfb28bfd4d8cd81f99",
+    "reports/crossfit/study_lock.json": "b235658ebdac2ec2dc3fecee0f4a948cab0f5514845691d6370ea5e988743543",
+    "scripts/crossfit/capture.py": "108bdf193e4d1054290a4fe554a2c57ab3376646d0d5db64f00546c0f5e64e15"
+  },
+  "train_only": true,
+  "views": [
+    "original",
+    "fliplr"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "allpoints": {
+    "all": 0.5962820291577607,
+    "slender": 0.11281019780701855,
+    "slender_ignore": 0.11783715230865352
+  },
+  "counts": {
+    "all": [
+      19958,
+      6759,
+      1311,
+      6755,
+      1310,
+      1207,
+      350
+    ],
+    "cut_achievable": [
+      347,
+      77,
+      8,
+      76,
+      8,
+      11,
+      0
+    ],
+    "cut_impossible": [
+      182,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": [
+      7612,
+      2158,
+      283,
+      2157,
+      283,
+      245,
+      36
+    ],
+    "other": [
+      11817,
+      4524,
+      1020,
+      4522,
+      1019,
+      951,
+      314
+    ],
+    "slender": [
+      8141,
+      2235,
+      291,
+      2233,
+      291,
+      256,
+      36
+    ]
+  },
+  "design": "ecec101f09931cc92b2e17dc5782fe9dc088768749a3dd853c25015031656d68",
+  "input": "447fae00ff68e0a690ebea128de54f4ecec7434b485cf8667ec753ad6ff3f3ca",
+  "largest_excess": 0.0,
+  "predictions": "1da43becccef2f45da76324e03702b96c8d09e5c2ffb71fe6b9ebee13b20736d",
+  "script": "a25bca54f0d051ef0d4487c2e0e20e14bd4e350d0a6ac531e1cb8408f109eac8"
+}

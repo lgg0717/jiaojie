@@ -1,0 +1,86 @@
+{
+  "change": {
+    "better": 6,
+    "equal": 17,
+    "worse": 0
+  },
+  "coils": 18,
+  "counts": {
+    "joint": {
+      "false_alarms": [
+        76,
+        66,
+        79
+      ],
+      "hits50": 26,
+      "hits75": 17
+    },
+    "r0": {
+      "false_alarms": [
+        92,
+        96,
+        103
+      ],
+      "hits50": 22,
+      "hits75": 16
+    },
+    "unified": {
+      "false_alarms": [
+        73,
+        69,
+        74
+      ],
+      "hits50": 29,
+      "hits75": 15
+    },
+    "v1": {
+      "false_alarms": [
+        39,
+        39,
+        40
+      ],
+      "hits50": 22,
+      "hits75": 14
+    }
+  },
+  "coverage": {
+    "seen": {
+      "coils": 16,
+      "hits": {
+        "joint": 26,
+        "r0": 22,
+        "unified": 29,
+        "v1": 22
+      },
+      "n": 21
+    },
+    "unseen": {
+      "coils": 2,
+      "hits": {
+        "joint": 0,
+        "r0": 0,
+        "unified": 0,
+        "v1": 0
+      },
+      "n": 2
+    }
+  },
+  "files": {
+    "reports/steel_unified/gc10/nonweld.csv": "c156caf9849207b5e9925c36e2baada2b9b44f5e48d7820acfdf64ae8f0b014b",
+    "runs/contour_gc10_main_s42/best/predictions.json.gz": "7c40da412696700e6dc2d3218af613eb8fa18375e9a8d71e958dc17349b1755b",
+    "runs/contour_gc10_main_s43/best/predictions.json.gz": "d69d600e074ee2c0f8a0de941bad82f3ddcc5ec54b10c167471307890f8736d0",
+    "runs/contour_gc10_main_s44/best/predictions.json.gz": "d655427444df84ca2fdce6c9fd2182a71fe386b1fff0d7bd900b8eb479ebe1e2",
+    "runs/gc10_r0_s42/validation/predictions.json.gz": "026778bf98c17b7e0235d7f4f874251517cc1bf45d0741e1f1a0c096312f06e6",
+    "runs/gc10_r0_s43/validation/predictions.json.gz": "2481f1abaf3708873807df6e9aa4c5953fec62781db157b1436eea51eb149fb9",
+    "runs/gc10_r0_s44/validation/predictions.json.gz": "8705d8d35fb1b3bec920a5d7142f4e623fbf876e7f759bca2c042a2261f065fc",
+    "runs/steel_unified/gc10/best/s42/unified.json.gz": "a9ee623c6bf18b6c57138879390e996f60c31f3cd7d2ce0ccba320e832a93215",
+    "runs/steel_unified/gc10/best/s43/unified.json.gz": "011804fdb2966e4928d1a63a9b2bbdb3459e181a468c46e6fa4004b306e33830",
+    "runs/steel_unified/gc10/best/s44/unified.json.gz": "3becfde561b4da0f240eb8c2638155a66eeb17821fb097a31bcf9d781447d411",
+    "runs/steel_v2/study/flat/gc10/best/s42/joint.json.gz": "3ab02eb03239a6cef503063eded323069c3bf952805ec2132049613993e9d1d6",
+    "runs/steel_v2/study/flat/gc10/best/s43/joint.json.gz": "47c7b392d3992bf912ed90732a91696b114a29f36d7dff60805bb41d9dde63e5",
+    "runs/steel_v2/study/flat/gc10/best/s44/joint.json.gz": "1ecc789867ee01f218c111b250a2a41338bd90e9b9165e6561e9b5f597e43b30"
+  },
+  "images": 22,
+  "lock": "b74264b47e6a451bbc8c230a9aae38708415d5985b08cdcd654d20c862c59f8b",
+  "n": 23
+}

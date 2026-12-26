@@ -1,0 +1,23 @@
+{
+  "code": {
+    "models/steel_v2/edges.py": "efb46770d96849bb466b3e8da9d90b77043dff342d7b44976e1ddc8f283fdd38",
+    "models/steel_v2/fast.cpp": "9e305916177cc360ff3f736f95a6f6f19074c38fdfca30789afdfd2443bf3467",
+    "models/steel_v2/native.py": "3b9d6ceeab943316df6e8e89bd3dfddb81da5b407cbc09499145713e537ccd1c",
+    "models/steel_v2/runtime.py": "3b397ffb523f863af799560bc19407787c756d8977d73081b2ef3d4c58a82e25",
+    "runs/steel_v2/kernels/9420d675cb9bec557c0b/build.json": "92dbd4b252811ef3be16027a640eafd6b8b4055e3975cf854dbc015a3769f810",
+    "scripts/steel_v2/test_runtime.py": "ae7be356129d8973f795f49fbaff95c0ed1ac52ed41b10d113e4db8c4c941d39"
+  },
+  "exact": true,
+  "summary": {
+    "gc10": {
+      "fp32": 59,
+      "nhwc": 59
+    },
+    "neu": {
+      "fp32": 526,
+      "nhwc": 526
+    }
+  },
+  "tests": 30,
+  "training_only": true
+}

@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "off",
+    "main",
+    "transposed",
+    "blind",
+    "move",
+    "quality",
+    "short",
+    "long",
+    "candidate",
+    "clip",
+    "vote"
+  ],
+  "signatures": {
+    "blind": "0c3444d46ee9dc3cecf5ecbdc238e0064c1c2d9ed776b8d814e6e6c311f45ac0",
+    "candidate": "619479212ba420439c6a47ff94cbfd9e0902df84b7a54a5b918c20fc4a7b8546",
+    "clip": "20e364b9dc4600dbd006dc5fa28ea0e14eb34de30c069574ee219f0691eff0f8",
+    "long": "10153a20e8b840de0567bd170f8bab21ebb6462ba7b36b5acf3ee4caaa431768",
+    "main": "455500a9a938ae11755a7f1aeba2698704cdc8cbae368da3424545612891d2b2",
+    "move": "df7be1a9ca0fe5fadc71e18e009b14feebb16312496d0902b59dd8ce3fb405dc",
+    "off": "6765e3b022babdc88ad7e699acb66c3e71b774b7ba575f399bb73d331f53701f",
+    "quality": "b41ac193210ffdf5bbc8304a0ca353c5ade4d004521f1f217a01538e0e61b6b3",
+    "short": "fb37eedd684f05c6915c75a71f1bd979b6ebd225fc1463f23da4c370f08449eb",
+    "transposed": "33a667ac9ddf8200157caf949c36c1e907297225c861a5bce48479375809aaa1",
+    "vote": "ff322dc63de8f13d77c0ec3c6e2b04d7f374a1a90d6ef6f3538d43fd83677397"
+  },
+  "status": "neu_supported",
+  "study": "fee8b6d61bf90e90830b29b19f91367f5fb9ab6cafae607b7129f3b0fcfba787"
+}

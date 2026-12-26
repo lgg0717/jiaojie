@@ -1,0 +1,16 @@
+datasets: [neu, gc10]
+seeds: [42, 43, 44]
+source_epochs: 100
+source_selection: standard_best
+recovery_epochs: 60
+test_access: false
+allow_external: false
+minimum_aspect: 4
+order: [joint, isotropic, along, plain, ordinary, intact]
+versions:
+  joint:     {parent: fullspan, loss: span, compression: depthwise, objective: short}
+  isotropic: {parent: fullspan, loss: span, compression: depthwise, objective: full}
+  along:     {parent: fullspan, loss: span, compression: depthwise, objective: along}
+  plain:     {parent: fullspan, loss: span, compression: depthwise, objective: none}
+  ordinary:  {parent: r0,       loss: base, compression: depthwise, objective: short}
+  intact:    {parent: fullspan, loss: span, compression: none,      objective: short}

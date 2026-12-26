@@ -1,0 +1,27 @@
+{
+  "files": {
+    "models/regression.py": "0f87ccf6d1bab65932fb9e4070ffafc87bb913892bdfc3a212cd09a78c18fffe",
+    "reports/bandwidth/刻度检查预设.md": "5dc81ad6373aaf6cb8284afb3429a84bfe7181818c7f75e2f3f45f883cf1bed6",
+    "reports/bandwidth/距离重分配.md": "1a479a96610856a50c87e995af3f446acb879296409e8fe741217ed0ccfa3e97",
+    "runs/xp_neu_excess_s42/assignment/epoch001.npz": "58f14a2ab06a46cbed56b7d1031867d453de284f91a1729f6639a7b92a55eb83",
+    "runs/xp_neu_excess_s42/assignment/epoch005.npz": "18c6f8d573f6cbf6d79014a3a7958053ec5631f3cc848292966db8a3900c5122",
+    "runs/xp_neu_excess_s42/assignment/epoch020.npz": "a8fcb5b25da609d14cd6d821026330832f104c42535df2cf84535e7954a87302",
+    "runs/xp_neu_excess_s42/assignment/epoch050.npz": "53e7fc7555bbfefa5620eea78ac26460a6ef3eb2b66c7f2d938af7e375b26d29",
+    "runs/xp_neu_excess_s42/exposure_audit.json": "c8efe76388e411ae0937998e1f0f7265cf6ea849831e4c92154cfb9dd43d9c9e",
+    "runs/xp_neu_excess_s43/assignment/epoch001.npz": "ac530a228dae660479e2d788fd9c334c91f58b034b7b51295a2ef11eab6679c0",
+    "runs/xp_neu_excess_s43/assignment/epoch005.npz": "71e173a37d52612e2518c67723007ccf5461299d5ed8a8950dee222d086ce5f4",
+    "runs/xp_neu_excess_s43/assignment/epoch020.npz": "9ff3fdd75c5c412c3543fa477776aa10afbb7981e37b72f64f89e2974b3fd12f",
+    "runs/xp_neu_excess_s43/assignment/epoch050.npz": "c0f6ec7029acce3704a0fcd6232fe06f28a609b46bb35a68bc6fef3d78c250ad",
+    "runs/xp_neu_excess_s43/exposure_audit.json": "0c65d7008f0863f008d9ea671bcb4af20079f222045cc96f400f22554edfdcbb",
+    "runs/xp_neu_excess_s44/assignment/epoch001.npz": "500efca18d0212c5e737627a590f5938f1087c74701aeea282c105ea6411a25d",
+    "runs/xp_neu_excess_s44/assignment/epoch005.npz": "9549e6b491e6dab93dec95773e17527a599858f78a6df69f17b3905edf215f18",
+    "runs/xp_neu_excess_s44/assignment/epoch020.npz": "a0d9e68f3fe12d1f417251e28af525dda3b4139612fa6f50992fb47181779083",
+    "runs/xp_neu_excess_s44/assignment/epoch050.npz": "c2569a97d8b5ea9fefc2d28cd13b8cee5eb1e7c8f94dd29f9460022a92b76a23",
+    "runs/xp_neu_excess_s44/exposure_audit.json": "ce08723fb4fe2f441754e51dde4ee37c41cbb5bacb3c40fe3eb3e7077d52b046",
+    "scripts/attain/probe.py": "8b0f797a55c556a73dd70aa2d8524f8abbca023e36883b0f41897787488f3ceb",
+    "scripts/bandwidth/dry.py": "25c9f4e2b8c78de12e903924033d887f62d3f8f8f3bba2e787bbacb8550f1d0b",
+    "scripts/trace_train.py": "a1487a567247931c7ca8d289497fc5d64ed19c56303c458a955ff195a7a35b36"
+  },
+  "test": 4096,
+  "time": "2026-12-22T17:13:26.473055+08:00"
+}

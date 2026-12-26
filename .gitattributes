@@ -1,0 +1,4 @@
+# Byte identity matters for frozen program and evidence digests on Windows.
+* -text
+*.docx binary
+*.png binary

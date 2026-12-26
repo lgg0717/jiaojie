@@ -1,0 +1,208 @@
+{
+  "chosen": 12,
+  "dataset": "gc10",
+  "development_only": true,
+  "eligible": [
+    12,
+    16,
+    20,
+    24
+  ],
+  "files": {
+    "reports/steel_v3/speed_limit9/gc10/lock.json": "2ce1f8d24be964d1a7afb71a5a29fc90ab30a94bfea24cb154b1d5b5d53f9601",
+    "reports/steel_v3/speed_limit9/gc10/s42/limit12.json": "b2dfe6c2e5d856e6067824282967c4d28365bd7594e408ba6647cb64e36a876d",
+    "reports/steel_v3/speed_limit9/gc10/s42/limit16.json": "169e3b016ced3e9a92700e014a3c541cbb80fe87e3cd023cbb07301ac8689e33",
+    "reports/steel_v3/speed_limit9/gc10/s42/limit20.json": "ef46b83c4e1b91f374e6a7252e6679d24af3c6d5468dc0c5f8f35d19f69ff28d",
+    "reports/steel_v3/speed_limit9/gc10/s42/limit24.json": "d8eb0335c32faa75a4a51dac4267bff0a6ef4d3fc551045059ce8ec9d195fc9b",
+    "reports/steel_v3/speed_limit9/gc10/s42/limit8.json": "88d729af83ca5e0605f0d017d176d3aea2755a63e5d3dce5a0129eaf53e95ccb",
+    "reports/steel_v3/speed_limit9/gc10/s43/limit12.json": "6d15fdb65ac87b5e5a175ed3246d9b4db8882ef88650b06148a45644eb3a9b9a",
+    "reports/steel_v3/speed_limit9/gc10/s43/limit16.json": "214fd4f431bf00ff47c03d52fbe18468806df1bd63532f32072f4ba3f2c94419",
+    "reports/steel_v3/speed_limit9/gc10/s43/limit20.json": "b9184d7a8ec630bcb9af255e759734f2affa4049db6416ef747ec2d22ec2c001",
+    "reports/steel_v3/speed_limit9/gc10/s43/limit24.json": "d39433917b8d7e975b3ef0c4fafda4849ad5eca079cf9b3551e4821e333a1f22",
+    "reports/steel_v3/speed_limit9/gc10/s43/limit8.json": "c668bd67a574a5d461b90048d61c87ff6eb3488e4e42db0a721a528e09d54ff8",
+    "reports/steel_v3/speed_limit9/gc10/s44/limit12.json": "7ef505352f99dbe017d1d2c0ecaee5f9efd2a7fe554c5b38b5a2fd78efbf0a7e",
+    "reports/steel_v3/speed_limit9/gc10/s44/limit16.json": "a8b9fcc90d6bd3d7ae30b94ae2f55ba4674f4572277db9c330d5b56c6059ed17",
+    "reports/steel_v3/speed_limit9/gc10/s44/limit20.json": "836e3e03c73494b2c7970d82e2816855c9e1af23dc078f413b6b5a9bb0dcf1f8",
+    "reports/steel_v3/speed_limit9/gc10/s44/limit24.json": "6251b76cbb73995382d765d173068e2c91e4e8d1b105a02680eb74402a5e813a",
+    "reports/steel_v3/speed_limit9/gc10/s44/limit8.json": "1777f4ec8136969d491c058a3f7468257f14988934882f9bc6dc6692aa456ee2",
+    "runs/steel_v3/speed_limit9/gc10/s42/limit12.json.gz": "7972b2dbd0e00050865001a7af16e1d94ed24f3b38534b528bb949643e05ff7c",
+    "runs/steel_v3/speed_limit9/gc10/s42/limit16.json.gz": "14832361dc4b7845ff95cf03630f2ccade4e7eb2613f14436cceada991b3467d",
+    "runs/steel_v3/speed_limit9/gc10/s42/limit20.json.gz": "3fd1a7171f3bcedd94383fdf0d2ae49250897aa044f4646cfa99372f838da5bf",
+    "runs/steel_v3/speed_limit9/gc10/s42/limit24.json.gz": "94a475ba9a61e9e2933699c09db61d587c97aca1bc9634503214e914e0d27c8f",
+    "runs/steel_v3/speed_limit9/gc10/s42/limit8.json.gz": "cf787fd4d05fdf523b152c86a8c037a7dab212b32bdda380e7a11473527a3e52",
+    "runs/steel_v3/speed_limit9/gc10/s43/limit12.json.gz": "1fc9f09979eb15347dfd93ecaaa9c183cb0a5116179eef38af5be78f49b241d4",
+    "runs/steel_v3/speed_limit9/gc10/s43/limit16.json.gz": "4dd999fb08fc17f6ce60a41960aa5e75ac9404b8a5cb16cdd9bb20251368ebfa",
+    "runs/steel_v3/speed_limit9/gc10/s43/limit20.json.gz": "6dd9da0fb45c2741a65d4354088ba121568d334a8ea08f7a02e24515e068394f",
+    "runs/steel_v3/speed_limit9/gc10/s43/limit24.json.gz": "b34e9ffc9447dcc2d2f312c52f3ae2060728ad46bf101d34f1b62a52404298dc",
+    "runs/steel_v3/speed_limit9/gc10/s43/limit8.json.gz": "5e82e587c4c87fe064928692f64953d2d00b85e9398393de3d4ccc5c373fa0f8",
+    "runs/steel_v3/speed_limit9/gc10/s44/limit12.json.gz": "1a083dcbfd455e771056a86ae352260a0191a0754cee26f092ee9524fb4e9a7c",
+    "runs/steel_v3/speed_limit9/gc10/s44/limit16.json.gz": "52e9a772bb6ef80d9296c8ad9e6201a849b6516784b6276698ef6211242b2ac7",
+    "runs/steel_v3/speed_limit9/gc10/s44/limit20.json.gz": "7d4d66cea54af6d74ac3a946dc94cfd164614f584252a2dad70ef221a5855c97",
+    "runs/steel_v3/speed_limit9/gc10/s44/limit24.json.gz": "f7da289a4b5fb03dc8069f315ff0cab8f5364174010477fdd3ab17a1ee755ed0",
+    "runs/steel_v3/speed_limit9/gc10/s44/limit8.json.gz": "69415dfe818d4cef18e9c82cfc68b62be1329ea7827c896ec77aa1ece92a07bc"
+  },
+  "limits": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "policy": {
+    "all": 0.5,
+    "residual": 0.2,
+    "slender": 0.2
+  },
+  "reference": {
+    "all": 34.90584268847844,
+    "residual": 16.47203793190592,
+    "slender": 40.89365158822104
+  },
+  "values": {
+    "12": {
+      "delta_vs_limit24": {
+        "all": -0.3307820188585424,
+        "residual": -0.013231852133131383,
+        "slender": 0.2559300598963219
+      },
+      "individual": [
+        {
+          "all": 33.38228351806596,
+          "residual": 15.43395195541081,
+          "slender": 40.964239665168854
+        },
+        {
+          "all": 35.324778098004636,
+          "residual": 17.19443974610217,
+          "slender": 41.06918898400771
+        },
+        {
+          "all": 35.01812039278908,
+          "residual": 16.748026537805387,
+          "slender": 41.41531629517552
+        }
+      ],
+      "mean": {
+        "all": 34.575060669619894,
+        "residual": 16.45880607977279,
+        "slender": 41.14958164811736
+      }
+    },
+    "16": {
+      "delta_vs_limit24": {
+        "all": -0.2899162959059822,
+        "residual": -0.04052961641166064,
+        "slender": 0.2434206425578651
+      },
+      "individual": [
+        {
+          "all": 33.39662432614926,
+          "residual": 15.377088856319777,
+          "slender": 40.937624067922485
+        },
+        {
+          "all": 35.430637527487704,
+          "residual": 17.177174918568006,
+          "slender": 41.06098244170596
+        },
+        {
+          "all": 35.02051732408039,
+          "residual": 16.740261171594994,
+          "slender": 41.41261018270826
+        }
+      ],
+      "mean": {
+        "all": 34.615926392572455,
+        "residual": 16.43150831549426,
+        "slender": 41.137072230778905
+      }
+    },
+    "20": {
+      "delta_vs_limit24": {
+        "all": -0.052875206094071814,
+        "residual": -0.032951101622096246,
+        "slender": 0.24065425575363975
+      },
+      "individual": [
+        {
+          "all": 33.5200043774536,
+          "residual": 15.404959816348107,
+          "slender": 40.93664051995029
+        },
+        {
+          "all": 35.54622915367684,
+          "residual": 17.17438156556019,
+          "slender": 41.05448300261384
+        },
+        {
+          "all": 35.492668916022645,
+          "residual": 16.73791910894317,
+          "slender": 41.4117940093599
+        }
+      ],
+      "mean": {
+        "all": 34.852967482384365,
+        "residual": 16.439086830283824,
+        "slender": 41.13430584397468
+      }
+    },
+    "24": {
+      "delta_vs_limit24": {
+        "all": -0.033262229733516335,
+        "residual": -0.027174788393260485,
+        "slender": 0.24036856107214533
+      },
+      "individual": [
+        {
+          "all": 33.52638447205269,
+          "residual": 15.390860140804099,
+          "slender": 40.93172699665466
+        },
+        {
+          "all": 35.57717391252469,
+          "residual": 17.193004185625995,
+          "slender": 41.05887864118664
+        },
+        {
+          "all": 35.51418299165737,
+          "residual": 16.750725104107875,
+          "slender": 41.411454810038265
+        }
+      ],
+      "mean": {
+        "all": 34.87258045874492,
+        "residual": 16.44486314351266,
+        "slender": 41.134020149293185
+      }
+    },
+    "8": {
+      "delta_vs_limit24": {
+        "all": -0.5041942452864703,
+        "residual": -0.1218154901902011,
+        "slender": 0.20472165739969483
+      },
+      "individual": [
+        {
+          "all": 33.17456641625842,
+          "residual": 15.235428063416423,
+          "slender": 40.8477123012527
+        },
+        {
+          "all": 35.101465212434704,
+          "residual": 17.016611395603377,
+          "slender": 41.00597979765073
+        },
+        {
+          "all": 34.92891370088279,
+          "residual": 16.798627866127365,
+          "slender": 41.441427637958775
+        }
+      ],
+      "mean": {
+        "all": 34.40164844319197,
+        "residual": 16.35022244171572,
+        "slender": 41.098373245620735
+      }
+    }
+  }
+}

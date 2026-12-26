@@ -1,0 +1,155 @@
+{
+  "42": {
+    "base": [
+      1864494,
+      4793292800
+    ],
+    "cost": {
+      "audit": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 6,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      },
+      "convention": "Unfused THOP times two plus explicit reserves, including non-neural scalar work. All tree arrays and side network buffers counted as parameter equivalents. Native NMS is common. The reserves are engineering estimates, not timing or instruction counts.",
+      "ops": 5402800,
+      "parameters": 10966,
+      "segments": {
+        "aggregate": 57600,
+        "box_geometry_and_clip": 48000,
+        "box_trees": 633120,
+        "candidate_pairs": 552960,
+        "conflicts": 69120,
+        "raw_top_score_and_selection": 1344000,
+        "score_trees": 199440,
+        "side_stats": 245760,
+        "single_channel_resize": 1280000,
+        "top_side_softmax_and_gather": 972800
+      }
+    },
+    "reduction": [
+      27.638427496054852,
+      26.278947065694467
+    ],
+    "reference": [
+      2591790,
+      6509260800
+    ],
+    "total": [
+      1875460,
+      4798695600
+    ]
+  },
+  "43": {
+    "base": [
+      1864494,
+      4793292800
+    ],
+    "cost": {
+      "audit": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 6,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      },
+      "convention": "Unfused THOP times two plus explicit reserves, including non-neural scalar work. All tree arrays and side network buffers counted as parameter equivalents. Native NMS is common. The reserves are engineering estimates, not timing or instruction counts.",
+      "ops": 5402800,
+      "parameters": 10966,
+      "segments": {
+        "aggregate": 57600,
+        "box_geometry_and_clip": 48000,
+        "box_trees": 633120,
+        "candidate_pairs": 552960,
+        "conflicts": 69120,
+        "raw_top_score_and_selection": 1344000,
+        "score_trees": 199440,
+        "side_stats": 245760,
+        "single_channel_resize": 1280000,
+        "top_side_softmax_and_gather": 972800
+      }
+    },
+    "reduction": [
+      27.638427496054852,
+      26.278947065694467
+    ],
+    "reference": [
+      2591790,
+      6509260800
+    ],
+    "total": [
+      1875460,
+      4798695600
+    ]
+  },
+  "44": {
+    "base": [
+      1864494,
+      4793292800
+    ],
+    "cost": {
+      "audit": {
+        "box": {
+          "bytes": 27576,
+          "constants": 4943,
+          "depth": 6,
+          "nodes": 975,
+          "trees": 65
+        },
+        "score": {
+          "bytes": 33616,
+          "constants": 6023,
+          "depth": 8,
+          "nodes": 1190,
+          "trees": 70
+        }
+      },
+      "convention": "Unfused THOP times two plus explicit reserves, including non-neural scalar work. All tree arrays and side network buffers counted as parameter equivalents. Native NMS is common. The reserves are engineering estimates, not timing or instruction counts.",
+      "ops": 5402800,
+      "parameters": 10966,
+      "segments": {
+        "aggregate": 57600,
+        "box_geometry_and_clip": 48000,
+        "box_trees": 633120,
+        "candidate_pairs": 552960,
+        "conflicts": 69120,
+        "raw_top_score_and_selection": 1344000,
+        "score_trees": 199440,
+        "side_stats": 245760,
+        "single_channel_resize": 1280000,
+        "top_side_softmax_and_gather": 972800
+      }
+    },
+    "reduction": [
+      27.638427496054852,
+      26.278947065694467
+    ],
+    "reference": [
+      2591790,
+      6509260800
+    ],
+    "total": [
+      1875460,
+      4798695600
+    ]
+  }
+}
