@@ -1,0 +1,27 @@
+{
+  "comparisons": 24,
+  "files": {
+    "reports/steel_v3/gain/gc10/best.json": "79e01d1a5314ac2fd2218ddcf88dc3582089fcb9d795eccbceb4b62d0b875846",
+    "reports/steel_v3/gain/gc10/last.json": "cb5c9a16c7eee0a8150ce931928c6adfa2a57cebc6afb4fcfaf165f33fc6e8eb",
+    "reports/steel_v3/gain/neu/best.json": "59984bdd4e8025c254c8e9293f41377395a38498582ba8da6e91224094f3bc52",
+    "reports/steel_v3/gain/neu/last.json": "f2c38402e2e2ac4e694d3a5ec7dadd6b3245d94cae35150c7e5e09053cdea428",
+    "reports/steel_v3/horizontal/fusion_check.csv": "dab01e4ec7db56e9bb12b10f717cd88df80d726e3e188db276f7cfa2255b7a27",
+    "reports/steel_v3/horizontal/protocol.json": "91c96d8a49f9c79a7341cf5b395fdf1a3d52489266389b3aa1f098c4af2f12ed",
+    "runs/steel_v3/horizontal/predictions/gc10/best/s42/D3.json.check": "40ec04bbe3258867862dae6b228176a2d6ba3fd736a3f3a7ddaa0f62ab0f9689",
+    "runs/steel_v3/horizontal/predictions/gc10/best/s43/D3.json.check": "c92f532c17b7151099bfb1992c48cbcb3c77b288f1f2439e1fab89c1cafd5301",
+    "runs/steel_v3/horizontal/predictions/gc10/best/s44/D3.json.check": "5d3029443419b7b13c625ee10f0760bee1ac35e94c9f39955b95b21d9cabe7b5",
+    "runs/steel_v3/horizontal/predictions/gc10/last/s42/D3.json.check": "ac5f43371fe2b21f6d144e2832e56c75dff10df26afcb9baeb9ea92663a9dd20",
+    "runs/steel_v3/horizontal/predictions/gc10/last/s43/D3.json.check": "7796b02185569e9e00349b24693a1f0853e4c1875b1910e872104e1e19d1207c",
+    "runs/steel_v3/horizontal/predictions/gc10/last/s44/D3.json.check": "1469f2b9eb09a2aedb7cc5815e99e3eae6f307b5a29204cd73232326e8fcf319",
+    "runs/steel_v3/horizontal/predictions/neu/best/s42/D3.json.check": "5695868b943dcde17e455bd8a647aef27dd5de48b598b78b8912ac1618364042",
+    "runs/steel_v3/horizontal/predictions/neu/best/s43/D3.json.check": "5edc86cdb788ea456eb7bdca48a8d31f6a031be0b431283d660e54e0591164b7",
+    "runs/steel_v3/horizontal/predictions/neu/best/s44/D3.json.check": "745bf9f8be33e811b264ba7a941023870517dac141a8a835c7a1589803c70172",
+    "runs/steel_v3/horizontal/predictions/neu/last/s42/D3.json.check": "6b5578d9733633c4b2373a686bb35ee49b637d8c750c4430807c7f9f5442b767",
+    "runs/steel_v3/horizontal/predictions/neu/last/s43/D3.json.check": "047e355368a432f24d592326b6911219cf298ecbd3d9e862c1db6db82f0cb5b6",
+    "runs/steel_v3/horizontal/predictions/neu/last/s44/D3.json.check": "d5465fd569c1b4e1d8510e64795e962e43dae269646b0d68d07679497d3d392b",
+    "scripts/steel_v3/gain_formal_native.py": "f29bd56c6d7bb0c29e6817f7a0533fa505757b7373b7931710de84dbb4f50710",
+    "scripts/steel_v3/horizontal/evaluate.py": "6f0b017650626b9a25cb87398c432e693b6d4376f51ccce279029fe1a4dddcc5",
+    "scripts/steel_v3/horizontal/fusion_check.py": "ebd26ef30c3a0be8fa709295c423380b0a088d29e0d7f74e8cf0aedeb99e84d1"
+  },
+  "post_hoc": true
+}

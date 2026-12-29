@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-28T05:21:38+08:00",
+  "epochs": 1800,
+  "files": {
+    "reports/steel_v3/coil/final_check.json": "b0b25ad454d5d86e2e6add578f55ffa7ae680360f92fa51115802e79cc10484c",
+    "reports/steel_v3/horizontal/README.md": "4386dd6220dd81328caf85d46583e5582f10162211667d533b68a15658d3da32",
+    "reports/steel_v3/horizontal/gc10/best/verified.json": "96810fea9f300e3c2d2dac8860c8288b48836d51a262e445899e5a7556519e17",
+    "reports/steel_v3/horizontal/gc10/last/verified.json": "0080523c87a20383a587b3ee493606f29667e86b9947bc20780a5095de836b0c",
+    "reports/steel_v3/horizontal/neu/best/verified.json": "c37bfdd508a1403e2923d38c242dca911bb5102c8abb8f226393888eab2cace4",
+    "reports/steel_v3/horizontal/neu/last/verified.json": "35ce3f1aead51eafaaa66296690446df46d85539d77c445088497b234bcb3a0e",
+    "reports/steel_v3/horizontal/protocol.json": "91c96d8a49f9c79a7341cf5b395fdf1a3d52489266389b3aa1f098c4af2f12ed",
+    "reports/steel_v3/horizontal/release_check.json": "a577e0e19f956fa0dfaa0cdd6d06588342130d16209844953364e1b098decdf0",
+    "reports/steel_v3/horizontal/timing.json": "1214d773355f7930a2b52f52dbde4bd6e9fe7cd05a37428e34b7b12ec4c6096b",
+    "reports/steel_v3/horizontal/training_check.json": "ba9711d3c14ce099b74c948cf7b6c2d5be855765f22464094141ebe9ebae695f",
+    "reports/steel_v3/horizontal/横向对照结果.md": "7e54323168afbd6e3b6893434e3b782b7f323b64ebf8f973290358fc4a35a567",
+    "scripts/steel_v3/horizontal/audit.py": "3162d9339338a297791371c6bfed5020e65b94dae931e33b5ee6ff4ee6dfd2d8"
+  },
+  "independent_test": false,
+  "readouts": 88,
+  "runs": 18
+}

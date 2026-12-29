@@ -1,0 +1,161 @@
+{
+  "author_commit": "5ef6597bf700062d17bd5aef511ee2224608ac2b",
+  "created": "2026-12-27T18:52:19+08:00",
+  "files": {
+    ".venv/Lib/site-packages/ultralytics/cfg/models/11/yolo11.yaml": "43d8a7c86acc77282ddf4966d6526e091e5b064c140ed4a6e4c0b68ecbc3784c",
+    ".venv/Lib/site-packages/ultralytics/cfg/models/26/yolo26.yaml": "b1d1fa0c69eced64f9939536038bd8d697c32e72200b34187a767de431af7ef0",
+    ".venv/Lib/site-packages/ultralytics/cfg/models/v8/yolov8.yaml": "405a3c302eb6096103a99af4d82c1d2d8b2bbff469a228c55aac944b2c19672a",
+    ".venv/Lib/site-packages/ultralytics/data/augment.py": "8a2ed527f8059502657cff5ed5545a8a664ddf2b2b121a60736124d4aa475484",
+    ".venv/Lib/site-packages/ultralytics/engine/trainer.py": "c19e599197a076bc9ef1b200c83bbb0b348a7c50bfbeaf3f4ae73c74b5815a26",
+    ".venv/Lib/site-packages/ultralytics/nn/modules/head.py": "667a5dc59e89d7a6f042fb94f50cf36456eae4b8e044a867dac9bfb41a5f62ad",
+    ".venv/Lib/site-packages/ultralytics/nn/tasks.py": "95a246f49aedee0f738904fc11b050c43019249e6f08716c1bef0b263e18a922",
+    ".venv/Lib/site-packages/ultralytics/utils/loss.py": "81ed31723046120aa8c471ad0494d5bd7c33a0a547c9af6fc75e0a65fccac4dd",
+    ".venv/Lib/site-packages/ultralytics/utils/nms.py": "386cd0e3e38fddef5d434fbcfd58264bedfa37295534e9a2b7174a3436d4db62",
+    "configs/gc10.yaml": "af4f391c306b752b15d11c7abbb2354207e9efe2fd85546e0a1da05bbbf3e1b2",
+    "configs/neu.yaml": "bcf04562024cfb895fadcd899bf85664e231f86f39cfe3ce199b59626c6b55e9",
+    "configs/steel.yaml": "95430b752e780a7f2d9fb009bdc3cec1bec2e72c19072d2c04da2cccb986ce67",
+    "evidence/baseline.json": "617ab22ae79f5a1e1d5018f01187c85f76d863332559787872e6faa783671388",
+    "models/steel.py": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+    "models/steel_v3/external_light.py": "812a9a89458067ab1254356436052947bbf731eef5c348485b032250b0084adc",
+    "reports/steel_v3/coil/final_check.json": "b0b25ad454d5d86e2e6add578f55ffa7ae680360f92fa51115802e79cc10484c",
+    "reports/steel_v3/gain/gc10/formal.json": "e6f70651f468bbc2aa3e53075323a89a74038f3197427a4fdddc14dd2121c1eb",
+    "reports/steel_v3/gain/neu/formal.json": "b00971fa43c8042f93c8b6fabce77ac7db16a47e18801dd85101dbf2de57635e",
+    "reports/steel_v3/horizontal/横向对照预设.md": "3fc7e82aba34996add844f189fa2f4ba30c5bbb6a6adac7e08a5e3e7726c9b0c",
+    "reports/steel_v3/revision/split_check.json": "e58137c22060cfb28d70657ec966b49ff957c40cace92be2bed272a23e076957",
+    "runs/steel_v3/horizontal/sources/LightSDD/train.py": "be58257fe31e9567dee241bf258e9dec4cd43d303c80f579710a0016feda5417",
+    "runs/steel_v3/horizontal/sources/LightSDD/ultralytics/cfg/models/yolo11-LSCD+PKI.yaml": "924f7a3eb795c4e7fed0823bcc25751275f07d4f8531c1877f894c8047c336a4",
+    "runs/steel_v3/horizontal/sources/LightSDD/ultralytics/nn/extra_modules/block.py": "a583e4d2c25db8ceb452a59a2d3a9ffabc7702d89be95075ede17193ad2d679b",
+    "runs/steel_v3/horizontal/sources/LightSDD/ultralytics/nn/extra_modules/head.py": "0eefb41a7ee00afbbf4590942a20db2b6b31eeb714342d1ec04f583829025a54",
+    "runs/steel_v3/horizontal/sources/LightSDD/ultralytics/nn/modules/block.py": "78ab5d81e768195bdbf16810ffd5f67c8061089bdafcc227eb3d2d47b0fdfe19",
+    "runs/steel_v3/horizontal/sources/LightSDD/ultralytics/nn/tasks.py": "97bcd207f5f7ff53bf59d9932d6dce6a14ad8aa32ea1b3eecd02ba714abd8a17",
+    "runs/steel_v3/horizontal/sources/yolo26n.pt": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "runs/steel_v3/horizontal/sources/yolov8n.pt": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "scripts/bootstrap.py": "826d8b5c182e7a6dc351df5a7279e2f52ce05b7c071045e07a51c6e2a369576f",
+    "scripts/gray_cache.py": "3ffb2c69ef6a49669f7715c1fe866204a10f3225ba8032871a86a654232b902d",
+    "scripts/metrics.py": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+    "scripts/sensitivity/joint.py": "98be78b728e78dcb961320b6589b266414a63fa57648a17d394e47326dadd7e0",
+    "scripts/steel_v3/horizontal/base.py": "2ea4a31538230cd6993ac5bb4351d4d23eb4c16977bde517f31e9f09a12892a7",
+    "scripts/steel_v3/horizontal/queue.py": "3007dd537039cb3771d0d11acc524e9f4a56506fe02e9703ac3778d8ebcdda3c",
+    "scripts/steel_v3/horizontal/run.py": "b0518b6a1e824d44913f676356fd8f06f301983982afcaf229b0720fa20cd2fa",
+    "scripts/train.py": "437f0fca686952e790c283152e11933101697b18e98c47951baa722da13764c1",
+    "weights/yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+  },
+  "jobs": [
+    [
+      "neu",
+      "v8",
+      42
+    ],
+    [
+      "neu",
+      "v26",
+      42
+    ],
+    [
+      "neu",
+      "light",
+      42
+    ],
+    [
+      "neu",
+      "v8",
+      43
+    ],
+    [
+      "neu",
+      "v26",
+      43
+    ],
+    [
+      "neu",
+      "light",
+      43
+    ],
+    [
+      "neu",
+      "v8",
+      44
+    ],
+    [
+      "neu",
+      "v26",
+      44
+    ],
+    [
+      "neu",
+      "light",
+      44
+    ],
+    [
+      "gc10",
+      "v8",
+      42
+    ],
+    [
+      "gc10",
+      "v26",
+      42
+    ],
+    [
+      "gc10",
+      "light",
+      42
+    ],
+    [
+      "gc10",
+      "v8",
+      43
+    ],
+    [
+      "gc10",
+      "v26",
+      43
+    ],
+    [
+      "gc10",
+      "light",
+      43
+    ],
+    [
+      "gc10",
+      "v8",
+      44
+    ],
+    [
+      "gc10",
+      "v26",
+      44
+    ],
+    [
+      "gc10",
+      "light",
+      44
+    ]
+  ],
+  "packed_gc10": false,
+  "previous_results_known": true,
+  "source_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/",
+  "split_checks": {
+    "gc10": {
+      "train": [
+        1840,
+        "213760ae09329688db8d3074e6de9e676a7d0b659f65e5558e6cea297d07175d"
+      ],
+      "valid": [
+        230,
+        "54c7922e983295fb9d5f0a1373bed007435976adacee6ef4d74ed890e865a5bc"
+      ]
+    },
+    "neu": {
+      "train": [
+        1296,
+        "2dacd109a306588e754b023527894b2ece238f7339819f0f01a0b20824c924f8"
+      ],
+      "val": [
+        144,
+        "f2d75c777b0611c57dc0e72ef2ee9f74870eeaf53c38bf3294e5183363a64725"
+      ]
+    }
+  },
+  "ultralytics": "8.4.192"
+}

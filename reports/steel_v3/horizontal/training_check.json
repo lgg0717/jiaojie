@@ -1,0 +1,29 @@
+{
+  "epochs": 1800,
+  "files": {
+    "reports/steel_v3/horizontal/costs.csv": "4129b0f304e991a24c0035657cbdcc1dcddd43796cee080caeab47b675cbf391",
+    "reports/steel_v3/horizontal/protocol.json": "91c96d8a49f9c79a7341cf5b395fdf1a3d52489266389b3aa1f098c4af2f12ed",
+    "reports/steel_v3/horizontal/training.csv": "e2f2e4b8c994c99e2def1d7f78581027becb2dc7d54512dc357f4b8b1ba14149",
+    "reports/steel_v3/revision/optimization.csv": "bcd118557d1b74bc561a628205fd4c87431a476ae1223992bcbbc5f10488be4f",
+    "runs/steel_v3/horizontal/completed/gc10_light_s42.json": "ef2b5952ff97c5cc62b50452e802b554a43b0ec666c7863f3046f7c564c40e41",
+    "runs/steel_v3/horizontal/completed/gc10_light_s43.json": "3c3443cc51e63cf9327c0bfe83d9142b901940fadb2964245eb2b9c1d6af6d09",
+    "runs/steel_v3/horizontal/completed/gc10_light_s44.json": "2ccd20341f0b63b2f85c5e45b606ccc29795f61e69e5e5d29602267a12cd9cce",
+    "runs/steel_v3/horizontal/completed/gc10_v26_s42.json": "ad20676d2aa9e3bafc7d772986f16dc8e68bcc0414552405a652e5f1967e3281",
+    "runs/steel_v3/horizontal/completed/gc10_v26_s43.json": "f670183d7f180dddd9c6307298f754c54034f57930c1999aa88aec7392e1355f",
+    "runs/steel_v3/horizontal/completed/gc10_v26_s44.json": "748748efc583224e7a16d88c6a9cbe3cb9e7877759dfeae7b7514c79ebcd9007",
+    "runs/steel_v3/horizontal/completed/gc10_v8_s42.json": "aaf3d1a0f82056cc5dd42e3f7a5157b034e3eeefdc1f697e138592ffcb2f54e1",
+    "runs/steel_v3/horizontal/completed/gc10_v8_s43.json": "58713ff503e210becc7f25b1f20caf98b4a2be915058bf386a39df6c57ac1707",
+    "runs/steel_v3/horizontal/completed/gc10_v8_s44.json": "990eb7e03e15d75df17f975a4b26905431a51ec1f6e951dff8efc4d17cb179fb",
+    "runs/steel_v3/horizontal/completed/neu_light_s42.json": "71e07afa59469ee5c77f5128f050907e402c885a923c9d7e99255e2119df6716",
+    "runs/steel_v3/horizontal/completed/neu_light_s43.json": "8f17eae2739c7e8718c7570af510ca5ac26adea5b117dc57a4615df7b1e527be",
+    "runs/steel_v3/horizontal/completed/neu_light_s44.json": "a70214295072276ba7e7b4e2ec00b75bd3a1e5e94b7cc14d161c41aa93adab97",
+    "runs/steel_v3/horizontal/completed/neu_v26_s42.json": "be83c179d8ce1576962b00b35d73de4a7f60b5343cab5320b998ac2cc0628e0c",
+    "runs/steel_v3/horizontal/completed/neu_v26_s43.json": "d1d8080392059d387b1be280d4c54dc856301507b67608c0e48c3216ef81a391",
+    "runs/steel_v3/horizontal/completed/neu_v26_s44.json": "89c00f0f370cd79c3489149cc596861b669d7d9d741ce47eabf28e40740f847e",
+    "runs/steel_v3/horizontal/completed/neu_v8_s42.json": "cf5b9e0109982dc78fb4ef3dde3f5e58552704b2345ade235f17e31d7e551d6a",
+    "runs/steel_v3/horizontal/completed/neu_v8_s43.json": "5e4a6f5aa60ced829e65247f4f46e5e24c23aa55245d215d46a2dd7067aef8e7",
+    "runs/steel_v3/horizontal/completed/neu_v8_s44.json": "4e4fe614f5a7c36742ae89fcb51728854729489e9df7ad38423ff1e251d3d510",
+    "scripts/steel_v3/horizontal/audit.py": "3162d9339338a297791371c6bfed5020e65b94dae931e33b5ee6ff4ee6dfd2d8"
+  },
+  "runs": 18
+}

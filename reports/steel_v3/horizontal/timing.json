@@ -1,0 +1,26 @@
+{
+  "files": {
+    "reports/steel_v3/horizontal/timing.csv": "d48e176ea665ef926ba842921a7bf074d043d8eb671ed76a316f14796a89e94b",
+    "reports/steel_v3/revision/sizes.csv": "3735f1f277a3b9a8da4c8b057c7b51e503872f8cbc49f1eb86fa38a6d0298922",
+    "runs/steel_v3/horizontal/timing/gc10/s42.json": "2dd8a5ed64f9b7cdd5ea2f1ebf386256864d87165ed34efec53175e07a793012",
+    "runs/steel_v3/horizontal/timing/gc10/s43.json": "992365d5f54bbb36cdf15842efa426207e405e1c482e945423aac15eecfeac45",
+    "runs/steel_v3/horizontal/timing/gc10/s44.json": "292bd4a082510a35d66e5bfd6e43d51bbb6deca5119a8ef5aa6d791d20e4757f",
+    "runs/steel_v3/horizontal/timing/neu/s42.json": "f86749d6fb904c5db2cac1fd55971353ece831e321a543cdd78e8362a54cc200",
+    "runs/steel_v3/horizontal/timing/neu/s43.json": "c1d1c24c3c854d00d30fc1ab88201d940f15424e733cc8737d01e22f1a60f07e",
+    "runs/steel_v3/horizontal/timing/neu/s44.json": "a802d51c8e8e4cd8300dce1141c2f75a51a5cdff850eb37da5ece838225d6b3b",
+    "scripts/steel_v3/horizontal/timing.py": "2d65c93df5c173f3c3c452c70347f0078ea878ee6f8a4ca77be2d3e82bbe406f"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "variants": [
+    "R0",
+    "S",
+    "D3",
+    "v8",
+    "v26",
+    "light"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "class_rows": 96,
+  "files": {
+    "reports/steel_v3/horizontal/class_means.csv": "348002925d0641a39c41f8f57237554acbaa3419597d40614dcdcaa03af5aee5",
+    "reports/steel_v3/horizontal/comparison.png": "b9ab9e6de879b20ce01f564c35b018bedebc8520efb720aa4c7b29331ae037ae",
+    "reports/steel_v3/horizontal/gc10/best/verified.json": "96810fea9f300e3c2d2dac8860c8288b48836d51a262e445899e5a7556519e17",
+    "reports/steel_v3/horizontal/gc10/last/verified.json": "0080523c87a20383a587b3ee493606f29667e86b9947bc20780a5095de836b0c",
+    "reports/steel_v3/horizontal/neu/best/verified.json": "c37bfdd508a1403e2923d38c242dca911bb5102c8abb8f226393888eab2cace4",
+    "reports/steel_v3/horizontal/neu/last/verified.json": "35ce3f1aead51eafaaa66296690446df46d85539d77c445088497b234bcb3a0e",
+    "reports/steel_v3/horizontal/overview.csv": "155e6f9f7a9127a5f8d76db32b1f2c43819ceac6d45b5f4e53fd0a896ae013be",
+    "reports/steel_v3/horizontal/protocol.json": "91c96d8a49f9c79a7341cf5b395fdf1a3d52489266389b3aa1f098c4af2f12ed",
+    "reports/steel_v3/horizontal/timing.csv": "d48e176ea665ef926ba842921a7bf074d043d8eb671ed76a316f14796a89e94b",
+    "scripts/steel_v3/horizontal/overview.py": "17082a177abb9c991048e53cacd859f4d3069e54f2aa65c4e36c9da250811ad6"
+  },
+  "rows": 28
+}
