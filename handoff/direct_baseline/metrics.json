@@ -1,0 +1,39 @@
+{
+  "method": "direct",
+  "status": "frozen_primary_baseline",
+  "protocol": {
+    "neu": "train/val",
+    "gc10": "train/valid",
+    "config": "configs/protocol/r0_five_seed.yaml",
+    "test_access": false,
+    "cr7_access": false
+  },
+  "metrics_ap50_95_percent": {
+    "neu": {
+      "slender": 52.96103698894578,
+      "all": 41.70966910039754,
+      "slender_without_dominant": 43.58831088850512
+    },
+    "gc10": {
+      "slender": 39.140533744571336,
+      "all": 27.11778203442286,
+      "slender_without_dominant": 2.799824713132757
+    }
+  },
+  "evidence": {
+    "snapshot": "reports/steel_v7/snapshots/final3/results.json",
+    "conclusion": "reports/steel_v7/阶段结论.md",
+    "full_handoff_check": {
+      "command": "python -B -m scripts.handoff.verify --full",
+      "status": "failed_existing_gitignore_hash_mismatch",
+      "action": "not_modified"
+    }
+  },
+  "excluded_from_repository": [
+    "data/",
+    "runs/",
+    "weights/",
+    "*.pt",
+    "*.npz"
+  ]
+}

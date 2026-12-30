@@ -1,0 +1,153 @@
+{
+  "package": "direct_baseline",
+  "generated_utc": "2026-12-30T15:23:00Z",
+  "purpose": "transfer the frozen direct baseline without datasets, runs, or weights",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "81f41d762820e394682e6176b10654280f869d0754369d50480533d4d32049f3",
+      "bytes": 1507
+    },
+    {
+      "path": "README.md",
+      "sha256": "fe93daaf23662b9b0fa876a348b690da0916c13d1912f8bbe32db9f7781d802a",
+      "bytes": 3545
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "2876446459948b912a17667cd2012395c8609cb19ed4ff408de08efabbc68ef7",
+      "bytes": 1700
+    },
+    {
+      "path": "configs/steel.yaml",
+      "sha256": "95430b752e780a7f2d9fb009bdc3cec1bec2e72c19072d2c04da2cccb986ce67",
+      "bytes": 631
+    },
+    {
+      "path": "configs/protocol/r0_five_seed.yaml",
+      "sha256": "30929eab66795eb3b37361b92c99974b4b0cfe40db5a6d054ac664b486eac0a6",
+      "bytes": 876
+    },
+    {
+      "path": "docs/目标与接续.md",
+      "sha256": "29dc7af48990e078ae3fc4b7f829b153e3982edde4608b28bf470a8d554b19fa",
+      "bytes": 5450
+    },
+    {
+      "path": "models/direct.py",
+      "sha256": "d020a3f555e90d95cc6af83f9c618a355eb17f0165a496918dbb90e5a6cfc695",
+      "bytes": 2467
+    },
+    {
+      "path": "models/steel.py",
+      "sha256": "d09d0cff761f026660eb9b5b27c01098de44c1452d6f92ec266739b5f3769b66",
+      "bytes": 2780
+    },
+    {
+      "path": "scripts/metrics.py",
+      "sha256": "17db88493e7d7d14eaaec35e652cb8e80600f47ca306fac0d5bfa59327792f48",
+      "bytes": 11343
+    },
+    {
+      "path": "scripts/steel_v2/common.py",
+      "sha256": "cbb631276de2bdc17a5abf71dd6c11ab2d2f76184366f6368e85494325923eff",
+      "bytes": 6749
+    },
+    {
+      "path": "scripts/steel_v3/gain_data.py",
+      "sha256": "60ac8d9dc1172607f1b8b87b4feec05b928d5004387ddcf34e4f4e28d561ffe4",
+      "bytes": 6665
+    },
+    {
+      "path": "scripts/steel_v3/gain_fit.py",
+      "sha256": "7c1c18f332611dec25ceec77a5d3dbe719560a5e1ae7c9916e794f7a6a53a814",
+      "bytes": 5285
+    },
+    {
+      "path": "scripts/steel_v3/gain_formal.py",
+      "sha256": "102b47794453cc86eee5c77d7f2e1322ee504ba4460938890023d4ce9f1dfbcf",
+      "bytes": 4775
+    },
+    {
+      "path": "scripts/steel_v3/gain_replay.py",
+      "sha256": "a658da8e5b08cfd1a746923d46fdebcd3101d80aecd5b6d5194d0974e82344a8",
+      "bytes": 1490
+    },
+    {
+      "path": "scripts/handoff/verify.py",
+      "sha256": "2208179b5fdf98bc555aec213dc18ae33d4d9cc7b6a91da97849c406dfd51a1e",
+      "bytes": 9319
+    },
+    {
+      "path": "reports/steel_v3/gain/预设.md",
+      "sha256": "706ec99a1e5792e6aa5ca511c5ae2df271a8f58b1eb710ecb26ea9e7086beee8",
+      "bytes": 8169
+    },
+    {
+      "path": "reports/steel_v3/gain/train_lock.json",
+      "sha256": "a1759a435b9930ca05cea4e99cff0a3020426aedb3fb11e4e7dc610e7982dd6e",
+      "bytes": 8225
+    },
+    {
+      "path": "reports/steel_v3/gain/neu/formal.json",
+      "sha256": "b00971fa43c8042f93c8b6fabce77ac7db16a47e18801dd85101dbf2de57635e",
+      "bytes": 3836
+    },
+    {
+      "path": "reports/steel_v3/gain/neu/screen.json",
+      "sha256": "0fa70b91a6a9094434e2b42958ceec38e6627e30b5f8d2a5c8a1ebcf71134943",
+      "bytes": 58290
+    },
+    {
+      "path": "reports/steel_v3/gain/neu/best.json",
+      "sha256": "59984bdd4e8025c254c8e9293f41377395a38498582ba8da6e91224094f3bc52",
+      "bytes": 954863
+    },
+    {
+      "path": "reports/steel_v3/gain/gc10/formal.json",
+      "sha256": "e6f70651f468bbc2aa3e53075323a89a74038f3197427a4fdddc14dd2121c1eb",
+      "bytes": 3872
+    },
+    {
+      "path": "reports/steel_v3/gain/gc10/screen.json",
+      "sha256": "138b6e6d2139d833e985d3a788c290a6566bf8713d252d450946e36025709f1b",
+      "bytes": 58379
+    },
+    {
+      "path": "reports/steel_v3/gain/gc10/best.json",
+      "sha256": "79e01d1a5314ac2fd2218ddcf88dc3582089fcb9d795eccbceb4b62d0b875846",
+      "bytes": 1491142
+    },
+    {
+      "path": "reports/steel_v7/阶段结论.md",
+      "sha256": "d033770622157917ab1310ae185e311ff06d658ac22dcbdd59f13b79ffa3995e",
+      "bytes": 3950
+    },
+    {
+      "path": "reports/steel_v7/snapshots/final3/复评.md",
+      "sha256": "5b0f90cbb103ddbf63dc177886bd931048c0577949a0cecb1f5a0e9382370e5f",
+      "bytes": 4056
+    },
+    {
+      "path": "reports/steel_v7/snapshots/final3/results.json",
+      "sha256": "c171293c10530d85f701349c1aa1a34c037e10bb209b37954b69d678e1cfe541",
+      "bytes": 251106
+    },
+    {
+      "path": "handoff/direct_baseline/README.md",
+      "sha256": "2840a7e09a240ddc14bf7be7705678cc2b78af04c8707221cb63216efeef633e",
+      "bytes": 1778
+    },
+    {
+      "path": "handoff/direct_baseline/metrics.json",
+      "sha256": "e474d225c42d0615562bebeb1bad23a9039156bd41c75843b207a914da442931",
+      "bytes": 986
+    }
+  ],
+  "missing": [],
+  "checks": {
+    "diff_check": "pending_before_commit",
+    "full_handoff_verify": "failed_existing_gitignore_hash_mismatch",
+    "gitignore_modified": false
+  }
+}
