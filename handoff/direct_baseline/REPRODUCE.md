@@ -9,10 +9,11 @@ git clone https://github.com/lgg0717/jiaojie.git
 cd jiaojie
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r handoff/direct_baseline/torch-cu128-requirements.txt
 .\.venv\Scripts\python.exe -m pip install -r handoff/direct_baseline/environment.lock.txt
 ```
 
-`environment.lock.txt` 记录了当前电脑的 Python、PyTorch、Ultralytics 和完整 pip 包版本。GPU 运行需要安装与显卡驱动匹配的 CUDA PyTorch 构建。
+`environment.lock.txt` 记录了当前电脑的 Python、Ultralytics 和完整 pip 包版本。`torch-cu128-requirements.txt` 使用公开 PyTorch wheel 索引，避免依赖原电脑的本地路径。GPU 运行需要安装与显卡驱动匹配的 CUDA PyTorch 构建。没有 NVIDIA GPU 时可把第一条命令换成对应平台的 PyTorch 安装命令，协议和数据核验仍然适用。
 
 ## 2. 输入核验
 

@@ -1,6 +1,6 @@
 # Captured from the source Windows environment on 2026-12-30
 # Python 3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]
-# Reinstall on the next computer with a compatible Python and CUDA build.
+# Install torch-cu128-requirements.txt first on a compatible NVIDIA/CUDA system.
 
 absl-py==2.5.1
 anyio==4.15.1
@@ -114,8 +114,6 @@ tensorboard-data-server==0.7.2
 terminado==0.18.1
 threadpoolctl==3.7.0
 tinycss2==1.5.1
-torch @ file:///C:/Users/15855/Documents/ChatGPT/student/package-cache/torch-2.7.1%2Bcu128-cp311-cp311-win_amd64.whl#sha256=138c66dcd0ed2f07aafba3ed8b7958e2bed893694990e0b4b55b6b2b4a336aa6
-torchvision==0.22.1+cu128
 tornado==6.6
 traitlets==5.16.1
 typing_extensions==4.16.0

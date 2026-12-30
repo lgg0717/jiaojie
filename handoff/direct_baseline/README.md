@@ -31,6 +31,7 @@
 - 逐文件输入清单 `handoff/direct_baseline/DATA_MANIFEST.json`
 - 复现步骤 `handoff/direct_baseline/REPRODUCE.md`
 - 环境锁定 `handoff/direct_baseline/environment.lock.txt`
+- PyTorch CUDA 安装 `handoff/direct_baseline/torch-cu128-requirements.txt`
 
 ## 下一台电脑
 

@@ -1,6 +1,6 @@
 {
   "package": "direct_baseline",
-  "generated_utc": "2026-12-30T15:52:00Z",
+  "generated_utc": "2026-12-30T16:06:30Z",
   "purpose": "transfer the frozen direct baseline without datasets, runs, or weights",
   "files": [
     {
@@ -135,8 +135,8 @@
     },
     {
       "path": "handoff/direct_baseline/README.md",
-      "sha256": "bf3ea28221013ae2335964b12b4fe9b47ecc66e8d275428dcbc0e23ba53d4fbc",
-      "bytes": 2160
+      "sha256": "bb8e738e34eeb0000869957ac1f76e17c4bc17927c62249e88f6dee63fbad8e7",
+      "bytes": 2237
     },
     {
       "path": "handoff/direct_baseline/metrics.json",
@@ -155,18 +155,23 @@
     },
     {
       "path": "handoff/direct_baseline/REPRODUCE.md",
-      "sha256": "caa9e24f31b42c80ac2b09d35e9197571ae86e75fa02b26bf8277d0a0e016106",
-      "bytes": 1634
+      "sha256": "0fe29eb24043e395654d2aa4f627f63732bcc60827e03edf3f02bd8d97cf81f5",
+      "bytes": 1951
     },
     {
       "path": "handoff/direct_baseline/environment.lock.txt",
-      "sha256": "0939d6514228ed3f856fd4cd6059cddfd2ffdd8c70d6da0470aee4705299c8c4",
-      "bytes": 2795
+      "sha256": "1869f019171776d451efd7c1b4dc0caf6519567f712f9b36f6604e04c5411dc4",
+      "bytes": 2587
     },
     {
       "path": "weights/yolo11n.pt",
       "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
       "bytes": 5613764
+    },
+    {
+      "path": "handoff/direct_baseline/torch-cu128-requirements.txt",
+      "sha256": "5f17f89f6505a43835314c06c1a6dbdec3f6eac50a56cee4a1e742dd220e5a86",
+      "bytes": 96
     }
   ],
   "missing": [],
