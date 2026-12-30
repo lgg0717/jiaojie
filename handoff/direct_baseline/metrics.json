@@ -29,11 +29,17 @@
       "action": "not_modified"
     }
   },
+  "versioned_inputs": {
+    "data_manifest": "handoff/direct_baseline/DATA_MANIFEST.json",
+    "data_roots": ["data/neu", "data/gc10"],
+    "weight": "weights/yolo11n.pt",
+    "file_count": 7021,
+    "bytes": 896385273
+  },
   "excluded_from_repository": [
-    "data/",
+    "data/**/.cache",
     "runs/",
-    "weights/",
-    "*.pt",
+    ".venv/",
     "*.npz"
   ]
 }

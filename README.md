@@ -6,7 +6,7 @@
 
 ## 当前电脑交接基线
 
-为下一台电脑继续工作，当前冻结的性能主线是 direct 直接边界回归。NEU 的细长 AP50–95、全类 mAP50–95 和去主导类细长 AP50–95 分别为 52.9610、41.7097 和 43.5883。GC10 对应为 39.1405、27.1178 和 2.7998。完整交接包见 [handoff/direct_baseline](handoff/direct_baseline/README.md)，最新候选审计见 [阶段结论](reports/steel_v7/阶段结论.md)。
+为下一台电脑继续工作，当前冻结的性能主线是 direct 直接边界回归。NEU 的细长 AP50–95、全类 mAP50–95 和去主导类细长 AP50–95 分别为 52.9610、41.7097 和 43.5883。GC10 对应为 39.1405、27.1178 和 2.7998。仓库现已包含 NEU train/val、GC10 train/valid 图像与标签，以及 `weights/yolo11n.pt`。完整交接包见 [handoff/direct_baseline](handoff/direct_baseline/README.md)，最新候选审计见 [阶段结论](reports/steel_v7/阶段结论.md)。
 
 上面的 D3 结果保留为历史论文记录。最新冻结复评没有找到可同时满足两库门槛的候选，所以继续研究时应先从 direct 基线恢复。
 

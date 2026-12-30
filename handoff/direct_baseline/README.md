@@ -7,7 +7,8 @@
 - NEU 只使用 `train/val`
 - GC10 只使用 `train/valid`
 - 训练协议沿用 `configs/protocol/r0_five_seed.yaml`
-- 不包含测试集、CR7、新母卷、原始数据、运行缓存或权重
+- 包含 NEU train/val、GC10 train/valid 的图像与标签，以及 `weights/yolo11n.pt`
+- 不包含测试集、CR7、新母卷、`.cache`、运行缓存或虚拟环境
 - 候选方法的失败记录保留在 `reports/steel_v7/阶段结论.md`
 
 ## Direct 指标
@@ -27,6 +28,9 @@
 - 最新候选审计 `reports/steel_v7/阶段结论.md`
 - 最新复评收据 `reports/steel_v7/snapshots/final3/复评.md`
 - 仓库约定 `AGENTS.md`
+- 逐文件输入清单 `handoff/direct_baseline/DATA_MANIFEST.json`
+- 复现步骤 `handoff/direct_baseline/REPRODUCE.md`
+- 环境锁定 `handoff/direct_baseline/environment.lock.txt`
 
 ## 下一台电脑
 
@@ -35,4 +39,4 @@
 3. 先运行 `python -B -m scripts.handoff.verify` 做交接自检。
 4. 需要复现实验时只从冻结协议和 direct 入口开始，不把候选失败结果当成新主方法。
 
-本次完整自检仍有一个仓库既有问题。`python -B -m scripts.handoff.verify --full` 在 `.gitignore` 散列与活动清单不一致处停止。该文件未被修改，问题已记录在最新阶段结论中。
+输入文件可用 `python -B scripts/handoff/verify_data.py --strict-extra` 逐文件核验。本次完整源文件自检仍有一个仓库既有问题。`python -B -m scripts.handoff.verify --full` 在 `.gitignore` 散列与活动清单不一致处停止。该文件未被修改，问题已记录在最新阶段结论中。

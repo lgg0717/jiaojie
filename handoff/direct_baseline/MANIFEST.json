@@ -1,6 +1,6 @@
 {
   "package": "direct_baseline",
-  "generated_utc": "2026-12-30T15:27:00Z",
+  "generated_utc": "2026-12-30T15:52:00Z",
   "purpose": "transfer the frozen direct baseline without datasets, runs, or weights",
   "files": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "5cb5385ef56c37b602b1c1832dc588bfcff48efa8ba806de31ab7840a23be54d",
-      "bytes": 4160
+      "sha256": "ba16cea9db997ad44ebf0adbd6c56f5252fddd834008e565dc766c532435cd81",
+      "bytes": 4260
     },
     {
       "path": ".gitignore",
@@ -135,19 +135,46 @@
     },
     {
       "path": "handoff/direct_baseline/README.md",
-      "sha256": "2840a7e09a240ddc14bf7be7705678cc2b78af04c8707221cb63216efeef633e",
-      "bytes": 1778
+      "sha256": "bf3ea28221013ae2335964b12b4fe9b47ecc66e8d275428dcbc0e23ba53d4fbc",
+      "bytes": 2160
     },
     {
       "path": "handoff/direct_baseline/metrics.json",
-      "sha256": "e474d225c42d0615562bebeb1bad23a9039156bd41c75843b207a914da442931",
-      "bytes": 986
+      "sha256": "06f9fa328842ccd383fff3a9e9d370457167a9197ea9e7d6c08d18fe7826f35b",
+      "bytes": 1205
+    },
+    {
+      "path": "scripts/handoff/verify_data.py",
+      "sha256": "50bea15cd8f8b8ecca8ef84e978504ab5181b4b81dd9341af3437f6a2d258a4d",
+      "bytes": 1895
+    },
+    {
+      "path": "handoff/direct_baseline/DATA_MANIFEST.json",
+      "sha256": "18647e605f0da0434984cf61efe21830f35eb90db1df670e9b60c83e87830a39",
+      "bytes": 1265717
+    },
+    {
+      "path": "handoff/direct_baseline/REPRODUCE.md",
+      "sha256": "caa9e24f31b42c80ac2b09d35e9197571ae86e75fa02b26bf8277d0a0e016106",
+      "bytes": 1634
+    },
+    {
+      "path": "handoff/direct_baseline/environment.lock.txt",
+      "sha256": "0939d6514228ed3f856fd4cd6059cddfd2ffdd8c70d6da0470aee4705299c8c4",
+      "bytes": 2795
+    },
+    {
+      "path": "weights/yolo11n.pt",
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "bytes": 5613764
     }
   ],
   "missing": [],
   "checks": {
-    "diff_check": "passed",
+    "diff_check": "passed_with_core_whitespace_cr_at_eol",
     "full_handoff_verify": "failed_existing_gitignore_hash_mismatch",
-    "gitignore_modified": false
+    "gitignore_modified": false,
+    "data_manifest": "7021 files, 896385273 bytes",
+    "data_scope": "NEU train/val and GC10 train/valid only"
   }
 }
